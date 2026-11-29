@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1217-nike-dunk-low-christmas-pine-green.html",
+    cat: "KICKS",
+    title: "Nike Dunk Low「Christmas」が光沢パテントのパイングリーンで登場 —— 品番JF8010-302、12月4日発売のレディース限定モデル",
+    excerpt: "ナイキ(Nike)は「Nike Dunk Low」の新色「Christmas」を発表した。カラーはパイングリーン(Pine Green)/ホワイト・バーシティレッド(White/Varsity Red)で、通常の2トーン配色とは違い、オーバーレイ全体に光沢のあるパテントレザーを採用している。品番はJF8010-302、価格は115ドル(米国)、発売日は12月4日のレディース限定モデル。Hypebeastが現地時間11月29日に伝えた。",
+    date: "2026.11.29",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1216-yoshii-japan-qatar-roster.html",
     cat: "JAPAN",
     title: "茨城ロボッツ・吉井裕鷹選手、日本代表Window5カタール戦のロスター12名に選出",
