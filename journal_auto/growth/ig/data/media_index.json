@@ -2139,6 +2139,29 @@
   "product": "REELS",
   "timestamp": "2021-12-14T07:25:32+0000"
  },
+ "17923572960240009": {
+  "article": "1201",
+  "auto": true,
+  "caption_len": 329,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "フラッグが34得点、マーベリックスが113-109で勝利",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgRd4OZhQmi/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Cooper Flagg"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-28T05:07:47+0000"
+ },
  "17924102478223332": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -3043,6 +3066,29 @@
   "permalink": "https://www.instagram.com/reel/CcPOIDOg3jB/",
   "product": "REELS",
   "timestamp": "2022-04-12T04:36:40+0000"
+ },
+ "17944959507379292": {
+  "article": "1205",
+  "auto": true,
+  "caption_len": 333,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "デニ・アブディヤ、ウォリアーズ戦で26得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgRfnXUuqps/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Deni Avdija"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-28T05:23:08+0000"
  },
  "17945353785370097": {
   "article": "1076",
@@ -4207,6 +4253,29 @@
   "permalink": "https://www.instagram.com/reel/CkJXUc-JP1D/",
   "product": "REELS",
   "timestamp": "2022-10-25T18:12:48+0000"
+ },
+ "17973003023964045": {
+  "article": "1203",
+  "auto": true,
+  "caption_len": 297,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ザイオン・ウィリアムソンがクリッパーズ戦で25得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgRe7hEyiQq/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Zion Williamson"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-28T05:16:59+0000"
  },
  "17974472022187134": {
   "article": "1170",
@@ -8828,6 +8897,19 @@
   "template": "news",
   "timestamp": "2026-10-02T04:03:50+0000"
  },
+ "18104431799384574": {
+  "auto": false,
+  "caption_len": 110,
+  "caption_lines": 7,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 4,
+  "headline": "上手いだけじゃ選ばれない。",
+  "permalink": "https://www.instagram.com/reel/DgSJiFazyRn/",
+  "product": "REELS",
+  "timestamp": "2026-11-28T11:29:43+0000"
+ },
  "18105029129287831": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -11140,6 +11222,29 @@
   "template": "score",
   "timestamp": "2026-11-22T02:03:50+0000"
  },
+ "18119366873168184": {
+  "article": "1208",
+  "auto": true,
+  "caption_len": 365,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "スパーズが20点差逆転でレイカーズに99-96勝利",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgSUPXNSws_/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN（Ben Golliver記者）",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-28T13:03:00+0000"
+ },
  "18119521814484210": {
   "article": "304",
   "auto": true,
@@ -12360,6 +12465,29 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-10-03T02:30:08+0000"
+ },
+ "18127716724936760": {
+  "article": "1204",
+  "auto": true,
+  "caption_len": 290,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "八村塁がペリカンズ戦で14得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgRfNovgZvl/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-28T05:19:37+0000"
  },
  "18127822033230241": {
   "auto": false,
@@ -16046,6 +16174,29 @@
   "template": "news",
   "timestamp": "2026-10-01T12:01:25+0000"
  },
+ "18342750331262483": {
+  "article": "1207",
+  "auto": true,
+  "caption_len": 305,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ルカ・ドンチッチ、スパーズ戦で31得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgRgXyMPt9Z/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-28T05:29:45+0000"
+ },
  "18343046770282922": {
   "article": "287",
   "auto": true,
@@ -17590,6 +17741,29 @@
   ],
   "template": "score",
   "timestamp": "2026-11-12T06:09:07+0000"
+ },
+ "18648628789011575": {
+  "article": "1210",
+  "auto": true,
+  "caption_len": 345,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "フランツ・バグナー、ウィザーズ戦で23得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgTll_rPk_X/",
+  "product": "REELS",
+  "route": "kicks_source",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Franz Wagner"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-29T00:53:50+0000"
  },
  "18649964548047729": {
   "arms": {
