@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1210-franz-wagner-23points-wizards.html",
+    cat: "NBA",
+    title: "フランツ・バグナー、ウィザーズ戦で23得点 —— マジックが116-91で快勝",
+    excerpt: "オーランド・マジックのフランツ・バグナー(Franz Wagner)は現地時間11月28日、敵地ワシントンでのワシントン・ウィザーズ戦に30分出場し、フィールドゴール19本中10本・3ポイント3本中1本・フリースロー3本中2本を沈めて23得点を記録した。両チーム通じてこの日の試合最多得点者となり、マジックは116-91でウィザーズに快勝した。",
+    date: "2026.11.29",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1209-nike-caitlin-1-christmas.html",
     cat: "KICKS",
     title: "Nike Caitlin 1「Christmas」が\"Nice\"組で発表 —— ケイトリン・クラークのシグネチャー、ナイキ・バスケ2026年クリスマス企画に合流",
