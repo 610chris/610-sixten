@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1211-coby-white-37points-nets.html",
+    cat: "NBA",
+    title: "コービー・ホワイト、ネッツ戦で37得点 —— ホーネッツは116-118で惜敗",
+    excerpt: "シャーロット・ホーネッツ(Charlotte Hornets)のコービー・ホワイト(Coby White)は現地時間11月28日、本拠地シャーロットでのブルックリン・ネッツ(Brooklyn Nets)戦に31分出場し、フィールドゴール18本中12本・3ポイント9本中5本・フリースロー9本中8本を沈めて37得点を記録した。両チーム通じてこの日の試合最多得点者となったが、ホーネッツは116-118の2点差でネッツに惜敗した。",
+    date: "2026.11.29",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1210-franz-wagner-23points-wizards.html",
     cat: "NBA",
     title: "フランツ・バグナー、ウィザーズ戦で23得点 —— マジックが116-91で快勝",
