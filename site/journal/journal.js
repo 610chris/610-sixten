@@ -3,6 +3,38 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1215-wizards-fire-keefe.html",
+    cat: "NBA",
+    title: "ウィザーズ、ブライアン・キーフ・ヘッドコーチを解任 —— マジック戦大敗の直後、カポーンが暫定指揮",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)は現地時間11月28日、ブライアン・キーフ(Brian Keefe)ヘッドコーチを解任したと、ESPNのシャムズ・シャラニア(Shams Charania)記者が関係者の話として報じた。本拠地でのオーランド・マジック戦大敗の数時間後の発表で、アシスタントコーチのアダム・カポーン(Adam Caporn)が暫定ヘッドコーチに就く見通し。",
+    date: "2026.11.29",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1214-alperen-sengun-21points-76ers.html",
+    cat: "NBA",
+    title: "アルペラン・シェングン、76ers戦で21得点 —— ロケッツが131-93で大勝",
+    excerpt: "ヒューストン・ロケッツ(Houston Rockets)のアルペラン・シェングン(Alperen Sengun)は現地時間11月28日、本拠地ヒューストンでのフィラデルフィア・76ers(Philadelphia 76ers)戦に31分出場し、フィールドゴール15本中9本・フリースロー3本中3本を沈めてリバウンド7・アシスト4を記録し、21得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ロケッツは131-93の38点差で76ersに大勝した。",
+    date: "2026.11.29",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1213-matas-buzelis-22points-pacers.html",
+    cat: "NBA",
+    title: "マタス・ブゼリス、ペイサーズ戦で22得点 —— ブルズが108-107で勝利",
+    excerpt: "シカゴ・ブルズ(Chicago Bulls)のマタス・ブゼリス(Matas Buzelis)は現地時間11月28日、本拠地シカゴでのインディアナ・ペイサーズ(Indiana Pacers)戦に35分出場し、フィールドゴール18本中8本・3ポイント7本中2本・フリースロー4本中4本を沈めて22得点を記録した。両チーム通じてこの日の試合最多得点者となり、ブルズは108-107の1点差でペイサーズを振り切った。",
+    date: "2026.11.29",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1212-shai-gilgeous-alexander-31points-bucks.html",
+    cat: "NBA",
+    title: "シェイ・ギルジャス＝アレクサンダー、バックス戦で31得点 —— サンダーは111-119で敗戦",
+    excerpt: "オクラホマシティ・サンダー(Oklahoma City Thunder)のシェイ・ギルジャス＝アレクサンダー(Shai Gilgeous-Alexander)は現地時間11月28日、敵地ミルウォーキーでのミルウォーキー・バックス(Milwaukee Bucks)戦に35分出場し、フィールドゴール27本中13本・3ポイント7本中4本・フリースロー2本中1本を沈めて31得点を記録した。両チーム通じてこの日の試合最多得点者となったが、サンダーは111-119でバックスに敗れた。",
+    date: "2026.11.29",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1211-coby-white-37points-nets.html",
     cat: "NBA",
     title: "コービー・ホワイト、ネッツ戦で37得点 —— ホーネッツは116-118で惜敗",
