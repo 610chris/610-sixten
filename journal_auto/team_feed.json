@@ -1,8 +1,69 @@
 {
- "updated_utc": "2026-11-28 19:05 UTC",
+ "updated_utc": "2026-11-29 00:47 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-host-phoenix-suns",
+   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-host-phoenix-suns",
+   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-host-phoenix-suns",
+   "title": "Preview: Utah Jazz Host Phoenix Suns",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-11-28T19:55:31Z",
+   "tags": [
+    "Jusuf Nurkić",
+    "Utah Jazz"
+   ],
+   "summary": "The Utah Jazz continue to navigate the ups-and-downs of a 48-minute game of basketball.",
+   "facts": [
+    "The Utah Jazz continue to navigate the ups-and-downs of a 48-minute game of basketball.",
+    "Utah received a boost Friday night in the form of Jusuf Nurkić’s 2026-27 season debut, with the Bosnian big man helping the team’s offense keep pace with the Denver Nuggets for nearly the entire game.",
+    "However, struggles in the clutch came back to plague the Jazz, as Denver closed the game on a 20-5 run to secure a 120-107 win.",
+    "Keyonte George (25 points) and Darryn Peterson (20) were the team’s leading scorers, the second unit scored 49 points, and Nurkić dished out 11 assists in his first game back.",
+    "However, 19 turnovers hurt the Jazz offense and a lack of focus on both ends hurt down the stretch.",
+    "Phoenix (9-9) continues to search for consistency, having lost two in a row after a four-game winning streak.",
+    "The Suns continue to rely on offensive production to win games, ranking ninth in offensive rating and 25th in defensive rating.",
+    "The two teams matched up just over a week ago at the Delta Center, with Phoenix securing a 111-101 win."
+   ],
+   "quotes": [
+    "I thought the guys competed,",
+    "The late-game execution was poor. We gave into physicality, didn’t change ends, and had too many lapses… We need to stay in the moment and compete."
+   ]
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-beat-jazz-in-final-emirates-nba-cup-game",
+   "url": "https://www.nba.com/nuggets/news/nuggets-beat-jazz-in-final-emirates-nba-cup-game",
+   "canonical_url": "https://nuggets.com/news/nuggets-beat-jazz-in-final-emirates-nba-cup-game",
+   "title": "Nuggets beat Jazz in final Emirates NBA Cup game",
+   "author": "Matt Brooks",
+   "published_utc": "2026-11-28T19:13:10Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets defeated the Utah Jazz, 120-107, on Friday.",
+   "facts": [
+    "The Denver Nuggets defeated the Utah Jazz, 120-107, on Friday.",
+    "The win DID help the Nuggets improve to 11-6 this season.",
+    "They're 6-2 on the road, and they've won six of their seven \"clutch\" games, or games within five points with five minutes remaining.",
+    "Only the Philadelphia 76ers (12-0) have performed better in crunch time.",
+    "Jamal Murray paced the Nuggets with 36 points on 12-of-20 shooting from the field, 3-of-6 from three-point land, and 9-of-10 from the free-throw line.",
+    "This was Murray's sixth 35-point game this season, tied for the second-most in the NBA alongside Shai Gilgeous-Alexander and Victor Wembanyama.",
+    "Only Luka Dončić, with nine, has recorded more 35-point games than that trio.",
+    "Nikola Jokić finished with a unique statistical line, totaling 17 points, nine rebounds, and a whopping 15 assists."
+   ],
+   "quotes": []
+  },
   {
    "source": "NOP 公式（nba.com）",
    "team": "NOP",
@@ -1267,176 +1328,6 @@
     "An Adebayo three helped matters, but consecutive threes from Anfernee Simons held Miami off before a halfcourt lob from James to Edgecombe prompted another HEAT timeout, the lead back to 14.",
     "Still at 11 with just over five minutes left, Miami stringing scores together for the first time in the period after Adebayo backed Adem Bona down into a short hook.",
     "Then James returned to settle the Sixers offense with a long post before Antetokounmpo was handed a flagrant foul on review after catching Dean Wade in the face on a rim contest."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/warriors-fan-guide-december-2026",
-   "url": "https://www.nba.com/warriors/news/warriors-fan-guide-december-2026",
-   "canonical_url": "https://warriors.com/news/warriors-fan-guide-december-2026",
-   "title": "Warriors Fan Guide: December 2026",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-11-25T23:22:37Z",
-   "tags": [
-    "2026-27 Schedule"
-   ],
-   "summary": "The Warriors have six home games in December, highlighted by their 14th consecutive Christmas Day game against the Denver Nuggets at Chase Center. Each home game this month is against a Western Conference opponent starting with the Utah Jazz on Dec. 1 and ending with the Houston Rockets on Dec. 30. Golden State has two home matchups against the Nuggets this month, also hosting them on Dec. 10 base…",
-   "facts": [
-    "The Warriors have six home games in December, highlighted by their 14th consecutive Christmas Day game against the Denver Nuggets at Chase Center.",
-    "Each home game this month is against a Western Conference opponent starting with the Utah Jazz on Dec. 1 and ending with the Houston Rockets on Dec. 30.",
-    "Golden State has two home matchups against the Nuggets this month, also hosting them on Dec. 10 based on the group play results of the Emirates NBA Cup.",
-    "MAVS Nine-time All-Star Kyrie Irving is back after missing the entire 2025-26 season with a torn ACL.",
-    "Flagg is the reigning Rookie of the Year and is making a case for an All-Star nod in Year 2.",
-    "Irving, Flagg, and the Mavericks will be in town a few days before Christmas, visiting Chase Center on Dec. 22. »Buy Tickets 14TH STRAIGHT CHRISTMAS DAY GAME AGAINST JOKIC’S NUGGETS The NBA on Christmas Day is an annual …",
-    "The 7-footer is the Nuggets’ top facilitator and can shoot over virtually any contest. »Buy Tickets FINAL GAME OF 2026 AGAINST DURANT, ROCKETS The Warriors end 2026 by hosting the Houston Rockets at Chase Center on Dec. …",
-    "The Warriors and Rockets have a rich history, as Golden State has beaten them in all five of their head-to-head playoff series dating back to 2015."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/martin-looking-like-a-different-player-and-a-couple-mavericks-know-why",
-   "url": "https://www.nba.com/mavs/news/martin-looking-like-a-different-player-and-a-couple-mavericks-know-why",
-   "canonical_url": "https://mavs.com/mavs/news/martin-looking-like-a-different-player-and-a-couple-mavericks-know-why",
-   "title": "Martin looking like 'a different player' and a couple Mavericks know why",
-   "author": "Eddie Sefko",
-   "published_utc": "2026-11-25T22:40:31Z",
-   "tags": [],
-   "summary": "PHOENIX – Either Caleb Martin is making up for lost time or he was really good at sandbagging everybody last season.",
-   "facts": [
-    "Ask any member of the basketball staff and they’ll say the same thing: Martin is a major reason why they are 11-7 and on a four-game winning streak.",
-    "Martin had a career-best five steals on Tuesday in the 120-101 win at Denver, when the Mavericks put the handcuffs on the Nuggets, one of the best offensive teams in the NBA.",
-    "After last year, when the losses piled up and he fought various injuries (back, heel, ankle and a nasty illness that caused an extended outage) and played only 58 games, this is a remarkable bounce-back season for Martin…",
-    "He’s averaging 6.6 points, but that’s not particularly important.",
-    "He’s also averaging 1.4 steals and hitting 52.2 percent of his three-pointers.",
-    "On the first two games of this trip, Martin has averaged 13 points, five rebounds, four assists and 4.5 steals.",
-    "Martin is averaging 22.5 minutes per game because he’s earned it.",
-    "It’s a big uptick from the 14.8 minutes he played in a limited role last year."
-   ],
-   "quotes": [
-    "We love him being out there doing whatever he wants on the defensive end. Obviously, he’s guarding the best guards every night. We need his energy and he creates a lot of fast breaks.",
-    "He’s looked obviously like a different player for us this year. I’m so happy for Caleb and the start to the year he’s had.",
-    "I want to match up with everybody’s best player,",
-    "That’s half the reason I feel like I’m in the league. I take pride in that and try to set the tone as best as I can and try to give those (opposing) guys as tough a time as I can."
-   ]
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/roundball-roundup-kyle-filipowskis-breakout-defensive-identity",
-   "url": "https://www.nba.com/jazz/news/roundball-roundup-kyle-filipowskis-breakout-defensive-identity",
-   "canonical_url": "https://utahjazz.com/news/roundball-roundup-kyle-filipowskis-breakout-defensive-identity",
-   "title": "Roundball Roundup: Kyle Filipowski's Breakout + Defensive Identity",
-   "author": "JP Chunga",
-   "published_utc": "2026-11-25T22:23:27Z",
-   "tags": [
-    "podcast",
-    "Roundball Roundup",
-    "Utah Jazz Podcast Network"
-   ],
-   "summary": "UtahJazz.com’s JP Chunga and Eric Spyropoulos discussed the Jazz’s defensive identity (3:25), Kyle Filipowski’s breakout against the Lakers (8:15), and what they’re thankful for in basketball (19:00).",
-   "facts": [
-    "UtahJazz.com’s JP Chunga and Eric Spyropoulos discussed the Jazz’s defensive identity (3:25), Kyle Filipowski’s breakout against the Lakers (8:15), and what they’re thankful for in basketball (19:00)."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-end-nba-cup-play-against-denver-nuggets",
-   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-end-nba-cup-play-against-denver-nuggets",
-   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-end-nba-cup-play-against-denver-nuggets",
-   "title": "Preview: Utah Jazz End NBA Cup Play Against Denver Nuggets",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-11-25T22:20:17Z",
-   "tags": [
-    "Utah Jazz"
-   ],
-   "summary": "After wrapping up a back-to-back set of games in Los Angeles Monday night, the Jazz are home for the week, with several days off from games to focus on recovery and practice time.",
-   "facts": [
-    "Utah fell 109-94 to the Lakers in a game in which the visitors couldn’t find a rhythm on the offensive end.",
-    "Despite holding Luka Dončić in check (28 points on 8-of-24 shooting) and the Lakers elite offense to under 110 points on 43-percent shooting from the field, the Jazz connected on just 6-of-32 (19 percent) from deep and t…",
-    "Denver (10-6) has righted the ship after an uneven start to the season, but is coming off a crucial 120-101 loss to the Dallas Mavericks on Tuesday night.",
-    "Of course, Denver continues to be led by the duo of Nikola Jokić (24.6 points, 10.9 rebounds, 8.9 assists per game) and Jamal Murray (25.8 points and 5.7 assists per contest).",
-    "Denver won all four meetings between the two teams last season and has won 10 in a row dating back to the 2023-24 campaign.",
-    "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Kobe Bufkin (G League - Two-Way), Harrison Ingram (G League - Two-Way), Jaren Jackson (Right Knee; MCL Tear), Lauri Markkanen (Right Hand; Fracture) QUESTIONABL…",
-    "Utah ranks 27th in turnover percentage, 23rd in offensive rebound percentage, and 28th in opponent turnover percentage.",
-    "The one hallmark of Utah’s approach in the possession game has been the team’s elite defensive rebounding (69.7 percent, eighth-best in the league)."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "LAC 公式（nba.com）",
-   "team": "LAC",
-   "team_ja": "クリッパーズ",
-   "team_id": 1610612746,
-   "kind": "feature",
-   "key": "https://www.nba.com/clippers/news/clippers-vs-grizzlies-preview-2026-11-25",
-   "url": "https://www.nba.com/clippers/news/clippers-vs-grizzlies-preview-2026-11-25",
-   "canonical_url": "https://clippers.com/news/clippers-vs-grizzlies-preview-2026-11-25",
-   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs. Grizzlies",
-   "author": "LAClippers",
-   "published_utc": "2026-11-25T21:55:54Z",
-   "tags": [
-    "2026-27 Season",
-    "Broadcast Information",
-    "Brook Lopez",
-    "Clippers Basketball",
-    "Clippers Matchup",
-    "Darius Garland",
-    "Game Previews",
-    "Injury Report"
-   ],
-   "summary": "Last Matchup: 03/07/2026 | LAC 123 - MEM 120 | K.Leonard: 28 PTS - T.Jerome: 23 PTSBrook Lopez has sunk a three-pointer in 12 straight games. That is the second-longest streak by a Center in Clippers history, trailing only a 28-game streak by Marreese Speights in 2016-17.The Clippers have registered 10 or more fast break points in 13 straight games against the Grizzlies. That is their longest acti…",
-   "facts": [
-    "MEMPHIS GRIZZLIES FIVE THINGS TO KNOW Last Matchup: 03/07/2026 | LAC 123 - MEM 120 | K.Leonard: 28 PTS - T.Jerome: 23 PTSBrook Lopez has sunk a three-pointer in 12 straight games.",
-    "That is the second-longest streak by a Center in Clippers history, trailing only a 28-game streak by Marreese Speights in 2016-17.The Clippers have registered 10 or more fast break points in 13 straight games against the…",
-    "That is their longest active streak against any single opponent.Los Angeles is one of five teams that has hit 10 or more three-pointers in all their games so far this season.",
-    "The 16 straight games to begin the season with 10 or more threes is the longest such streak in Clippers history.Including the last game at Houston, Darius Garland has led the Clippers in points and assists in four road g…",
-    "Only Luka Doncic (five) has led his team in both categories on the road more times in 2026-27.BONUS: Keaton Wagler is 31-of-35 (88.6%) from the free throw line in eight road games this season.",
-    "He is the second player in Clippers history to shoot at least 85.0% from the line on 30+ attempts through eight career road games, joining Danny Manning (30/35; 85.7%). 26-27 OPPONENT COMPARISON"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261127",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261127",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261127",
-   "title": "Game Preview: Warriors at Portland Trail Blazers (NBA Cup) - 11/27/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-11-25T21:32:09Z",
-   "tags": [
-    "NBA Cup"
-   ],
-   "summary": "FINAL NBA CUP GROUP PLAY GAME IN PORTLAND ON FRIDAY The Warriors visit the Portland Trail Blazers for their final group-play game of the Emirates NBA Cup at the Moda Center on Friday. The Trail Blazers were one of the NBA’s most improved teams last season and added two dynamic guards — Damian Lillard and Ja Morant — to their backcourt. Lillard is a franchise legend, spending his first 11 seasons i…",
-   "facts": [
-    "Lillard is a franchise legend, spending his first 11 seasons in Portland, and is back after missing all of the 2025-26 season with a torn Achilles.",
-    "Morant has played four games since he was traded to the Blazers after seven seasons with the Memphis Grizzlies — he is currently nursing a left hamstring strain.",
-    "INJURY & ROSTER NOTES GSW: TBD.",
-    "Team Notes Check out the Betway Insider for NBA news, picks and opinions across the 2026-27 season.",
-    "COMPELLING NOTE: Warriors: The Warriors have advanced to the NBA Cup knockout stage once in franchise history, losing to the Houston Rockets in the quarterfinals in 2024.",
-    "Trail Blazers: Damian Lillard is one of nine active players who have scored at least 19,000 points with one franchise.",
-    "Lillard is in his 12th season playing for the Trail Blazers and has averaged at least 20 points in 11 of those years, including this season."
    ],
    "quotes": []
   }
