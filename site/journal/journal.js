@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1220-ja-morant-returns-hamstring-pelicans.html",
+    cat: "NBA",
+    title: "ジャ・モラント、左ハムストリング離脱からおよそ1カ月ぶりに復帰 —— ペリカンズ戦でトレイルブレイザーズに合流",
+    excerpt: "ポートランド・トレイルブレイザーズのジャ・モラント(Ja Morant)は現地時間11月29日、左ハムストリングのグレード2肉離れによる離脱からおよそ1カ月ぶりに、敵地ニューオーリンズ・ペリカンズ戦で実戦に復帰した。チームが同日のティップオフ前に発表し、ESPNが伝えた。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1219-wizards-winger-explains-keefe-firing.html",
     cat: "NBA",
     title: "ウィンガー社長「努力やタフさの低下は全員の責任」—— ウィザーズ、キーフ解任の理由を説明",
