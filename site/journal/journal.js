@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1221-giannis-antetokounmpo-36points-cavaliers.html",
+    cat: "NBA",
+    title: "ヤニス・アデトクンボ、キャバリアーズ戦で36得点 —— ヒートが124-119で勝利",
+    excerpt: "マイアミ・ヒート(Miami Heat)のヤニス・アデトクンボ(Giannis Antetokounmpo)は現地時間11月29日、敵地クリーブランドでのキャバリアーズ(Cleveland Cavaliers)戦に32分出場し、フィールドゴール23本中13本・フリースロー11本中10本を沈めてリバウンド9・アシスト4・スティール2・ブロック1を記録し、36得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ヒートは124-119でキャバリアーズを下した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1220-ja-morant-returns-hamstring-pelicans.html",
     cat: "NBA",
     title: "ジャ・モラント、左ハムストリング離脱からおよそ1カ月ぶりに復帰 —— ペリカンズ戦でトレイルブレイザーズに合流",
