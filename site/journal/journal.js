@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1223-luka-doncic-38points-grizzlies.html",
+    cat: "NBA",
+    title: "ルカ・ドンチッチ、グリズリーズ戦で38得点 —— レイカーズが103-95で勝利",
+    excerpt: "ロサンゼルス・レイカーズ(Los Angeles Lakers)のルカ・ドンチッチ(Luka Doncic)は現地時間11月29日、敵地メンフィスでのメンフィス・グリズリーズ(Memphis Grizzlies)戦に36分出場し、フィールドゴール27本中13本・3ポイント12本中6本・フリースロー6本中6本を沈めてリバウンド7・アシスト6・スティール1・ブロック2を記録し、38得点を挙げた。両チーム通じてこの日の試合最多得点者となり、レイカーズは103-95でグリズリーズを下した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1222-victor-wembanyama-40points-celtics.html",
+    cat: "NBA",
+    title: "ビクター・ウェンバンヤマ、セルティックス戦で40得点 —— スパーズが126-105で快勝",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のビクター・ウェンバンヤマ(Victor Wembanyama)は現地時間11月29日、本拠地サンアントニオでのボストン・セルティックス(Boston Celtics)戦に31分出場し、フィールドゴール23本中13本・3ポイント5本中1本・フリースロー15本中13本を沈めてリバウンド10・アシスト3・スティール2・ブロック7を記録し、40得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは126-105でセルティックスに快勝した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1221-giannis-antetokounmpo-36points-cavaliers.html",
     cat: "NBA",
     title: "ヤニス・アデトクンボ、キャバリアーズ戦で36得点 —— ヒートが124-119で勝利",
