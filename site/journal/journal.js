@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1219-wizards-winger-explains-keefe-firing.html",
+    cat: "NBA",
+    title: "ウィンガー社長「努力やタフさの低下は全員の責任」—— ウィザーズ、キーフ解任の理由を説明",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)のマイケル・ウィンガー(Michael Winger)球団社長は現地時間11月29日、ブライアン・キーフ(Brian Keefe)前ヘッドコーチの解任理由について、努力・責任感・チームとしての一体感の欠如を挙げて説明した。暫定ヘッドコーチに就いたアダム・カポーン(Adam Caporn)も会見に同席した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1218-japan-qatar-wcq2027-qualified.html",
     cat: "JAPAN",
     title: "男子日本代表、カタールに84-73で逆転勝利 —— 3大会連続のW杯出場決定、ホーキンソンが27得点15リバウンド",
