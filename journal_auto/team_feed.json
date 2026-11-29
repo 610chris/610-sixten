@@ -1,8 +1,224 @@
 {
- "updated_utc": "2026-11-29 09:21 UTC",
+ "updated_utc": "2026-11-29 18:13 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/gamepreview-20261129-bossas",
+   "url": "https://www.nba.com/celtics/news/gamepreview-20261129-bossas",
+   "canonical_url": "https://celtics.com/news/gamepreview-20261129-bossas",
+   "title": "11/29 Game Preview: Celtics at Spurs",
+   "author": "Boston Celtics",
+   "published_utc": "2026-11-29T17:19:24Z",
+   "tags": [
+    "Game Preview",
+    "Pregame",
+    "Regular Season"
+   ],
+   "summary": "Two of the NBA's top teams and a handful of its best young players will close out Thanksgiving weekend when the San Antonio Spurs host the Boston Celtics on Sunday afternoon.",
+   "facts": [
+    "The Spurs carry the Western Conference's top record (16-4) into the matchup after roaring back from 20 points down in the second quarter to beat the Los Angeles Lakers 99-96 on Friday to secure a spot in the NBA Cup quar…",
+    "San Antonio rallied to tie the game by holding the Lakers to 25% shooting and 14 points in the third quarter.",
+    "San Antonio was bolstered by the return of guards Dylan Harper and De'Aaron Fox from hip and shin injuries, respectively.",
+    "Harper scored 14 points off the bench and Fox had 12.",
+    "Jayson Tatum led the Celtics with 20 points and nine rebounds but committed a pivotal turnover with 3.8 seconds left and the Celtics trailing by two.",
+    "Neemias Queta added 11 points and grabbed a career-high 22 rebounds for Boston.",
+    "Derrick White scored 13 points, and Payton Pritchard contributed 10.",
+    "The Celtics committed 26 turnovers in all, leading to 26 points for Atlanta."
+   ],
+   "quotes": [
+    "We just were much sharper, not a drastic adjustment or something that we changed drastically,",
+    "I think just some better execution in some ways and more discipline.",
+    "I liked how my guys reacted,",
+    "It just showed character. We just said we gotta find our energy, be on our front foot, which we weren't in the first half. New challenges every time, every season. We handled that one the right way."
+   ]
+  },
+  {
+   "source": "CHI 公式（nba.com）",
+   "team": "CHI",
+   "team_ja": "ブルズ",
+   "team_id": 1610612741,
+   "kind": "feature",
+   "key": "https://www.nba.com/bulls/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
+   "url": "https://www.nba.com/bulls/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
+   "canonical_url": "https://bulls.com/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
+   "title": "Bulls outlast Pacers 108-107 behind Tre Jones and Matas Buzelis",
+   "author": "Sam Smith",
+   "published_utc": "2026-11-29T17:00:41Z",
+   "tags": [
+    "Game Recap",
+    "Sam Smith"
+   ],
+   "summary": "Maybe we should just consider Tre Jones the happy warrior.",
+   "facts": [
+    "Because with a smile like the Cat in the Hat that belies the mischief he creates on the basketball court, the Bulls just love this guy who, on Saturday, spread that smile around Bulls world with 19 points and eight assis…",
+    "And then even vital defensive plays in the closing seconds in his first start of the season to help lead the Bulls to a 108-107 victory over the Indiana Pacers.",
+    "It was the sixth win in the last nine games for the Bulls, now 7-12, 10th in the Eastern Conference and escaping the gloom of those first few grim weeks.",
+    "Matas Buzelis with 22 points led the Bulls from a 17-point deficit while Jones, starting for the injured Josh Giddey, and Buddy Hield for the injured Norman Powell both scored 19 points.",
+    "Jordan Hawkins added 10 points off the bench, all in the fourth quarter, and often in concert playing sweet string music on the court with rookie Dailyn Swain.",
+    "But with an assertive second quarter from Buzelis with 11 points, including seven straight after the Pacers took that big early lead.",
+    "Like with 37 seconds left and the Bulls leading 108-107 after a Donovan Mitchell like over-the-top, crossover layup score from Buzelis, the Pacers went hunting small game.",
+    "His long three clanged and trickled out of bounds, giving the Pacers a last chance for a win trailing by a point with 13.9 seconds left."
+   ],
+   "quotes": [
+    "Tre was unbelievable again,",
+    "He (Jones) is just so fast,",
+    "He’s a dawg, plain and simple,",
+    "Plays so hard. He attacks…For a guy at his height (six foot, cough, cough) you have to be a dawg or you won’t be in the league. He’s mastered that. He attacks angles so well; probably has one of the b…"
+   ]
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-play-raptors-on-sunday",
+   "url": "https://www.nba.com/nuggets/news/nuggets-play-raptors-on-sunday",
+   "canonical_url": "https://nuggets.com/news/nuggets-play-raptors-on-sunday",
+   "title": "Nuggets play Raptors on Sunday",
+   "author": "Matt Brooks",
+   "published_utc": "2026-11-29T15:04:01Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets play the Toronto Raptors for the second and final time this season.",
+   "facts": [
+    "INJURY REPORT Denver: DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Two-Way Assignment) Cam Whitmore — OUT (G League Two-Way Assignment) Toronto: RJ Barrett — OUT (Right Hamstring Strain) Nate…",
+    "They defeated the Utah Jazz and won, 120-107, on Friday in their final Emirates NBA Cup game.",
+    "Jamal Murray led the team with 36 points on 12-of-20 shooting from the field, 3-of-6 from three-point territory, and 9-of-10 from the free-throw line.",
+    "He's dropped 35 or more points a whopping six times this season, tied for the second most in the NBA.",
+    "Only Luka Dončić has recorded more 35-point games, doing so nine times.",
+    "The Nuggets beat the Raptors back in early November, 128-109.",
+    "They had seven players finish with 10 or more points, led by Nikola Jokić, who dropped 32 points and 11 assists in just 30 minutes of game time.",
+    "Overall, Denver is 11-6 this season, seventh-best in the Western Conference."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-detroit-pistons-game-preview-injury-report-20261129",
+   "url": "https://www.nba.com/magic/news/orlando-magic-detroit-pistons-game-preview-injury-report-20261129",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-detroit-pistons-game-preview-injury-report-20261129",
+   "title": "Orlando Magic at Detroit Pistons: Game Preview",
+   "author": "Dan Savage",
+   "published_utc": "2026-11-29T14:36:20Z",
+   "tags": [
+    "Game Day",
+    "Game Preview",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "Less than 24 hours after the Orlando Magic crushed the Washington Wizards and avenged a recent defeat in D.C., the team is looking to put forth a repeat effort in Detroit.",
+   "facts": [
+    "Less than 24 hours after the Orlando Magic crushed the Washington Wizards and avenged a recent defeat in D.C., the team is looking to put forth a repeat effort in Detroit.",
+    "The Magic (8-10) will attempt to pay back the Pistons (12-6) for not only handing them their latest loss, but for also knocking Orlando out of the NBA Cup, when the two teams go head-to-head in the Motor City on Sunday a…",
+    "The Magic knocked down 18 3-pointers against the Wizards, while shooting a red-hot 47 percent from downtown.",
+    "The team as a whole racked up a season-high 34 assists, while committing just 12 turnovers.",
+    "The Magic held the Wizards to 91 points, a season low for any opponent against Orlando.",
+    "Detroit’s ball pressure was certainly a factor in the last meeting between these two clubs on Nov. 24, when the Magic committed 20 turnovers leading to 16 Pistons points.",
+    "However, Paolo Banchero (right high ankle sprain), Anthony Black (back soreness), Jonathan Isaac (left knee injury management), Izaiyah Nelson (left ankle injury recovery), Noah Penda (right partially torn hamstring) and…",
+    "For Detroit, Duncan Robinson (left quadriceps strain) is doubtful, while Cunningham (right knee tendinopathy), Jalen Duren (right hamstring strain), Ebuka Okorie (left oblique strain) and Taurean Prince (right knee artro…"
+   ],
+   "quotes": [
+    "We hope (to repeat) the way we played (in D.C., where) we came out ready to go, knowing what we had to do better and what we had to build on,",
+    "We executed on both of those.",
+    "When the ball is popping and everyone is touching it, that coincides with rhythm. We had that (against Washington). That’s the reason everybody shot it pretty well. Just have to continue to hunt it. T…",
+    "We forced them into shots that we wanted them to shoot. It turned out good for us."
+   ]
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-wizards-20261129",
+   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-wizards-20261129",
+   "canonical_url": "https://orlandomagic.com/news/magic-four-point-play-follow-up-at-wizards-20261129",
+   "title": "Magic Four-Point Play: Follow-Up at Wizards",
+   "author": "Josh Cohen",
+   "published_utc": "2026-11-29T14:15:39Z",
+   "tags": [
+    "Featured News",
+    "Josh Cohen",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "Magic Continue to Generate Quality 3-Pointers",
+   "facts": [
+    "Magic Continue to Generate Quality 3-Pointers All the stats support this as well.",
+    "The Magic rank No. 1 in kickout 3-pointers attempted per 100 possessions, No. 2 in threes taken when the ball touches the paint, No. 3 in percentage of threes taken that are uncontested, and No. 1 in pick-and-pop threes …",
+    "Orlando went 18-of-38 from beyond the arc, which is 47 percent.",
+    "It is now 6-1 this season when it shoots at least 38 percent from 3-point distance and 2-9 when it shoots under 38 percent.",
+    "The 3-point shooting has been extra critical with Paolo Banchero out because they aren’t generating as many shots near the basket or in transition, nor are they drawing many shooting fouls to get to the free throw line.",
+    "He ended up with 11 assists.",
+    "Two of his kickouts led to threes made by Jevon, who finished with a season-best 17 points, 15 coming from 3-point distance.",
+    "What also helped was that the Magic protected the ball (finished with just 12 turnovers)."
+   ],
+   "quotes": [
+    "I thought he did a really good job with his patience. We want to be aggressive, but then play with balance. I thought he did a great job with that – whether it was a pick-and-roll at the five, attacki…"
+   ]
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "feature",
+   "key": "https://www.nba.com/sixers/news/shorthanded-sixers-fall-to-rockets-in-houston",
+   "url": "https://www.nba.com/sixers/news/shorthanded-sixers-fall-to-rockets-in-houston",
+   "canonical_url": "https://sixers.com/news/shorthanded-sixers-fall-to-rockets-in-houston",
+   "title": "Shorthanded Sixers Fall to Rockets in Houston",
+   "author": "Matt Murphy",
+   "published_utc": "2026-11-29T13:35:28Z",
+   "tags": [],
+   "summary": "The Philadelphia 76ers (16-5) fell to the Houston Rockets (15-5), 131-93, on Saturday night in the second game of a back-to-back that began in Indiana.",
+   "facts": [
+    "The Philadelphia 76ers (16-5) fell to the Houston Rockets (15-5), 131-93, on Saturday night in the second game of a back-to-back that began in Indiana.",
+    "Tyrese Maxey recorded 17 points and seven assists in three quarters, shooting 6-for-15 from the field, 2-for-5 from 3-point range and 3-for-3 from the foul line in 25 minutes.",
+    "Kentavious Caldwell-Pope started and scored a season-high 14 points on 6-for-7 shooting, including 2-for-2 from 3-point range.",
+    "VJ Edgecombe added 14 points and seven assists.",
+    "To hear Nick Nurse’s postgame press conference and game highlights called by Tom McGinnis, check out the 76ers Insiders podcast: SPOTIFY | APPLE PODCASTS The Sixers shot 43.2% from the field (38-88), 26.5% from 3-point r…",
+    "Houston shot 59.3% overall (51-86), 48.6% from 3-point range (17-35) and 92.3% from the foul line (12-13).",
+    "Alperen Şengün led the Rockets with 21 points, while Amen Thompson added 20.",
+    "Kevin Durant scored 14 of his 16 points in the first quarter."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "feature",
+   "key": "https://www.nba.com/cavaliers/news/preview-miacle-261129",
+   "url": "https://www.nba.com/cavaliers/news/preview-miacle-261129",
+   "canonical_url": "https://cavs.com/news/preview-miacle-261129",
+   "title": "Cavs vs Heat | Rocket Game Preview",
+   "author": "Cavaliers",
+   "published_utc": "2026-11-29T12:52:34Z",
+   "tags": [
+    "2026-27 Season"
+   ],
+   "summary": "The Cavs play host to the Miami Heat this afternoon in a game with an originally scheduled start time of 6:00PM. The Cavs and Heat just faced off in Miami about two-and-a-half weeks ago with another game coming up next week.",
+   "facts": [
+    "SUNDAY AFTERNOON HOOPS The Cavs play host to the Miami Heat this afternoon in a game with an originally scheduled start time of 6:00PM.",
+    "Donovan Mitchell and James Harden did a lot of the lifting on offense through the night (58 combined points) but the Cavs as a team scored just 17 points in the fourth quarter as the hosts scored 39.",
+    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Evan Mobley - Toe - OUT -Nae'Qwan Tomlin - Back - OUT -Khalifa Diop - G-League (on assignment) - OUT -Zack Austin - G-League (two-way) - OUT -Ernest Udeh Jr. -…"
+   ],
+   "quotes": []
+  },
   {
    "source": "IND 公式（nba.com）",
    "team": "IND",
@@ -199,7 +415,7 @@
    "facts": [
     "The Pelicans continue their West swing with a visit to the Portland Trail Blazers on Sunday at 5:00 pm CT.",
     "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-    "Get the latest Pelicans-Blazers injury report, team news, tune in details, and gameday information: PELICANS VS TRAIL BLAZERS INJURY UPDATE PELICANS INJURY REPORT Bennedict Mathurin QUESTIONABLE (left plantar fasciitis) …",
+    "Get the latest Pelicans-Blazers injury report, team news, tune in details, and gameday information: PELICANS VS TRAIL BLAZERS INJURY UPDATE PELICANS INJURY REPORT Bennedict Mathurin OUT (left plantar fasciitis) Dejounte …",
     "OUT (G League two-way) TRAIL BLAZERS INJURY REPORT Vit Krejci OUT (left ankle fracture) Damian Lillard OUT (right calf tightness/soreness) Shaedon Sharpe OUT (right meniscus surgery) Hansen Yang OUT (left ankle sprain) C…",
     "Golden State Warriors Toumani Camara, Sidy Cissoko, Donovan Clingan, Deni Avdija, Jrue Holiday NEW ORLEANS PELICANS (6-14) Previous Game Lineup: November 27 win at LA Clippers Trey Murphy III, Zion Williamson, Yves Missi…",
     "Trail Blazers Game Time, TV Channel, Radio & Location 📅 Game Time: Sunday, Nov. 29 at 5:00 pm CT🏟️ Location: Moda Center in Portland, OR🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Trail Blazers TV: KATU ABC 2/K…"
@@ -1164,104 +1380,6 @@
     "Clippers Game Time, TV Channel, Radio & Location 📅 Game Time: Friday, Nov. 27 at 8:30 pm CT🏟️ Location: Intuit Dome in Inglewood, CA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Clippers TV: ClipperVision📻 Clippe…"
    ],
    "quotes": []
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/preview-pacers-76ers-261127",
-   "url": "https://www.nba.com/pacers/news/preview-pacers-76ers-261127",
-   "canonical_url": "https://pacers.com/news/preview-pacers-76ers-261127",
-   "title": "Game Preview: Pacers vs 76ers (NBA Cup)",
-   "author": "Madie Chandler-Donahue",
-   "published_utc": "2026-11-26T16:17:00Z",
-   "tags": [
-    "2026 NBA Cup",
-    "2026-27 Game Preview"
-   ],
-   "summary": "Friday, Nov. 27 at 7:30 PM ET at Gainbridge Fieldhouse",
-   "facts": [
-    "Friday, Nov. 27 at 7:30 PM ET at Gainbridge Fieldhouse Game Preview The Pacers (6-12) return from the Thanksgiving holiday on Friday to match up with a Philadelphia 76ers (15-4) team for the third time in 30 days.",
-    "Indiana hosts the 76ers for the second time this season, though Friday’s clash is the third NBA Cup game for each team.",
-    "The 76ers are 2-1 in the NBA Cup after their win over the Miami Heat on Wednesday, while Indiana is 1-2.",
-    "Even with a win margin greater than 30 points over the 76ers, Indiana would need help from around the Eastern Conference to be able to advance.",
-    "Indiana continues to nurse several injuries – Aaron Nesmith missed Monday’s game against the Oklahoma City Thunder with foot soreness, and T.J.",
-    "The 76ers are 3-2 without Embiid this season.",
-    "Embiid recorded 21 points and 11 rebounds in that matchup.",
-    "The Sixers have a lot of help even without their starting center – Tyrese Maxey and Jaylen Brown each average north of 20 points per game, and LeBron James is recording 17 points, seven rebounds, and seven assists per ga…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-serve-thanksgiving-breakfast-at-coalition-for-the-homeless-for-34th-year-20261126",
-   "url": "https://www.nba.com/magic/news/orlando-magic-serve-thanksgiving-breakfast-at-coalition-for-the-homeless-for-34th-year-20261126",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-serve-thanksgiving-breakfast-at-coalition-for-the-homeless-for-34th-year-20261126",
-   "title": "Orlando Magic Serve Thanksgiving Breakfast at Coalition for the Homeless for 34th Year",
-   "author": "Josh Cohen",
-   "published_utc": "2026-11-26T15:05:16Z",
-   "tags": [
-    "CommunityNews",
-    "Josh Cohen",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "ORLANDO - The Orlando Magic have been on the road a lot to start their 2026-27 season. They’ve already played 10 games away from home and have another three-game trip coming up, as they will fly out Friday with stops in Washington, D.C., Detroit, and Dallas.",
-   "facts": [
-    "ORLANDO - The Orlando Magic have been on the road a lot to start their 2026-27 season.",
-    "They’ve already played 10 games away from home and have another three-game trip coming up, as they will fly out Friday with stops in Washington, D.C., Detroit, and Dallas.",
-    "But fortunately, the schedule kept them home on Thanksgiving, which meant new head coach Sean Sweeney could join other members of the Magic organization in serving their annual Thanksgiving breakfast to the nearly 500 me…",
-    "Even though they’ve now held this event 34 times in their team’s history, it still carries momentous meaning to those who volunteer from the Magic, which this year included Managing Director Ryan DeVos, his wife Michelle…",
-    "Smith Neighborhood Center families each a $500 Publix gift card to take them on a Thanksgiving shopping spree to assist them for the upcoming holiday.",
-    "Publix added an additional $100 to each gift card for the families to have $600 total to spend and Pepsi donated Frito-Lay snacks and Gatorade Zero beverages to all of the families at the J.R.",
-    "On Monday, Wendell Carter Jr. and his A Platform2 Foundation hosted a Thanksgiving event to honor veterans and their families from the Veterans Affairs facility in Lake Nona.",
-    "The Coalition for the Homeless of Central Florida is the largest provider of homeless services in Central Florida, helping individuals and families return to stable and permanent housing as quickly as possible."
-   ],
-   "quotes": [
-    "Amazing organizationally for our staff to come out here, support the community, kick off not only Thanksgiving but the holiday season the right way, which is giving back to the community, helping thos…",
-    "I think it helps center yourself on the reason, ultimately, for the (holiday) season,",
-    "In a world that has become more digital and consumer focused, it forces you to take a step back and really take a priority check on what's truly important — it's family, it’s your loved ones, it’s hel…",
-    "I think it’s very important,"
-   ]
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "feature",
-   "key": "https://www.nba.com/sixers/news/lebron-dusts-off-the-cape-for-his-signature-sixers-moment",
-   "url": "https://www.nba.com/sixers/news/lebron-dusts-off-the-cape-for-his-signature-sixers-moment",
-   "canonical_url": "https://sixers.com/news/lebron-dusts-off-the-cape-for-his-signature-sixers-moment",
-   "title": "LeBron ‘Dusts Off the Cape’ for His Signature Sixers Moment",
-   "author": "Owen Boyle",
-   "published_utc": "2026-11-26T10:10:11Z",
-   "tags": [
-    "LeBron James"
-   ],
-   "summary": "With just over five minutes left in the second quarter, LeBron James motioned to the bench for a substitution. Nick Nurse obliged, but what happened next came with the territory of having “The King” on your team. As James walked to the bench, the crowd rose to its feet. It’s not often a mid-second-quarter substitution receives a standing ovation, but when one of the greatest players of all time go…",
-   "facts": [
-    "It’s not often a mid-second-quarter substitution receives a standing ovation, but when one of the greatest players of all time goes on an individual 14-3 run, how could you not?",
-    "Before Wednesday’s NBA Cup game against the Miami Heat, the 41-year-old had scored 21 or more points in three consecutive games, including a season-high 23 in the Sixers’ most recent outing, a loss to the Portland Trail …",
-    "James’ confident shooting was on full display on Thanksgiving Eve in a 111-104 victory over the Heat.",
-    "From 9:53 to 6:40 of the second quarter, James went on his own 14-3 run to give the Sixers an eight-point lead.",
-    "The forward scored the first bucket of the run to trim the Heat lead to 36-35 before capping it with a 2-point basket to put the Sixers up 47-39.",
-    "James would then show off his range, making three consecutive 3-pointers.",
-    "The first came from the left wing, where James took a few dribbles between his legs, sized up Myron Gardner and drained a 3 over the defender.",
-    "This shot had an expected field-goal percentage of just 22.8%."
-   ],
-   "quotes": [
-    "I just play the game as it unfolds,",
-    "I had a couple of opportunities and I was able to connect on them. I kind of know when my hand is feeling good, especially from the outside, so we’ll see how long I can keep it going.",
-    "The most impressive part was the deep threes,",
-    "A couple of those were really deep, so that was most impressive to me."
-   ]
   }
  ]
 }
