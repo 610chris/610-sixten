@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1230-trey-murphy-30points-blazers.html",
+    cat: "NBA",
+    title: "トレイ・マーフィー、トレイルブレイザーズ戦で30得点 —— ペリカンズは109-112で惜敗",
+    excerpt: "ニューオーリンズ・ペリカンズ(New Orleans Pelicans)のトレイ・マーフィー(Trey Murphy III)は現地時間11月29日、敵地ポートランドでのポートランド・トレイルブレイザーズ(Portland Trail Blazers)戦に35分出場し、フィールドゴール16本中9本・3ポイント8本中4本・フリースロー8本中8本を沈めてリバウンド5・アシスト3・スティール1を記録し、30得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ペリカンズは109-112でトレイルブレイザーズに敗れた。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1229-deni-avdija-injury-pelicans.html",
     cat: "NBA",
     title: "デニ・アヴディア、ペリカンズ戦で右膝裏負傷 —— 前半途中に途中退場、トレイルブレイザーズは112-109で競り勝つ",
