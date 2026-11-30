@@ -3,6 +3,38 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1229-deni-avdija-injury-pelicans.html",
+    cat: "NBA",
+    title: "デニ・アヴディア、ペリカンズ戦で右膝裏負傷 —— 前半途中に途中退場、トレイルブレイザーズは112-109で競り勝つ",
+    excerpt: "ポートランド・トレイルブレイザーズ(Portland Trail Blazers)のデニ・アヴディア(Deni Avdija)は現地時間11月29日、本拠地ポートランドでのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦の前半終了間際に右膝裏を痛めて途中退場した。ESPNが伝えた。アヴディアはこの試合15分の出場で7得点7リバウンドを記録していた。トレイルブレイザーズはホリデーやヘンダーソンらの活躍で112-109とペリカンズを振り切った。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1228-karl-anthony-towns-27points-hawks.html",
+    cat: "NBA",
+    title: "カール＝アンソニー・タウンズ、ホークス戦で27得点 —— ニックスは108-132で大敗",
+    excerpt: "ニューヨーク・ニックス(New York Knicks)のカール＝アンソニー・タウンズ(Karl-Anthony Towns)は現地時間11月29日、本拠地ニューヨークでのアトランタ・ホークス(Atlanta Hawks)戦に33分出場し、フィールドゴール24本中10本・3ポイント10本中2本・フリースロー8本中5本を沈めてリバウンド11・アシスト4を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ニックスは108-132でホークスに大敗した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1227-franz-wagner-31points-pistons.html",
+    cat: "NBA",
+    title: "フランツ・バグナー、ピストンズ戦で31得点 —— マジックが108-101で勝利",
+    excerpt: "オーランド・マジック(Orlando Magic)のフランツ・バグナー(Franz Wagner)は現地時間11月29日、敵地デトロイトでのデトロイト・ピストンズ(Detroit Pistons)戦に37分出場し、フィールドゴール21本中9本・3ポイント2本中1本・フリースロー14本中12本を沈めてリバウンド7・アシスト7・スティール2を記録し、31得点を挙げた。両チーム通じてこの日の試合最多得点者となり、マジックは108-101でピストンズを下した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1226-scottie-barnes-41points-nuggets.html",
+    cat: "NBA",
+    title: "スコッティ・バーンズ、ナゲッツ戦で41得点 —— ラプターズが118-105で勝利",
+    excerpt: "トロント・ラプターズ(Toronto Raptors)のスコッティ・バーンズ(Scottie Barnes)は現地時間11月29日、本拠地トロントでのデンバー・ナゲッツ(Denver Nuggets)戦に38分出場し、フィールドゴール29本中16本・3ポイント5本中2本・フリースロー8本中7本を沈めてリバウンド10・アシスト4・ブロック1を記録し、41得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ラプターズは118-105でナゲッツを下した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1225-cam-thomas-signs-jazz.html",
     cat: "NBA",
     title: "キャム・トーマス、ジャズと2年契約へ —— 3月のバックス戦力外から8カ月ぶりのNBA復帰",
