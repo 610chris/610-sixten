@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1224-keyonte-george-32points-suns.html",
+    cat: "NBA",
+    title: "キヨンテ・ジョージ、サンズ戦で32得点 —— ジャズが112-105で勝利",
+    excerpt: "ユタ・ジャズ(Utah Jazz)のキヨンテ・ジョージ(Keyonte George)は現地時間11月29日、本拠地ソルトレイクシティでのフィニックス・サンズ(Phoenix Suns)戦に39分出場し、フィールドゴール21本中12本・3ポイント12本中7本・フリースロー2本中1本を沈めてリバウンド3・アシスト5・スティール2・ブロック1を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ジャズは112-105でサンズを下した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1223-luka-doncic-38points-grizzlies.html",
     cat: "NBA",
     title: "ルカ・ドンチッチ、グリズリーズ戦で38得点 —— レイカーズが103-95で勝利",
