@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1235-ayo-dosunmu-34points-kings.html",
+    cat: "NBA",
+    title: "アヨ・ドスンム、キングス戦で34得点 —— ティンバーウルブズが116-98で快勝",
+    excerpt: "ミネソタ・ティンバーウルブズ(Minnesota Timberwolves)のアヨ・ドスンム(Ayo Dosunmu)は現地時間11月29日、敵地サクラメントでのサクラメント・キングス(Sacramento Kings)戦に38分出場し、フィールドゴール20本中14本・3ポイント7本中4本・フリースロー2本中2本を沈めてリバウンド6・アシスト6・スティール2を記録し、34得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ティンバーウルブズは116-98でキングスに快勝した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1234-rent-veltex-shizuoka-naming-game.html",
     cat: "JAPAN",
     title: "レント、ベルテックス静岡の冠試合スポンサーに —— 12月19・20日のトライフープ岡山戦、3シーズン目はプラチナパートナーへ",
