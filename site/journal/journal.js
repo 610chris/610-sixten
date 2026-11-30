@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1246-nike-kd-19-lightning-bolt.html",
+    cat: "KICKS",
+    title: "Nike KD 19「Lightning Bolt」(品番IZ9936-001)が登場 —— ケビン・デュラントの19代目に稲妻モチーフの新色",
+    excerpt: "ナイキは、ヒューストン・ロケッツのケビン・デュラント(Kevin Durant)のシグネチャーモデル「Nike KD 19」に新色「Lightning Bolt」(品番IZ9936-001)を追加した。オフノワールのアッパーに稲妻のグラフィック、半透明アウトソールを組み合わせる。2026年12月発売、価格155ドル。Hypebeastが伝えた。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1245-nike-lebron-nxxt-gen-by-juju-aqua-breeze.html",
     cat: "KICKS",
     title: "Nike LeBron NXXT Gen by JuJu「Aqua Breeze」登場 —— USCスター ジュジュ・ワトキンス仕様、ミント起毛スエードを初採用",
