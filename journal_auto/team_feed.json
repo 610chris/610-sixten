@@ -1,8 +1,508 @@
 {
- "updated_utc": "2026-11-30 10:31 UTC",
+ "updated_utc": "2026-11-30 23:38 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-warriors",
+   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-warriors",
+   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-begin-road-trip-against-warriors",
+   "title": "Preview: Utah Jazz Begin Road Trip Against Warriors",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-11-30T22:08:02Z",
+   "tags": [
+    "Jusuf Nurkić",
+    "Keyonte George",
+    "Utah Jazz"
+   ],
+   "summary": "After a win to end the weekend, the Utah Jazz are looking to carry over their momentum on the road.",
+   "facts": [
+    "Utah defeated the Phoenix Suns 112-105 in a Sunday matinee, boosted by a triple-double from Jusuf Nurkić (10 points, 13 assists, 13 rebounds), Keyonte George’s 32-point effort, and hot shooting from deep (19-of-35).",
+    "Golden State (11-9) has had an up-and-down beginning to the 2026-27 campaign.",
+    "Led by Steph Curry, the Warriors enjoyed an eight-game winning streak early in the season, only to lose five in a row once Curry went down with an oblique injury.",
+    "This season has been no exception, as Golden State ranks 26th in turnover percentage, having coughed it up on 17.2 percent of its possessions to begin the year.",
+    "That frequency is only just ahead of Utah’s 17.3 turnover percentage, which is 28th in the association.",
+    "Golden State ranks ninth in opponent turnover percentage, while Utah ranks 29th in that area of the game.",
+    "The Jazz did well to limit their mistakes against a physical Suns defense (14 total turnovers, including just five in the second half), and a repeat effort would go a long way Tuesday night.",
+    "Defending the 3-point line Of course, as is the case with a Steph Curry-led squad, the Warriors continue to generate significant offense from beyond the arc."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/what-cam-thomas-brings-to-the-utah-jazz",
+   "url": "https://www.nba.com/jazz/news/what-cam-thomas-brings-to-the-utah-jazz",
+   "canonical_url": "https://utahjazz.com/news/what-cam-thomas-brings-to-the-utah-jazz",
+   "title": "What Cam Thomas Brings to the Utah Jazz",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-11-30T21:52:54Z",
+   "tags": [
+    "Cam Thomas",
+    "Utah Jazz"
+   ],
+   "summary": "The Utah Jazz are bringing in more offensive firepower.",
+   "facts": [
+    "On Monday, Utah signed guard Cam Thomas, bolstering the team’s backcourt with the 25-year-old.",
+    "Thomas was drafted by the Brooklyn Nets in 2021 and spent four seasons with the team prior to joining the Milwaukee Bucks back in February of the 2025-26 season.",
+    "Across 257 career games, Thomas owns averages of 14.9 points and 2.1 assists per game, although the former first-round pick averaged over 22 points per game in both the 2023-24 and 2024-25 campaigns.",
+    "It’s hard to average over 22 points per game in the NBA, but Thomas has done that early in his career.",
+    "With the ability to score from deep (career 34 percent) and thrive in the mid-range, Thomas can serve as an effective one-on-one scorer and shot creator.",
+    "Thomas prefers to operate in the mid-range, as shots from that area of the floor have accounted for 40 percent or more of his overall attempts in each of his five seasons in the league.",
+    "Thomas has had success on those looks at times during his career, connecting on 44 percent or higher in three of his seasons.",
+    "Those shots have accounted for the majority of Thomas’ looks from the mid-range, and the 25-year-old hit 45 percent or higher on such shots in four of his five years in the league."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "roster",
+   "key": "https://www.nba.com/jazz/news/utah-jazz-sign-cam-thomas",
+   "url": "https://www.nba.com/jazz/news/utah-jazz-sign-cam-thomas",
+   "canonical_url": "https://utahjazz.com/news/utah-jazz-sign-cam-thomas",
+   "title": "Utah Jazz Sign Cam Thomas",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-11-30T21:42:49Z",
+   "tags": [
+    "Cam Thomas",
+    "NBA",
+    "Utah Jazz"
+   ],
+   "summary": "SALT LAKE CITY (November 30, 2026) – The Utah Jazz announced today that the team has signed guard Cam Thomas. Per team policy, terms of the deal were not disclosed.",
+   "facts": [
+    "SALT LAKE CITY (November 30, 2026) – The Utah Jazz announced today that the team has signed guard Cam Thomas.",
+    "About Cam Thomas Thomas (6-3, 210, LSU) is entering his sixth NBA season and has averaged 14.9 points, 2.4 rebounds, and 2.1 assists in 22.8 minutes per game over 257 career games (88 starts) with Brooklyn (2021-26) and …"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "MIA 公式（nba.com）",
+   "team": "MIA",
+   "team_ja": "ヒート",
+   "team_id": 1610612748,
+   "kind": "feature",
+   "key": "https://www.nba.com/heat/news/miami-to-host-nba-all-star-2028",
+   "url": "https://www.nba.com/heat/news/miami-to-host-nba-all-star-2028",
+   "canonical_url": "https://heat.com/news/miami-to-host-nba-all-star-2028",
+   "title": "Miami To Host NBA All-Star 2028",
+   "author": "Miami HEAT",
+   "published_utc": "2026-11-30T20:39:45Z",
+   "tags": [
+    "2028 NBA All-Star"
+   ],
+   "summary": "The National Basketball Association (NBA) today announced that Miami has been selected to host NBA All-Star 2028. The 77th NBA All-Star Game will take place at Kaseya Center, home of the Miami HEAT, on Sunday, Feb. 20, 2028. NBA All-Star 2028 will mark the city’s second NBA All-Star, having hosted the event in 1990.",
+   "facts": [
+    "The National Basketball Association (NBA) today announced that Miami has been selected to host NBA All-Star 2028.",
+    "The 77th NBA All-Star Game will take place at Kaseya Center, home of the Miami HEAT, on Sunday, Feb. 20, 2028.",
+    "NBA All-Star 2028 will mark the city’s second NBA All-Star, having hosted the event in 1990.",
+    "Kaseya Center will host three nights of on-court action beginning Friday, Feb. 18 and concluding with the NBA All-Star Game on Sunday, Feb. 20.",
+    "The league will continue to celebrate its commitment to social impact with a full schedule of NBA Cares events during NBA All-Star 2028.",
+    "NBA ALL-STAR HISTORY IN MIAMI Miami hosted NBA All-Star in 1990 during the HEAT’s second NBA season.",
+    "In the 40th NBA All-Star Game, Michael Jordan and Charles Barkley scored 17 points each to help the Eastern Conference defeat the Western Conference 130-113.",
+    "Magic Johnson earned MVP honors after scoring a game-high 22 points for the Western Conference."
+   ],
+   "quotes": [
+    "Miami’s vibrant culture and deep connections to basketball make it a terrific host for NBA All-Star,",
+    "We look forward to working closely with the HEAT organization to create what promises to be a truly special showcase of the City and our game.",
+    "The HEAT has been a family passion since we took over in 1995, but doing right by South Florida and delivering meaningful events, moments and memories to our region and fans has been our North Star,",
+    "Bringing the All-Star Game back to South Florida is a great source of pride for me and our organization."
+   ]
+  },
+  {
+   "source": "MIA 公式（nba.com）",
+   "team": "MIA",
+   "team_ja": "ヒート",
+   "team_id": 1610612748,
+   "kind": "feature",
+   "key": "https://www.nba.com/heat/news/giannis-antetokounmpo-named-eastern-conference-player-of-the-week-2",
+   "url": "https://www.nba.com/heat/news/giannis-antetokounmpo-named-eastern-conference-player-of-the-week-2",
+   "canonical_url": "https://heat.com/news/giannis-antetokounmpo-named-eastern-conference-player-of-the-week-2",
+   "title": "GIANNIS ANTETOKOUNMPO NAMED EASTERN CONFERENCE PLAYER OF THE WEEK",
+   "author": "Miami HEAT",
+   "published_utc": "2026-11-30T20:30:00Z",
+   "tags": [
+    "Trending"
+   ],
+   "summary": "The NBA announced today that Miami HEAT forward Giannis Antetokounmpo was named the Eastern Conference Player of the Week for games played Monday, November 23 through Sunday, November 29. It marks his second Player of the Week honor this season, the 30th selection of his career and the 67th time in franchise history a member of the HEAT has been named Player of the Week.",
+   "facts": [
+    "The NBA announced today that Miami HEAT forward Giannis Antetokounmpo was named the Eastern Conference Player of the Week for games played Monday, November 23 through Sunday, November 29.",
+    "It marks his second Player of the Week honor this season, the 30th selection of his career and the 67th time in franchise history a member of the HEAT has been named Player of the Week.",
+    "Antetokounmpo helped lead Miami to a 2-1 record for the week after averaging 30.0 points, 15.3 rebounds, 3.7 assists, 1.33 steals and a total +25 plus/minus while shooting 56.7 percent from the field.",
+    "He recorded a pair of 30-point games and posted two double-doubles, missing a third by just a single rebound.",
+    "He also had a streak of recording at least 20 points and 10 rebounds in five-straight games from November 14 through November 27, tying the third-longest streak in team history.",
+    "He also scored the 22,000th point of his career during the week on November 27.",
+    "Antetokounmpo led off the week with a 32-point, 14-rebound double-double at Philadelphia on November 25 while also recording four assists, two steals and a block.",
+    "He then scored 22 points and grabbed a career-high 23 rebounds at New York on November 27, becoming just the fourth player in HEAT history to record at least each of those totals in game."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/gamepreview-20261130-bosdal",
+   "url": "https://www.nba.com/celtics/news/gamepreview-20261130-bosdal",
+   "canonical_url": "https://celtics.com/news/gamepreview-20261130-bosdal",
+   "title": "11/30 Game Preview: Celtics at Mavericks",
+   "author": "Boston Celtics",
+   "published_utc": "2026-11-30T20:22:07Z",
+   "tags": [
+    "Game Preview",
+    "Pregame",
+    "Regular Season"
+   ],
+   "summary": "The Cooper Flagg-led Dallas Mavericks are playing their best basketball of the season, and they'll try to extend a five-game winning streak when they host the struggling Boston Celtics on Monday night.",
+   "facts": [
+    "Flagg is averaging team highs of 24.8 points and 6.8 assists, along with 6.3 rebounds, in 18 games this season.",
+    "He had 34 points, eight assists, seven rebounds, five steals and four blocks when the Mavericks overcame a 21-point, third-quarter deficit to defeat the Phoenix Suns 113-109 on Friday.",
+    "The Mavericks outscored the Suns 35-14 in the fourth quarter.",
+    "Making the victory even more impressive was the fact that Dallas played without injured Kyrie Irving (knee), the team's No. 2 scorer at 21.3 ppg.",
+    "The Hawks outscored the Celtics 48-35 in the second half of Atlanta's 87-86 victory on Friday, and San Antonio outscored Boston 66-46 in the second half of its 126-105 victory Sunday.",
+    "The Celtics have turned the ball over 44 times in their last two games.",
+    "The Celtics missed 28 of their 43 attempts from 3-point range."
+   ],
+   "quotes": [
+    "That's something we've talked about all year. Trusting the game plan, trusting each other, down the stretch just making big-time, winning plays. ",
+    " Dallas also has defeated Golden State (116-94 score), the Los Angeles Clippers (110-100), Utah (116-114) and Denver (120-101) during its current winning streak. The last three victories have come on …",
+    "We're building a culture here, and the standard is the standard. ... A lot of times when games get like that (trailing 92-71), people start to do their own thing, but we stuck together, stuck to the g…",
+    "To me, it came down to 18 turnovers, 24 free throws, and they had timely offensive rebounds,"
+   ]
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "injury",
+   "key": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-11-30-2026",
+   "url": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-11-30-2026",
+   "canonical_url": "https://pelicans.com/news/pelicans-vs-kings-injury-report-game-preview-11-30-2026",
+   "title": "Pelicans vs. Kings: Injury Report, Game Preview 11/30/2026",
+   "author": "Pelicans.com",
+   "published_utc": "2026-11-30T20:17:28Z",
+   "tags": [],
+   "summary": "The Pelicans conclude their West Coast road trip with a visit to the Sacramento Kings on Monday at 9:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+   "facts": [
+    "The Pelicans conclude their West Coast road trip with a visit to the Sacramento Kings on Monday at 9:00 pm CT.",
+    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+    "Get the latest Pelicans-Kings injury report, team news, tune in details, and gameday information: PELICANS VS KINGS INJURY UPDATE PELICANS INJURY REPORT Bennedict Mathurin PROBABLE (left plantar fasciitis) Jaron Pierre J…",
+    "PROBABLE (G League two-way) Herbert Jones OUT (right knee tendinitis) Trey Murphy III OUT (bilateral patellar tendinopathy) Yves Missi OUT (left knee soreness) Dejounte Murray OUT (left ankle sprain) Malik Dia OUT (G Lea…",
+    "NEW ORLEANS PELICANS (6-15) Previous Game Lineup: November 29 loss at Portland Trail Blazers Trey Murphy III, Saddiq Bey, Yves Missi, Herb Jones, Jeremiah Fears PELICANS VS KINGS HOW TO WATCH & LISTEN Pelicans vs.",
+    "Kings Game Time, TV Channel, Radio & Location 📅 Game Time: Monday, Nov. 30 at 9:00 pm CT🏟️ Location: Golden 1 Center in Sacramento, CA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Kings TV: NBCSCA/PCK-SAC📻 Kings …"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-play-pistons-on-back-to-back",
+   "url": "https://www.nba.com/nuggets/news/nuggets-play-pistons-on-back-to-back",
+   "canonical_url": "https://nuggets.com/news/nuggets-play-pistons-on-back-to-back",
+   "title": "Nuggets play Pistons on back-to-back",
+   "author": "Matt Brooks",
+   "published_utc": "2026-11-30T20:15:15Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets play the Detroit Pistons on Monday.",
+   "facts": [
+    "INJURY REPORT Denver: Christian Braun — QUESTIONABLE (Illness) DeMar DeRozan — QUESTIONABLE (Low Back Spasms) Aaron Gordon — QUESTIONABLE (Left Knee Injury Management) Spencer Jones — OUT (Left Thumb Sprain) Jamal Murray…",
+    "They're fresh off a 118-105 loss to the Toronto Raptors.",
+    "Toronto outscored Denver 15-4 in the final five minutes, leading to just the second clutch loss in nine opportunities for the Nuggets.",
+    "Denver has some big injury updates.",
+    "Detroit is also dealing with some health issues, as both of their 2026 All-Stars, Cade Cunningham and Jalen Duren, are listed as out.",
+    "They come into Monday's game with a 12-7 record, good for third place in the Eastern Conference.",
+    "The Nuggets, meanwhile, are 11-7 and rank eighth in the Western Conference.",
+    "TUNE-IN: Monday, November 30, 5:00 p.m."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "roster",
+   "key": "https://www.nba.com/jazz/news/utah-jazz-waive-tony-bradley",
+   "url": "https://www.nba.com/jazz/news/utah-jazz-waive-tony-bradley",
+   "canonical_url": "https://utahjazz.com/news/utah-jazz-waive-tony-bradley",
+   "title": "Utah Jazz Waive Tony Bradley",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-11-30T20:15:02Z",
+   "tags": [
+    "NBA",
+    "Utah Jazz"
+   ],
+   "summary": "SALT LAKE CITY (November 30 , 2026) – The Utah Jazz have waived center Tony Bradley.",
+   "facts": [
+    "SALT LAKE CITY (November 30 , 2026) – The Utah Jazz have waived center Tony Bradley.",
+    "About Tony Bradley Bradley (6-10, 248, North Carolina) is in his ninth NBA season and has appeared in 243 career games with the Utah Jazz (2017-20, 2026-27), Philadelphia 76ers (2020-21), Oklahoma City Thunder (2020-21),…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "feature",
+   "key": "https://www.nba.com/cavaliers/news/features-by-the-numbers-261130",
+   "url": "https://www.nba.com/cavaliers/news/features-by-the-numbers-261130",
+   "canonical_url": "https://cavs.com/news/features-by-the-numbers-261130",
+   "title": "By the Numbers: The Month of November",
+   "author": "clejgabriele",
+   "published_utc": "2026-11-30T19:54:46Z",
+   "tags": [
+    "2026-27 Season",
+    "By the Numbers"
+   ],
+   "summary": "28 … Opponents’ shots that Peyton Watson has blocked this season, good for 7th-best in the NBA and the only non-big man in the top-10.",
+   "facts": [
+    "BY THE NUMBERS IS PRESENTED BY SEATGEEK 28 … Opponents’ shots that Peyton Watson has blocked this season, good for 7th-best in the NBA and the only non-big man in the top-10. .642 ….",
+    "Jarrett Allen’s field goal percentage this year, top mark in the Eastern Conference. .430 … Meleek Thomas’ three-point shooting percentage, tops among all Eastern Conference rookies. 9 … games this season that Mario Hezo…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "GSW 公式（nba.com）",
+   "team": "GSW",
+   "team_ja": "ウォリアーズ",
+   "team_id": 1610612744,
+   "kind": "feature",
+   "key": "https://www.nba.com/warriors/news/gameday-preview-20261201",
+   "url": "https://www.nba.com/warriors/news/gameday-preview-20261201",
+   "canonical_url": "https://warriors.com/news/gameday-preview-20261201",
+   "title": "Game Preview: Warriors vs. Utah Jazz - 12/1/26",
+   "author": "Kalyb Champion",
+   "published_utc": "2026-11-30T19:33:59Z",
+   "tags": [],
+   "summary": "WARRIORS HOST JAZZ ON TUESDAY, LOOKING TO KEEP HOME WINNING STREAK ALIVE The Warriors look to extend their home winning streak to double digits when they host the Utah Jazz at Chase Center on Tuesday. Golden State has won nine straight home games, including going a perfect 8-0 at Chase Center in November. The Jazz snapped a four-game losing streak on Sunday, beating the Phoenix Suns behind a tripl…",
+   "facts": [
+    "Golden State has won nine straight home games, including going a perfect 8-0 at Chase Center in November.",
+    "The first 10,000 fans in attendance for Tuesday's game will receive a \"Golden Dubs\" bobblehead, featuring Stephen Curry, Draymond Green and Head Coach Steve Kerr.",
+    "WATCH OUT FOR: Two lottery picks going head-to-head: No. 2 pick Darryn Peterson vs.",
+    "No. 11 pick Yaxel Lendeborg Spirited competition between Draymond Green and Jusuf Nurkic: two players who affect the game in a multitude of ways for their respective teamsUtah's recently signed shot creator Cam Thomas, a…",
+    "This marks the Warriors first buzzer beater win since 2023.",
+    "Lendeborg paced the offense, scoring 26 points, followed by Brandin Podziemski with 24 points.",
+    "Charles Bassey dominated the glass, tallying a game-high 12 rebounds and adding 17 points for his third double-double of the season.",
+    "Golden State extends their home game winning streak to nine. »Full Story INJURY & ROSTER NOTES GSW: TBD."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "MIL 公式（nba.com）",
+   "team": "MIL",
+   "team_ja": "バックス",
+   "team_id": 1610612749,
+   "kind": "injury",
+   "key": "https://www.nba.com/bucks/news/medical-update-on-myles-turner",
+   "url": "https://www.nba.com/bucks/news/medical-update-on-myles-turner",
+   "canonical_url": "https://bucks.com/news/medical-update-on-myles-turner",
+   "title": "Medical Update On Myles Turner",
+   "author": "Milwaukee Bucks",
+   "published_utc": "2026-11-30T19:13:50Z",
+   "tags": [],
+   "summary": "MILWAUKEE (Nov. 30, 2026) – Milwaukee Bucks center Myles Turner sustained a right knee injury in Saturday night’s 119-111 win vs. Oklahoma City. He underwent an MRI after the game that revealed a sprained right MCL (medial collateral ligament). Turner will receive treatment to address the injury and will be re-evaluated in six weeks.",
+   "facts": [
+    "MILWAUKEE (Nov. 30, 2026) – Milwaukee Bucks center Myles Turner sustained a right knee injury in Saturday night’s 119-111 win vs.",
+    "He underwent an MRI after the game that revealed a sprained right MCL (medial collateral ligament).",
+    "Turner will receive treatment to address the injury and will be re-evaluated in six weeks."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "injury",
+   "key": "https://www.nba.com/cavaliers/news/releases-mobley-tomlin-status-update-261130",
+   "url": "https://www.nba.com/cavaliers/news/releases-mobley-tomlin-status-update-261130",
+   "canonical_url": "https://cavs.com/news/releases-mobley-tomlin-status-update-261130",
+   "title": "Evan Mobley and Nae'Qwan Tomlin Status Update",
+   "author": "Cavaliers",
+   "published_utc": "2026-11-30T17:56:40Z",
+   "tags": [
+    "2026-27 Season"
+   ],
+   "summary": "Evan Mobley has been cleared for full basketball activities following a recent evaluation by the Cavaliers’ medical team. Mobley sustained a sprain to his left great toe on November 11 at New York and has missed the previous eight (8) games. He is expected to progress toward a return to play over the next 1-2 weeks, with updates on his status provided as appropriate.",
+   "facts": [
+    "Mobley sustained a sprain to his left great toe on November 11 at New York and has missed the previous eight (8) games.",
+    "He is expected to progress toward a return to play over the next 1-2 weeks, with updates on his status provided as appropriate.",
+    "Nae’Qwan Tomlin, who was diagnosed with a lower back stress reaction on October 20, was recently re-examined by the Cavaliers’ medical team.",
+    "Imaging revealed no significant improvement in the injury."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/behind-the-numbers-pelicans-at-kings-11-30-2026",
+   "url": "https://www.nba.com/pelicans/news/behind-the-numbers-pelicans-at-kings-11-30-2026",
+   "canonical_url": "https://pelicans.com/news/behind-the-numbers-pelicans-at-kings-11-30-2026",
+   "title": "Behind the Numbers: Pelicans at Kings (11/30/2026)",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2026-11-30T16:03:09Z",
+   "tags": [],
+   "summary": "A look at three key numbers related to Monday’s game in Golden 1 Center between New Orleans and Sacramento (9 p.m. Central, GCSEN on TV; WWL on radio):",
+   "facts": [
+    "A look at three key numbers related to Monday’s game in Golden 1 Center between New Orleans and Sacramento (9 p.m.",
+    "Central, GCSEN on TV; WWL on radio): 4:New Orleans road losses this season by two possessions or less.",
+    "That accounts for more than half of the Pelicans’ away defeats (2-7 record outside Louisiana).",
+    "While traveling exclusively to Western Conference venues early in 2026-27, New Orleans has already sustained defeats by margins of one point (Utah), six in overtime (Denver), six (Oklahoma City) and three (Portland last …",
+    "The Pelicans also entered the fourth quarter with a lead in each of those contests, but were unable to protect that advantage on the scoreboard, now 3-7 overall in clutch games (1-3 at home, 2-4 on road).",
+    "The line between winning and losing has often been razor-thin for New Orleans this season, further evidenced by the fact that the Pelicans have played in four overtime games, going 2-2 (no other squad has played in more …",
+    "The Pelicans have also gone 5-3 overall in the eight games played by Watford, with the three losses including a hard-fought, six-point home defeat to Minnesota in NBA Cup action, as well as Sunday’s 112-109 Portland vict…",
+    "New Orleans’ four-game winning streak in October/November coincided with Watford’s first four game appearances of 2026-27; the team’s 1-8 stretch from Nov. 9-23 took place entirely without him, as he recovered from an an…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-pistons",
+   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-pistons",
+   "canonical_url": "https://orlandomagic.com/news/magic-four-point-play-follow-up-at-pistons",
+   "title": "Magic Four-Point Play: Follow-Up at Pistons",
+   "author": "Josh Cohen",
+   "published_utc": "2026-11-30T15:40:47Z",
+   "tags": [
+    "Featured News",
+    "Josh Cohen",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "Double-Big Lineups Helping Magic Create Second Chance Opportunities",
+   "facts": [
+    "Double-Big Lineups Helping Magic Create Second Chance Opportunities Wendell Carter Jr. and Goga Bitadze have started together the last two games and have been on the court simultaneously in five of Orlando’s 19 games so …",
+    "In those 40 minutes played, the Magic’s offensive rebounding percentage is a team-best 42.9 percent.",
+    "In Sunday’s win in Detroit, the Magic totaled 20 offensive rebounds, which led to 25 second-chance points.",
+    "However, they rank No. 1 in 3-point attempts on possessions when the ball touches the paint and No. 2 in lobs from the paint for alley-oop finishes.",
+    "Bane has taken the second most relocation/on-the-move threes in the league and has knocked down 38.6 percent of them, while da Silva has taken the 10th most and made 48.9 percent of them.",
+    "Bane, overall, is shooting 42.1 percent from beyond the arc on 9.5 attempts per contest.",
+    "He connected on 56 threes in 13 games in November, tied for the most in any calendar month in franchise history.",
+    "Tracy McGrady also had 56 triples made in January 2004, however he did it in 16 games played."
+   ],
+   "quotes": [
+    "It’s fun (playing a physical brand of basketball) – as long as you have a good strategy and know how you want to attack it. I think that’s been the history of this team (the Pistons). That’s what they…"
+   ]
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
+   "url": "https://www.nba.com/pacers/news/preview-pacers-cavaliers-261201",
+   "canonical_url": "https://pacers.com/news/preview-pacers-cavaliers-261201",
+   "title": "Game Preview: Pacers at Cavaliers",
+   "author": "Madie Chandler-Donahue",
+   "published_utc": "2026-11-30T15:07:05Z",
+   "tags": [
+    "2026-27 Game Preview"
+   ],
+   "summary": "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena",
+   "facts": [
+    "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena Game Preview The Pacers (6-14) head to Cleveland (9-11) in search of a bounce-back win on Tuesday following a loss to the Bulls in Chicago over the weekend.",
+    "The last time Indiana visited Cleveland, James Harden dropped 51 points in a vintage shooting performance.",
+    "The Blue and Gold are in search of some momentum after dropping seven of their last eight contests and falling to 21st in the league in net rating.",
+    "No Pacers are averaging 20 points per game in their last five games – Pascal Siakam leads them at 18 points, five rebounds, and just shy of six assists per game in that stint.",
+    "Oubre notched a team-high 19 points on 6-for-8 shooting against the Bulls on Saturday, and Zubac is averaging a double-double on the season.",
+    "He’s putting up nearly 11 points and 10 rebounds nightly.",
+    "He’s recording averages of 25 points, 4.5 rebounds, and 5.3 assists per game alongside Harden in the backcourt.",
+    "Harden averages 19 points per game this season."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/how-jusuf-nurkics-return-has-elevated-the-utah-jazz",
+   "url": "https://www.nba.com/jazz/news/how-jusuf-nurkics-return-has-elevated-the-utah-jazz",
+   "canonical_url": "https://utahjazz.com/news/how-jusuf-nurkics-return-has-elevated-the-utah-jazz",
+   "title": "How Jusuf Nurkić’s Return Has Elevated the Utah Jazz",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-11-30T15:00:00Z",
+   "tags": [
+    "Darryn Peterson",
+    "Jusuf Nurkić",
+    "Keyonte George",
+    "Utah Jazz",
+    "Will Hardy"
+   ],
+   "summary": "Jusuf Nurkić has embraced the Utah Jazz and the team has embraced its Bosnian big man.",
+   "facts": [
+    "Nurkić decided to re-sign with Utah in the 2026 offseason, mainly as a result of his relationship with Jazz head coach Will Hardy and the team’s style of play, which often puts the ball in his hands to make plays for oth…",
+    "However, without Nurkić’s screen setting and playmaking (in addition to the subsequent injuries to Markkanen and Jackson Jr.), the team had to shift styles on that end of the floor and put the ball more in the hands of t…",
+    "After a 19-game wait, Nurkić returned to the lineup against the Denver Nuggets on Nov. 27 and immediately injected the offense with playmaking and physical screens.",
+    "The Bosnian big man dished out 11 assists in 18 minutes, finding a variety of cutters around the basket and freeing perimeter players up for jumpers off of hand-offs.",
+    "The Bosnian’s triple-double game in just 21 minutes and 29 seconds of game action, which represented the third-fewest minutes in a game that it has taken a player to record a triple-double since 1975-76.",
+    "The Jazz were plus-17 in his minutes on the floor, with Utah’s offensive rating jumping up to 144.2 points per 100 possessions during that time.",
+    "Utah’s offensive flow has shifted since the veteran returned to the lineup, with an increase in the level of ball and player movement that has often been so difficult to guard over the last year.",
+    "In just the first four minutes of the game, Nurkić tallied assists off an out-of-bounds action, finding cutters within the flow of the team’s halfcourt offense, and through his screen freeing up space for a Peterson 3-po…"
+   ],
+   "quotes": [
+    "The number one reason is Will Hardy, the coach,",
+    "The organization did a part, the owners did a part, obviously my teammates, but I have so much faith in Will. He was communicating with me the whole summer pretty much.",
+    "I’ve never had a Will (Hardy),",
+    "I’ve never had a coach like that. To be able to see and recognize the skill set I have and that it’s not necessarily one way… I can do multiple things and I’m trying to do whatever to help the team wi…"
+   ]
+  },
+  {
+   "source": "MEM 公式（nba.com）",
+   "team": "MEM",
+   "team_ja": "グリズリーズ",
+   "team_id": 1610612763,
+   "kind": "feature",
+   "key": "https://www.nba.com/grizzlies/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
+   "url": "https://www.nba.com/grizzlies/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
+   "canonical_url": "https://grizzlies.com/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
+   "title": "Grizzlies Comeback Falls Short, Drop to Lakers 103–95",
+   "author": "Memphis Grizzlies",
+   "published_utc": "2026-11-30T05:00:00Z",
+   "tags": [
+    "Pressroom"
+   ],
+   "summary": "MEMPHIS. Tenn. - The Memphis Grizzlies (15-6) were defeated by the Los Angeles Lakers (16-4) 103-95 on Sunday at FedExForum. Memphis snapped a three-game winning streak and a season-high three-game home winning streak.",
+   "facts": [
+    "Tenn. - The Memphis Grizzlies (15-6) were defeated by the Los Angeles Lakers (16-4) 103-95 on Sunday at FedExForum.",
+    "Cedric Coward recorded his sixth double-double of the season with 16 points and a season-high 13 rebounds.",
+    "Kris Murray scored a season-high 15 points in 33 minutes in his fourth consecutive start.",
+    "Isaiah Stewart and Taylor Hendricks both scored 14 points off the bench to help the Grizzlies' reserves outscore the Lakers' second unit 39-18.",
+    "Luka Dončić led Los Angeles with 38 points, including 10 in the fourth quarter.",
+    "Dončić who registered his fourth straight 30-point performance against the Grizzlies, scored or assisted on the Lakers' final 15 points after the Grizzlies rallied to tie the game at 88.",
+    "Austin Reaves scored 27 points and shot 14-of-16 from the free throw line.",
+    "Walker Kessler double-doubled with 11 points and 16 rebounds, including eight offensive boards."
+   ],
+   "quotes": []
+  },
   {
    "source": "ORL 公式（nba.com）",
    "team": "ORL",
@@ -112,29 +612,31 @@
    "key": "https://www.nba.com/mavs/news/mavericks-celtics-preview-mavs-are-one-of-the-nbas-hottest-teams",
    "url": "https://www.nba.com/mavs/news/mavericks-celtics-preview-mavs-are-one-of-the-nbas-hottest-teams",
    "canonical_url": "https://mavs.com/mavs/news/mavericks-celtics-preview-mavs-are-one-of-the-nbas-hottest-teams",
-   "title": "Mavericks-Celtics preview: Mavs are currently one of the NBA's hottest teams",
+   "title": "Mavericks-Celtics preview: Mavs are one of the NBA's hottest teams",
    "author": "Dwain Price",
    "published_utc": "2026-11-30T01:16:24Z",
    "tags": [
+    "Cooper Flagg",
     "dallas mavericks",
+    "kyrie irving",
     "nba"
    ],
    "summary": "The last time the Dallas Mavericks lost a game was on Nov. 15 when they tripped and fell on the road to the Boston Celtics by a wide 131-94 margin.",
    "facts": [
     "The last time the Dallas Mavericks lost a game was on Nov. 15 when they tripped and fell on the road to the Boston Celtics by a wide 131-94 margin.",
-    "That disjointed 37-point beatdown was the final game of a three-game road trip that also saw the Mavs lose to Minnesota (133-94) and to a short-handed Cleveland squad (127-117).",
-    "Last Sunday the Mavs started a three-game road trip in Utah and opened up an 18-point lead in the fourth quarter.",
+    "That disjointed 37-point beatdown was the finale of a three-game trip that also saw the Mavs lose to Minnesota (133-94) and to a short-handed Cleveland squad (127-117).",
+    "Last Sunday the Mavs started in Utah and opened up an 18-point lead in the fourth quarter.",
     "One thing led to another, and suddenly the Jazz were hoisting up a three-point shot at the buzzer for the win, but that shot missed and the Mavs escaped Utah with a slim 116-114 victory.",
-    "Two days later the Mavs went into Denver and surprisingly manhandled the Nuggets, 120-101.",
-    "And this past Friday, the Mavs trailed the Phoenix Suns on the road, 92-71, with 1:48 remaining in the third quarter.",
-    "But instead of packing it in on the final game of a week-long road trip that lasted through Thanksgiving Day, the Mavs outscored the Suns, 42-17, the balance of the game and prevailed, 113-109, in iconic fashion “When we…",
+    "Two days later in Denver, the Mavs surprisingly manhandled the Nuggets, 120-101.",
+    "And on Friday, they trailed the Phoenix Suns on the road, 92-71, with 1:48 remaining in the third quarter.",
+    "But instead of packing it in on the final game of a weeklong trip that lasted through Thanksgiving Day, the Mavs outscored the Suns, 42-17, the balance of the game and prevailed, 113-109.",
     "Dallas is now 1-3 this season in games in which Irving did not play."
    ],
    "quotes": [
     "I think just their commitment to improving has been the biggest reason we’re better than we were 14 days ago,",
-    "I think just their commitment to getting better physically and mentally are why we’re a better team than we were 14 days ago.",
-    "When we went back and looked at (the Phoenix game) we weren’t playing much worst when we were down,",
-    "Some of it was because our defense wasn’t active enough. And then in the second half – the third and fourth quarters – they missed some shots by real shooters, and we started making some shots."
+    "I think their commitment to getting better physically and mentally are why we’re a better team than we were 14 days ago.",
+    "When we went back and looked at (the Phoenix game) we weren’t playing much worse when we were down,",
+    "Some of it was because our defense wasn’t active enough. And then in the second half, they missed some shots by real shooters, and we started making some shots."
    ]
   },
   {
@@ -832,7 +1334,12 @@
    "title": "How are the Mavericks doing it? Here's what we know about their strong start",
    "author": "Eddie Sefko",
    "published_utc": "2026-11-28T18:05:00Z",
-   "tags": [],
+   "tags": [
+    "Cooper Flagg",
+    "dallas mavericks",
+    "Max Chrisite",
+    "nba"
+   ],
    "summary": "So as an early Christmas present, we’re here to put a bow on the Mavericks’ 3-0 trip that featured three wins in distinctly different fashions and got them riding so high they really didn’t need their team plane to fly home.",
    "facts": [
     "So as an early Christmas present, we’re here to put a bow on the Mavericks’ 3-0 trip that featured three wins in distinctly different fashions and got them riding so high they really didn’t need their team plane to fly h…",
@@ -1070,6 +1577,34 @@
    "quotes": []
   },
   {
+   "source": "MEM 公式（nba.com）",
+   "team": "MEM",
+   "team_ja": "グリズリーズ",
+   "team_id": 1610612763,
+   "kind": "feature",
+   "key": "https://www.nba.com/grizzlies/news/grizzlies-defeat-timberwolves-114109-to-win-west-group-b-and-advance-to-emirates-nba-cup-quarterfinals",
+   "url": "https://www.nba.com/grizzlies/news/grizzlies-defeat-timberwolves-114109-to-win-west-group-b-and-advance-to-emirates-nba-cup-quarterfinals",
+   "canonical_url": "https://grizzlies.com/news/grizzlies-defeat-timberwolves-114109-to-win-west-group-b-and-advance-to-emirates-nba-cup-quarterfinals",
+   "title": "Grizzlies Defeat Timberwolves 114–109, To Win West Group B and Advance to Emirates NBA Cup Quarterfinals",
+   "author": "Memphis Grizzlies",
+   "published_utc": "2026-11-28T05:55:00Z",
+   "tags": [
+    "Pressroom"
+   ],
+   "summary": "MINNEAPOLIS, Minn. - The Memphis Grizzlies (15-5) defeated the Minnesota Timberwolves (14-6) 114-109 on Friday at Target Center. Memphis' win over Minnesota clinched West Group B of the Emirates NBA Cup and advanced the Grizzlies to the Knockout Rounds, where they will meet the Portland Trail Blazers on the road on Dec. 5 in the Quarterfinals.",
+   "facts": [
+    "MINNEAPOLIS, Minn. - The Memphis Grizzlies (15-5) defeated the Minnesota Timberwolves (14-6) 114-109 on Friday at Target Center.",
+    "Memphis' win over Minnesota clinched West Group B of the Emirates NBA Cup and advanced the Grizzlies to the Knockout Rounds, where they will meet the Portland Trail Blazers on the road on Dec. 5 in the Quarterfinals.",
+    "Cedric Coward led the Grizzlies in scoring with 22 points on 9-of-16 shooting with two steals and two blocks in 28 minutes.",
+    "Ty Jerome finished with 18 points and Jaylen Wells added 10 points.",
+    "Javon Small tied a season high with 19 points, including 15 in the first quarter.",
+    "Cam Spencer tallied 16 points on 7-of-14 shooting from the field with a season-high three steals and career high tying two blocks off the bench.",
+    "Ayo Dosunmu led the Timberwolves with a game-high 27 points and eight assists.",
+    "Five other Timberwolves accumulated double-digit points: Jonathan Kuminga (19), Bones Hyland (16), Jaden McDaniels (13), Terrence Shannon Jr. (14) and Rudy Gobert (13)."
+   ],
+   "quotes": []
+  },
+  {
    "source": "UTA 公式（nba.com）",
    "team": "UTA",
    "team_ja": "ジャズ",
@@ -1243,7 +1778,12 @@
    "title": "Huge rally delivers Mavericks' fifth consecutive win, No. 1 seed in NBA Cup",
    "author": "Eddie Sefko",
    "published_utc": "2026-11-28T04:40:10Z",
-   "tags": [],
+   "tags": [
+    "Cooper Flagg",
+    "dallas mavericks",
+    "Max Chrisite",
+    "nba"
+   ],
    "summary": "PHOENIX – The Mavericks may have blown their cover Friday night. No longer are they the sneaky-scary team flying under the radar.",
    "facts": [
     "They have established themselves as a full-blown force after the way they came back from a 21-point deficit to nick the Phoenix Suns 113-109 Friday night at Mortgage Matchup Center.",
@@ -1406,183 +1946,6 @@
     "Kel’el Ware led Miami with 28 points on 73.3-percent shooting, 19 rebounds and one steal.",
     "Norman Powell generated 22 points, four rebounds, three assists and three steals.",
     "Jaime Jaquez Jr. added 23 points on 60.0-percent shooting and five assists off the bench."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "LAC 公式（nba.com）",
-   "team": "LAC",
-   "team_ja": "クリッパーズ",
-   "team_id": 1610612746,
-   "kind": "feature",
-   "key": "https://www.nba.com/clippers/news/clippers-vs-pelicans-preview-2026-11-27",
-   "url": "https://www.nba.com/clippers/news/clippers-vs-pelicans-preview-2026-11-27",
-   "canonical_url": "https://clippers.com/news/clippers-vs-pelicans-preview-2026-11-27",
-   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs. Pelicans",
-   "author": "LAClippers",
-   "published_utc": "2026-11-27T22:45:00Z",
-   "tags": [
-    "2026-27 Season",
-    "Broadcast Information",
-    "Brook Lopez",
-    "Clippers Basketball",
-    "Clippers Matchup",
-    "Darius Garland",
-    "Derrick Jones Jr.",
-    "Game Previews"
-   ],
-   "summary": "Last Matchup: 11/08/2026 | LAC 139 - NOP 123 | D.Garland: 24 PTS - T.Murphy III: 26 PTS The Clippers have won their last four home games against the Pelicans and in their last three victories, LA is averaging 134.0 points. It’s the third most points scored over a span of three home games by the Clippers against any opponent in team history (140.3 vs. Wizards in 2018-21; 135.0 vs. Warriors in 1989)…",
-   "facts": [
-    "NEW ORLEANS PELICANS FIVE THINGS TO KNOW Last Matchup: 11/08/2026 | LAC 139 - NOP 123 | D.Garland: 24 PTS - T.Murphy III: 26 PTS The Clippers have won their last four home games against the Pelicans and in their last thr…",
-    "It’s the third most points scored over a span of three home games by the Clippers against any opponent in team history (140.3 vs.",
-    "Wizards in 2018-21; 135.0 vs.",
-    "Wednesday was the Clippers’ 143rd consecutive game with double-digit made free throws dating back to January 15, 2025.",
-    "It’s the longest active streak of any NBA team and the Clippers’ second longest such streak in team history (157 in Feb. 1985 – Feb. 1987).",
-    "The only Clippers rookies to lead the team in free throws made in a full season this century are Eric Gordon (2008-09) and Blake Griffin (2010-11).",
-    "Darius Garland has scored at least 20 points with a 40.0% three-point percentage or better in five consecutive home games.",
-    "It’s tied for the longest streak by a Clippers player (min. five 3PA) in team history."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHA 公式（nba.com）",
-   "team": "CHA",
-   "team_ja": "ホーネッツ",
-   "team_id": 1610612766,
-   "kind": "feature",
-   "key": "https://www.nba.com/hornets/news/hornets-christen-season-of-giving-with-thanksgiving-week-festivities",
-   "url": "https://www.nba.com/hornets/news/hornets-christen-season-of-giving-with-thanksgiving-week-festivities",
-   "canonical_url": "https://hornets.com/news/hornets-christen-season-of-giving-with-thanksgiving-week-festivities",
-   "title": "Hornets Christen Season of Giving With Thanksgiving Week Festivities",
-   "author": "Sam Perley",
-   "published_utc": "2026-11-27T19:27:38Z",
-   "tags": [
-    "Featured",
-    "Press Release"
-   ],
-   "summary": "Amidst a busy four-game homestand this past week, the Charlotte Hornets organization still carved out plenty of time to give back to the local community for the Thanksgiving holiday.",
-   "facts": [
-    "Starting off last Saturday morning, Hornets forward Brandon Miller and the Team Miller Foundation pulled up to the Ivory/Baker Rec Center in north Charlotte, where they hosted ‘Turkey Time with B-Mill’ and handed out 250…",
-    "The Hornets also donated $5,000 towards this worthy cause.",
-    "More than 300 people gathered inside Spectrum Center’s main lobby to receive a hot meal from volunteers and take-home Thanksgiving items courtesy of Second Harvest Food Bank of Metrolina, Harris Teeter, Dole and Coca-Col…"
-   ],
-   "quotes": [
-    "This is something we’ve been trying to do every year,",
-    "During the holiday season, [it can be] a tough time financially for people. The weather’s colder, electric bills go up. For us to help out with this little piece, I think it means a lot.",
-    "It’s an expectation that our organization is involved in our community work,",
-    "As an organization, we need to have community impact. We’re a community asset. These people out here are our fans. They’re important members of our community and they’re part of what we’re building in…"
-   ]
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-play-jazz-in-final-emirates-nba-cup-group-play-game",
-   "url": "https://www.nba.com/nuggets/news/nuggets-play-jazz-in-final-emirates-nba-cup-group-play-game",
-   "canonical_url": "https://nuggets.com/news/nuggets-play-jazz-in-final-emirates-nba-cup-group-play-game",
-   "title": "Nuggets play Jazz in final Emirates NBA Cup Group Play game",
-   "author": "Matt Brooks",
-   "published_utc": "2026-11-27T18:27:03Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets play the Utah Jazz in their final Emirates NBA Cup Group Play game.",
-   "facts": [
-    "INJURY REPORT Denver: DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Two-Way Assignment) Cam Whitmore — OUT (G League Two-Way Assignment) Utah: Jonas Aidoo — OUT (G League Two-Way Assignment) M…",
-    "They're coming off a 120-101 loss to the Dallas Mavericks.",
-    "Currently, Denver (2-1) is in third place in the Wild Card race, behind the Memphis Grizzlies (2-1) and the Portland Trail Blazers (2-1).",
-    "The Grizzlies and Trail Blazers remain ahead of the Nuggets because of their point differential; Denver is minus-3 after three games.",
-    "TUNE-IN: Friday, November 27, 7:30 p.m.",
-    "MT; Altitude TV; Altitude+; Altitude Sports Radio 92.5 FM"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHI 公式（nba.com）",
-   "team": "CHI",
-   "team_ja": "ブルズ",
-   "team_id": 1610612741,
-   "kind": "quotes",
-   "key": "https://www.nba.com/bulls/news/ask-sam-mailbag-black-friday-edition",
-   "url": "https://www.nba.com/bulls/news/ask-sam-mailbag-black-friday-edition",
-   "canonical_url": "https://bulls.com/news/ask-sam-mailbag-black-friday-edition",
-   "title": "Ask Sam Mailbag: Black Friday Edition",
-   "author": "Sam Smith",
-   "published_utc": "2026-11-27T17:05:34Z",
-   "tags": [
-    "Ask Sam mailbag",
-    "Sam Smith"
-   ],
-   "summary": "Craig Berry: Your thoughts on how Giddey and Buzelis find themselves next to the coach at the end of games sometimes this year. Is that the toughest part of a coach's job with a younger team? Developing your young guys for the future while still giving your team the best chance to win, making sure they don't feel scared to make a mistake but also holding them accountable using playing time as a pu…",
-   "facts": [
-    "I always thought that seemed like a really difficult part of the gig because you're not just coaching Buzelis and Giddey and Wilson, you're coaching 12 other guys who you need to be accountable to even though you know th…",
-    "Of course, the problem is the guaranteed contract.",
-    "Because basically everyone but Caleb Wilson was acquired by the management who got fired to give the new group a clean slate.",
-    "Forget 48 minutes, it was 180 minutes of intensity.",
-    "The main reason Splitter doesn’t face crossing his Rubicon with this team is he has no $50 million or $60 million players.",
-    "The Bulls have none of those huge contracts now, and good for Splitter for basically sending the message fans always want even if some objected to the Giddey or Matas situations.",
-    "Olean Harbor: When Caleb Wilson comes back from his hand injury, do you think he goes straight into the starting lineup or comes off the bench first?",
-    "I didn’t think before he was injured the Bulls were putting him in situations with the ball in his hands enough."
-   ],
-   "quotes": [
-    " seems to be trending since the Rudy Gobert trade. Minnesota was in an extended playoff drought until drafting Anthony Edwards. Early, they determined he was a star. The Wolves boldly went ",
-    " for Gobert and have been a playoff team since. Utah continues to draw dividends from the trade including moving Kessler for even more draft capital. Utah did well in the trade however they are now in…"
-   ]
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "feature",
-   "key": "https://www.nba.com/pelicans/news/nba-cup-group-stage-preview-pelicans-at-clippers-11-27-2026",
-   "url": "https://www.nba.com/pelicans/news/nba-cup-group-stage-preview-pelicans-at-clippers-11-27-2026",
-   "canonical_url": "https://pelicans.com/news/nba-cup-group-stage-preview-pelicans-at-clippers-11-27-2026",
-   "title": "NBA Cup group stage preview: Pelicans at Clippers (11/27/2026)",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-11-27T16:14:08Z",
-   "tags": [
-    "NBA Cup"
-   ],
-   "summary": "NEW ORLEANS PELICANS (5-14, 0-3 WEST GROUP B) AT LOS ANGELES CLIPPERS (4-13, 1-2 WEST GROUP B)",
-   "facts": [
-    "NEW ORLEANS PELICANS (5-14, 0-3 WEST GROUP B) AT LOS ANGELES CLIPPERS (4-13, 1-2 WEST GROUP B) NBA Cup Ramifications Multiple losses for both teams within the NBA’s annual early-season event mean the Pelicans and Clipper…",
-    "The Black Friday meeting is a rematch from Nov. 8, when the Clippers posted a 139-123 victory over the Pelicans in Intuit Dome, pulling away in the fourth quarter via a 37-28 advantage.",
-    "A balanced LA attack was paced by Darius Garland’s 24 points, while reserves Keaton Wagler (15 points), Gradey Dick (15) and Baba Miller (12) also joined a group of seven Clips in double-digit scoring.",
-    "Trey Murphy topped New Orleans with 26 points, followed closely by 25 points apiece from Zion Williamson and Jeremiah Fears.",
-    "The Pelicans shot an excellent 50.6 percent from the field, but allowed their hosts to finish at a scorching 54.8 percent.",
-    "New Orleans has not played a game since Monday, a three-day break that may allow the squad to return to the hardwood a bit healthier, with players like forward Trendon Watford upgraded on the injury report since the prev…",
-    "West Group B Standings Minnesota 3-0, +39 … Clinches group’s top spot with win Friday vs.",
-    "A loss could still result in a wild card berth, particularly if San Antonio (2-1, +48) either wins Group C or is eliminated Friday."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "injury",
-   "key": "https://www.nba.com/sixers/news/sixers-at-pacers-nba-cup-game-preview-injury-report-and-how-to-watch-11-27-2026",
-   "url": "https://www.nba.com/sixers/news/sixers-at-pacers-nba-cup-game-preview-injury-report-and-how-to-watch-11-27-2026",
-   "canonical_url": "https://sixers.com/news/sixers-at-pacers-nba-cup-game-preview-injury-report-and-how-to-watch-11-27-2026",
-   "title": "Sixers at Pacers: NBA Cup Game Preview, Injury Report and How to Watch 11/27/2026",
-   "author": "Matt Murphy",
-   "published_utc": "2026-11-27T13:45:22Z",
-   "tags": [],
-   "summary": "With a win Friday night in Indiana, the 76ers (15-4 overall, 2-1 NBA Cup) will clinch East Group B and advance to to the Knockout Rounds of the Emirates NBA Cup for the first time. Tipoff against the Pacers (6-12, 1-2) is set for 7:30 p.m. EST at Gainbridge Fieldhouse. Both teams are opening a back-to-back set, with the Sixers playing in Houston and the Pacers in Chicago on Saturday night.",
-   "facts": [
-    "With a win Friday night in Indiana, the 76ers (15-4 overall, 2-1 NBA Cup) will clinch East Group B and advance to to the Knockout Rounds of the Emirates NBA Cup for the first time.",
-    "Tipoff against the Pacers (6-12, 1-2) is set for 7:30 p.m.",
-    "Philadelphia currently leads East Group B over Miami, also 2-1, because the head-to-head record in Group Play games is the first tiebreaker.",
-    "The quarterfinals on Dec. 4-5 and semifinals on Dec. 8 and/or Dec. 9 will be played at the home arena of the higher-seeded team.",
-    "The Sixers snapped the Miami Heat’s seven-game winning streak Wednesday with a 111-104 victory at Xfinity Mobile Arena.",
-    "In the absence of Joel Embiid (illness), along with Jaylen Brown (hamstring) for the second half, Tyrese Maxey scored 30 points, and LeBron James posted his 126th career triple-double with a season-high 25 points, 10 reb…",
-    "VJ Edgecombe added 18 points, six rebounds, five assists and two steals.",
-    "The Pacers have been off since Monday, when they earned a 125-120 victory over the Oklahoma City Thunder."
    ],
    "quotes": []
   }
