@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1243-anthony-davis-wizards-future-talks.html",
+    cat: "NBA",
+    title: "デイビス、ウィザーズ残留かトレードか正念場 —— 近日中に話し合いへ、延長なければ2月11日の期限までに決着",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)とアンソニー・デイビス(Anthony Davis)は、デイビスの今後とチームの方向性について近日中に話し合う見通しだと、ESPNのシャムズ・チャラニア(Shams Charania)記者が消息筋の情報として伝えた。長期延長に至らなければ、2月11日のトレード期限までにトレードの可能性が注目されるという。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1242-myles-turner-mcl-bucks.html",
     cat: "NBA",
     title: "マイルズ・ターナー、右膝MCL損傷で最低6週間離脱 —— バックスは3勝18敗で東地区最下位",
