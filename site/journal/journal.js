@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1231-curry-targeting-dec7-return.html",
+    cat: "NBA",
+    title: "ステフィン・カリー、復帰目標は12月7日ペリカンズ戦 —— 腹斜筋「完全無欠」目指し調整",
+    excerpt: "ゴールデンステート・ウォリアーズのステフィン・カリー(Stephen Curry)は現地時間11月29日、腹斜筋離脱からの復帰目標を12月7日のニューオーリンズ・ペリカンズ戦とし、難しければ12月10日の本拠地デンバー戦になると明らかにした。ESPNが伝えた。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1230-trey-murphy-30points-blazers.html",
     cat: "NBA",
     title: "トレイ・マーフィー、トレイルブレイザーズ戦で30得点 —— ペリカンズは109-112で惜敗",
