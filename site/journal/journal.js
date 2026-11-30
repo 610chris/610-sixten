@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1247-wizards-winger-shootaround-callout.html",
+    cat: "NBA",
+    title: "ウィンガー社長、キーフ解任2週間前に選手を「軟弱」と名指し批判 —— デイビス・ヤングも対象に",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)のマイケル・ウィンガー(Michael Winger)球団社長が、ブライアン・キーフ(Brian Keefe)前ヘッドコーチの解任2週間前にあたる11月18日、トロント・ラプターズ戦前のシュートアラウンドでコーチ陣や選手を名指しし、チームを「軟弱」と評する訓戒を行っていたと、ESPNのシャムズ・チャラニア(Shams Charania)記者が関係者の情報として報じた。アンソニー・デイビス(Anthony Davis)やトレイ・ヤング(Trae Young)らベテランも対象になったという。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1246-nike-kd-19-lightning-bolt.html",
     cat: "KICKS",
     title: "Nike KD 19「Lightning Bolt」(品番IZ9936-001)が登場 —— ケビン・デュラントの19代目に稲妻モチーフの新色",
