@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1238-sanyo-boeki-alvark-academy-sponsor.html",
+    cat: "JAPAN",
+    title: "三洋貿易、アルバルク東京のアカデミーサポーターに —— adidas SPORTS PARK Leagueも支援",
+    excerpt: "専門商社の三洋貿易株式会社（東京都千代田区）は、プロバスケットボールクラブ「アルバルク東京」が展開する「アルバルク東京アカデミーサポーター」および「adidas SPORTS PARK Leagueパートナー」契約を締結したと発表した。スポーツに挑戦する子どもたちの成長を継続的に支援する。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1237-zamst-wakugawa-sponsorship.html",
+    cat: "JAPAN",
+    title: "ザムスト、湧川颯斗とスポンサーシップ契約 —— 三遠ネオフェニックスの大型ポイントガードを支援",
+    excerpt: "スポーツ向けサポート・ケア製品ブランド「ZAMST（ザムスト）」を展開する日本シグマックス株式会社（東京都新宿区）は、B.LEAGUE「三遠ネオフェニックス」所属の湧川颯斗選手とスポンサーシップ契約を締結したと発表した。インソール「Footcraft CUSTOM」やアームスリーブを通じて、コンディショニング面をサポートする。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-1237-hero.jpg?v=f2622afee1"
+  },
+  {
     href: "1236-giannis-bench-role-quote-heat.html",
     cat: "NBA",
     title: "ヤニス「ベンチでプレーするのが好きなんだ」—— 728試合ぶりの途中出場、ヒートが逆転勝利",
