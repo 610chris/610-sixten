@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1236-giannis-bench-role-quote-heat.html",
+    cat: "NBA",
+    title: "ヤニス「ベンチでプレーするのが好きなんだ」—— 728試合ぶりの途中出場、ヒートが逆転勝利",
+    excerpt: "マイアミ・ヒート(Miami Heat)のヤニス・アデトクンボ(Giannis Antetokounmpo)は現地時間11月29日のクリーブランド・キャバリアーズ(Cleveland Cavaliers)戦で、2015年12月16日以来728試合ぶりにスタメンから外れてベンチスタートとなったが、途中出場から36得点を挙げ、ヒートは124-119で逆転勝利した。本人は怪我ではなくウォームアップ不足が理由と説明した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1235-ayo-dosunmu-34points-kings.html",
     cat: "NBA",
     title: "アヨ・ドスンム、キングス戦で34得点 —— ティンバーウルブズが116-98で快勝",
