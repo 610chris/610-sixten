@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1240-haliburton-return-16-games.html",
+    cat: "NBA",
+    title: "タイリース・ハリバートン、16試合ぶりに復帰へ —— 12月1日のキャバリアーズ戦に出場",
+    excerpt: "インディアナ・ペイサーズのタイリース・ハリバートン(Tyrese Haliburton)が、左ハムストリング負傷からの16試合ぶりの復帰を果たす。現地時間12月1日のクリーブランド・キャバリアーズ戦に出場する見通しで、リック・カーライル(Rick Carlisle)HCが30日の練習後に明らかにした。ESPNが伝えた。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1239-nba-biggest-surprises-trends.html",
     cat: "NBA",
     title: "西地区が対東地区67%の勝率で独走、エンビードは効率急落 —— ESPN分析が挙げる開幕1カ月の番狂わせ",
