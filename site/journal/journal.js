@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1239-nba-biggest-surprises-trends.html",
+    cat: "NBA",
+    title: "西地区が対東地区67%の勝率で独走、エンビードは効率急落 —— ESPN分析が挙げる開幕1カ月の番狂わせ",
+    excerpt: "ESPNのザック・クラム記者は30日（現地時間）、2026-27シーズン開幕から1カ月時点での「最大の番狂わせ」を分析する記事を公開した。西地区は対東地区のインターカンファレンス戦で67%の勝率を記録して独走し、オクラホマシティ・サンダーは主力の負傷続きで守備ランキングが急落。フィラデルフィア・76ersのジョエル・エンビードはシュート効率を大きく落とし、メンフィス・グリズリーズは16人体制の厚みで存在感を示している。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1238-sanyo-boeki-alvark-academy-sponsor.html",
     cat: "JAPAN",
     title: "三洋貿易、アルバルク東京のアカデミーサポーターに —— adidas SPORTS PARK Leagueも支援",
