@@ -130,5 +130,16 @@
     "articles_per_day": 15.64,
     "growth_mb_per_day": 7.18,
     "level": "CRIT"
+  },
+  {
+    "date": "2026-11-30",
+    "size_mb": 1265.2,
+    "size_source": "GitHub API",
+    "videos": 517,
+    "videos_mb": 206.2,
+    "video_avg_kb": 408,
+    "articles_per_day": 17.07,
+    "growth_mb_per_day": 7.83,
+    "level": "CRIT"
   }
 ]
