@@ -1622,6 +1622,29 @@
   "template": "score",
   "timestamp": "2026-11-19T03:26:35+0000"
  },
+ "17915163885589149": {
+  "article": "1224",
+  "auto": true,
+  "caption_len": 343,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "キヨンテ・ジョージ、サンズ戦で32得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWKS2iOXKp/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Jazz vs. Suns・2026年11月29日)",
+  "subject": [
+   "Keyonte George"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-30T00:53:04+0000"
+ },
  "17915177790288192": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -2211,6 +2234,29 @@
   ],
   "template": "news",
   "timestamp": "2026-09-29T18:36:52+0000"
+ },
+ "17924238963244638": {
+  "article": "1229",
+  "auto": true,
+  "caption_len": 323,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 8,
+  "headline": "デニ・アヴディア、ペリカンズ戦で右膝裏負傷",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DgWSkTUtS4p/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Avdija departs Trail Blazers' game against Pelicans with injury」",
+  "subject": [
+   "Deni Avdija"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-30T02:05:19+0000"
  },
  "17924462949453350": {
   "article": "973",
@@ -5167,6 +5213,29 @@
   "product": "REELS",
   "timestamp": "2022-04-12T02:30:50+0000"
  },
+ "18005645678807782": {
+  "article": "1213",
+  "auto": true,
+  "caption_len": 312,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ブゼリス、ペイサーズ戦で22得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgT7nO0OaxS/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Bulls vs. Pacers)",
+  "subject": [
+   "Matas Buzelis"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-29T04:06:16+0000"
+ },
  "18005724596808971": {
   "article": "1175",
   "auto": true,
@@ -5554,6 +5623,29 @@
   ],
   "template": "score",
   "timestamp": "2026-10-29T02:53:17+0000"
+ },
+ "18018013274992074": {
+  "article": "1212",
+  "auto": true,
+  "caption_len": 336,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ギルジャス＝アレクサンダー、バックス戦で31得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgT7WYAT-fv/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Thunder vs. Bucks)",
+  "subject": [
+   "Shai Gilgeous-Alexander"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-29T04:03:57+0000"
  },
  "18018443825950028": {
   "arms": {
@@ -11511,6 +11603,29 @@
   "template": "score",
   "timestamp": "2026-11-05T03:24:16+0000"
  },
+ "18120760991020953": {
+  "article": "1221",
+  "auto": true,
+  "caption_len": 330,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ヤニス・アデトクンボ、キャバリアーズ戦で36得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWAXRzN4Cs/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Giannis Antetokounmpo"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-29T23:26:10+0000"
+ },
  "18120804529778380": {
   "article": "840",
   "auto": true,
@@ -12630,6 +12745,19 @@
   "template": "score",
   "timestamp": "2026-11-09T01:59:13+0000"
  },
+ "18129582661861950": {
+  "auto": false,
+  "caption_len": 129,
+  "caption_lines": 7,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 4,
+  "headline": "バスケ人口6億1000万人。NBAのロスター枠は450人。",
+  "permalink": "https://www.instagram.com/reel/DgUvrWEPFCo/",
+  "product": "REELS",
+  "timestamp": "2026-11-29T11:41:26+0000"
+ },
  "18129634228762830": {
   "article": "327",
   "auto": true,
@@ -13547,6 +13675,29 @@
   "template": "news",
   "timestamp": "2026-11-03T03:39:49+0000"
  },
+ "18137440123672277": {
+  "article": "1220",
+  "auto": true,
+  "caption_len": 399,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ジャ・モラント、左ハムストリング離脱から復帰",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgV9Z7aMcPu/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Trail Blazers' Ja Morant returns after missing month with hamstring strain」",
+  "subject": [
+   "Ja Morant"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-29T23:00:25+0000"
+ },
  "18137476879680591": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -14005,6 +14156,27 @@
   "template": "news",
   "timestamp": "2026-09-29T19:50:35+0000"
  },
+ "18143306953651409": {
+  "article": "1234",
+  "auto": true,
+  "caption_len": 325,
+  "caption_lines": 16,
+  "category": "JAPAN",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "レント、ベルテックス静岡の冠試合スポンサーに",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWgseTpW-p/",
+  "product": "REELS",
+  "route": "source",
+  "source": "株式会社レントプレスリリース（PR TIMES）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-11-30T04:08:47+0000"
+ },
  "18143322916587697": {
   "article": "308",
   "auto": true,
@@ -14283,6 +14455,29 @@
   ],
   "template": "news",
   "timestamp": "2026-10-15T01:05:59+0000"
+ },
+ "18147864313720959": {
+  "article": "1232",
+  "auto": true,
+  "caption_len": 322,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "八村塁、ウォリアーズ戦で19得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWf8fghz5Q/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-30T04:02:15+0000"
  },
  "18147876052574382": {
   "article": "887",
@@ -15178,6 +15373,29 @@
   "template": "score",
   "timestamp": "2026-11-28T03:40:30+0000"
  },
+ "18184223155436281": {
+  "article": "1233",
+  "auto": true,
+  "caption_len": 345,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "レンデボーグ、クリッパーズ戦で26得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWgNnQvuGY/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Yaxel Lendeborg"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-30T04:04:24+0000"
+ },
  "18185621797416091": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -15593,6 +15811,29 @@
   ],
   "template": "score",
   "timestamp": "2026-10-24T05:22:44+0000"
+ },
+ "18203235250380065": {
+  "article": "1222",
+  "auto": true,
+  "caption_len": 337,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ウェンバンヤマ、セルティックス戦で40得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWBpjkpuM2/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-29T23:37:21+0000"
  },
  "18205033258374116": {
   "article": "326",
@@ -17240,6 +17481,29 @@
   ],
   "template": "score",
   "timestamp": "2026-11-03T03:25:31+0000"
+ },
+ "18451534291197441": {
+  "article": "1223",
+  "auto": true,
+  "caption_len": 310,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ドンチッチ、グリズリーズ戦で38得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWB5ykhYcx/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "score",
+  "timestamp": "2026-11-29T23:39:43+0000"
  },
  "18451621858130777": {
   "arms": {
