@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1225-cam-thomas-signs-jazz.html",
+    cat: "NBA",
+    title: "キャム・トーマス、ジャズと2年契約へ —— 3月のバックス戦力外から8カ月ぶりのNBA復帰",
+    excerpt: "ユタ・ジャズ(Utah Jazz)は現地時間11月29日夜、フリーエージェントのガード、キャム・トーマス(Cam Thomas)と2年契約を結ぶことで合意した。ESPNのシャムズ・チャラニア(Shams Charania)記者が消息筋の情報として伝えた。トーマスは今年3月にミルウォーキー・バックスから戦力外となって以降、NBAを離れていた。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1224-keyonte-george-32points-suns.html",
     cat: "NBA",
     title: "キヨンテ・ジョージ、サンズ戦で32得点 —— ジャズが112-105で勝利",
