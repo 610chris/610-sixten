@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1232-rui-hachimura-19points-warriors.html",
+    cat: "NBA",
+    title: "八村塁、ウォリアーズ戦で19得点 —— クリッパーズは103-105で惜敗",
+    excerpt: "LAクリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間11月29日、敵地サンフランシスコでのゴールデンステート・ウォリアーズ(Golden State Warriors)戦に33分出場し、フィールドゴール15本中8本・3ポイント6本中3本を沈めて19得点を記録した。クリッパーズはヤクセル・レンデボーグが26得点を挙げたウォリアーズに103-105の2点差で惜敗した。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1233-yaxel-lendeborg-26points-clippers.html",
+    cat: "NBA",
+    title: "ヤクセル・レンデボーグ、クリッパーズ戦で26得点 —— ウォリアーズが105-103で勝利",
+    excerpt: "ゴールデンステート・ウォリアーズ(Golden State Warriors)のヤクセル・レンデボーグ(Yaxel Lendeborg)は現地時間11月29日、本拠地サンフランシスコでのLAクリッパーズ(LA Clippers)戦に38分出場し、フィールドゴール18本中10本・3ポイント7本中3本を沈めてリバウンド8・アシスト6を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ウォリアーズは105-103でクリッパーズを振り切った。",
+    date: "2026.11.30",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1231-curry-targeting-dec7-return.html",
     cat: "NBA",
     title: "ステフィン・カリー、復帰目標は12月7日ペリカンズ戦 —— 腹斜筋「完全無欠」目指し調整",
