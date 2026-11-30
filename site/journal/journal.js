@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1245-nike-lebron-nxxt-gen-by-juju-aqua-breeze.html",
+    cat: "KICKS",
+    title: "Nike LeBron NXXT Gen by JuJu「Aqua Breeze」登場 —— USCスター ジュジュ・ワトキンス仕様、ミント起毛スエードを初採用",
+    excerpt: "ナイキは、レブロン・ジェームズのシグネチャーラインに連なる「Nike LeBron NXXT Gen」のジュジュ・ワトキンス仕様「by JuJu」シリーズに新色「Aqua Breeze」(品番IQ8495-301)を投入した。内側パネルには同モデル初となる「Mint Foam」起毛スエードを採用。Sneaker News・Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1244-nike-sabrina-4-sonia-citron-pe.html",
+    cat: "KICKS",
+    title: "Nike Sabrina 4「Sonia Citron」PEが12月発売 —— ミスティクス ソニア・シトロン仕様、ファン購入可能なPEは史上初",
+    excerpt: "ナイキは、ワシントン・ミスティクスのソニア・シトロンのために作ったプレイヤーエクスクルーシブ「Nike Sabrina 4」(品番IX3088-500)を2026年12月に一般発売する。「フォーゲット・ミー・ノット(忘れな草)」をテーマにした紫系の配色で、選手個人のPEがファン向けに一般発売されるのは史上初という。Sneaker News・Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-1244-hero.jpg?v=6c0b10d003"
+  },
+  {
     href: "1243-anthony-davis-wizards-future-talks.html",
     cat: "NBA",
     title: "デイビス、ウィザーズ残留かトレードか正念場 —— 近日中に話し合いへ、延長なければ2月11日の期限までに決着",
