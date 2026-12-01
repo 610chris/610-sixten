@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1259-doncic-sustainable-start-lakers.html",
+    cat: "NBA",
+    title: "ドンチッチ「十分、続けられる」—— 使用率40%超の絶好調、優勝とMVP争いを見据える",
+    excerpt: "ロサンゼルス・レイカーズのルカ・ドンチッチは現地時間12月1日、ESPNのマリカ・アンドリュース記者のインタビューで、使用率40.3%・1試合平均35.8得点という今季の絶好調な出だしについて「十分、続けられると思う」と語った。守備指標の向上や優勝目標、MVP争いについても言及している。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1258-tubc-fuyumatsuri-crowdfunding.html",
     cat: "JAPAN",
     title: "東京ユナイテッドBC、金沢武士団戦で「真冬の夏祭り」開催決定 —— スポチュニティでクラウドファンディング受付開始",
