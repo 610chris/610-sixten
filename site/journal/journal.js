@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1256-zion-williamson-34points-kings.html",
+    cat: "NBA",
+    title: "ザイオン・ウィリアムソン、キングス戦で34得点12リバウンド —— ペリカンズが113-105で勝利",
+    excerpt: "ニューオーリンズ・ペリカンズ(New Orleans Pelicans)のザイオン・ウィリアムソン(Zion Williamson)は現地時間11月30日、敵地サクラメントでのサクラメント・キングス(Sacramento Kings)戦に38分出場し、フィールドゴール19本中14本・3ポイント2本中2本・フリースロー8本中4本を沈めてリバウンド12・アシスト5・スティール1を記録し、34得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ペリカンズは113-105でキングスを下した。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1255-jayson-tatum-22points-mavericks.html",
     cat: "NBA",
     title: "ジェイソン・テイタム、マーベリックス戦で22得点10アシスト —— セルティックスが125-101で勝利",
