@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1258-tubc-fuyumatsuri-crowdfunding.html",
+    cat: "JAPAN",
+    title: "東京ユナイテッドBC、金沢武士団戦で「真冬の夏祭り」開催決定 —— スポチュニティでクラウドファンディング受付開始",
+    excerpt: "B.LEAGUE ONEの東京ユナイテッドバスケットボールクラブ(TUBC)は12月1日、2027年1月23日・24日の金沢武士団とのホームゲームで、下町文化とバスケットボールを掛け合わせたイベント「TUBC 真冬の夏祭り」を開催すると発表した。運営を支援するスポチュニティ株式会社が同日、会場装飾などの費用を募るクラウドファンディングの受け付けを開始した。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1257-wembanyama-greatest-defender.html",
+    cat: "NBA",
+    title: "ウェンバンヤマは「史上最高の守備選手」か —— ESPNがデータ分析、スパーズのオン/オフ差は歴代最大級",
+    excerpt: "ESPNのザック・クラム記者は現地時間12月1日、サンアントニオ・スパーズのビクター・ウェンバンヤマについて複数の高度な守備指標を基に「NBA史上最高のディフェンダー」と呼べる水準にあると分析する記事を公開した。ブロック率・被FG%・チームのオン/オフ差・xRAPMなど各データで歴代記録を更新中の実態をまとめる。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1256-zion-williamson-34points-kings.html",
     cat: "NBA",
     title: "ザイオン・ウィリアムソン、キングス戦で34得点12リバウンド —— ペリカンズが113-105で勝利",
