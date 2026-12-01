@@ -1,87 +1,87 @@
 {
-  "month": "2026-10",
-  "pageviews": 2401,
-  "users": 1932,
-  "sessions": 2117,
-  "avg_engagement_sec": 23.2,
-  "engagement_rate": 41.0,
+  "month": "2026-11",
+  "pageviews": 3396,
+  "users": 2182,
+  "sessions": 2322,
+  "avg_engagement_sec": 22.9,
+  "engagement_rate": 40.8,
   "top_articles": [
-    {
-      "path": "/journal/438-clippers-waive-kawamura.html",
-      "title": "クリッパーズ、河村勇輝をウェイブ —— Michael Scotto記者（HoopsHype）が報道 | 610バスケットボールジャーナル",
-      "pageviews": 189
-    },
-    {
-      "path": "/journal/321-nba-push-off-officiating.html",
-      "title": "NBA、プッシュオフ厳格化へ新指針「4つのF」—— ジョーダンの伝説のシュートも新基準では反則にならず | 610バスケットボールジャーナル",
-      "pageviews": 164
-    },
-    {
-      "path": "/journal/514-spurs-team-options-castle-harper-bryant.html",
-      "title": "スパーズがキャッスル・ハーパー・ブライアントのチームオプションを行使 —— 3選手を2027-28シーズンまで確保 | 610バスケットボールジャーナル",
-      "pageviews": 116
-    },
-    {
-      "path": "/journal/324-nike-caitlin-1-halloween.html",
-      "title": "Nike Caitlin 1「Halloween」10月23日発売 —— グロー・イン・ザ・ダークのアウトソール、品番JA4290-001 | 610バスケットボールジャーナル",
-      "pageviews": 101
-    },
-    {
-      "path": "/journal/656-jalen-williams-cason-wallace-surgery-thunder.html",
-      "title": "サンダーのジェイレン・ウィリアムズとケイソン・ウォレス、ともに手術へ —— プレスティGM発表、今季復帰は不透明 | 610バスケットボールジャーナル",
-      "pageviews": 96
-    },
     {
       "path": "/journal/",
       "title": "610バスケットボールジャーナル（610 JOURNAL）｜NBA・Bリーグ・バスケのニュースと読みもの",
-      "pageviews": 84
+      "pageviews": 466
     },
     {
-      "path": "/journal/616-tatum-denies-beef-jaylen-brown.html",
-      "title": "テイタム「ブラウンとの確執はない」—— 開幕戦36得点の夜、「キャップ」論争に自ら反論 | 610バスケットボールジャーナル",
-      "pageviews": 75
+      "path": "/journal/909-foamposite-pro-dr-doom-avengers-doomsday.html",
+      "title": "Nike Air Foamposite Pro「Dr. Doom」が12月18日に3度目の発売 —— 『アベンジャーズ: ダムズデイ』公開日に合わせ、初登場から20年 | 610バスケットボールジャーナル",
+      "pageviews": 262
     },
     {
-      "path": "/journal/363-nike-lebron-24-stars.html",
-      "title": "Nike LeBron 24「Stars」が11月17日発売 —— 歴代最軽量とされる最新シグネチャー、\"本番\"カラーが登場 | 610バスケットボールジャーナル",
-      "pageviews": 72
+      "path": "/media/starting5ive/rikuto.html",
+      "title": "リクト（Rikuto AF）｜STARTING 5IVE メンバー | 610 — sixten",
+      "pageviews": 187
+    },
+    {
+      "path": "/media/starting5ive/hallelujah.html",
+      "title": "ハレルヤ（ハレルヤ【Be a baller】）｜STARTING 5IVE メンバー | 610 — sixten",
+      "pageviews": 155
+    },
+    {
+      "path": "/media/starting5ive/bamba.html",
+      "title": "バンバ（Ballin' with Bamba）｜STARTING 5IVE メンバー | 610 — sixten",
+      "pageviews": 142
+    },
+    {
+      "path": "/media/starting5ive.html",
+      "title": "STARTING 5IVE（スターティングファイブ）｜5人のNBAクリエイターのバスケ雑談チャンネル | 610 — sixten",
+      "pageviews": 122
     },
     {
       "path": "/journal/index.html",
       "title": "610バスケットボールジャーナル（610 JOURNAL）｜NBA・Bリーグ・バスケのニュースと読みもの",
-      "pageviews": 71
+      "pageviews": 98
     },
     {
-      "path": "/",
-      "title": "610 — sixten（シックステン）｜バスケットボール × カルチャーのメディアエージェンシー",
-      "pageviews": 56
+      "path": "/media/starting5ive/nicholas.html",
+      "title": "ニコラス武｜STARTING 5IVE メンバー | 610 — sixten",
+      "pageviews": 82
+    },
+    {
+      "path": "/journal/815-torsten-loibl-online-clinic.html",
+      "title": "シュート練習を「試合で生み出す力」へ —— トーステン・ロイブル氏のオンライン講習を11月25日に開催 | 610バスケットボールジャーナル",
+      "pageviews": 58
+    },
+    {
+      "path": "/journal/409-sga-nike-shai-002-hand-drawn.html",
+      "title": "ギルジャス＝アレクサンダー、「Nike SHAI 002」は自分でデザインを描いた —— 2作目のシグネチャー、発売は2027年序盤予定 | 610バスケットボールジャーナル",
+      "pageviews": 51
     }
   ],
   "channels": [
     {
       "channel": "Organic Search",
-      "sessions": 1139
-    },
-    {
-      "channel": "Referral",
-      "sessions": 737
-    },
-    {
-      "channel": "Direct",
-      "sessions": 151
+      "sessions": 1465
     },
     {
       "channel": "Organic Social",
-      "sessions": 68
+      "sessions": 400
     },
     {
-      "channel": "Unassigned",
-      "sessions": 12
+      "channel": "Direct",
+      "sessions": 304
+    },
+    {
+      "channel": "Referral",
+      "sessions": 136
     },
     {
       "channel": "AI Assistant",
-      "sessions": 7
+      "sessions": 15
+    },
+    {
+      "channel": "Unassigned",
+      "sessions": 3
     }
   ],
-  "updated_at": "2026-11-01 05:28"
+  "updated_at": "2026-12-01 15:24"
 }
