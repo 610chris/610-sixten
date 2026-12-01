@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1251-shai-gilgeous-alexander-31points-nets.html",
+    cat: "NBA",
+    title: "シェイ・ギルジャス＝アレクサンダー、ネッツ戦で31得点 —— サンダーが109-101で勝利",
+    excerpt: "オクラホマシティ・サンダー(Oklahoma City Thunder)のシェイ・ギルジャス＝アレクサンダー(Shai Gilgeous-Alexander)は現地時間11月30日、敵地ブルックリンでのブルックリン・ネッツ(Brooklyn Nets)戦に36分出場し、フィールドゴール27本中13本・3ポイント6本中2本・フリースロー3本中3本を沈めてリバウンド6・アシスト6・スティール1を記録し、31得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンダーは109-101でネッツを下した。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1250-coby-white-32points-wizards.html",
+    cat: "NBA",
+    title: "コービー・ホワイト、ウィザーズ戦で32得点 —— ホーネッツが115-103で勝利",
+    excerpt: "シャーロット・ホーネッツ(Charlotte Hornets)のコービー・ホワイト(Coby White)は現地時間11月30日、本拠地シャーロットでのワシントン・ウィザーズ(Washington Wizards)戦に31分出場し、フィールドゴール20本中11本・3ポイント12本中7本・フリースロー4本中3本を沈めてリバウンド2・アシスト2を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ホーネッツは115-103でウィザーズを下した。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1249-john-collins-33points-nuggets.html",
+    cat: "NBA",
+    title: "ジョン・コリンズ、ナゲッツ戦で33得点 —— ピストンズが112-99で勝利",
+    excerpt: "デトロイト・ピストンズ(Detroit Pistons)のジョン・コリンズ(John Collins)は現地時間11月30日、本拠地デトロイトでのデンバー・ナゲッツ(Denver Nuggets)戦に30分出場し、フィールドゴール17本中12本・3ポイント9本中6本・フリースロー5本中3本を沈めてリバウンド4・アシスト1を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ピストンズは112-99でナゲッツを下した。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1248-silver-open-to-shorter-games.html",
     cat: "NBA",
     title: "シルバー委員長、NBAの試合時間短縮に「前向き」—— 主力の負傷増が背景に",
