@@ -4168,6 +4168,29 @@
   "template": "news",
   "timestamp": "2026-11-05T10:00:53+0000"
  },
+ "17969355864230428": {
+  "article": "1253",
+  "auto": true,
+  "caption_len": 284,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ジュリアン・シャンパニー、バックス戦で27得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgZFbL3B1v2/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Julian Champagnie"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-01T04:08:11+0000"
+ },
  "17969623584189764": {
   "article": "868",
   "auto": true,
@@ -5002,6 +5025,29 @@
   "template": "news",
   "timestamp": "2026-09-29T11:22:59+0000"
  },
+ "17994268920118546": {
+  "article": "1236",
+  "auto": true,
+  "caption_len": 332,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ヤニス「ベンチでプレーするのが好き」—— 728試合ぶりの途中出場",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgWmiFap4pN/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Giannis Antetokounmpo"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-30T04:59:47+0000"
+ },
  "17994373767060012": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -5764,6 +5810,29 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-11-04T13:15:06+0000"
+ },
+ "18019699325988290": {
+  "article": "1251",
+  "auto": true,
+  "caption_len": 311,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "シェイ・ギルジャス＝アレクサンダー、ネッツ戦で31得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgY9owDwace/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Shai Gilgeous-Alexander"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-01T02:59:59+0000"
  },
  "18021473849940081": {
   "arms": {
@@ -6712,6 +6781,19 @@
   "template": "news",
   "timestamp": "2026-10-17T16:43:37+0000"
  },
+ "18062972765795848": {
+  "auto": false,
+  "caption_len": 109,
+  "caption_lines": 7,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 4,
+  "headline": "世代No.1PGと呼ばれる高校生。",
+  "permalink": "https://www.instagram.com/reel/DgXesbutEAu/",
+  "product": "REELS",
+  "timestamp": "2026-11-30T13:10:31+0000"
+ },
  "18064228946785692": {
   "article": "322",
   "auto": true,
@@ -7410,6 +7492,29 @@
   "template": "score",
   "timestamp": "2026-10-24T05:21:05+0000"
  },
+ "18080987411444389": {
+  "article": "1242",
+  "auto": true,
+  "caption_len": 325,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 8,
+  "headline": "マイルズ・ターナー、右膝MCLで最低6週離脱",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DgYiHE4pGtC/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Bucks' Myles Turner out 6 weeks with sprained MCL in right knee」",
+  "subject": [
+   "Myles Turner"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-30T22:59:28+0000"
+ },
  "18081318725711831": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -7568,6 +7673,29 @@
   ],
   "template": "news",
   "timestamp": "2026-11-16T00:11:59+0000"
+ },
+ "18085037735534645": {
+  "article": "1241",
+  "auto": true,
+  "caption_len": 360,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "エヴァン・モブリー、1〜2週間で復帰へ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgYh2J2Pih-/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN「Cavs' Evan Mobley cleared, expected to return in 1-2 weeks」",
+  "subject": [
+   "Evan Mobley"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-30T22:57:19+0000"
  },
  "18085986098294063": {
   "article": "352",
@@ -11816,6 +11944,29 @@
   "product": "REELS",
   "timestamp": "2026-11-15T10:33:53+0000"
  },
+ "18121895231277810": {
+  "article": "1254",
+  "auto": true,
+  "caption_len": 291,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ステフォン・キャッスル、27得点11REB8AST",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgZF0-vhW23/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Stephon Castle"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-01T04:11:43+0000"
+ },
  "18121962475894237": {
   "article": "345",
   "auto": true,
@@ -15159,6 +15310,27 @@
   "template": "score",
   "timestamp": "2026-11-20T03:46:48+0000"
  },
+ "18174307156504025": {
+  "article": "1239",
+  "auto": true,
+  "caption_len": 427,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "西地区が対東地区67%で独走 —— ESPN分析『開幕1カ月の番狂わせ』",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgXeOxCCu8V/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN「The seven biggest surprises, trends of the 2026-27 NBA season」（Zach Kram記者）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-11-30T13:06:28+0000"
+ },
  "18175273681460468": {
   "article": "1048",
   "auto": true,
@@ -16484,6 +16656,29 @@
   "template": "news",
   "timestamp": "2026-11-14T23:32:42+0000"
  },
+ "18343842364277766": {
+  "article": "1240",
+  "auto": true,
+  "caption_len": 379,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ハリバートン、16試合ぶりに復帰へ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgYhktXRAh6/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Pacers' Tyrese Haliburton (hamstring) set to return after 16-game absence」",
+  "subject": [
+   "Tyrese Haliburton"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-30T22:54:57+0000"
+ },
  "18344408587252538": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -16712,6 +16907,29 @@
   ],
   "template": "score",
   "timestamp": "2026-10-27T02:48:00+0000"
+ },
+ "18363200914301782": {
+  "article": "1247",
+  "auto": true,
+  "caption_len": 377,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ウィザーズ社長、キーフ解任前に選手を「軟弱」と名指し批判",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgYjwfUBvbm/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Sources: Wiz pres. called players soft weeks before Keefe's firing」",
+  "subject": [
+   "Anthony Davis|Trae Young"
+  ],
+  "template": "news",
+  "timestamp": "2026-11-30T23:14:03+0000"
  },
  "18375283660241494": {
   "arms": {
