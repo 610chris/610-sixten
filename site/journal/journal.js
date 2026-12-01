@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1248-silver-open-to-shorter-games.html",
+    cat: "NBA",
+    title: "シルバー委員長、NBAの試合時間短縮に「前向き」—— 主力の負傷増が背景に",
+    excerpt: "NBAのアダム・シルバー(Adam Silver)コミッショナーが現地時間11月30日、ESPNの取材に対し、主力選手の負傷増加を踏まえて現行48分のNBAの試合時間を短縮する案に「前向き(open-minded)」だと述べた。一方で選手個々の出場時間が変わらなければ効果は限定的になるとの懸念も示し、今季82試合制の短縮は検討していないとした。",
+    date: "2026.12.01",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1247-wizards-winger-shootaround-callout.html",
     cat: "NBA",
     title: "ウィンガー社長、キーフ解任2週間前に選手を「軟弱」と名指し批判 —— デイビス・ヤングも対象に",
