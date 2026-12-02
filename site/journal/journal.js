@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1269-ace-bailey-26points-warriors.html",
+    cat: "NBA",
+    title: "エース・ベイリー、ウォリアーズ戦で26得点 —— ジャズが114-110で勝利",
+    excerpt: "ユタ・ジャズ(Utah Jazz)のエース・ベイリー(Ace Bailey)は現地時間12月1日、敵地サンフランシスコでのゴールデンステート・ウォリアーズ(Golden State Warriors)戦に34分出場し、フィールドゴール15本中9本・3ポイント8本中3本・フリースロー6本中5本を沈めてリバウンド6・スティール3を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ジャズは114-110でウォリアーズを下した。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1268-darius-garland-28points-suns.html",
     cat: "NBA",
     title: "ダリアス・ガーランド、サンズ戦で28得点 —— クリッパーズが104-94で勝利",
