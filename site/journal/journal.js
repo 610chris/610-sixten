@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1278-jalen-duren-ankle-sprain-setback.html",
+    cat: "NBA",
+    title: "ジェイレン・デューレン、リハビリ中に右足首を負傷 —— ピストンズ復帰、さらに最低1週間後ろ倒しへ",
+    excerpt: "デトロイト・ピストンズのジェイレン・デューレン(Jalen Duren)は、右ハムストリング負傷からのリハビリの最中、現地時間11月30日(月)のワークアウトで右足首を負傷。復帰にはさらに最低1週間を要する見通しとなった。米ESPNが伝えた。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1277-jokic-opt-out-nuggets-struggles.html",
     cat: "NBA",
     title: "ヨキッチに来夏オプトアウトの選択肢 —— ナゲッツGM「エレファント・イン・ザ・ルームだ」、11勝8敗の苦しい立ち上がり",
