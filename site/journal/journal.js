@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1271-toumani-camara-26points-timberwolves.html",
+    cat: "NBA",
+    title: "トゥマニ・カマラ、ティンバーウルブズ戦で26得点 —— トレイルブレイザーズは104-113で敗戦",
+    excerpt: "ポートランド・トレイルブレイザーズ(Portland Trail Blazers)のトゥマニ・カマラ(Toumani Camara)は現地時間12月1日、本拠地ポートランドでのミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に38分出場し、フィールドゴール16本中10本・3ポイント10本中6本を沈めてリバウンド4・スティール1を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、トレイルブレイザーズは104-113でティンバーウルブズに敗れた。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1269-ace-bailey-26points-warriors.html",
     cat: "NBA",
     title: "エース・ベイリー、ウォリアーズ戦で26得点 —— ジャズが114-110で勝利",
