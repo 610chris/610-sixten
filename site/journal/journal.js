@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1266-scottie-barnes-39points-rockets.html",
+    cat: "NBA",
+    title: "スコッティ・バーンズ、ロケッツ戦で39得点 —— ラプターズは114-119で敗戦",
+    excerpt: "トロント・ラプターズ(Toronto Raptors)のスコッティ・バーンズ(Scottie Barnes)は現地時間12月1日、敵地ヒューストンでのヒューストン・ロケッツ(Houston Rockets)戦に38分出場し、フィールドゴール32本中17本・3ポイント6本中2本・フリースロー3本中3本を沈めてリバウンド4・アシスト9・スティール3を記録し、39得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ラプターズは114-119でロケッツに敗れた。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1265-nba-docomo-december-schedule.html",
     cat: "NBA",
     title: "「NBA docomo」12月の配信試合が決定 —— クリスマスゲーム「スパーズ vs ニックス」含む全65試合、八村塁出場のクリッパーズvsスパーズも",
