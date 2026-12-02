@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1276-windhorst-cavaliers-coaching-change.html",
+    cat: "NBA",
+    title: "ウィンドハースト「キャバリアーズは今、指揮官を代える方向には傾いていない」—— 9勝11敗の苦境でも現体制継続へ",
+    excerpt: "ESPNのブライアン・ウィンドハースト記者は12月1日、ESPNクリーブランドの番組で、9勝11敗で東地区8位と苦しむクリーブランド・キャバリアーズについて「キャバリアーズが送っているメッセージは、指揮官を代えるつもりはないということだ」と語った。信任投票なのか見せかけなのかは意見が分かれるとしつつ、現時点でのチームの姿勢を説明した。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1275-nike-air-force-1-01-metallic-platinum.html",
+    cat: "KICKS",
+    title: "Nike Air Force 1 '01「Metallic Platinum」が登場 —— メタリックレザーを纏った新色、品番JA0247-001",
+    excerpt: "ナイキは、「Air Force 1 '01」の新色「Metallic Platinum」(品番JA0247-001)を発表した。アッパーにメタリックプラチナのレザーを使った仕立てで、Sneaker Newsによると、シンプルな単色展開が多かった従来のAir Force 1 '07とは異なるアプローチの一足だという。価格・発売日は現時点で未定。Sneaker Newsが伝えた。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1274-air-jordan-1-mid-quilted-red-gold.html",
+    cat: "KICKS",
+    title: "Air Jordan 1 Mid SE「Quilted Red/Gold」が登場 —— キルティングレザーに励ましの名言刺繍、品番IR2059-600",
+    excerpt: "ジョーダン ブランドは、「Air Jordan 1 Mid SE」の新色「Quilted Red/Gold」(品番IR2059-600)を発表した。アッパーに赤のキルティングレザーを使うAJ1としては珍しい素材使いで、励ましの言葉を刺繍したディテールも加わる。Air Jordan 1 Highの生産が2027年に大幅縮小される見通しの中、Midの展開が拡大している一足。Sneaker Bar Detroit・Sneaker Newsが伝えた。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1273-shigalakes-half-season-package.html",
     cat: "JAPAN",
     title: "滋賀レイクス、後半戦ホームゲームの「ハーフシーズンパッケージ」発売 —— 12月10日から55 CLUB会員向け先行販売",
