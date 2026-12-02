@@ -471,6 +471,29 @@
   "template": "news",
   "timestamp": "2026-11-21T04:14:06+0000"
  },
+ "17887471323526507": {
+  "article": "1269",
+  "auto": true,
+  "caption_len": 293,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "エース・ベイリー、ウォリアーズ戦で26得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgb3hEfhxaM/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Ace Bailey"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-02T06:04:13+0000"
+ },
  "17887868856475608": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -4694,6 +4717,29 @@
   "template": "news",
   "timestamp": "2026-09-29T19:54:34+0000"
  },
+ "17981266860173151": {
+  "article": "1262",
+  "auto": true,
+  "caption_len": 366,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ハリバートン、16試合ぶり実戦復帰",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgbo_ZvNua8/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Pacers get emotional lift with return of Haliburton, beat Cavs」",
+  "subject": [
+   "Tyrese Haliburton"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-02T03:57:18+0000"
+ },
  "17982118040912267": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -5888,6 +5934,29 @@
   ],
   "template": "news",
   "timestamp": "2026-10-31T15:45:19+0000"
+ },
+ "18023100572734327": {
+  "article": "1263",
+  "auto": true,
+  "caption_len": 307,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ジェイレン・ジョンソン、ヒート戦で29得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgbpXINOUeD/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Hawks vs. Heat)",
+  "subject": [
+   "Jalen Johnson"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-02T04:00:44+0000"
  },
  "18024217946948678": {
   "article": "1143",
@@ -8047,6 +8116,29 @@
   "template": "news",
   "timestamp": "2026-10-19T22:09:05+0000"
  },
+ "18092810465271120": {
+  "article": "1268",
+  "auto": true,
+  "caption_len": 318,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ダリアス・ガーランド、サンズ戦で28得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgbwZCbhH0r/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Clippers vs. Suns)",
+  "subject": [
+   "Darius Garland"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-02T05:02:09+0000"
+ },
  "18093142214201837": {
   "article": "838",
   "auto": true,
@@ -9696,6 +9788,29 @@
   "template": "news",
   "timestamp": "2026-10-05T23:14:49+0000"
  },
+ "18109851470377896": {
+  "article": "1257",
+  "auto": true,
+  "caption_len": 409,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ウェンバンヤマは「史上最高の守備選手」か",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgaJotoCqmh/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Why Wemby might be the greatest defender the NBA has ever seen」(Zach Kram)",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-01T14:04:13+0000"
+ },
  "18110039549244389": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -11136,6 +11251,29 @@
   "template": "score",
   "timestamp": "2026-10-30T03:00:18+0000"
  },
+ "18117745796154526": {
+  "article": "1261",
+  "auto": true,
+  "caption_len": 333,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "タイリース・マーシー、グリズリーズ戦で29得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgbibvGyNQK/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(76ers vs. Grizzlies)",
+  "subject": [
+   "Tyrese Maxey"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-02T03:00:10+0000"
+ },
  "18117756809100578": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -11587,6 +11725,32 @@
   "template": "news",
   "timestamp": "2026-10-25T00:59:30+0000"
  },
+ "18120127145104352": {
+  "auto": false,
+  "caption_len": 91,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 福元源士(鳥取城北) vs 平良孔龍(福大大濠)",
+  "permalink": "https://www.instagram.com/reel/DgcZdn2BaZM/",
+  "product": "REELS",
+  "timestamp": "2026-12-02T11:00:06+0000"
+ },
+ "18120134168025020": {
+  "auto": false,
+  "caption_len": 90,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "兄弟で毎日1on1｜いよいよ第1試合（ルール説明つき）",
+  "permalink": "https://www.instagram.com/reel/DgcLsNfBTU8/",
+  "product": "REELS",
+  "timestamp": "2026-12-02T09:00:06+0000"
+ },
  "18120177775947494": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -11753,6 +11917,29 @@
   ],
   "template": "score",
   "timestamp": "2026-11-29T23:26:10+0000"
+ },
+ "18120791900155228": {
+  "article": "1277",
+  "auto": true,
+  "caption_len": 356,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ヨキッチに来夏オプトアウトの選択肢 —— ナゲッツGM「エレファント・イン・ザ・ルームだ」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgcnewVBVrr/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（アンソニー・スレイター記者）",
+  "subject": [
+   "Nikola Jokic"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-02T13:03:28+0000"
  },
  "18120804529778380": {
   "article": "840",
@@ -13058,6 +13245,27 @@
   ],
   "template": "news",
   "timestamp": "2026-10-20T12:03:11+0000"
+ },
+ "18131018230742011": {
+  "article": "1273",
+  "auto": true,
+  "caption_len": 336,
+  "caption_lines": 16,
+  "category": "JAPAN",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "滋賀レイクス「ハーフシーズンパッケージ」12/10先行発売",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgcLa4qTTRy/",
+  "product": "REELS",
+  "route": "source",
+  "source": "株式会社滋賀レイクス(PR TIMES)",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-02T08:58:19+0000"
  },
  "18131393623856005": {
   "article": "954",
@@ -14880,6 +15088,19 @@
   "product": "REELS",
   "timestamp": "2026-11-21T10:47:05+0000"
  },
+ "18155710015553894": {
+  "auto": false,
+  "caption_len": 97,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "THE ONEとは？高校生以下で世界一1on1が強いやつを決める大会",
+  "permalink": "https://www.instagram.com/reel/DgaPD9FRM-t/",
+  "product": "REELS",
+  "timestamp": "2026-12-01T14:51:54+0000"
+ },
  "18156896953515649": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -14980,6 +15201,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-11T01:49:58+0000"
+ },
+ "18160169038523430": {
+  "auto": false,
+  "caption_len": 91,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "名古屋予選で圧倒した佐藤凰臥｜ジョーダンのストリート文化",
+  "permalink": "https://www.instagram.com/reel/DgcnPX7B4tU/",
+  "product": "REELS",
+  "timestamp": "2026-12-02T13:00:07+0000"
  },
  "18160332118498974": {
   "article": "325",
@@ -16042,6 +16276,29 @@
   "permalink": "https://www.instagram.com/reel/Ca6t-GMgwVy/",
   "product": "REELS",
   "timestamp": "2022-03-10T08:59:57+0000"
+ },
+ "18206476765329085": {
+  "article": "1259",
+  "auto": true,
+  "caption_len": 375,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ドンチッチ「十分、続けられる」—— 絶好調の理由",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgbAS1_z4Wm/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Lakers' Doncic believes his red-hot start to season is 'very sustainable'」",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-01T22:01:51+0000"
  },
  "18207915430122518": {
   "auto": false,
@@ -17496,6 +17753,29 @@
   "template": "score",
   "timestamp": "2026-11-05T03:40:54+0000"
  },
+ "18419962297088957": {
+  "article": "1271",
+  "auto": true,
+  "caption_len": 331,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "トゥマニ・カマラ、ティンバーウルブズ戦で26得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgb-R8uSTRk/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Toumani Camara"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-02T07:03:28+0000"
+ },
  "18432234145147065": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -18009,6 +18289,29 @@
   "template": "news",
   "timestamp": "2026-11-23T13:09:06+0000"
  },
+ "18583364110078832": {
+  "article": "1267",
+  "auto": true,
+  "caption_len": 311,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "八村塁、サンズ戦で17得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgbwIKDzJ4X/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Clippers vs. Suns)",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-02T04:59:49+0000"
+ },
  "18585613618069347": {
   "article": "289",
   "auto": true,
@@ -18385,6 +18688,29 @@
   ],
   "template": "news",
   "timestamp": "2026-11-03T13:12:58+0000"
+ },
+ "18658919416017233": {
+  "article": "1264",
+  "auto": true,
+  "caption_len": 333,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ジェイレン・ブランソン、ブルズ戦で27得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgbpoNZJ4bH/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Knicks vs. Bulls)",
+  "subject": [
+   "Jalen Brunson"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-02T04:03:03+0000"
  },
  "18659528548030699": {
   "article": "983",

@@ -1,10 +1,10 @@
 {
  "age": {
-  "13-17": 891,
+  "13-17": 890,
   "18-24": 1438,
   "25-34": 1236,
   "35-44": 1109,
-  "45-54": 654,
+  "45-54": 656,
   "55-64": 122,
   "65+": 23
  },
@@ -14,7 +14,7 @@
   "Chiba-shi, Chiba Prefecture": 46,
   "Edogawa-ku, Tokyo": 40,
   "Fujisawa-shi, Kanagawa Prefecture": 26,
-  "Fukuoka-shi, Fukuoka Prefecture": 88,
+  "Fukuoka-shi, Fukuoka Prefecture": 87,
   "Funabashi-shi, Chiba Prefecture": 32,
   "Hachioji, Tokyo": 32,
   "Hiroshima, Hiroshima Prefecture": 27,
@@ -47,7 +47,7 @@
   "Shibuya-ku, Tokyo": 42,
   "Shinagawa-ku, Tokyo": 33,
   "Shinjuku-ku, Tokyo": 41,
-  "Shizuoka-shi, Shizuoka Prefecture": 37,
+  "Shizuoka-shi, Shizuoka Prefecture": 38,
   "Suginami-ku, Tokyo": 39,
   "Sumida-ku, Tokyo": 25,
   "Toshima, Tokyo": 25,
@@ -56,6 +56,7 @@
   "Yokohama, Kanagawa Prefecture": 182
  },
  "country": {
+  "AO": 1,
   "AR": 2,
   "AU": 8,
   "BH": 1,
@@ -77,10 +78,9 @@
   "IN": 3,
   "IR": 1,
   "IT": 3,
-  "JP": 5284,
+  "JP": 5285,
   "KE": 1,
   "KR": 2,
-  "ML": 1,
   "MN": 2,
   "MO": 1,
   "MQ": 1,
@@ -102,10 +102,10 @@
   "VN": 2,
   "ZA": 1
  },
- "fetched_at": "2026-12-01T20:59:51+09:00",
+ "fetched_at": "2026-12-03T03:22:35+09:00",
  "gender": {
   "F": 282,
-  "M": 2830,
+  "M": 2831,
   "U": 2361
  },
  "timeframe": "this_month"
