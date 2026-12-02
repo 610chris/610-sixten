@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:06:47+09:00",
+  "updated": "2026-12-02T13:55:55+09:00",
   "items": [
     {
       "id": "134",
@@ -42361,6 +42361,98 @@
       "ig_media_id": null,
       "error": null,
       "caption": "バーンズ、ロケッツ戦で39得点\n\n・ラプターズは114-119でロケッツに敗戦\n\n💬 バーンズとデュラント、この試合のMVPはどっち？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Raptors vs. Rockets)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1267",
+      "slug": "1267-hachimura-17points-suns",
+      "category": "NBA",
+      "date": "2026-12-02",
+      "headline": "八村塁、サンズ戦で17得点",
+      "excerpt": "ロサンゼルス・クリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月1日、敵地フェニックスでのフェニックス・サンズ(Phoenix Suns)戦に32分出場し、フィールドゴール12本中7本(3ポイント6本中3本)を沈めて17得点・リバウンド2・アシスト1・スティール1・ブロック1を記録した。クリッパーズは104-94でサンズを下した。",
+      "points": [
+        "FG12本中7本・17得点",
+        "3ポイント6本中3本",
+        "クリッパーズが104-94で勝利"
+      ],
+      "source": "ESPN ボックススコア(Clippers vs. Suns)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1267-hachimura-17points-suns.html",
+      "hero_path": "",
+      "subject": [
+        "Rui Hachimura"
+      ],
+      "question": "八村の高効率シュート、今季のベストパフォーマンスだと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RUI HACHIMURA",
+        "opponent": "vs. SUNS",
+        "points": 17,
+        "stats": [
+          "2 REB",
+          "1 AST",
+          "7/12 FG",
+          "3/6 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1267-1.jpg",
+        "https://sixten.jp/assets/ig/1267-2.jpg",
+        "https://sixten.jp/assets/ig/1267-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-02T13:55:32+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "八村塁、サンズ戦で17得点\n\n・FG12本中7本・17得点\n・3ポイント6本中3本\n・クリッパーズが104-94で勝利\n\n💬 八村の高効率シュート、今季のベストパフォーマンスだと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Clippers vs. Suns)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1268",
+      "slug": "1268-darius-garland-28points-suns",
+      "category": "NBA",
+      "date": "2026-12-02",
+      "headline": "ダリアス・ガーランド、サンズ戦で28得点",
+      "excerpt": "ロサンゼルス・クリッパーズ(LA Clippers)のダリアス・ガーランド(Darius Garland)は現地時間12月1日、敵地フェニックスでのフェニックス・サンズ(Phoenix Suns)戦に33分出場し、フィールドゴール21本中11本・3ポイント8本中5本を沈めてアシスト7を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となり、クリッパーズは104-94でサンズを下した。",
+      "points": [
+        "FG21本中11本・28得点",
+        "3ポイント8本中5本・アシスト7",
+        "クリッパーズが104-94で勝利"
+      ],
+      "source": "ESPN ボックススコア(Clippers vs. Suns)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1268-darius-garland-28points-suns.html",
+      "hero_path": "",
+      "subject": [
+        "Darius Garland"
+      ],
+      "question": "ガーランドのクリッパーズ移籍、成功だったと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DARIUS GARLAND",
+        "opponent": "vs. SUNS",
+        "points": 28,
+        "stats": [
+          "7 AST",
+          "2 REB",
+          "11/21 FG",
+          "5/8 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1268-1.jpg",
+        "https://sixten.jp/assets/ig/1268-2.jpg",
+        "https://sixten.jp/assets/ig/1268-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-02T13:55:55+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ダリアス・ガーランド、サンズ戦で28得点\n\n・FG21本中11本・28得点\n・3ポイント8本中5本・アシスト7\n・クリッパーズが104-94で勝利\n\n💬 ガーランドのクリッパーズ移籍、成功だったと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Clippers vs. Suns)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
     }
   ]
 }

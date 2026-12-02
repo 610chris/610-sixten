@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1268-darius-garland-28points-suns.html",
+    cat: "NBA",
+    title: "ダリアス・ガーランド、サンズ戦で28得点 —— クリッパーズが104-94で勝利",
+    excerpt: "ロサンゼルス・クリッパーズ(LA Clippers)のダリアス・ガーランド(Darius Garland)は現地時間12月1日、敵地フェニックスでのフェニックス・サンズ(Phoenix Suns)戦に33分出場し、フィールドゴール21本中11本・3ポイント8本中5本を沈めてアシスト7を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となり、クリッパーズは104-94でサンズを下した。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1267-hachimura-17points-suns.html",
+    cat: "NBA",
+    title: "八村塁、サンズ戦で17得点 —— クリッパーズが104-94で勝利",
+    excerpt: "ロサンゼルス・クリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月1日、敵地フェニックスでのフェニックス・サンズ(Phoenix Suns)戦に32分出場し、フィールドゴール12本中7本(3ポイント6本中3本)を沈めて17得点・リバウンド2・アシスト1・スティール1・ブロック1を記録した。クリッパーズは104-94でサンズを下した。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1266-scottie-barnes-39points-rockets.html",
     cat: "NBA",
     title: "スコッティ・バーンズ、ロケッツ戦で39得点 —— ラプターズは114-119で敗戦",
