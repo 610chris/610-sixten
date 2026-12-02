@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1272-bleague-allstar-shooting-challenge.html",
+    cat: "JAPAN",
+    title: "りそなグループ Bリーグオールスター2027、来場者参加の「シューティングチャレンジ」開催 —— 選手と挑戦者・サポートキッズが100ポイント目指す",
+    excerpt: "スポーツ用品販売の株式会社アルペンは2日、2027年1月15日に愛知・IGアリーナで開幕する「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027」の初日で、Bリーグオールスター選手2名と一般から選ばれた挑戦者2名が合計100ポイントのシュート成功を目指す「スポーツデポ シューティングチャレンジ」を実施すると発表した。12月20日に予選会を開催し、挑戦者とサポートキッズを募集する。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1271-toumani-camara-26points-timberwolves.html",
     cat: "NBA",
     title: "トゥマニ・カマラ、ティンバーウルブズ戦で26得点 —— トレイルブレイザーズは104-113で敗戦",
