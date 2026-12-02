@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1273-shigalakes-half-season-package.html",
+    cat: "JAPAN",
+    title: "滋賀レイクス、後半戦ホームゲームの「ハーフシーズンパッケージ」発売 —— 12月10日から55 CLUB会員向け先行販売",
+    excerpt: "滋賀レイクスは12月2日、りそなグループ B.LEAGUE PREMIERの後半戦ホームゲームをまとめて購入できる「ハーフシーズンパッケージ」の発売を発表した。2027年2月7日からの15試合と3月24日からの7試合の2種類を用意し、12月10日から公式ファンクラブ「55 CLUB」の会員グレード別に先行販売を行う。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-1273-hero.jpg?v=d229f452c4"
+  },
+  {
     href: "1272-bleague-allstar-shooting-challenge.html",
     cat: "JAPAN",
     title: "りそなグループ Bリーグオールスター2027、来場者参加の「シューティングチャレンジ」開催 —— 選手と挑戦者・サポートキッズが100ポイント目指す",
