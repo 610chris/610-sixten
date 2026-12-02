@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1261-tyrese-maxey-29points-grizzlies.html",
+    cat: "NBA",
+    title: "タイリース・マーシー、グリズリーズ戦で29得点 —— 76ersが103-97で勝利",
+    excerpt: "フィラデルフィア・76ers(Philadelphia 76ers)のタイリース・マーシー(Tyrese Maxey)は現地時間12月1日、本拠地フィラデルフィアでのメンフィス・グリズリーズ(Memphis Grizzlies)戦に38分出場し、フィールドゴール22本中10本・3ポイント9本中2本・フリースロー7本中7本を沈めてリバウンド2・アシスト4・スティール2を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となり、76ersは103-97でグリズリーズを下した。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1260-pascal-siakam-38points-cavaliers.html",
+    cat: "NBA",
+    title: "パスカル・シアカム、キャバリアーズ戦で38得点 —— ペイサーズが124-107で勝利",
+    excerpt: "インディアナ・ペイサーズ(Indiana Pacers)のパスカル・シアカム(Pascal Siakam)は現地時間12月1日、敵地クリーブランドでのクリーブランド・キャバリアーズ(Cleveland Cavaliers)戦に33分出場し、フィールドゴール23本中17本・3ポイント6本中3本・フリースロー1本中1本を沈めてリバウンド2・アシスト4・スティール1を記録し、38得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ペイサーズは124-107でキャバリアーズを下した。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1259-doncic-sustainable-start-lakers.html",
     cat: "NBA",
     title: "ドンチッチ「十分、続けられる」—— 使用率40%超の絶好調、優勝とMVP争いを見据える",

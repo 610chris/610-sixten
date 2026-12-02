@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:58:40+09:00",
+  "updated": "2026-12-02T11:56:09+09:00",
   "items": [
     {
       "id": "134",
@@ -42062,6 +42062,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ドンチッチ「十分、続けられる」—— 絶好調の理由\n\n・使用率40.3%は歴代3位ペース\n・リーブス離脱中も平均32得点\n・守備もキャリアハイ、MVP・優勝を見据える\n\n💬 レイカーズ、この勢いで優勝まで届く？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Lakers' Doncic believes his red-hot start to season is 'very sustainable'」\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1260",
+      "slug": "1260-pascal-siakam-38points-cavaliers",
+      "category": "NBA",
+      "date": "2026-12-02",
+      "headline": "パスカル・シアカム、キャバリアーズ戦で38得点",
+      "excerpt": "インディアナ・ペイサーズ(Indiana Pacers)のパスカル・シアカム(Pascal Siakam)は現地時間12月1日、敵地クリーブランドでのクリーブランド・キャバリアーズ(Cleveland Cavaliers)戦に33分出場し、フィールドゴール23本中17本・3ポイント6本中3本・フリースロー1本中1本を沈めてリバウンド2・アシスト4・スティール1を記録し、38得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ペイサーズは124-107でキャバリアーズを下した。",
+      "points": [
+        "38得点・リバウンド2・アシスト4",
+        "フィールドゴール23本中17本",
+        "ペイサーズが124-107で勝利"
+      ],
+      "source": "ESPN ボックススコア(Pacers vs. Cavaliers)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1260-pascal-siakam-38points-cavaliers.html",
+      "hero_path": "",
+      "subject": [
+        "Pascal Siakam"
+      ],
+      "question": "シアカムの38得点、今季ベストゲームだと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "PASCAL SIAKAM",
+        "opponent": "vs. CAVALIERS",
+        "points": 38,
+        "stats": [
+          "4 AST",
+          "2 REB",
+          "17/23 FG",
+          "3/6 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1260-1.jpg",
+        "https://sixten.jp/assets/ig/1260-2.jpg",
+        "https://sixten.jp/assets/ig/1260-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-02T11:55:44+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "パスカル・シアカム、キャバリアーズ戦で38得点\n\n・38得点・リバウンド2・アシスト4\n・フィールドゴール23本中17本\n・ペイサーズが124-107で勝利\n\n💬 シアカムの38得点、今季ベストゲームだと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Pacers vs. Cavaliers)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1261",
+      "slug": "1261-tyrese-maxey-29points-grizzlies",
+      "category": "NBA",
+      "date": "2026-12-02",
+      "headline": "タイリース・マーシー、グリズリーズ戦で29得点",
+      "excerpt": "フィラデルフィア・76ers(Philadelphia 76ers)のタイリース・マーシー(Tyrese Maxey)は現地時間12月1日、本拠地フィラデルフィアでのメンフィス・グリズリーズ(Memphis Grizzlies)戦に38分出場し、フィールドゴール22本中10本・3ポイント9本中2本・フリースロー7本中7本を沈めてリバウンド2・アシスト4・スティール2を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となり、76ersは103-97でグリズリーズを下した。",
+      "points": [
+        "29得点・アシスト4・スティール2",
+        "フリースロー7本中7本",
+        "76ersが103-97で勝利"
+      ],
+      "source": "ESPN ボックススコア(76ers vs. Grizzlies)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1261-tyrese-maxey-29points-grizzlies.html",
+      "hero_path": "",
+      "subject": [
+        "Tyrese Maxey"
+      ],
+      "question": "マーシーとエンビード、今の76ersの主役はどっち？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "TYRESE MAXEY",
+        "opponent": "vs. GRIZZLIES",
+        "points": 29,
+        "stats": [
+          "4 AST",
+          "2 REB",
+          "2 STL",
+          "10/22 FG",
+          "2/9 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1261-1.jpg",
+        "https://sixten.jp/assets/ig/1261-2.jpg",
+        "https://sixten.jp/assets/ig/1261-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-02T11:55:49+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "タイリース・マーシー、グリズリーズ戦で29得点\n\n・29得点・アシスト4・スティール2\n・フリースロー7本中7本\n・76ersが103-97で勝利\n\n💬 マーシーとエンビード、今の76ersの主役はどっち？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(76ers vs. Grizzlies)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
     }
   ]
 }
