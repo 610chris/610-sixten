@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1290-upsider-rizing-zephyr-fukuoka-partner.html",
+    cat: "JAPAN",
+    title: "UPSIDER、ライジングゼファーフクオカのオフィシャルパートナーに就任 —— 福岡の挑戦者とともに地域経済の発展を後押し",
+    excerpt: "株式会社UPSIDER（東京都目黒区、代表取締役社長・宮城徹）は12月3日、福岡県をホームタウンとするプロバスケットボールチーム「ライジングゼファーフクオカ」と2026-27シーズンのオフィシャルパートナー契約を締結したと発表した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-1290-hero.jpg?v=f1d643b6ef"
+  },
+  {
+    href: "1289-branding-career-altiri-chiba-gold-partner.html",
+    cat: "JAPAN",
+    title: "TWOSTONE&Sons系Branding Career、アルティーリ千葉とのスポンサー契約を更新 —— ゴールドパートナーへ移行",
+    excerpt: "株式会社TWOSTONE&Sonsのグループ会社である株式会社Branding Career（東京都渋谷区、代表取締役CEO・佐地良太）は12月3日、株式会社アルティーリ（千葉県千葉市、代表取締役CEO・新居佳英）が運営する男子プロバスケットボールクラブ「アルティーリ千葉」とのスポンサー契約を更新し、2026-27シーズンより「ゴールドパートナー」へ移行したと発表した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-1289-hero.jpg?v=0ac52815c8"
+  },
+  {
     href: "1288-cooper-flagg-28points-magic.html",
     cat: "NBA",
     title: "クーパー・フレッグが28得点10アシスト —— マーベリックスはマジック戦で96-104の黒星",
