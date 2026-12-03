@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1291-devin-booker-31points-kings.html",
+    cat: "NBA",
+    title: "デビン・ブッカーが31得点 —— サンズはキングス戦を116-101で制す",
+    excerpt: "フィニックス・サンズ(Phoenix Suns)のデビン・ブッカー(Devin Booker)は現地時間12月2日、本拠地フィニックスでのサクラメント・キングス(Sacramento Kings)戦に35分出場し、フィールドゴール20本中10本・3ポイント8本中3本・フリースロー10本中8本を沈めてアシスト4・リバウンド5を記録し、31得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンズは116-101でキングスを下した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1290-upsider-rizing-zephyr-fukuoka-partner.html",
     cat: "JAPAN",
     title: "UPSIDER、ライジングゼファーフクオカのオフィシャルパートナーに就任 —— 福岡の挑戦者とともに地域経済の発展を後押し",
