@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1285-jalen-johnson-26points-pacers.html",
+    cat: "NBA",
+    title: "ジェイレン・ジョンソンが26得点 —— ホークスはペイサーズ戦で119-127の黒星",
+    excerpt: "アトランタ・ホークス(Atlanta Hawks)のジェイレン・ジョンソン(Jalen Johnson)は現地時間12月2日、本拠地アトランタでのインディアナ・ペイサーズ(Indiana Pacers)戦に34分出場し、フィールドゴール19本中12本を沈めてリバウンド8・アシスト4を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ホークスは119-127でペイサーズに敗れた。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1284-luka-doncic-45points-pelicans.html",
+    cat: "NBA",
+    title: "ルカ・ドンチッチが45得点のトリプルダブル —— レイカーズはペリカンズ戦を129-123で制す",
+    excerpt: "ロサンゼルス・レイカーズ(Los Angeles Lakers)のルカ・ドンチッチ(Luka Doncic)は現地時間12月2日、敵地ニューオーリンズでのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に38分出場し、フィールドゴール25本中13本・3ポイント16本中7本・フリースロー15本中12本を沈めてリバウンド12・アシスト11を記録し、45得点のトリプルダブルを挙げた。両チーム通じてこの日の試合最多得点者となり、レイカーズは129-123でペリカンズを上回った。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1283-kyle-kuzma-23points-knicks.html",
     cat: "NBA",
     title: "カイル・クーズマが23得点 —— バックスはニックス戦を114-103で制す",
