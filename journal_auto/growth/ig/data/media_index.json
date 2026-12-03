@@ -991,6 +991,29 @@
   "template": "news",
   "timestamp": "2026-09-29T11:19:24+0000"
  },
+ "17904744366387391": {
+  "article": "1292",
+  "auto": true,
+  "caption_len": 398,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "サンズ、グリーンをペリカンズへ —— マレーと大型トレード",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgectpATvyB/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray」（Shams Charania）",
+  "subject": [
+   "Dejounte Murray|Jalen Green"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-03T06:07:53+0000"
+ },
  "17905247955672393": {
   "article": "977",
   "auto": true,
@@ -1013,6 +1036,29 @@
   ],
   "template": "news",
   "timestamp": "2026-11-13T22:20:10+0000"
+ },
+ "17905979961377344": {
+  "article": "1285",
+  "auto": true,
+  "caption_len": 338,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ジェイレン・ジョンソンが26得点 —— ホークス黒星",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgeMTsQRgDR/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Jalen Johnson"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-03T03:44:26+0000"
  },
  "17907198648597992": {
   "arms": {
@@ -1852,6 +1898,19 @@
   "template": "score",
   "timestamp": "2026-11-01T02:41:09+0000"
  },
+ "17917959927502581": {
+  "auto": false,
+  "caption_len": 92,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "「勝ち切るやつは全員持っていた」強い思いとウインターカップ",
+  "permalink": "https://www.instagram.com/reel/DgfMBsrhdR1/",
+  "product": "REELS",
+  "timestamp": "2026-12-03T13:00:06+0000"
+ },
  "17917973352498352": {
   "article": "918",
   "auto": true,
@@ -2406,6 +2465,29 @@
   "product": "REELS",
   "timestamp": "2021-09-26T11:52:22+0000"
  },
+ "17927007276225961": {
+  "article": "1286",
+  "auto": true,
+  "caption_len": 317,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "MPJが35得点 —— ネッツがサンダーに勝利",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgeNvHtKlD6/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Michael Porter Jr."
+  ],
+  "template": "score",
+  "timestamp": "2026-12-03T03:56:59+0000"
+ },
  "17927362377180649": {
   "article": "339",
   "auto": true,
@@ -2789,6 +2871,29 @@
   ],
   "template": "score",
   "timestamp": "2026-10-15T03:05:14+0000"
+ },
+ "17938185105143035": {
+  "article": "1283",
+  "auto": true,
+  "caption_len": 309,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "カイル・クーズマが23得点 —— バックス快勝",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgeK_rbBIA8/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Kyle Kuzma"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-03T03:32:59+0000"
  },
  "17938232927451794": {
   "auto": false,
@@ -3204,6 +3309,27 @@
   ],
   "template": "news",
   "timestamp": "2026-09-30T14:10:14+0000"
+ },
+ "17946813525377755": {
+  "article": "1294",
+  "auto": true,
+  "caption_len": 341,
+  "caption_lines": 16,
+  "category": "JAPAN",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "島根スサノオマジック、松江の中学・高校へバスケ8球を寄贈",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgedE2HBKud/",
+  "product": "REELS",
+  "route": "source",
+  "source": "株式会社バンダイナムコ島根スサノオマジックプレスリリース（PR TIMES）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-03T06:11:02+0000"
  },
  "17946989021493143": {
   "auto": false,
@@ -3827,6 +3953,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-22T23:59:17+0000"
+ },
+ "17958743157275188": {
+  "auto": false,
+  "caption_len": 117,
+  "caption_lines": 7,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 4,
+  "headline": "なぜフローターより、レイアップなのか。",
+  "permalink": "https://www.instagram.com/reel/DgfIhrPvR4Z/",
+  "product": "REELS",
+  "timestamp": "2026-12-03T12:30:58+0000"
  },
  "17959619573078707": {
   "auto": false,
@@ -5244,6 +5383,27 @@
   "template": "score",
   "timestamp": "2026-11-25T02:58:10+0000"
  },
+ "17998783119108311": {
+  "article": "1299",
+  "auto": true,
+  "caption_len": 366,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "キングス、ダグ・クリスティHCを解任",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DggGQN2M54y/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN「Sources: Kings fire Doug Christie after NBA-worst 2-19 start to season」",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-03T21:30:09+0000"
+ },
  "17998860173822976": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -5454,6 +5614,29 @@
   ],
   "template": "score",
   "timestamp": "2026-10-17T05:16:52+0000"
+ },
+ "18010409378791578": {
+  "article": "1278",
+  "auto": true,
+  "caption_len": 414,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "デューレン、リハビリ中に右足首負傷",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgdy7EFOhVd/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week」",
+  "subject": [
+   "Jalen Duren"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-03T00:02:35+0000"
  },
  "18010475703006614": {
   "article": "1010",
@@ -9319,6 +9502,29 @@
   "template": "quote",
   "timestamp": "2026-09-29T11:14:32+0000"
  },
+ "18105382766388475": {
+  "article": "1281",
+  "auto": true,
+  "caption_len": 362,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "デイニス・ジェンキンズが自己最多24得点 —— ピストンズ逆転勝利",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgeHcJMqv0j/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Daniss Jenkins"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-03T03:02:00+0000"
+ },
  "18105609788022655": {
   "article": "853",
   "auto": true,
@@ -10709,6 +10915,19 @@
   "template": "news",
   "timestamp": "2026-11-17T03:26:17+0000"
  },
+ "18114438536247027": {
+  "auto": false,
+  "caption_len": 83,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 佐藤凰臥 vs 鈴木勇功(東山)",
+  "permalink": "https://www.instagram.com/reel/DgfuZqrxOTi/",
+  "product": "REELS",
+  "timestamp": "2026-12-03T18:01:40+0000"
+ },
  "18114498758626924": {
   "article": "1020",
   "auto": true,
@@ -11894,6 +12113,29 @@
   ],
   "template": "score",
   "timestamp": "2026-11-05T03:24:16+0000"
+ },
+ "18120680585135670": {
+  "article": "1284",
+  "auto": true,
+  "caption_len": 354,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ルカ・ドンチッチが45得点のトリプルダブル —— レイカーズ逆転勝利",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgeL7u7ycoB/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-03T03:41:17+0000"
  },
  "18120760991020953": {
   "article": "1221",
@@ -14368,6 +14610,29 @@
   "template": "score",
   "timestamp": "2026-10-24T02:14:19+0000"
  },
+ "18141517246632970": {
+  "article": "1279",
+  "auto": true,
+  "caption_len": 372,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ザック・ラビーン、右膝で最低2週間欠場",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgdzLEVhUzd/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Kings' Zach LaVine out at least 2 more weeks due to knee」",
+  "subject": [
+   "Zach LaVine"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-03T00:04:55+0000"
+ },
  "18141626194712501": {
   "article": "953",
   "auto": true,
@@ -14390,6 +14655,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-12T04:03:33+0000"
+ },
+ "18141646180644238": {
+  "auto": false,
+  "caption_len": 83,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 佐藤久遠(東山) vs 竹内楓翔",
+  "permalink": "https://www.instagram.com/reel/DgfukCKRyeR/",
+  "product": "REELS",
+  "timestamp": "2026-12-03T18:03:18+0000"
  },
  "18142402606607890": {
   "article": "285",
@@ -14491,6 +14769,29 @@
   ],
   "template": "news",
   "timestamp": "2026-11-18T14:17:44+0000"
+ },
+ "18143113681556667": {
+  "article": "1288",
+  "auto": true,
+  "caption_len": 335,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "フレッグが28得点10アシスト —— マーベリックスはマジックに敗戦",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgeOY_rNIyE/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Cooper Flagg"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-03T04:02:35+0000"
  },
  "18143186260504979": {
   "article": "277",
@@ -15779,6 +16080,19 @@
   "template": "score",
   "timestamp": "2026-11-28T03:40:30+0000"
  },
+ "18183508564431568": {
+  "auto": false,
+  "caption_len": 91,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 福元源士(鳥取城北) vs 平良孔龍(福大大濠)",
+  "permalink": "https://www.instagram.com/reel/DgfuNDsxFv6/",
+  "product": "REELS",
+  "timestamp": "2026-12-03T18:00:10+0000"
+ },
  "18184223155436281": {
   "article": "1233",
   "auto": true,
@@ -15949,6 +16263,29 @@
   "permalink": "https://www.instagram.com/reel/CkDaNZhgWXx/",
   "product": "REELS",
   "timestamp": "2022-10-23T10:42:49+0000"
+ },
+ "18191636050418295": {
+  "article": "1287",
+  "auto": true,
+  "caption_len": 327,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ウェンビヤマが34得点 —— スパーズがラプターズ戦を制す",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgeODr5zVTH/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-03T03:59:45+0000"
  },
  "18192238561405007": {
   "arms": {
