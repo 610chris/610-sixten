@@ -1,8 +1,835 @@
 {
- "updated_utc": "2026-12-02 11:15 UTC",
+ "updated_utc": "2026-12-03 13:47 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-overcome-17-point-deficit-in-dallas-to-go-unbeaten-on-road-trip-20261202",
+   "url": "https://www.nba.com/magic/news/orlando-magic-overcome-17-point-deficit-in-dallas-to-go-unbeaten-on-road-trip-20261202",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-overcome-17-point-deficit-in-dallas-to-go-unbeaten-on-road-trip-20261202",
+   "title": "Orlando Magic Overcome 17-Point Deficit in Dallas to Go Unbeaten on Road Trip",
+   "author": "Josh Cohen",
+   "published_utc": "2026-12-03T04:45:24Z",
+   "tags": [
+    "Game Recap",
+    "Josh Cohen",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "DALLAS - Entering Wednesday’s action, the Orlando Magic were 7-1 when shooting over 38 percent from 3-point range and 2-9 when shooting under that mark.",
+   "facts": [
+    "DALLAS - Entering Wednesday’s action, the Orlando Magic were 7-1 when shooting over 38 percent from 3-point range and 2-9 when shooting under that mark.",
+    "And they did, as the Magic, behind scorching hot outside shooting from Desmond Bane and Tristan da Silva, ended up knocking down 39 percent of their threes to overcome a 17-point first-half deficit in a 104-96 victory at…",
+    "Da Silva, who finished with 23 points, went a perfect 7-for-7 from downtown, with the most significant of them coming with 56 seconds left that extended Orlando’s lead to seven.",
+    "Those two combined to make 14 of the Magic’s 16 threes overall.",
+    "Orlando’s 3-point shooting was just a fraction of what led to this win.",
+    "The Magic held the Mavs ultimately to just 40 percent overall shooting and 22 percent 3-point shooting.",
+    "Kevin Porter Jr. made his Magic debut, and although he didn't score in his 13 minutes, he did accumulate five rebounds and three assists.",
+    "Flagg led Dallas with 28 points, while P.J."
+   ],
+   "quotes": [
+    "I think just the trust that the coaching staff and teammates put into me, shooting it with confidence, and obviously working on the details every day (and) working on my shot every day,",
+    "Trying to keep it as consistent as possible no matter what situation I’m in. It just feels good."
+   ]
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/game-recap-keys-20261202-chabos",
+   "url": "https://www.nba.com/celtics/news/game-recap-keys-20261202-chabos",
+   "canonical_url": "https://celtics.com/news/game-recap-keys-20261202-chabos",
+   "title": "Keys to the Game: Celtics 105, Hornets 99",
+   "author": "Taylor Snow",
+   "published_utc": "2026-12-03T04:25:11Z",
+   "tags": [
+    "Keys to the Game",
+    "Postgame",
+    "Regular Season"
+   ],
+   "summary": "Paul George and Payton Pritchard entered the fourth quarter Wednesday night with 20 points combined. They went on to score nearly that many in the final frame alone, accounting for 17 of Boston’s 27 fourth-quarter points to help secure a 105-99 win over the Charlotte Hornets.",
+   "facts": [
+    "Key Moment Paul George and Payton Pritchard entered the fourth quarter Wednesday night with 20 points combined.",
+    "They went on to score nearly that many in the final frame alone, accounting for 17 of Boston’s 27 fourth-quarter points to help secure a 105-99 win over the Charlotte Hornets.",
+    "The duo fueled a 12-4 stretch midway through the fourth quarter that turned a three-point Celtics lead into an 11-point advantage.",
+    "George scored seven straight points during the run, and Pritchard capped it off by knocking down a 3-pointer to give Boston its largest lead of the night.",
+    "The Celtics sealed the six-point victory by knocking down six free throws over the final 22 seconds, finishing off a perfect night at the charity stripe.",
+    "Key Player Payton Pritchard delivered another highly efficient scoring performance off the bench Wednesday night, tallying 16 points on 6-of-9 shooting from the field, including a 2-of-3 clip from 3-point range.",
+    "It was a nearly identical shooting performance to the one he turned in Monday night in Dallas, where he scored 17 points on 6-of-10 shooting.",
+    "He’s now shooting 63.2 percent from the field over his last two games."
+   ],
+   "quotes": [
+    "He plays with a level of joy … When he’s on the court, we just have a different presence about us."
+   ]
+  },
+  {
+   "source": "CHA 公式（nba.com）",
+   "team": "CHA",
+   "team_ja": "ホーネッツ",
+   "team_id": 1610612766,
+   "kind": "feature",
+   "key": "https://www.nba.com/hornets/news/hornets-hang-tough-in-road-loss-to-defensive-minded-celtics",
+   "url": "https://www.nba.com/hornets/news/hornets-hang-tough-in-road-loss-to-defensive-minded-celtics",
+   "canonical_url": "https://hornets.com/news/hornets-hang-tough-in-road-loss-to-defensive-minded-celtics",
+   "title": "Hornets Hang Tough In Road Loss To Defensive-Minded Celtics",
+   "author": "Sam Perley",
+   "published_utc": "2026-12-03T03:47:07Z",
+   "tags": [
+    "Featured",
+    "Press Release"
+   ],
+   "summary": "Though the result ultimately wasn’t what they wanted, the Charlotte Hornets held their own – especially on the defensive end – in a hard-fought 105-99 road loss to the Boston Celtics on Wednesday night.",
+   "facts": [
+    "Though the result ultimately wasn’t what they wanted, the Charlotte Hornets held their own – especially on the defensive end – in a hard-fought 105-99 road loss to the Boston Celtics on Wednesday night.",
+    "Top Performers: Coby White continued his recent run, totaling a game-high 25 points on 8-of-18 shooting, four 3-pointers and four assists in the Charlotte loss.",
+    "Grant Williams added a season-high 13 points on 5-of-12 shooting and four rebounds off the bench, while Grayson Allen and Moussa Diabate both had exactly 10 points, nine rebounds (season high for Allen) and three assists…",
+    "Paul George led the way for the victorious Celtics with 21 points – nine in the fourth quarter – on 8-of-18 shooting and five assists to help secure his 17th straight head-to-head win over the Hornets.",
+    "Derrick White went for 18 points on 6-of-14 shooting (season-high-tying four 3-pointers) and Payton Prichard added 16 points – all in the second half – on 6-of-9 shooting.",
+    "Turning Point: Boston started to get a little separation from the Hornets around the midway point of the fourth quarter, but the latter pulled to within three following a 3-pointer by Grant Williams with 1:29 to go in th…",
+    "After empty possessions from both sides, Jayson Tatum, who had a relatively quiet night for his All-NBA-level standards, sank a 10-foot fadeaway over Naz Reid to give the Celtics a two-possession lead.",
+    "A missed Williams left corner 3-pointer at the other end was scooped up by Tatum, allowing Boston to ice the game at the charity stripe."
+   ],
+   "quotes": [
+    "I thought all night we competed. I thought every possession – whether it was defensively or offensively – we were connected. There was a competitive spirit to everybody. The communication was good. Yo…"
+   ]
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/rewind-pacers-hawks-261202",
+   "url": "https://www.nba.com/pacers/news/rewind-pacers-hawks-261202",
+   "canonical_url": "https://pacers.com/news/rewind-pacers-hawks-261202",
+   "title": "Game Rewind: Pacers 127, Hawks 119",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2026-12-03T03:45:00Z",
+   "tags": [
+    "2026-27 Game Rewind"
+   ],
+   "summary": "Wednesday, Dec. 2 at 8:00 PM ET at State Farm Arena",
+   "facts": [
+    "Wednesday, Dec. 2 at 8:00 PM ET at State Farm Arena Game Recap The Pacers have faced plenty of adversity through the first month and a half of the NBA season and were handed an unexpected challenge this week when the NBA…",
+    "But Indiana (8-14) was unfazed by the schedule adjustment, following up a 124-107 victory in Cleveland with a 127-119 win over the Hawks (13-8) to sweep the unexpected back-to-back.",
+    "McConnell on Wednesday, holding out the two point guards for injury management on the second night of a back-to-back, as both are easing their way back into the lineup following hamstring strains.",
+    "Indiana shot 55.6 percent from the field and dished out a season-high 40 assists on 45 field goals to come away with the win.",
+    "Seven Pacers reached double figures in the win, led by All-Star forward Pascal Siakam, who tallied 24 points and six rebounds while going 10-for-18 from the field and 3-for-6 from 3-point range.",
+    "Jalen Johnson and the Hawks countered with a 10-2 run to surge ahead.",
+    "Later in the opening frame, Kelly Oubre Jr. scored six points while Nembhard and Quenton Jackson each knocked down a 3-pointer during a 14-2 run by the Blue & Gold to open up a 36-27 lead.",
+    "But Atlanta closed the first quarter with eight unanswered points to trim the Pacers' lead to 36-35 after one."
+   ],
+   "quotes": [
+    "It was great to see the ball move from side to side, trusting each other,",
+    "Whatever hole we're in now, that's what it's going to take. It's going to take all of us, it's going to take us being together, one game at a time, one possession at a time. We know we've got our work…",
+    "Very proud of the guys tonight. Difficult turnaround, did a lot of good things all four quarters. Atlanta really is an exceptionally good team that's having a great year. We just really hung together.…",
+    "We're better when we move [the ball], we move our bodies, and we find good situations where the defense gets distorted...We're best when we can play with speed, rhythm, and ball movement."
+   ]
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/mavericks-run-down-late-by-pesky-magic",
+   "url": "https://www.nba.com/mavs/news/mavericks-run-down-late-by-pesky-magic",
+   "canonical_url": "https://mavs.com/mavs/news/mavericks-run-down-late-by-pesky-magic",
+   "title": "Rare flopping technical, rebounding woes costly for Mavericks in loss to Magic",
+   "author": "Eddie Sefko",
+   "published_utc": "2026-12-03T03:41:18Z",
+   "tags": [],
+   "summary": "Crunch-time games had been like gold for the Mavericks this season as they built a 5-1 record when the margin was within five points in the final five minutes of a game.",
+   "facts": [
+    "Crunch-time games had been like gold for the Mavericks this season as they built a 5-1 record when the margin was within five points in the final five minutes of a game.",
+    "Their status as clutch darlings wilted against Orlando as the Mavericks could not convert enough offensive opportunities late and fell 104-96 to the Magic at American Airlines Center.",
+    "But they had a flashback down the stretch against the Mavericks in falling to 12-9 going into Friday's NBA Cup quarterfinal game against San Antonio at AAC.",
+    "The Mavericks had led by as much as 17 in the second quarter against the Magic, but the game was very much a toss-up in the fourth quarter.",
+    "A turning point came when they were ahead 87-82 and Cooper Flagg, who had 28 points, 10 assists, eight rebounds and five steals, got called for a flopping technical foul with 6:40 left.",
+    "When Desmond Bane made a triple, they were up 96-91 with four minutes to go.",
+    "Three consecutive empty possessions didn’t help the Mavericks’ cause and when Franz Wagner (26 points, 12 rebounds) hit two free throws with 1:24 to go, the Magic were up 100-96.",
+    "When Tristan da Silva (23 points, 7-of-7 on three-pointers) canned a trifecta with 57 seconds left, the Magic, had moved out to a 103-96 lead and the Mavericks were done."
+   ],
+   "quotes": [
+    "Oh man. It was definitely a turning point,",
+    "A momentum-changer. You got that type of lead and I think it's the first one we've seen this year. Obviously not great timing for us.",
+    "I don’t even think I’ve seen one of those in person, yet. Whatever the ref saw, it is what it is. I felt both his hands come into my chest. He pushed off. Whether I should have made that much of a rea…",
+    "I felt there was a lot flopping from their side so I was surprised to see a call like that. But it is what it is. You can’t let the refs really dictate the game and I thought we did that in the second…"
+   ]
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/lakers-129-pelicans-123-bryce-mcgowens-22-points-postgame-wrap",
+   "url": "https://www.nba.com/pelicans/news/lakers-129-pelicans-123-bryce-mcgowens-22-points-postgame-wrap",
+   "canonical_url": "https://pelicans.com/news/lakers-129-pelicans-123-bryce-mcgowens-22-points-postgame-wrap",
+   "title": "Lakers 129, Pelicans 123: Bryce McGowens 22 points | Postgame wrap",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2026-12-03T03:34:57Z",
+   "tags": [],
+   "summary": "New Orleans has been a more competitive team recently, including a two-win road trip and a series of narrow defeats to Western Conference foes with much loftier positions in the standings. On Wednesday, New Orleans faced another top-tier West opponent, leading on the scoreboard for a majority of the evening, but watched a familiar story unfold, as the Lakers came back from a deficit and outplayed …",
+   "facts": [
+    "The Pelicans led 98-92 entering the final 12 minutes - their fifth straight game holding a lead at that juncture - and benefited from five players tallying at least 18 points, topped by Bryce McGowens’ 22 points, but it …",
+    "Los Angeles won the fourth quarter by a 37-25 margin, flipping a six-point deficit into a six-point triumph.",
+    "McGowens started quickly en route to his 22 points, while Trey Murphy also was hot early and finished with 21 points.",
+    "Jeremiah Fears and Saddiq Bey posted 20 points apiece; Zion Williamson had 18.",
+    "BY THE NUMBERS 17-10: Lakers advantage in three-point makes.",
+    "Los Angeles role player Ziaire Williams drained a few momentum-changing second-half treys, while Doncic swished deep balls from the get-go, finishing 7/16 from beyond the arc. 8: New Orleans missed free throws out of 29 …",
+    "The Lakers also left the door open late for the Pelicans to rally by misfiring on a few foul shots, but New Orleans couldn't capitalize. 28-13: Lakers edge in fast-break points, something Mosley mentioned multiple times …",
+    "Steph Curry said recently that he’s targeted the matchup in New Orleans for his potential return from an oblique injury."
+   ],
+   "quotes": [
+    "We did some good things, but (a sense of urgency) wasn't there all night,"
+   ]
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "feature",
+   "key": "https://www.nba.com/sixers/news/nick-nurse-named-nba-eastern-conference-coach-of-the-month",
+   "url": "https://www.nba.com/sixers/news/nick-nurse-named-nba-eastern-conference-coach-of-the-month",
+   "canonical_url": "https://sixers.com/news/nick-nurse-named-nba-eastern-conference-coach-of-the-month",
+   "title": "NICK NURSE NAMED NBA EASTERN CONFERENCE COACH OF THE MONTH",
+   "author": "76ers PR",
+   "published_utc": "2026-12-03T02:04:01Z",
+   "tags": [
+    "Nick Nurse"
+   ],
+   "summary": "PHILADELPHIA’S 16 WINS THROUGH MONTH OF NOVEMBER RANKED FIRST ACROSS EASTERN CONFERENCE",
+   "facts": [
+    "PHILADELPHIA’S 16 WINS THROUGH MONTH OF NOVEMBER RANKED FIRST ACROSS EASTERN CONFERENCE FOURTH CAREER MONTHLY COACHING HONOR; FIRST WITH 76ERS PHILADELPHIA – December 2, 2026 – Philadelphia 76ers Head Coach Nick Nurse wa…",
+    "It is the fourth time in Nurse’s career that he’s earned the monthly coaching honor, and his first as the head coach of the 76ers.",
+    "Philadelphia’s 16-5 record through the month of November ranked first in the Eastern Conference and marked the team’s best start through the first 21 games of a campaign since 2000-01.",
+    "Philadelphia entered the month of December with a perfect 12-0 record in “Clutch Games” which are defined by games separated by five points or less in the fourth quarter or overtime.",
+    "The 76ers also tallied six wins during that time span when trailing by double digits, tied for the second most among NBA teams during that stretch.",
+    "The 76ers .800 winning percentage away from Xfinity Mobile Arena represented the top mark in the East through November action.",
+    "Philadelphia’s 12.1 turnovers per game through November represented the lowest average across the NBA.",
+    "Nurse led Philadelphia to a 3-1 record in the group stage of NBA Cup action, as the 76ers advanced to the Emirates NBA Cup Knockout round for the first time in franchise history."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/mavs-chart-transformational-future-in-the-heart-of-downtown-dallas",
+   "url": "https://www.nba.com/mavs/news/mavs-chart-transformational-future-in-the-heart-of-downtown-dallas",
+   "canonical_url": "https://mavs.com/mavs/news/mavs-chart-transformational-future-in-the-heart-of-downtown-dallas",
+   "title": "Mavs chart transformational future in the heart of downtown Dallas",
+   "author": "Dwain Price",
+   "published_utc": "2026-12-03T00:49:44Z",
+   "tags": [
+    "dallas mavericks",
+    "nba"
+   ],
+   "summary": "The Dallas Mavericks are poised to make a historic investment in the city they have called home since 1980, bringing the franchise to the heart of downtown Dallas with a proposed $3.2 billion arena and entertainment district scheduled to open in 2032.",
+   "facts": [
+    "The Dallas Mavericks are poised to make a historic investment in the city they have called home since 1980, bringing the franchise to the heart of downtown Dallas with a proposed $3.2 billion arena and entertainment dist…",
+    "The Dallas City Council voted unanimously, 15-0, on Tuesday in support of the proposed project, which will include an approximately $2.4 billion investment from Mavericks ownership and an $885 million contribution from t…",
+    "Casson said: “The plan would be a completion of the arena by July of 2032 in time for the 2032-33 season, which would require us to get permission and approval by the city to extend our lease one additional year.” Dumont…",
+    "In addition, a deck will be built over part of Interstate-30 to help cover some of the land needed to complete this massive project.",
+    "Being there and watching 15 council members, along with the mayor and our city manager, talk openly and authentically about how important the Mavericks are to the city of Dallas, how important staying in the city of Dall…",
+    "Welts was a top executive of the Golden State Warriors when they opened their new arena – the Chase Center – on Sept. 6, 2019."
+   ],
+   "quotes": [
+    "For me, the heart of the city is downtown,",
+    "And for the Mavericks to be able to help the city be part of that rejuvenation effort for downtown will hopefully spur the community to see the value of downtown to be the heart and soul of the city. …",
+    "For our elected officials to be able to talk openly about what it meant to them, what it would mean to their constituents (to keep the Mavs in downtown Dallas), I felt people got closer,",
+    "The plan would be a completion of the arena by July of 2032 in time for the 2032-33 season, which would require us to get permission and approval by the city to extend our lease one additional year."
+   ]
+  },
+  {
+   "source": "SAC 公式（nba.com）",
+   "team": "SAC",
+   "team_ja": "キングス",
+   "team_id": 1610612758,
+   "kind": "injury",
+   "key": "https://www.nba.com/kings/news/zach-lavine-medical-update-2",
+   "url": "https://www.nba.com/kings/news/zach-lavine-medical-update-2",
+   "canonical_url": "https://kings.com/news/zach-lavine-medical-update-2",
+   "title": "Zach LaVine Medical Update",
+   "author": "Official Release",
+   "published_utc": "2026-12-02T22:38:30Z",
+   "tags": [
+    "Medical Update"
+   ],
+   "summary": "Sacramento Kings guard Zach LaVine, who has missed the last three (3) games, underwent an MRI on his right knee and was diagnosed with patellofemoral pain. He will be listed as out and reevaluated in approximately two (2) weeks.",
+   "facts": [
+    "Sacramento Kings guard Zach LaVine, who has missed the last three (3) games, underwent an MRI on his right knee and was diagnosed with patellofemoral pain.",
+    "He will be listed as out and reevaluated in approximately two (2) weeks."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "roster",
+   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-extend-winning-streak-against-trail-blazers",
+   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-extend-winning-streak-against-trail-blazers",
+   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-look-to-extend-winning-streak-against-trail-blazers",
+   "title": "Preview: Utah Jazz Look to Extend Winning Streak Against Trail Blazers",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-12-02T22:19:34Z",
+   "tags": [
+    "Jusuf Nurkić",
+    "Utah Jazz"
+   ],
+   "summary": "After a Sunday home win over the Phoenix Suns, the Jazz traveled to San Francisco for a Tuesday-night matchup against the Golden State Warriors. In what was a tale of two halves, Utah tightened the screws on both ends of the floor in the second half to secure a 114-110 victory. In the 21-point comeback win, Ace Bailey led with 26 points and physical defense, while Utah dished out 31 assists and sh…",
+   "facts": [
+    "In what was a tale of two halves, Utah tightened the screws on both ends of the floor in the second half to secure a 114-110 victory.",
+    "In the 21-point comeback win, Ace Bailey led with 26 points and physical defense, while Utah dished out 31 assists and shot 15-of-38 from deep.",
+    "Cam Thomas made an impact off the bench in his Jazz debut, Brice Sensabaugh stepped up with 18 points and six assists, and Utah’s ball security improved significantly during the final two quarters to help get the win.",
+    "Portland (14-7) has been one of the surprise teams of the season under first-year head coach Micah Nori.",
+    "Led by All-Star Deni Avdija (23.7 points, 7.1 rebounds, 5.9 assists per game) with Damian Lillard in a supporting role (20.9 points per contest) and quality depth up-and-down the roster, Portland has been aggressive defe…",
+    "The Trail Blazers won the first meeting 112-90 back on Halloween.",
+    "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Kobe Bufkin (G League - Two-Way), Josh Green (Right Ankle; Sprain), Harrison Ingram (G League - Two-Way), Jaren Jackson (Right Knee; MCL Tear), Lauri Markkanen …",
+    "The Trail Blazers generate plenty of second-chance opportunities through offensive rebounding (33.1 offensive rebound percentage, good for fourth in the league) and have done well to limit the damage on the defensive gla…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "LAC 公式（nba.com）",
+   "team": "LAC",
+   "team_ja": "クリッパーズ",
+   "team_id": 1610612746,
+   "kind": "feature",
+   "key": "https://www.nba.com/clippers/news/clippers-vs-timberwolves-preview-2026-12-02",
+   "url": "https://www.nba.com/clippers/news/clippers-vs-timberwolves-preview-2026-12-02",
+   "canonical_url": "https://clippers.com/news/clippers-vs-timberwolves-preview-2026-12-02",
+   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs. Timberwolves",
+   "author": "LAClippers",
+   "published_utc": "2026-12-02T22:00:00Z",
+   "tags": [
+    "2026-27 Season",
+    "Brandon Ingram",
+    "Broadcast Information",
+    "Brook Lopez",
+    "Clippers Basketball",
+    "Clippers Matchup",
+    "Darius Garland",
+    "Game Previews"
+   ],
+   "summary": "Last Matchup: 10/30/2026 | LAC 101 - MIN 127 | D.Garland: 24 PTS - L.Ball: 24 PTSDarius Garland is eight assists away from 3,000 in his career. He is on track to become the fourth player since he entered the league in 2019-20 to amass 3,000 assists and 1,000 made threes, joining Luka Doncic, Trae Young and James Harden.The Clippers held the Suns to 94 points on Tuesday, their fewest allowed this s…",
+   "facts": [
+    "MINNESOTA TIMBERWOLVES FIVE THINGS TO KNOW Last Matchup: 10/30/2026 | LAC 101 - MIN 127 | D.Garland: 24 PTS - L.Ball: 24 PTSDarius Garland is eight assists away from 3,000 in his career.",
+    "He is on track to become the fourth player since he entered the league in 2019-20 to amass 3,000 assists and 1,000 made threes, joining Luka Doncic, Trae Young and James Harden.The Clippers held the Suns to 94 points on …",
+    "The only teams to do so more times are the Pistons (15), Celtics (13), Thunder (12) and Knicks (11).In his career, Rui Hachimura is shooting 50.8% from the field and 43.5% from three on zero days’ rest.",
+    "The only other active NBA player to reach those career marks on no rest (min. 150 3PA) is Michael Porter Jr. (52.2 FG%, 43.6 3PT%).Brandon Ingram made four threes last game to go with nine assists, four steals and two bl…",
+    "He is the only player in Clippers history to reach each of those marks in a game.BONUS: Brook Lopez has made at least one three-pointer in all 14 of his starts to begin this season.",
+    "That is the longest streak to begin a season in Clippers history by a sevenfooter. 26-27 OPPONENT COMPARISON"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "MIA 公式（nba.com）",
+   "team": "MIA",
+   "team_ja": "ヒート",
+   "team_id": 1610612748,
+   "kind": "quotes",
+   "key": "https://www.nba.com/heat/news/coup-notebook-106-halfcourt-offense-antetokounmpo-mitchell-adebayo-defense-20-games",
+   "url": "https://www.nba.com/heat/news/coup-notebook-106-halfcourt-offense-antetokounmpo-mitchell-adebayo-defense-20-games",
+   "canonical_url": "https://heat.com/news/coup-notebook-106-halfcourt-offense-antetokounmpo-mitchell-adebayo-defense-20-games",
+   "title": "Coup’s Notebook Vol. 106: At The 20-Game Mark, What’s Real About Miami’s No. 1 Halfcourt Offense? Plus, A Different Bam, A Timely Davion And More",
+   "author": "Couper Moorhead",
+   "published_utc": "2026-12-02T21:50:25Z",
+   "tags": [
+    "CoupWords",
+    "News",
+    "Trending"
+   ],
+   "summary": "The Miami HEAT are 13-7, No. 2 in the Eastern Conference – in a three-way tie – while sitting No. 6 in Offensive Rating and No. 20 in Defensive Rating with a Net Rating of +0.9. Almost a quarter of the way through the season, here’s what we’ve been noting and noticing.",
+   "facts": [
+    "The Miami HEAT are 13-7, No. 2 in the Eastern Conference – in a three-way tie – while sitting No. 6 in Offensive Rating and No. 20 in Defensive Rating with a Net Rating of +0.9.",
+    "HALFCOURT REALITY Raise your hand if you had Miami being the No. 1 half-court offense in the league at the beginning of December.",
+    "Even the most bullish prognosticators, including this author, didn’t have Miami in the Top 5 in halfcourt offense this season, much less after quarter of the season.",
+    "But here we are, with the HEAT scoring 1.03 points per halfcourt possession, stacking one plus game after another no matter who they’re going up against.",
+    "We’re only 20 games in, however, and thus must ask the inevitable.",
+    "Possibly related, half-court efficiency is relatively down everywhere, the league average of 0.97 points per possession the lowest we’ve seen since 2021-22.",
+    "If it wasn’t already, these 20 games have made it pretty clear that if teams have to run backup centers at starter minutes, play third-string bigs at all or otherwise have to play small, Giannis Antetokounmpo is going to…",
+    "To start, Antetokounmpo has his lowest usage rate (32.9 percent) since the 2020-21 season."
+   ],
+   "quotes": [
+    "The first thing is just getting him comfortable playing in different places,",
+    "Some of how Giannis plays is rubbing off on Bam,",
+    "I think he’s being more assertive once he gets into the circle area, just being way more aggressive, sometimes just trying to go up and dunk it and that’s when you get hammered over just trying to fin…",
+    "I’m not the only big out there,"
+   ]
+  },
+  {
+   "source": "OKC 公式（nba.com）",
+   "team": "OKC",
+   "team_ja": "サンダー",
+   "team_id": 1610612760,
+   "kind": "feature",
+   "key": "https://www.nba.com/thunder/news/raffle-261202",
+   "url": "https://www.nba.com/thunder/news/raffle-261202",
+   "canonical_url": "https://okcthunder.com/news/raffle-261202",
+   "title": "Win an 18-Person Suite to Sunday's Thunder Game",
+   "author": "okcthunder",
+   "published_utc": "2026-12-02T20:45:00Z",
+   "tags": [
+    "community"
+   ],
+   "summary": "OKLAHOMA CITY, Wednesday, Dec. 2, 2026 —The Thunder Community Foundation is giving one lucky fan the chance to win an 18-person suite to the Thunder vs. Lakers game on Sunday, Dec. 6 at Paycom Center. Raffle tickets can be purchased now, with proceeds benefiting the Foundation’s mission to support youth in the communities where they live and play.",
+   "facts": [
+    "OKLAHOMA CITY, Wednesday, Dec. 2, 2026 —The Thunder Community Foundation is giving one lucky fan the chance to win an 18-person suite to the Thunder vs.",
+    "Lakers game on Sunday, Dec. 6 at Paycom Center.",
+    "Raffle tickets are $5 each to enter.",
+    "The raffle closes at 2 p.m., Saturday, Dec. 5."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/paul-beckles-named-nuggets-vp-of-marketing",
+   "url": "https://www.nba.com/nuggets/news/paul-beckles-named-nuggets-vp-of-marketing",
+   "canonical_url": "https://nuggets.com/news/paul-beckles-named-nuggets-vp-of-marketing",
+   "title": "PAUL BECKLES NAMED NUGGETS VP OF MARKETING",
+   "author": "Nuggets.com",
+   "published_utc": "2026-12-02T20:09:42Z",
+   "tags": [
+    "Denver Nuggets"
+   ],
+   "summary": "DENVER (Wednesday, December 2, 2026) – Kroenke Sports & Entertainment (KSE) announced today that Paul Beckles has been named Vice President of Marketing for the Denver Nuggets.",
+   "facts": [
+    "DENVER (Wednesday, December 2, 2026) – Kroenke Sports & Entertainment (KSE) announced today that Paul Beckles has been named Vice President of Marketing for the Denver Nuggets."
+   ],
+   "quotes": [
+    "Paul is a true hooper who brings a wealth of experience from all facets of the basketball ecosystem to this position,",
+    "He has a demonstrated passion for leading brands forward through a combination of culture and basketball, and understands the unique intersection of the two in which the NBA thrives. From his playing …"
+   ]
+  },
+  {
+   "source": "MEM 公式（nba.com）",
+   "team": "MEM",
+   "team_ja": "グリズリーズ",
+   "team_id": 1610612763,
+   "kind": "feature",
+   "key": "https://www.nba.com/grizzlies/news/tuomas-iisalo-named-nba-western-conference-coach-of-the-month",
+   "url": "https://www.nba.com/grizzlies/news/tuomas-iisalo-named-nba-western-conference-coach-of-the-month",
+   "canonical_url": "https://grizzlies.com/news/tuomas-iisalo-named-nba-western-conference-coach-of-the-month",
+   "title": "Tuomas Iisalo Named NBA Western Conference Coach of the Month",
+   "author": "Memphis Grizzlies",
+   "published_utc": "2026-12-02T18:44:19Z",
+   "tags": [
+    "Pressroom"
+   ],
+   "summary": "Memphis, Tenn. – The NBA announced today that Memphis Grizzlies head coach Tuomas Iisalo was named the NBA Western Conference Coach of the Month for October and November 2026. This marks the first career NBA Coach of the Month award for Iisalo, now in his second full season as the Grizzlies’ head coach.",
+   "facts": [
+    "Memphis, Tenn. – The NBA announced today that Memphis Grizzlies head coach Tuomas Iisalo was named the NBA Western Conference Coach of the Month for October and November 2026.",
+    "Iisalo guided the Grizzlies to a 15-6 record (.714) through the first quarter of the season, including a 10-1 road record.",
+    "Memphis opened the 2026-27 season with a 6-0 record, matching the best start to a season in franchise history, and was the NBA’s last remaining unbeaten team.",
+    "Under Iisalo, Memphis posted the Western Conference’s highest-scoring offense (118.6 points) and second-highest offensive rating while maintaining the fourth-best defensive rating (110.9).",
+    "The Grizzlies registered the league’s third-best 3-point percentage (.375) and the best free throw percentage (.846), on pace for the best single-season free throw percentage in NBA history.",
+    "The Grizzlies tied an NBA record with 10 different players scoring in double figures in a 142-111 NBA Cup win on Nov. 13 at New Orleans, which marked just the 10th time in NBA history – and the third time on the road – t…",
+    "Iisalo led Memphis to a 3-1 record in West Group B of the 2026 Emirates NBA Cup, which also included victories over the LA Clippers on Nov. 25 and Minnesota Timberwolves on Nov. 27, to help the Grizzlies qualify for the …",
+    "Memphis also tied a franchise record with 42 assists in a 136-120 win on Nov. 16 at Washington, capping a stretch in which the Grizzlies tallied the most points (407) and most assists (112) over any three-game span in cl…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NYK 公式（nba.com）",
+   "team": "NYK",
+   "team_ja": "ニックス",
+   "team_id": 1610612752,
+   "kind": "feature",
+   "key": "https://www.nba.com/knicks/news/knicks-vs-bucks-game-notes-december-2-2026",
+   "url": "https://www.nba.com/knicks/news/knicks-vs-bucks-game-notes-december-2-2026",
+   "canonical_url": "https://knicks.com/news/knicks-vs-bucks-game-notes-december-2-2026",
+   "title": "Knicks vs Bucks Game Notes | December 2, 2026",
+   "author": "nykcmulqueen",
+   "published_utc": "2026-12-02T18:14:17Z",
+   "tags": [
+    "Game Notes",
+    "Milwaukee Bucks"
+   ],
+   "summary": "December 2, 2026 8:00 PM ET | Fiserv Forum (Milwaukee, WI) | Game 22; Away Game 10",
+   "facts": [
+    "December 2, 2026 8:00 PM ET | Fiserv Forum (Milwaukee, WI) | Game 22; Away Game 10 TV: MSG Networks | Radio: SiriusXM This Day in Knicks History December 2, 2000: Allan Houston shoots 80% from the field (16-for-20), scor…",
+    "MIL: New York (11/10/26) --- The New York Knicks defeated the Milwaukee Bucks, 117-85.",
+    "Jalen Brunson led New York with 23 points, four rebounds and two assists.",
+    "Karl-Anthony Towns registered 21 points, 16 rebounds, three assists, two steals and one block.",
+    "OG Anunoby added 19 points on 50.0-percent shooting and 62.5-percent shooting on three-point shooting, with three rebounds and two assists.",
+    "Jaime Jaquez Jr. led Milwaukee with 16 points, five rebounds, three assists and one steal.",
+    "Ryan Rollins added 14 points on 55.6-percent shooting and 66.6-percent shooting on three-point shooting, with five rebounds, two assists and one steal.",
+    "Nate Ament came off the bench and contributed 10 points on 50.0-percent shooting, two rebounds, one assist and two steals."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/pelicans-shootaround-update-bryce-mcgowens-epitomizes-need-for-versatility-amid-teams-shorthanded-status",
+   "url": "https://www.nba.com/pelicans/news/pelicans-shootaround-update-bryce-mcgowens-epitomizes-need-for-versatility-amid-teams-shorthanded-status",
+   "canonical_url": "https://pelicans.com/news/pelicans-shootaround-update-bryce-mcgowens-epitomizes-need-for-versatility-amid-teams-shorthanded-status",
+   "title": "Pelicans shootaround update: Bryce McGowens epitomizes need for versatility amid team's shorthanded status",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2026-12-02T18:09:54Z",
+   "tags": [],
+   "summary": "New Orleans center DeAndre Jordan joked after Monday’s win at Sacramento that guard Bryce McGowens’ current job description is essentially “everything.”",
+   "facts": [
+    "New Orleans center DeAndre Jordan joked after Monday’s win at Sacramento that guard Bryce McGowens’ current job description is essentially “everything.” Whether it was slowing down Kings star rookie guard Darius Acuff at…",
+    "The fifth-year pro logged a season-high 34 minutes, scoring 18 points and shooting 4/7 from three-point range.",
+    "The ask of McGowens could be similar Wednesday, when New Orleans hosts the hot-starting Lakers at 7 p.m. (WVUE-Fox 8, GCSEN on TV; WWL on radio).",
+    "Lakers) were DNPs Monday against Sacramento, resulting in McGowens being elevated to starting duty for the first time in 2026-27.",
+    "Partly due to an elbow injury, McGowens has only played in 10 games this season, but he was ready for action Monday, only the second time he’s been on the court for more than 15 minutes through the team’s first 22 games.",
+    "It was the only time this season that the Pelicans did not give up 115-plus points in any contest over a three-game span.",
+    "Doncic already has 50-point games this season in victories against Portland and Utah.",
+    "In the clutch: Los Angeles’ rise to near the top of the standings has been boosted by a 9-3 record in clutch games, which yields the league’s fourth-best winning percentage."
+   ],
+   "quotes": [
+    "Understanding the game, myself and what gets me on the floor, keeps me on the floor,",
+    "I just try to do everything.",
+    "We’re not gambling as much, getting ourselves out of position. We are on a string. When it comes to multiple efforts, we’re doing a good job of competing and (helping) each other.",
+    "The head of the snake is Luka,"
+   ]
+  },
+  {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "feature",
+   "key": "https://www.nba.com/cavaliers/news/preview-clechi-261203",
+   "url": "https://www.nba.com/cavaliers/news/preview-clechi-261203",
+   "canonical_url": "https://cavs.com/news/preview-clechi-261203",
+   "title": "Cavs at Bulls | Rocket Game Preview",
+   "author": "Cavaliers",
+   "published_utc": "2026-12-02T17:55:34Z",
+   "tags": [
+    "2026-27 Season"
+   ],
+   "summary": "The Cavs are back in Chicago to take on the Chicago Bulls for the second time in just over a week. The Cavs are on a four-game slide while the Bulls are on a four-game win streak that started the last time these two teams met on Nov. 23.",
+   "facts": [
+    "The Cavs are on a four-game slide while the Bulls are on a four-game win streak that started the last time these two teams met on Nov. 23.",
+    "GAME INFORMATION LAST TIME OUT Cleveland fell on Tuesday night to the Pacers at home after scoring just 16 points in the fourth quarter.",
+    "Sam Merrill had his best game of the season, scoring 20 points on 7-12 shooting while making six three-pointers.",
+    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -James Harden - Illness - QUESTIONABLE -Evan Mobley - Toe - OUT -Nae'Qwan Tomlin - Back - OUT -Norchad Omier - Foot - OUT -Ernest Udeh Jr. - G-League (two-way) …"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-play-76ers-wednesday",
+   "url": "https://www.nba.com/nuggets/news/nuggets-play-76ers-wednesday",
+   "canonical_url": "https://nuggets.com/news/nuggets-play-76ers-wednesday",
+   "title": "Nuggets play 76ers on Wednesday",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-02T17:42:17Z",
+   "tags": [
+    "2025-26 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets play the Philadelphia 76ers on Wednesday.",
+   "facts": [
+    "The Denver Nuggets play the Philadelphia 76ers on Wednesday.",
+    "INJURY REPORT Denver: Christian Braun — QUESTIONABLE (Illness) DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Assignment) Spencer Jones — OUT (Left Thumb Sprain) Cam Whitmore — OUT (G League Tw…",
+    "The 76ers come into Wednesday's game with a 17-5 record.",
+    "That not only leads the Eastern Conference, but it's a full three games ahead of the second-place Miami HEAT (13-7).",
+    "Philadelphia has been a machine at the end of games, winning all 13 of their clutch games.",
+    "Just behind them on the crunch-time record rankings are the Nuggets, who have gone 7-2 in games separated by five points or fewer with five minutes remaining.",
+    "Overall, Denver is 11-8 to begin this season, good for eighth place in the Western Conference.",
+    "They're well on their way to securing a top-10 offense for the 11th consecutive season."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ATL 公式（nba.com）",
+   "team": "ATL",
+   "team_ja": "ホークス",
+   "team_id": 1610612737,
+   "kind": "feature",
+   "key": "https://www.nba.com/hawks/news/dyson-daniels-named-kia-eastern-conference-defensive-player-of-the-month",
+   "url": "https://www.nba.com/hawks/news/dyson-daniels-named-kia-eastern-conference-defensive-player-of-the-month",
+   "canonical_url": "https://hawks.com/news/dyson-daniels-named-kia-eastern-conference-defensive-player-of-the-month",
+   "title": "Dyson Daniels Named Kia Eastern Conference Defensive Player of the Month",
+   "author": "Atlanta Hawks",
+   "published_utc": "2026-12-02T17:30:00Z",
+   "tags": [
+    "Atlanta Hawks",
+    "dyson daniels"
+   ],
+   "summary": "NBA’s Leader in Steals and Deflections Earns Third Career Monthly Honor",
+   "facts": [
+    "This marks Daniels’ third monthly honor, the most by any Eastern Conference player and second-most amongst all players in the NBA, trailing only Victor Wembanyama (5x).",
+    "At the conclusion of November, Daniels led the NBA in the following statistical categories: Steals (57)Steals per game (3.00)Deflections (117)Deflections per Game (6.2)Loose Balls Recovered (21)Defensive Loose Balls Reco…",
+    "A two-time member of an NBA All-Defensive Team and 2024-25 Kia Most Improved Player, Daniels became the first player since Michael Jordan in 1988 to tally 150+ rebounds (151), 55+ steals (57) and 5+ blocks (7) through th…",
+    "He owned 64 total stocks at the end of November (steals + blocks), the most by an Eastern Conference player and third-most in the NBA.",
+    "He swiped seven steals in Atlanta’s record-setting 47-point win at Charlotte on Oct. 23 (128-81), the most steals in a single game by an Eastern Conference player this season.",
+    "On Nov. 2, in a win at Indiana, he recorded his 400th career theft as a Hawk, becoming the second-fastest player in franchise history to 400 steals (160 games).",
+    "Daniels led the Hawks to a 108.8 defensive rating at the end of November, the third-best defensive rating in the East and fifth best in the league.",
+    "He owned a 101.6 defensive rating himself, the best single-player defensive rating in the East (min. 15 GP, 30 MPG)."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/gamepreview-20261202-chabos",
+   "url": "https://www.nba.com/celtics/news/gamepreview-20261202-chabos",
+   "canonical_url": "https://celtics.com/news/gamepreview-20261202-chabos",
+   "title": "12/2 Game Preview: Hornets at Celtics",
+   "author": "Boston Celtics",
+   "published_utc": "2026-12-02T16:52:34Z",
+   "tags": [
+    "Game Preview",
+    "Pregame",
+    "Regular Season"
+   ],
+   "summary": "A pair of teams looking to build on much-needed victories will meet Wednesday when the Boston Celtics play host to the Charlotte Hornets.",
+   "facts": [
+    "The Celtics won for the second time in eight games when they defeated the Dallas Mavericks 125-101 on Monday.",
+    "Jayson Tatum led the Celtics with 22 points and has led Boston in scoring in each of the past five games.",
+    "The Hornets halted a seven-game losing streak with a 115-103 victory over the visiting Washington Wizards, also on Monday.",
+    "Coby White scored 32 points for Charlotte with a season-high seven 3-pointers.",
+    "The Celtics had one of their best nights of offensive production against the Mavericks by shooting a season-best 54.8% from the floor.",
+    "They also had a season-high 36 assists on 46 made baskets as Tatum led the way with 10 assists.",
+    "Center Mitchell Robinson scored five points with eight rebounds in 20 minutes off the bench in his return.",
+    "The Hornets not only had a season-best 30 assists, they had a season-low 10 turnovers."
+   ],
+   "quotes": [
+    "I thought that collectively each person on the team thought about within their roles how they could not only impact winning, but how they could impact the game, impact their teammates with their posit…",
+    "We're a really resilient group.",
+    "It was inspiring, it was motivating to others,",
+    "Just really proud of what Coby was able to do from a consistent leadership standpoint."
+   ]
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/pressrelease-20261202-boston-celtics-introduce-nike-specter-edition-uniform",
+   "url": "https://www.nba.com/celtics/news/pressrelease-20261202-boston-celtics-introduce-nike-specter-edition-uniform",
+   "canonical_url": "https://celtics.com/news/pressrelease-20261202-boston-celtics-introduce-nike-specter-edition-uniform",
+   "title": "Boston Celtics Introduce Nike Specter Edition Uniform",
+   "author": "Boston Celtics",
+   "published_utc": "2026-12-02T16:45:26Z",
+   "tags": [
+    "Press Release"
+   ],
+   "summary": "BOSTON – The Boston Celtics today unveiled the team’s Specter Edition uniform for the 2026-27 season.",
+   "facts": [
+    "BOSTON – The Boston Celtics today unveiled the team’s Specter Edition uniform for the 2026-27 season.",
+    "In addition to the Celtics, the collection includes the Atlanta Hawks, Detroit Pistons, Golden State Warriors, Los Angeles Lakers, New York Knicks, Philadelphia 76ers, and Sacramento Kings.",
+    "The Celtics will debut their Specter Edition uniform on December 2 and will wear it again on December 14 and December 20."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "CHA 公式（nba.com）",
+   "team": "CHA",
+   "team_ja": "ホーネッツ",
+   "team_id": 1610612766,
+   "kind": "feature",
+   "key": "https://www.nba.com/hornets/news/coby-white-rounding-into-form-as-hornets-head-into-december",
+   "url": "https://www.nba.com/hornets/news/coby-white-rounding-into-form-as-hornets-head-into-december",
+   "canonical_url": "https://hornets.com/news/coby-white-rounding-into-form-as-hornets-head-into-december",
+   "title": "Coby White Rounding Into Form As Hornets Head Into December",
+   "author": "Sam Perley",
+   "published_utc": "2026-12-02T16:41:14Z",
+   "tags": [
+    "Featured",
+    "Press Release"
+   ],
+   "summary": "Despite a slight injury delay to the start of his first full season with the Charlotte Hornets, point guard Coby White was sooner or later going to find his rhythm and get back to his usual speedy, shot-making self. Now exactly a month removed from his 2026-27 debut, White capped off the team’s recent homestand with two of his finest performances since arriving in the Queen City.",
+   "facts": [
+    "Despite a slight injury delay to the start of his first full season with the Charlotte Hornets, point guard Coby White was sooner or later going to find his rhythm and get back to his usual speedy, shot-making self.",
+    "Now exactly a month removed from his 2026-27 debut, White capped off the team’s recent homestand with two of his finest performances since arriving in the Queen City.",
+    "Following a season-high 37-point explosion last Saturday against Brooklyn, White totaled another 32 points and a season-high seven 3-pointers in Monday night’s 115-103 home win over Washington.",
+    "Per Stathead, White is now the sixth different player in franchise history (and second NBA player this season along with All-Star Deni Avdija) to record back-to-back games with at least 30 points, five 3-pointers, a 50% …",
+    "Even as he scored the ball, he was willing to share the ball, which helped us get to [a season-high] 30 assists tonight.",
+    "White has already swatted five shots this season – matching his total in 50 games last year – and swiped three steals twice in his past six appearances (just once last year).",
+    "Even factoring in a relative off night against Chicago, White still managed to put up 25.3 points on 48% shooting, 4.3 3-pointers on 47% shooting, 3.5 assists, 1.0 steal, 0.8 blocks and only 1.5 turnovers in 28.8 minutes…",
+    "With regards to White specifically, the Hornets have performed exceptionally well whenever he’s shared the court with either forward Grant Williams (21.2 net rating in 53 minutes) or rookie guard Christian Anderson Jr. (…"
+   ],
+   "quotes": [
+    "My thing is however long I’m out there, I just want to try to impact the game in a positive way,",
+    "Just try and help my team win in any way that I can. For me, the rhythm, timing and shots, all that will come. I just want to focus on the controllables and then go from there.",
+    "I think just like the timing and pace,",
+    "For me especially, [if I’m] trying to play too fast, then I get myself in trouble. Then, obviously, just trying to get your legs up under you. You can’t simulate playing in an NBA game no matter what …"
+   ]
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-dallas-mavericks-game-preview-injury-report-20261202",
+   "url": "https://www.nba.com/magic/news/orlando-magic-dallas-mavericks-game-preview-injury-report-20261202",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-dallas-mavericks-game-preview-injury-report-20261202",
+   "title": "Orlando Magic at Dallas Mavericks: Game Preview",
+   "author": "Dan Savage",
+   "published_utc": "2026-12-02T16:41:03Z",
+   "tags": [
+    "Game Day",
+    "Game Preview",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "Call them road warriors, crowd silencers or party crashers. But by any name, the Orlando Magic are making life tough for opposing teams on their home floor.",
+   "facts": [
+    "Orlando is an impressive 8-4 away from Kia Center this season.",
+    "The Magic (9-10) will attempt to earn their third straight triumph of this trip and continue to roll on the road when they visit the Dallas Mavericks (12-8) on Wednesday at 8 p.m.",
+    "In Sunday’s victory over the Detroit Pistons, the Magic pulled down 20 offensive rebounds, which led to 25 second-chance points.",
+    "Dallas is second in the league in deflections (20.6) and is fourth in steals (9.8) per game.",
+    "Its offense thrives in transition, posting 18.4 fast break points per outing, which is the second most in the association.",
+    "He leads the team in points (24.4), assists (6.7) and steals (2.1) per contest and is second in rebounds (6.4) and blocks (0.9).",
+    "WELCOME TO THE MAGIC SHOW: Kevin Porter Jr., who signed with Orlando last week, is expected to make his debut for the team in Dallas.",
+    "For Dallas, Caleb Martin (left ankle sprain) is doubtful, while Tarik Biberovic (right heel bursitis), Sergio de Larrea (right knee sprain), Tobi Lawal (right groin strain), Dereck Lively II (right foot surgery) and Marc…"
+   ],
+   "quotes": [
+    "Obviously, we didn’t start the season how we wanted to,",
+    "But I think that road trip on the West Coast really got us together and locked in. I think overall our approach to the game and our energy has been a lot more consistent.",
+    "I think we are finding something on the defensive end, especially with our two bigs,",
+    "Wendell (Carter Jr.) and Goga (Bitadze) are giving us a lift. (Nikola Vucevic), Franz – obviously, he’s a killer. So, I really like where our group is at and where we’re trending."
+   ]
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "injury",
+   "key": "https://www.nba.com/sixers/news/he-just-does-barlow-stuff-dominick-barlow-returns-from-injury-to-set-the-tone-for-the-sixers",
+   "url": "https://www.nba.com/sixers/news/he-just-does-barlow-stuff-dominick-barlow-returns-from-injury-to-set-the-tone-for-the-sixers",
+   "canonical_url": "https://sixers.com/news/he-just-does-barlow-stuff-dominick-barlow-returns-from-injury-to-set-the-tone-for-the-sixers",
+   "title": "‘He Just Does Barlow Stuff:’ Dominick Barlow Returns From Injury to Set the Tone for the Sixers",
+   "author": "Owen Boyle",
+   "published_utc": "2026-12-02T15:33:22Z",
+   "tags": [
+    "Dominick Barlow"
+   ],
+   "summary": "Philadelphia 76ers forward Dominick Barlow described his injury-shortened start to the season as “miserable.” The second-year Sixer had to watch the first 16 games in street clothes while dealing with a back injury.",
+   "facts": [
+    "Philadelphia 76ers forward Dominick Barlow described his injury-shortened start to the season as “miserable.” The second-year Sixer had to watch the first 16 games in street clothes while dealing with a back injury.",
+    "He spent most of his first three NBA seasons on two-way deals with the San Antonio Spurs and Atlanta Hawks, playing 96 games but starting only five.",
+    "During the 2025-26 season, Barlow appeared in 71 games, making 59 starts.",
+    "The 23-year-old played 23.8 minutes per game, averaging 7.7 points and 4.8 rebounds, all career highs.",
+    "The Sixers converted Barlow’s two-way contract to a standard NBA contract on Feb. 5, 2026.",
+    "Early in camp, Barlow injured his back.",
+    "At the time, he didn't know what caused the injury, and he still doesn't have a clear answer.",
+    "The clearance process took time, as the Sixers didn't want to rush him back given the severity of back injuries."
+   ],
+   "quotes": [
+    "The training staff has done a good job strengthening my core and doing all that type of stuff so that this doesn’t become an issue again,",
+    "Obviously, I want to play as much as possible; I mean that’s my job. I love to go out and compete and help my team.",
+    "Once it happened, it happened,",
+    "The days just felt longer. Trying to be engaged mentally, which I think I’ve done a good job with, but the physical aspect wasn’t there. I’m somebody who has prided myself on being available, and not …"
+   ]
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "injury",
+   "key": "https://www.nba.com/sixers/news/sixers-vs-nuggets-game-preview-injury-report-and-how-to-watch-12-02-2026",
+   "url": "https://www.nba.com/sixers/news/sixers-vs-nuggets-game-preview-injury-report-and-how-to-watch-12-02-2026",
+   "canonical_url": "https://sixers.com/news/sixers-vs-nuggets-game-preview-injury-report-and-how-to-watch-12-02-2026",
+   "title": "Sixers vs. Nuggets: Game Preview, Injury Report and How to Watch 12/02/2026",
+   "author": "Matt Murphy",
+   "published_utc": "2026-12-02T14:00:30Z",
+   "tags": [],
+   "summary": "To complete their fifth back-to-back of the season, the 76ers (17-5) welcome the Denver Nuggets (11-8) on Wednesday, with Denver coming off its first back-to-back. Tipoff is set for 7 p.m. EST at Xfinity Mobile Arena.",
+   "facts": [
+    "To complete their fifth back-to-back of the season, the 76ers (17-5) welcome the Denver Nuggets (11-8) on Wednesday, with Denver coming off its first back-to-back.",
+    "Tipoff is set for 7 p.m.",
+    "Philadelphia defeated Memphis on Tuesday, 103-97, despite trailing 58-52 at halftime and by as many as 10 points early in the third quarter.",
+    "Tyrese Maxey scored 18 of his 29 points in the second half, while LeBron James added 20 points, seven rebounds and seven assists, making a dagger fadeaway for a four-point lead with less than a minute remaining.",
+    "Maxey had broken a 97-97 tie with a steal and score before James’ basket and added two free throws afterward.",
+    "Joel Embiid filled the stat sheet with 14 points, 11 rebounds, nine assists and three blocks, all game highs except for points.",
+    "Dominick Barlow started in the continued absences of Jaylen Brown and Dean Wade due to hamstring injury management and recorded a season-high 16 points and nine rebounds in 30 minutes.",
+    "The Nuggets lost 112-99 at Detroit on Monday despite 28 points and 18 rebounds from Nikola Jokić."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "feature",
+   "key": "https://www.nba.com/sixers/news/sixers-clutch-again-beat-grizzlies-103-97",
+   "url": "https://www.nba.com/sixers/news/sixers-clutch-again-beat-grizzlies-103-97",
+   "canonical_url": "https://sixers.com/news/sixers-clutch-again-beat-grizzlies-103-97",
+   "title": "Sixers Clutch Again, Beat Grizzlies 103-97",
+   "author": "76ers PR",
+   "published_utc": "2026-12-02T13:55:21Z",
+   "tags": [],
+   "summary": "The Philadelphia 76ers defeated the Memphis Grizzlies, 103-97, in the first regular season contest between the two teams, closing out the final 6:14 of regulation on a 15-2 run.",
+   "facts": [
+    "The Philadelphia 76ers defeated the Memphis Grizzlies, 103-97, in the first regular season contest between the two teams, closing out the final 6:14 of regulation on a 15-2 run.",
+    "Philadelphia improves to an NBA-best 13-0 in ‘clutch games’ this season while recording their seventh 10-point deficit comeback win, which is tied for the most in the league this season (Atlanta).",
+    "TYRESE MAXEY led all scorers with 29 points, to go along with four assists, two rebounds, and two steals.",
+    "Maxey has now recorded 25-plus points on 13 occasions which is tied for the most in the Eastern Conference and tied for fourth most in the league.",
+    "LEBRON JAMES tallied 20 points on 9-of-12 shooting (2-3 3FG), marking his fifth consecutive game with at least 20 points (Nov. 18-Dec. 1).",
+    "To hear Nick Nurse’s postgame press conference and game highlights as called by Tom McGinnis, check out the 76ers Insiders podcast: SPOTIFY LINK | APPLE PODCASTS LINK JOEL EMBIID posted his eighth double-double of the se…",
+    "Embiid's two offensive rebounds tonight give him 1,116 in his NBA career, which surpasses Caldwell Jones (1,115) for seventh on the franchise’s all-time ledger.",
+    "DOMINICK BARLOW recorded a season-high 16 points on 8-of-12 shooting, eight rebounds, three steals, one assist, and one block."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/preview-pacers-hawks-261202",
+   "url": "https://www.nba.com/pacers/news/preview-pacers-hawks-261202",
+   "canonical_url": "https://pacers.com/news/preview-pacers-hawks-261202",
+   "title": "Game Preview: Pacers at Hawks",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2026-12-02T12:19:33Z",
+   "tags": [
+    "2026-27 Game Preview"
+   ],
+   "summary": "Wednesday, Dec. 2 at 8:00 PM ET at State Farm Arena",
+   "facts": [
+    "Wednesday, Dec. 2 at 8:00 PM ET at State Farm Arena Game Preview The Pacers (7-14) will look for their second win in as many nights when they face the Atlanta Hawks (13-7) on Wednesday night in Atlanta.",
+    "Indiana is coming off a 124-107 win on Tuesday night in Cleveland.",
+    "The biggest story on Tuesday was the return of All-NBA guard Tyrese Haliburton, who had missed 16 games since suffering a left hamstring strain on Oct. 26 in Milwaukee.",
+    "Haliburton only played 15 minutes in the first half as the Blue & Gold ease him back into the lineup, but was productive in his limited time on the court, tallying 12 points, six assists, and zero turnovers while going 3…",
+    "Cleveland led by as many as 13 points in the first half and by eight at halftime, but Indiana erupted for 38 points in the third quarter and then limited the Cavs to just 16 points in the final frame to pull away for the…",
+    "All-Star forward Pascal Siakam led the way with a season-high 38 points, going 17-for-23 from the field and 3-for-6 from 3-point range.",
+    "The Pacers' bench was also excellent, outscoring Cleveland's reserves 58-24 with Kelly Oubre Jr. (17 points, 3-for-7 from 3-point range), T.J.",
+    "McConnell (14 points and six assists), and Larry Nance Jr. (11 points and six rebounds) all scoring in double figures."
+   ],
+   "quotes": []
+  },
   {
    "source": "UTA 公式（nba.com）",
    "team": "UTA",
@@ -73,6 +900,39 @@
    ]
   },
   {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/rewind-pacers-cavaliers-261201",
+   "url": "https://www.nba.com/pacers/news/rewind-pacers-cavaliers-261201",
+   "canonical_url": "https://pacers.com/news/rewind-pacers-cavaliers-261201",
+   "title": "Game Rewind: Pacers 124, Cavaliers 107",
+   "author": "Madie Chandler-Donahue",
+   "published_utc": "2026-12-02T04:17:00Z",
+   "tags": [
+    "2026-27 Game Rewind"
+   ],
+   "summary": "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena",
+   "facts": [
+    "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena Game Recap Pascal Siakam recorded his third 30-point game of the season, and the Pacers snapped a two game losing streak as they defeated the Cleveland Cavaliers, 124-107.",
+    "Indiana reinstated star point guard Tyrese Haliburton into the lineup on Tuesday following a 16-game absence due to a hamstring strain.",
+    "For the first time since October 25 of this season, Indiana sent its full-strength starting lineup onto the floor together.",
+    "The last time the Pacers and Cavaliers met this season, Harden had a season-high 51 points.",
+    "Indiana fell into an early 6-point hole after opening the game 1-for-5 from the free throw line, 16-10, by the 7-minute mark of the first quarter.",
+    "Cleveland led by as many as 12 points through the first nine minutes of action, but the Pacers cut the lead back down to single digits with two minutes remaining in the opening frame.",
+    "Pascal Siakam’s 11 first quarter points gave the Blue and Gold a lift as they cut the lead down to eight points with 30 seconds left in the first quarter.",
+    "Cavaliers’ rookie Meleek Thomas knocked down a triple to close the quarter, and Indiana trailed by 11 heading into the second, 20-31."
+   ],
+   "quotes": [
+    "Glad to be back out here. A lot to get better at, a lot to work on…shoutout to my teammates, they played unbelievably in the second half.",
+    "Things didn’t start out particularly great this game, but we just kept talking about hanging in there, working each possession, trying to get some traction, some leverage.",
+    "[It’s] great to have Tyrese back. Very uplifting, even if it's just for one half. But I thought he played well. He looks great. The game is different when he's out there, and you know we'll build on i…",
+    "He runs the team. The game has a different flow and essence to it offensively, and you know defensively they were coming after him early, and he fought hard and you can tell that he's stronger."
+   ]
+  },
+  {
    "source": "MIA 公式（nba.com）",
    "team": "MIA",
    "team_ja": "ヒート",
@@ -103,36 +963,37 @@
    "quotes": []
   },
   {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
+   "source": "CHI 公式（nba.com）",
+   "team": "CHI",
+   "team_ja": "ブルズ",
+   "team_id": 1610612741,
    "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/game-rewind-pacers-124-cavaliers-107-2",
-   "url": "https://www.nba.com/pacers/news/game-rewind-pacers-124-cavaliers-107-2",
-   "canonical_url": "https://pacers.com/news/game-rewind-pacers-124-cavaliers-107-2",
-   "title": "Game Rewind: Pacers 124, Cavaliers 107",
-   "author": "Madie Chandler-Donahue",
-   "published_utc": "2026-12-02T01:17:41Z",
+   "key": "https://www.nba.com/bulls/news/bulls-rally-from-17-point-deficit-to-defeat-knicks-for-fourth-straight-victory",
+   "url": "https://www.nba.com/bulls/news/bulls-rally-from-17-point-deficit-to-defeat-knicks-for-fourth-straight-victory",
+   "canonical_url": "https://bulls.com/news/bulls-rally-from-17-point-deficit-to-defeat-knicks-for-fourth-straight-victory",
+   "title": "Bulls rally from 17-point deficit to defeat Knicks for fourth straight victory",
+   "author": "Sam Smith",
+   "published_utc": "2026-12-02T01:35:17Z",
    "tags": [
-    "2026-27 Game Rewind"
+    "Game Recap",
+    "Sam Smith"
    ],
-   "summary": "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena",
+   "summary": "Maybe come back when you’ve got six of those.",
    "facts": [
-    "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena Game Recap Pascal Siakam recorded his third 30-point game of the season, and the Pacers snapped a two game losing streak as they defeated the Cleveland Cavaliers, 124-107.",
-    "Indiana reinstated star point guard Tyrese Haliburton into the lineup on Tuesday following a 16-game absence due to a hamstring strain.",
-    "For the first time since October 25 of this season, Indiana sent its full-strength starting lineup onto the floor together.",
-    "The last time the Pacers and Cavaliers met this season, Harden had a season-high 51 points.",
-    "Indiana fell into an early 6-point hole after opening the game 1-for-5 from the free throw line, 16-10, by the 7-minute mark of the first quarter.",
-    "Cleveland led by as many as 12 points through the first nine minutes of action, but the Pacers cut the lead back down to single digits with two minutes remaining in the opening frame.",
-    "Pascal Siakam’s 11 first quarter points gave the Blue and Gold a lift as they cut the lead down to eight points with 30 seconds left in the first quarter.",
-    "Cavaliers’ rookie Meleek Thomas knocked down a triple to close the quarter, and Indiana trailed by 11 heading into the second, 20-31."
+    "Perhaps not exactly the message the Bulls sent the defending NBA champion New York Knicks Tuesday in a 123-117 Bulls win.",
+    "But in outplaying and outmaneuvering the Knicks most of the game, especially in the fourth quarter home stretch and overcoming a 17-point second half deficit, the Bulls maybe didn’t move themselves into title contention …",
+    "And not Nov. 13 when they began this reversal.",
+    "It’s been impressive with a win last week against Cleveland, whom the Bulls host again Thursday, and now the smug champs, who took an 88-71 third quarter lead.",
+    "Which was then taken away not only with a 37-27 Bulls fourth quarter.",
+    "Hawkins, who was a shot maker for the 2023 UConn NCAA champions and No. 14 pick in that draft by then-Pelicans executive Bryson Graham’s New Orleans Pelicans, is an exceptionally fast, quick-draw Waco Kid-like shooter.",
+    "A Brunson miss and Jose Alvarado turnover later, Hawkins made another for a 112-104 Bulls lead with 4:43 left.",
+    "So it was not surprising the Bulls were the aggressors, 23 free throw attempts to nine for the Knicks."
    ],
    "quotes": [
-    "Glad to be back out here. A lot to get better at, a lot to work on…shoutout to my teammates, they played unbelievably in the second half.",
-    "Things didn’t start out particularly great this game, but we just kept talking about hanging in there, working each possession, trying to get some traction, some leverage.",
-    "[It’s] great to have Tyrese back. Very uplifting, even if it's just for one half. But I thought he played well. He looks great. The game is different when he's out there, and you know we'll build on i…",
-    "He runs the team. The game has a different flow and essence to it offensively, and you know defensively they were coming after him early, and he fought hard and you can tell that he's stronger."
+    "We had to look in the mirror and figure out who we are as a team. And what are you without trials and tribulations?",
+    "We had to take a step back and look in the mirror and figure it out, and that’s what we did. We’re sharing the ball, we’re more connected. I keep saying, ‘We were a new team.’ I knew it would happen.",
+    "is stronger than the doubt in us.",
+    "Early on the season was tough,"
    ]
   },
   {
@@ -271,7 +1132,12 @@
    "title": "Mavericks-Magic preview: Dusty May using the eye test as much as analytics",
    "author": "Eddie Sefko",
    "published_utc": "2026-12-01T21:44:06Z",
-   "tags": [],
+   "tags": [
+    "dallas mavericks",
+    "Daniel Gafford",
+    "Max Chrisite",
+    "nba"
+   ],
    "summary": "The best news the Mavericks woke up to on Tuesday was the realization that they won’t have to see the Boston Celtics again this season.",
    "facts": [
     "Two losses by a combined 61 points in the span of 16 days is enough.",
@@ -460,9 +1326,9 @@
     "Chicago Bulls",
     "Game Notes"
    ],
-   "summary": "December 1, 2026 8:00 PM ET | Madison Square Garden (New York, NY) | Game 21; Away Game 9",
+   "summary": "December 1, 2026 8:00 PM ET | Game 21; Away Game 9",
    "facts": [
-    "December 1, 2026 8:00 PM ET | Madison Square Garden (New York, NY) | Game 21; Away Game 9 TV: MSGN/NBC/Peacock | Radio: SiriusXM This Day in Knicks History December 1, 1990: Patrick Ewing scores 50 points (22-31 FG, 6-6 …",
+    "December 1, 2026 8:00 PM ET | Game 21; Away Game 9 TV: MSGN/NBC/Peacock | Radio: SiriusXM This Day in Knicks History December 1, 1990: Patrick Ewing scores 50 points (22-31 FG, 6-6 FT) and grabs 15 rebounds in a 113-96 w…",
     "December 1, 2000: Jeff Van Gundy notches his 200th career head coaching victory as Knicks win in Chicago 91-86.",
     "CHI: New York (11/4/26) -- The New York Knicks defeated the Chicago Bulls, 135-105.",
     "Jalen Brunson led New York with 33 points on 58.8-percent shooting, four assists and two rebounds.",
@@ -1219,591 +2085,6 @@
     "I’ve never had a Will (Hardy),",
     "I’ve never had a coach like that. To be able to see and recognize the skill set I have and that it’s not necessarily one way… I can do multiple things and I’m trying to do whatever to help the team wi…"
    ]
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-lose-to-raptors-on-sunday",
-   "url": "https://www.nba.com/nuggets/news/nuggets-lose-to-raptors-on-sunday",
-   "canonical_url": "https://nuggets.com/news/nuggets-lose-to-raptors-on-sunday",
-   "title": "Nuggets lose to Raptors on Sunday",
-   "author": "Matt Brooks",
-   "published_utc": "2026-11-30T05:03:00Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets lost to the Toronto Raptors, 118-105.",
-   "facts": [
-    "The Denver Nuggets lost to the Toronto Raptors, 118-105.",
-    "The game remained even for most of Sunday, but the Raptors pulled away at the end of the game by outscoring the Nuggets, 15-4, in the clutch.",
-    "They made just 43.8 percent of their total and 23.3 percent of their three-pointers.",
-    "Nikola Jokić paced the Nuggets with 24 points on 9-of-14 shooting from the field, eight rebounds, four assists, and two steals.",
-    "Julian Strawther paced the reserves with 12 points."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "MEM 公式（nba.com）",
-   "team": "MEM",
-   "team_ja": "グリズリーズ",
-   "team_id": 1610612763,
-   "kind": "feature",
-   "key": "https://www.nba.com/grizzlies/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
-   "url": "https://www.nba.com/grizzlies/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
-   "canonical_url": "https://grizzlies.com/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
-   "title": "Grizzlies Comeback Falls Short, Drop to Lakers 103–95",
-   "author": "Memphis Grizzlies",
-   "published_utc": "2026-11-30T05:00:00Z",
-   "tags": [
-    "Pressroom"
-   ],
-   "summary": "MEMPHIS. Tenn. - The Memphis Grizzlies (15-6) were defeated by the Los Angeles Lakers (16-4) 103-95 on Sunday at FedExForum. Memphis snapped a three-game winning streak and a season-high three-game home winning streak.",
-   "facts": [
-    "Tenn. - The Memphis Grizzlies (15-6) were defeated by the Los Angeles Lakers (16-4) 103-95 on Sunday at FedExForum.",
-    "Cedric Coward recorded his sixth double-double of the season with 16 points and a season-high 13 rebounds.",
-    "Kris Murray scored a season-high 15 points in 33 minutes in his fourth consecutive start.",
-    "Isaiah Stewart and Taylor Hendricks both scored 14 points off the bench to help the Grizzlies' reserves outscore the Lakers' second unit 39-18.",
-    "Luka Dončić led Los Angeles with 38 points, including 10 in the fourth quarter.",
-    "Dončić who registered his fourth straight 30-point performance against the Grizzlies, scored or assisted on the Lakers' final 15 points after the Grizzlies rallied to tie the game at 88.",
-    "Austin Reaves scored 27 points and shot 14-of-16 from the free throw line.",
-    "Walker Kessler double-doubled with 11 points and 16 rebounds, including eight offensive boards."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-dominate-the-offensive-glass-to-gut-out-road-win-over-detroit-pistons-20261129",
-   "url": "https://www.nba.com/magic/news/orlando-magic-dominate-the-offensive-glass-to-gut-out-road-win-over-detroit-pistons-20261129",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-dominate-the-offensive-glass-to-gut-out-road-win-over-detroit-pistons-20261129",
-   "title": "Orlando Magic Dominate the Offensive Glass to Gut Out Road Win Over Detroit Pistons",
-   "author": "Josh Cohen",
-   "published_utc": "2026-11-30T02:34:27Z",
-   "tags": [
-    "Game Recap",
-    "Josh Cohen",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "DETROIT - The Detroit Pistons, as the Orlando Magic know very well having played against them in a grueling seven-game playoff series last year as well as last week in an NBA Cup game at Kia Center, have an incredible defense. They are hounding, suffocating and, at least in this era, as physical as it gets.",
-   "facts": [
-    "The Magic were relentless on the offensive glass, accumulating 20 of them.",
-    "That forced the Pistons to expend even more time and energy on defense and thus have less of it on offense, as Orlando earned some revenge with a 108-101 victory at Little Caesars Arena.",
-    "That made up for the things they didn’t do well, which included turning it over 21 times for 21 Detroit points and giving up 22 Pistons fast break points.",
-    "Wagner, who played his college ball in nearby Ann Arbor at the University of Michigan, had another splendid game with 31 points, seven rebounds and seven assists, while Desmond Bane scored 27 and Jalen Suggs, just as he …",
-    "Anthony Black returned to action after missing last game with back soreness and finished with seven points and five assists off the bench.",
-    "Isaiah Joe, who’s been carrying the Pistons offensively lately with Cade Cunningham still recovering from his knee injury, came off the bench and poured in 23 points, while Paul Reed and Ron Holland II each finished with…",
-    "One of the biggest ones came with the Magic ahead by four with about 52 seconds left when Wendell, as he’s done several times in close games down the stretch in his career, pulled one down off a Wagner shot that was bloc…",
-    "They’ll be looking for their straight victory when they visit the Dallas Mavericks on Wednesday at 8 p.m."
-   ],
-   "quotes": [
-    "Obviously we played a two-big lineup most of the game. That’s been very effective for us and that’s been a point of emphasis from the coaches. I thought we did a good job executing.",
-    "That was the difference in the game,",
-    "We talk about opportunity battle just about every timeout…We definitely had some timely ones down the stretch."
-   ]
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "feature",
-   "key": "https://www.nba.com/pelicans/news/trail-blazers-112-pelicans-109-trey-murphy-30-points-postgame-wrap",
-   "url": "https://www.nba.com/pelicans/news/trail-blazers-112-pelicans-109-trey-murphy-30-points-postgame-wrap",
-   "canonical_url": "https://pelicans.com/news/trail-blazers-112-pelicans-109-trey-murphy-30-points-postgame-wrap",
-   "title": "Trail Blazers 112, Pelicans 109: Trey Murphy 30 points | Postgame wrap",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-11-30T02:04:32Z",
-   "tags": [],
-   "summary": "In an attempt to register consecutive road wins for the first time this season, New Orleans built a 15-point lead early in the fourth quarter Sunday and had an opportunity to beat Portland in the final seconds. The Trail Blazers used a momentous surge to gain an edge on the scoreboard, then held on when forward Trey Murphy’s deep three-point shot from the left wing misfired, with a chance to put t…",
-   "facts": [
-    "In an attempt to register consecutive road wins for the first time this season, New Orleans built a 15-point lead early in the fourth quarter Sunday and had an opportunity to beat Portland in the final seconds.",
-    "New Orleans was up 90-75 after scoring the fourth quarter’s first eight points, before Portland closed the night with a 37-19 advantage, spoiling big games from Murphy (season-high 30 points), Jordan Poole (23 points) an…",
-    "Former Trail Blazers forward Trendon Watford (10 points, two steals, two blocks) also was instrumental in the Pelicans enjoying a 59-50 edge in the middle quarters.",
-    "The Pelicans held the Clippers to just 104 points in a Friday win, then limited the Blazers to 25 points apiece in each of the first three quarters Sunday.",
-    "Up 15 (points), we have to run our execution sets.",
-    "However, the Pelicans struggled even more from the floor at 35.2 percent. 17: New Orleans steals, led by six from point guard Jeremiah Fears.",
-    "Four teammates snared two steals apiece. 75: Total free throws shot by the two teams, making Sunday's conference game an extremely long contest in Moda Center.",
-    "Shooting 35/41 on foul shots gave New Orleans' offense a needed boost."
-   ],
-   "quotes": [
-    "I thought we gave ourselves an opportunity to win this game,",
-    "It comes down to the small things within the game. A rebound here, a communication level here, the shot-quality we get on the other end, depending on time and score of the game. Up 15 (points), we hav…"
-   ]
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "quotes",
-   "key": "https://www.nba.com/jazz/news/utah-jazz-112-phoenix-suns-105-key-takeaways",
-   "url": "https://www.nba.com/jazz/news/utah-jazz-112-phoenix-suns-105-key-takeaways",
-   "canonical_url": "https://utahjazz.com/news/utah-jazz-112-phoenix-suns-105-key-takeaways",
-   "title": "Utah Jazz 112, Phoenix Suns 105: Key Takeaways",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-11-30T01:25:39Z",
-   "tags": [
-    "Jusuf Nurkić",
-    "Keyonte George",
-    "Utah Jazz",
-    "Will Hardy"
-   ],
-   "summary": "The Utah Jazz have suffered through late-game growing pains throughout the 2026-27 season.",
-   "facts": [
-    "The Utah Jazz have suffered through late-game growing pains throughout the 2026-27 season.",
-    "However, this time the Jazz were able to execute on both ends of the floor to secure a 112-105 home win at the Delta Center.",
-    "In a tight contest that featured 13 ties and 15 lead changes, Utah came out on top.",
-    "Jusuf Nurkić provided a triple-double in his second game of the season (10 points, 13 assists, 13 rebounds), Keyonte George dropped 32 points, and Utah was on fire from deep (19-of-35) in the win.",
-    "And yet, Sunday’s game often came down to timely stops on the defensive end, where the Jazz held Phoenix’s top-10 offense in check.",
-    "The Bosnian big man scored or assisted on all 16 of those points to begin the game, with Utah’s perimeter players benefitting from Nurkić’s playmaking.",
-    "Darryn Peterson was dialed in during the opening frame with 11 points on 4-of-5 shooting, as the home team knocked down threes and built an eight-point advantage.",
-    "However, Phoenix kept pace as a result of continuous trips to the free-throw line (10-of-10 in the frame)."
-   ],
-   "quotes": [
-    "I’m really happy for the team,",
-    "For them to come out after the last game and dig in… it was another close game and we made some big plays down the stretch.",
-    "The guys are dug in. Their ability to dig in in the fourth quarter, to stay focused and compete, we were able to get a better result. Their process in terms of execution on both sides of the ball rema…",
-    "That’s who we want to be,"
-   ]
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-celtics-preview-mavs-are-one-of-the-nbas-hottest-teams",
-   "url": "https://www.nba.com/mavs/news/mavericks-celtics-preview-mavs-are-one-of-the-nbas-hottest-teams",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-celtics-preview-mavs-are-one-of-the-nbas-hottest-teams",
-   "title": "Mavericks-Celtics preview: Mavs are one of the NBA's hottest teams",
-   "author": "Dwain Price",
-   "published_utc": "2026-11-30T01:16:24Z",
-   "tags": [
-    "Cooper Flagg",
-    "dallas mavericks",
-    "kyrie irving",
-    "nba"
-   ],
-   "summary": "The last time the Dallas Mavericks lost a game was on Nov. 15 when they tripped and fell on the road to the Boston Celtics by a wide 131-94 margin.",
-   "facts": [
-    "The last time the Dallas Mavericks lost a game was on Nov. 15 when they tripped and fell on the road to the Boston Celtics by a wide 131-94 margin.",
-    "That disjointed 37-point beatdown was the finale of a three-game trip that also saw the Mavs lose to Minnesota (133-94) and to a short-handed Cleveland squad (127-117).",
-    "Last Sunday the Mavs started in Utah and opened up an 18-point lead in the fourth quarter.",
-    "One thing led to another, and suddenly the Jazz were hoisting up a three-point shot at the buzzer for the win, but that shot missed and the Mavs escaped Utah with a slim 116-114 victory.",
-    "Two days later in Denver, the Mavs surprisingly manhandled the Nuggets, 120-101.",
-    "And on Friday, they trailed the Phoenix Suns on the road, 92-71, with 1:48 remaining in the third quarter.",
-    "But instead of packing it in on the final game of a weeklong trip that lasted through Thanksgiving Day, the Mavs outscored the Suns, 42-17, the balance of the game and prevailed, 113-109.",
-    "Dallas is now 1-3 this season in games in which Irving did not play."
-   ],
-   "quotes": [
-    "I think just their commitment to improving has been the biggest reason we’re better than we were 14 days ago,",
-    "I think their commitment to getting better physically and mentally are why we’re a better team than we were 14 days ago.",
-    "When we went back and looked at (the Phoenix game) we weren’t playing much worse when we were down,",
-    "Some of it was because our defense wasn’t active enough. And then in the second half, they missed some shots by real shooters, and we started making some shots."
-   ]
-  },
-  {
-   "source": "MIA 公式（nba.com）",
-   "team": "MIA",
-   "team_ja": "ヒート",
-   "team_id": 1610612748,
-   "kind": "quotes",
-   "key": "https://www.nba.com/heat/news/coups-takeaways-clutch-win-cavaliers-mitchell-harden-antetokounmpo-thompson",
-   "url": "https://www.nba.com/heat/news/coups-takeaways-clutch-win-cavaliers-mitchell-harden-antetokounmpo-thompson",
-   "canonical_url": "https://heat.com/news/coups-takeaways-clutch-win-cavaliers-mitchell-harden-antetokounmpo-thompson",
-   "title": "Coup’s Takeaways: HEAT Earn Another Clutch Win As Team Effort Closes Out Cavaliers",
-   "author": "Couper Moorhead",
-   "published_utc": "2026-11-30T00:03:22Z",
-   "tags": [
-    "Coups Takeaways",
-    "News",
-    "Trending"
-   ],
-   "summary": "1. Much like Miami’s win in New York on Friday, it wasn’t a perfect game, but Miami again did everything they needed to do in the clutch to earn another quality win.",
-   "facts": [
-    "Bobby Portis Jr. was a late insertion into the starting lineup as Giannis Antetokounmpo was labeled questionable to play with Achilles discomfort, starting this game off on the odd foot as Antetokounmpo eventually return…",
-    "The HEAT are one of the very best three-point shooting teams in the league in first quarters – something we’ve seen out of them in the past – and that continued today as they opened 5-of-6, with hits from both Ryan Conwe…",
-    "It all had the rhythm you often see from Sunday afternoon games – a little disjointed, a little stop and start, awkward turnovers going both ways – but Cleveland started to slowly eat into what had become an 11-point Mia…",
-    "Cavaliers up, 58-56, at the break, despite shooting just 3-of-15 from deep – Miami holding the free-throw advantage but Cleveland ahead in the paint despite plenty of downhill work from Antetokounmpo.",
-    "Two more threes later, Miami was up double digits once again, up to 9-of-15 from deep overall.",
-    "Then it was one on another Donovan Mitchell (27 points on 21 shots) three, Allen to the line after a turnover grab the lead back – a 14-1 run to that point.",
-    "Back and forth from there, Cleveland still hot from three with Antetokounmpo due to return after a timeout, Miami down two midway through the period.",
-    "Then it was the Cavaliers up six, turnovers getting in Miami’s way, a three-shot trip to the line for Klay Thompson preventing things from getting out of hand before Larsson (game-high plus-22) nailed a three, on a Davio…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NYK 公式（nba.com）",
-   "team": "NYK",
-   "team_ja": "ニックス",
-   "team_id": 1610612752,
-   "kind": "feature",
-   "key": "https://www.nba.com/knicks/news/knicks-vs-heat-game-notes-november-29-2026",
-   "url": "https://www.nba.com/knicks/news/knicks-vs-heat-game-notes-november-29-2026",
-   "canonical_url": "https://knicks.com/news/knicks-vs-heat-game-notes-november-29-2026",
-   "title": "Knicks vs Hawks Game Notes | November 29, 2026",
-   "author": "nykcmulqueen",
-   "published_utc": "2026-11-29T23:49:35Z",
-   "tags": [
-    "Atlanta Hawks",
-    "Game Notes"
-   ],
-   "summary": "November 29, 2026 6:00 PM ET | Madison Square Garden (New York, NY) | Game 20; Home Game 12",
-   "facts": [
-    "November 29, 2026 6:00 PM ET | Madison Square Garden (New York, NY) | Game 20; Home Game 12 TV: MSGN | Radio: SiriusXM This Day in Knicks History November 29, 1989: Patrick Ewing scores 44 points and grabs 24 rebounds in…",
-    "November 29, 2008: Knicks defeat Golden State 138-125 at Madison Square Garden, behind a franchise-record breaking 22-assist performance by Chris Duhon.",
-    "Duhon surpasses Richie Guerin’s 50-year-old mark (21 assists) set on Dec. 12, 1958.",
-    "David Lee adds 37 points and grabs 21 rebounds for the Knicks first 30/20 game since 1997 (Patrick Ewing).",
-    "Al Harrington records 36 points and 12 rebounds, giving the Knicks two 30/10 players for the first time since March 15, 1967 (Walt Bellamy, 32/22, Willis Reed, 31/21).",
-    "ATL: Atlanta (4/6/26) – The New York Knicks defeated the Atlanta Hawks, 108-105.",
-    "Jalen Brunson recorded 30 points, 13 assists, three rebounds and two steals.",
-    "Karl-Anthony Towns recorded 21 points on 75.0-percent shooting, 12 rebounds, six assists, two steals and one block."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "feature",
-   "key": "https://www.nba.com/celtics/news/gamerecap-keys-20261129-bossas",
-   "url": "https://www.nba.com/celtics/news/gamerecap-keys-20261129-bossas",
-   "canonical_url": "https://celtics.com/news/gamerecap-keys-20261129-bossas",
-   "title": "Keys to the Game: Spurs 126, Celtics 105",
-   "author": "Marc D'Amico",
-   "published_utc": "2026-11-29T23:28:30Z",
-   "tags": [
-    "Keys to the Game",
-    "Postgame",
-    "Regular Season"
-   ],
-   "summary": "Jayson Tatum kept the Celtics afloat during the third quarter with 15 points that helped them stay within six points of the league-leading San Antonio Spurs heading into the final quarter.",
-   "facts": [
-    "Key Moment Jayson Tatum kept the Celtics afloat during the third quarter with 15 points that helped them stay within six points of the league-leading San Antonio Spurs heading into the final quarter.",
-    "Boston managed just four points during the first six minutes of the final period, all while the Spurs poured in 19 on 8-for-12 shooting to pull ahead by 21 points.",
-    "Tatum never returned because of how quickly the game had gotten out of hand.",
-    "The Spurs closed out with a 126-105 victory.",
-    "Tatum finished the contest with Boston’s statistical triple-crown for the night by leading the team in points (23), rebounds (seven) and assists (seven).",
-    "No other player on the team scored more than 14.",
-    "He scored 15 points during the third, meaning that he scored more during that individual quarter than any of his teammates scored in the entire game.",
-    "Box Score Nuggets The Celtics were outscored 66-46 during the second half.Jayson Tatum led the Celtics in points (23), rebounds (seven) and assists (seven).Victor Wembanyama went off for 40 points, 10 rebounds, seven blo…"
-   ],
-   "quotes": [
-    "I just think those margins of the turnovers, the free throws and the offensive rebounds. Coming out of that, I think, in the second half, that was kind of what opened up the game, and once you open up…"
-   ]
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "feature",
-   "key": "https://www.nba.com/celtics/news/game-recap-keys-20261118",
-   "url": "https://www.nba.com/celtics/news/game-recap-keys-20261118",
-   "canonical_url": "https://celtics.com/news/game-recap-keys-20261118",
-   "title": "Keys to the Game: Nuggets 105, Celtics 101",
-   "author": "Marc D'Amico",
-   "published_utc": "2026-11-29T23:26:57Z",
-   "tags": [
-    "Keys to the Game",
-    "Postgame",
-    "Regular Season"
-   ],
-   "summary": "It was only fitting that a wild game in Denver finished with a wild ending.",
-   "facts": [
-    "Neemias Queta put Boston in position to grab an impressive road win by snagging a putback layup with 1:06 remaining to push the C’s ahead 101-100.",
-    "White gave his defender a pump fake, took one dribble and stepped to his left and found himself wide open for a go-ahead 3-point attempt.",
-    "Jokic pushed the ball up the court and eventually stepped into a pick-and-pop with Jamal Murray at the top of the 3-point arc.",
-    "Murray then quickly drained a pullup jumper over Neemias Queta for a three-point lead with 6.4 seconds left.",
-    "While facing off against three-time MVP Nikola Jokic, Queta delivered an impressive 17-point, 10-rebound double-double for the Celtics.",
-    "Of those team-high 10 rebounds, seven of them were grabbed at the offensive end of the court to set a new season high in that category.",
-    "That player was Jayson Tatum, with eight total boards.Each team committed at least 16 turnovers, and each team scored at least 21 points off of the opponent's turnovers.Tatum and Nikola Jokic tied for the game high in sc…",
-    "The rest of the team combined to make just two.Paul George fouled out of the game in 22 minutes of action."
-   ],
-   "quotes": [
-    "I thought we were great in the fourth-quarter offense. It was the third quarter that I thought we [struggled]."
-   ]
-  },
-  {
-   "source": "LAC 公式（nba.com）",
-   "team": "LAC",
-   "team_ja": "クリッパーズ",
-   "team_id": 1610612746,
-   "kind": "feature",
-   "key": "https://www.nba.com/clippers/news/clippers-vs-warriors-preview-2026-11-29",
-   "url": "https://www.nba.com/clippers/news/clippers-vs-warriors-preview-2026-11-29",
-   "canonical_url": "https://clippers.com/news/clippers-vs-warriors-preview-2026-11-29",
-   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs. Warriors",
-   "author": "LAClippers",
-   "published_utc": "2026-11-29T20:00:00Z",
-   "tags": [
-    "2026-27 Season",
-    "Brandon Ingram",
-    "Broadcast Information",
-    "Brook Lopez",
-    "Clippers Basketball",
-    "Clippers Matchup",
-    "Darius Garland",
-    "Derrick Jones Jr."
-   ],
-   "summary": "Last Matchup: 11/01/2026 | LAC 112 – GSW 124 | Hachimura: 24 PTS – Lendeborg: 37 PTDarius Garland has 749 points and 239 assists in 37 career games with the Clippers. With one point tonight, he would tie Chris Paul as the fastest player to reach 750 points and 200 assists with the Clippers (38 games).This will be the 45th all-time meeting (including playoffs) between Ty Lue and Steve Kerr as head …",
-   "facts": [
-    "GOLDEN STATE WARRIORS FIVE THINGS TO KNOW Last Matchup: 11/01/2026 | LAC 112 – GSW 124 | Hachimura: 24 PTS – Lendeborg: 37 PTDarius Garland has 749 points and 239 assists in 37 career games with the Clippers.",
-    "With one point tonight, he would tie Chris Paul as the fastest player to reach 750 points and 200 assists with the Clippers (38 games).This will be the 45th all-time meeting (including playoffs) between Ty Lue and Steve …",
-    "Kerr holds a 23-21 advantage overall , but Lue has taken 10 of the last 12 in the series.The Clippers are shooting 38.5% from three in the first half this season, third best in the NBA behind Memphis (38.8%) and Phoenix …",
-    "They are led by Derrick Jones Jr. at 51.4% (18/35) , tied for third best among players with at least 35 attempts.Brandon Ingram has scored at least 15 points and pulled down a t least five rebounds in all three games wit…",
-    "Only four players have done that in each of their first four games with the Clippers franchise : Isaac Austin ( eight straight), Terry Cummings (eight), Kawhi Leonard (seven) and Don May (four).BONUS: Brook Lopez was a t…",
-    "The Clippers gave up 51 points in 28 minutes with Lo pez on the court but allowed 54 points in the 20 minutes where he sat.",
-    "This season, the Clippers have a 108.6 defensive rating with Lopez on the court compared to 119.4 with him on the bench. 26-27 OPPONENT COMPARISON"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "MIN 公式（nba.com）",
-   "team": "MIN",
-   "team_ja": "ティンバーウルブズ",
-   "team_id": 1610612750,
-   "kind": "injury",
-   "key": "https://www.nba.com/timberwolves/news/jaylen-clark-injury-update-2",
-   "url": "https://www.nba.com/timberwolves/news/jaylen-clark-injury-update-2",
-   "canonical_url": "https://timberwolves.com/news/jaylen-clark-injury-update-2",
-   "title": "Jaylen Clark Injury Update",
-   "author": "Minnesota Timberwolves",
-   "published_utc": "2026-11-29T19:03:33Z",
-   "tags": [
-    "Press Release"
-   ],
-   "summary": "Minneapolis/St. Paul – The Minnesota Timberwolves today announced the following injury update on guard Jaylen Clark, who has missed the last seven games with a right hamstring strain:",
-   "facts": [
-    "Paul – The Minnesota Timberwolves today announced the following injury update on guard Jaylen Clark, who has missed the last seven games with a right hamstring strain: Clark is progressing well throughout his rehabilitat…",
-    "He will be re-evaluated in 10 days, and further updates of his progress will be provided when available."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "feature",
-   "key": "https://www.nba.com/celtics/news/gamepreview-20261129-bossas",
-   "url": "https://www.nba.com/celtics/news/gamepreview-20261129-bossas",
-   "canonical_url": "https://celtics.com/news/gamepreview-20261129-bossas",
-   "title": "11/29 Game Preview: Celtics at Spurs",
-   "author": "Boston Celtics",
-   "published_utc": "2026-11-29T17:19:24Z",
-   "tags": [
-    "Game Preview",
-    "Pregame",
-    "Regular Season"
-   ],
-   "summary": "Two of the NBA's top teams and a handful of its best young players will close out Thanksgiving weekend when the San Antonio Spurs host the Boston Celtics on Sunday afternoon.",
-   "facts": [
-    "The Spurs carry the Western Conference's top record (16-4) into the matchup after roaring back from 20 points down in the second quarter to beat the Los Angeles Lakers 99-96 on Friday to secure a spot in the NBA Cup quar…",
-    "San Antonio rallied to tie the game by holding the Lakers to 25% shooting and 14 points in the third quarter.",
-    "San Antonio was bolstered by the return of guards Dylan Harper and De'Aaron Fox from hip and shin injuries, respectively.",
-    "Harper scored 14 points off the bench and Fox had 12.",
-    "Jayson Tatum led the Celtics with 20 points and nine rebounds but committed a pivotal turnover with 3.8 seconds left and the Celtics trailing by two.",
-    "Neemias Queta added 11 points and grabbed a career-high 22 rebounds for Boston.",
-    "Derrick White scored 13 points, and Payton Pritchard contributed 10.",
-    "The Celtics committed 26 turnovers in all, leading to 26 points for Atlanta."
-   ],
-   "quotes": [
-    "We just were much sharper, not a drastic adjustment or something that we changed drastically,",
-    "I think just some better execution in some ways and more discipline.",
-    "I liked how my guys reacted,",
-    "It just showed character. We just said we gotta find our energy, be on our front foot, which we weren't in the first half. New challenges every time, every season. We handled that one the right way."
-   ]
-  },
-  {
-   "source": "CHI 公式（nba.com）",
-   "team": "CHI",
-   "team_ja": "ブルズ",
-   "team_id": 1610612741,
-   "kind": "feature",
-   "key": "https://www.nba.com/bulls/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
-   "url": "https://www.nba.com/bulls/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
-   "canonical_url": "https://bulls.com/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
-   "title": "Bulls outlast Pacers 108-107 behind Tre Jones and Matas Buzelis",
-   "author": "Sam Smith",
-   "published_utc": "2026-11-29T17:00:41Z",
-   "tags": [
-    "Game Recap",
-    "Sam Smith"
-   ],
-   "summary": "Maybe we should just consider Tre Jones the happy warrior.",
-   "facts": [
-    "Because with a smile like the Cat in the Hat that belies the mischief he creates on the basketball court, the Bulls just love this guy who, on Saturday, spread that smile around Bulls world with 19 points and eight assis…",
-    "And then even vital defensive plays in the closing seconds in his first start of the season to help lead the Bulls to a 108-107 victory over the Indiana Pacers.",
-    "It was the sixth win in the last nine games for the Bulls, now 7-12, 10th in the Eastern Conference and escaping the gloom of those first few grim weeks.",
-    "Matas Buzelis with 22 points led the Bulls from a 17-point deficit while Jones, starting for the injured Josh Giddey, and Buddy Hield for the injured Norman Powell both scored 19 points.",
-    "Jordan Hawkins added 10 points off the bench, all in the fourth quarter, and often in concert playing sweet string music on the court with rookie Dailyn Swain.",
-    "But with an assertive second quarter from Buzelis with 11 points, including seven straight after the Pacers took that big early lead.",
-    "Like with 37 seconds left and the Bulls leading 108-107 after a Donovan Mitchell like over-the-top, crossover layup score from Buzelis, the Pacers went hunting small game.",
-    "His long three clanged and trickled out of bounds, giving the Pacers a last chance for a win trailing by a point with 13.9 seconds left."
-   ],
-   "quotes": [
-    "Tre was unbelievable again,",
-    "He (Jones) is just so fast,",
-    "He’s a dawg, plain and simple,",
-    "Plays so hard. He attacks…For a guy at his height (six foot, cough, cough) you have to be a dawg or you won’t be in the league. He’s mastered that. He attacks angles so well; probably has one of the b…"
-   ]
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-play-raptors-on-sunday",
-   "url": "https://www.nba.com/nuggets/news/nuggets-play-raptors-on-sunday",
-   "canonical_url": "https://nuggets.com/news/nuggets-play-raptors-on-sunday",
-   "title": "Nuggets play Raptors on Sunday",
-   "author": "Matt Brooks",
-   "published_utc": "2026-11-29T15:04:01Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets play the Toronto Raptors for the second and final time this season.",
-   "facts": [
-    "INJURY REPORT Denver: DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Two-Way Assignment) Cam Whitmore — OUT (G League Two-Way Assignment) Toronto: RJ Barrett — OUT (Right Hamstring Strain) Nate…",
-    "They defeated the Utah Jazz and won, 120-107, on Friday in their final Emirates NBA Cup game.",
-    "Jamal Murray led the team with 36 points on 12-of-20 shooting from the field, 3-of-6 from three-point territory, and 9-of-10 from the free-throw line.",
-    "He's dropped 35 or more points a whopping six times this season, tied for the second most in the NBA.",
-    "Only Luka Dončić has recorded more 35-point games, doing so nine times.",
-    "The Nuggets beat the Raptors back in early November, 128-109.",
-    "They had seven players finish with 10 or more points, led by Nikola Jokić, who dropped 32 points and 11 assists in just 30 minutes of game time.",
-    "Overall, Denver is 11-6 this season, seventh-best in the Western Conference."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-detroit-pistons-game-preview-injury-report-20261129",
-   "url": "https://www.nba.com/magic/news/orlando-magic-detroit-pistons-game-preview-injury-report-20261129",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-detroit-pistons-game-preview-injury-report-20261129",
-   "title": "Orlando Magic at Detroit Pistons: Game Preview",
-   "author": "Dan Savage",
-   "published_utc": "2026-11-29T14:36:20Z",
-   "tags": [
-    "Game Day",
-    "Game Preview",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "Less than 24 hours after the Orlando Magic crushed the Washington Wizards and avenged a recent defeat in D.C., the team is looking to put forth a repeat effort in Detroit.",
-   "facts": [
-    "Less than 24 hours after the Orlando Magic crushed the Washington Wizards and avenged a recent defeat in D.C., the team is looking to put forth a repeat effort in Detroit.",
-    "The Magic (8-10) will attempt to pay back the Pistons (12-6) for not only handing them their latest loss, but for also knocking Orlando out of the NBA Cup, when the two teams go head-to-head in the Motor City on Sunday a…",
-    "The Magic knocked down 18 3-pointers against the Wizards, while shooting a red-hot 47 percent from downtown.",
-    "The team as a whole racked up a season-high 34 assists, while committing just 12 turnovers.",
-    "The Magic held the Wizards to 91 points, a season low for any opponent against Orlando.",
-    "Detroit’s ball pressure was certainly a factor in the last meeting between these two clubs on Nov. 24, when the Magic committed 20 turnovers leading to 16 Pistons points.",
-    "However, Paolo Banchero (right high ankle sprain), Anthony Black (back soreness), Jonathan Isaac (left knee injury management), Izaiyah Nelson (left ankle injury recovery), Noah Penda (right partially torn hamstring) and…",
-    "For Detroit, Duncan Robinson (left quadriceps strain) is doubtful, while Cunningham (right knee tendinopathy), Jalen Duren (right hamstring strain), Ebuka Okorie (left oblique strain) and Taurean Prince (right knee artro…"
-   ],
-   "quotes": [
-    "We hope (to repeat) the way we played (in D.C., where) we came out ready to go, knowing what we had to do better and what we had to build on,",
-    "We executed on both of those.",
-    "When the ball is popping and everyone is touching it, that coincides with rhythm. We had that (against Washington). That’s the reason everybody shot it pretty well. Just have to continue to hunt it. T…",
-    "We forced them into shots that we wanted them to shoot. It turned out good for us."
-   ]
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-wizards-20261129",
-   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-wizards-20261129",
-   "canonical_url": "https://orlandomagic.com/news/magic-four-point-play-follow-up-at-wizards-20261129",
-   "title": "Magic Four-Point Play: Follow-Up at Wizards",
-   "author": "Josh Cohen",
-   "published_utc": "2026-11-29T14:15:39Z",
-   "tags": [
-    "Featured News",
-    "Josh Cohen",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "Magic Continue to Generate Quality 3-Pointers",
-   "facts": [
-    "Magic Continue to Generate Quality 3-Pointers All the stats support this as well.",
-    "The Magic rank No. 1 in kickout 3-pointers attempted per 100 possessions, No. 2 in threes taken when the ball touches the paint, No. 3 in percentage of threes taken that are uncontested, and No. 1 in pick-and-pop threes …",
-    "Orlando went 18-of-38 from beyond the arc, which is 47 percent.",
-    "It is now 6-1 this season when it shoots at least 38 percent from 3-point distance and 2-9 when it shoots under 38 percent.",
-    "The 3-point shooting has been extra critical with Paolo Banchero out because they aren’t generating as many shots near the basket or in transition, nor are they drawing many shooting fouls to get to the free throw line.",
-    "He ended up with 11 assists.",
-    "Two of his kickouts led to threes made by Jevon, who finished with a season-best 17 points, 15 coming from 3-point distance.",
-    "What also helped was that the Magic protected the ball (finished with just 12 turnovers)."
-   ],
-   "quotes": [
-    "I thought he did a really good job with his patience. We want to be aggressive, but then play with balance. I thought he did a great job with that – whether it was a pick-and-roll at the five, attacki…"
-   ]
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "feature",
-   "key": "https://www.nba.com/sixers/news/shorthanded-sixers-fall-to-rockets-in-houston",
-   "url": "https://www.nba.com/sixers/news/shorthanded-sixers-fall-to-rockets-in-houston",
-   "canonical_url": "https://sixers.com/news/shorthanded-sixers-fall-to-rockets-in-houston",
-   "title": "Shorthanded Sixers Fall to Rockets in Houston",
-   "author": "Matt Murphy",
-   "published_utc": "2026-11-29T13:35:28Z",
-   "tags": [],
-   "summary": "The Philadelphia 76ers (16-5) fell to the Houston Rockets (15-5), 131-93, on Saturday night in the second game of a back-to-back that began in Indiana.",
-   "facts": [
-    "The Philadelphia 76ers (16-5) fell to the Houston Rockets (15-5), 131-93, on Saturday night in the second game of a back-to-back that began in Indiana.",
-    "Tyrese Maxey recorded 17 points and seven assists in three quarters, shooting 6-for-15 from the field, 2-for-5 from 3-point range and 3-for-3 from the foul line in 25 minutes.",
-    "Kentavious Caldwell-Pope started and scored a season-high 14 points on 6-for-7 shooting, including 2-for-2 from 3-point range.",
-    "VJ Edgecombe added 14 points and seven assists.",
-    "To hear Nick Nurse’s postgame press conference and game highlights called by Tom McGinnis, check out the 76ers Insiders podcast: SPOTIFY | APPLE PODCASTS The Sixers shot 43.2% from the field (38-88), 26.5% from 3-point r…",
-    "Houston shot 59.3% overall (51-86), 48.6% from 3-point range (17-35) and 92.3% from the foul line (12-13).",
-    "Alperen Şengün led the Rockets with 21 points, while Amen Thompson added 20.",
-    "Kevin Durant scored 14 of his 16 points in the first quarter."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CLE 公式（nba.com）",
-   "team": "CLE",
-   "team_ja": "キャバリアーズ",
-   "team_id": 1610612739,
-   "kind": "feature",
-   "key": "https://www.nba.com/cavaliers/news/preview-miacle-261129",
-   "url": "https://www.nba.com/cavaliers/news/preview-miacle-261129",
-   "canonical_url": "https://cavs.com/news/preview-miacle-261129",
-   "title": "Cavs vs Heat | Rocket Game Preview",
-   "author": "Cavaliers",
-   "published_utc": "2026-11-29T12:52:34Z",
-   "tags": [
-    "2026-27 Season"
-   ],
-   "summary": "The Cavs play host to the Miami Heat this afternoon in a game with an originally scheduled start time of 6:00PM. The Cavs and Heat just faced off in Miami about two-and-a-half weeks ago with another game coming up next week.",
-   "facts": [
-    "SUNDAY AFTERNOON HOOPS The Cavs play host to the Miami Heat this afternoon in a game with an originally scheduled start time of 6:00PM.",
-    "Donovan Mitchell and James Harden did a lot of the lifting on offense through the night (58 combined points) but the Cavs as a team scored just 17 points in the fourth quarter as the hosts scored 39.",
-    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Evan Mobley - Toe - OUT -Nae'Qwan Tomlin - Back - OUT -Khalifa Diop - G-League (on assignment) - OUT -Zack Austin - G-League (two-way) - OUT -Ernest Udeh Jr. -…"
-   ],
-   "quotes": []
   }
  ]
 }
