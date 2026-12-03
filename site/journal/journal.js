@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1298-adidas-crazy-energy-flames-jalen-williams.html",
+    cat: "KICKS",
+    title: "adidas Crazy Energy「Flames」が12月15日発売 —— ジェイレン・ウィリアムズ起用の新色、品番HQ5571",
+    excerpt: "adidasは、オクラホマシティ・サンダーのジェイレン・ウィリアムズを起用するバスケットボールシューズ「adidas Crazy Energy」の新色「Flames」(品番HQ5571)を2026年12月15日に発売する。Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1297-nike-book-3-wnba-asw-swooshless.html",
+    cat: "KICKS",
+    title: "Nike Book 3「WNBA ASW」が登場 —— デビン・ブッカー3代目シグネチャーからスウッシュを外した新色、品番JV0522-900",
+    excerpt: "Nikeバスケットボールは、デビン・ブッカーの3代目シグネチャーシューズ「Nike Book 3」に、サイドパネルのスウッシュを外した新色「WNBA ASW」(品番JV0522-900)をニューヨークでのプレビューで披露した。2027年のWNBAオールスターウィークエンドに向けて用意された一足で、発売は2027年7月31日。Hypebeast・Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1296-azbil-cup-wolga-shonan.html",
     cat: "JAPAN",
     title: "アズビル、ウォルガ湘南のホームゲームで小学生向け「アズビルCup」を開催 —— ミニバスケ決勝で地域の子どもたちと交流",
