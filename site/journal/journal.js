@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1279-zach-lavine-knee-two-weeks-kings.html",
+    cat: "NBA",
+    title: "ザック・ラビーン、右膝で最低2週間欠場 —— 2勝18敗のキングス、トレード期限前に動きも",
+    excerpt: "サクラメント・キングスのザック・ラビーン(Zach LaVine)は、右膝蓋腱付近の痛みにより最低2週間の欠場が決まった。チームが現地時間12月2日(水)に発表した。米ESPNが伝えた。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1278-jalen-duren-ankle-sprain-setback.html",
     cat: "NBA",
     title: "ジェイレン・デューレン、リハビリ中に右足首を負傷 —— ピストンズ復帰、さらに最低1週間後ろ倒しへ",
