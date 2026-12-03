@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1296-azbil-cup-wolga-shonan.html",
+    cat: "JAPAN",
+    title: "アズビル、ウォルガ湘南のホームゲームで小学生向け「アズビルCup」を開催 —— ミニバスケ決勝で地域の子どもたちと交流",
+    excerpt: "アズビル株式会社（東京都千代田区、社長・山本清博）は12月3日、2022年から協賛するプロバスケットボールチーム「ウォルガ湘南」（B.LEAGUE NEXT所属）のホームゲームで、地元の小学生を対象にしたスペシャルイベント「アズビルCup」を開催したと発表した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-1296-hero.jpg?v=6bb411c208"
+  },
+  {
     href: "1295-bones-hyland-32points-clippers.html",
     cat: "NBA",
     title: "ボーンズ・ハイランドが32得点 —— ティンバーウルブズはクリッパーズ戦を124-122で制す",
