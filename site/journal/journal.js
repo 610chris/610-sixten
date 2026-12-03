@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1282-coby-white-25points-celtics.html",
+    cat: "NBA",
+    title: "コービー・ホワイトが25得点 —— ホーネッツはセルティックス戦で99-105の黒星",
+    excerpt: "シャーロット・ホーネッツ(Charlotte Hornets)のコービー・ホワイト(Coby White)は現地時間12月2日、敵地ボストンでのボストン・セルティックス(Boston Celtics)戦に30分出場し、フィールドゴール18本中8本・3ポイント10本中4本・フリースロー5本中5本を沈めてアシスト4・リバウンド3を記録し、25得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ホーネッツは99-105でセルティックスに敗れた。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1281-daniss-jenkins-24points-pistons.html",
     cat: "NBA",
     title: "デイニス・ジェンキンズが自己最多24得点 —— ピストンズはグリズリーズ戦を97-89で制す",
