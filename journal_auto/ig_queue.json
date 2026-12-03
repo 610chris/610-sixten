@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:14:44+09:00",
+  "updated": "2026-12-03T12:29:46+09:00",
   "items": [
     {
       "id": "134",
@@ -42953,6 +42953,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "コービー・ホワイトが25得点 —— ホーネッツ黒星\n\n・ホワイトがFG8/18・3P4/10・FT5/5で25得点\n・ウィリアムズ13点、ミラー12点と続くも手数足りず\n・ホーネッツは99-105でセルティックスに敗れる\n\n💬 ホワイトの得点力、ホーネッツ浮上の鍵になる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1283",
+      "slug": "1283-kyle-kuzma-23points-knicks",
+      "category": "NBA",
+      "date": "2026-12-02",
+      "headline": "カイル・クーズマが23得点 —— バックス快勝",
+      "excerpt": "ミルウォーキー・バックス(Milwaukee Bucks)のカイル・クーズマ(Kyle Kuzma)は現地時間12月2日、本拠地ミルウォーキーでのニューヨーク・ニックス(New York Knicks)戦に30分出場し、フィールドゴール15本中9本・3ポイント8本中3本・フリースロー3本中2本を沈めてアシスト4・リバウンド8を記録し、23得点を挙げた。両チーム通じてこの日の試合最多得点者となり、バックスは114-103でニックスを下した。",
+      "points": [
+        "クーズマがFG9/15・3P3/8で23得点",
+        "ヒーロー19点、ウェア18点と援護",
+        "バックスは114-103でニックスに勝利"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1283-kyle-kuzma-23points-knicks.html",
+      "hero_path": "",
+      "subject": [
+        "Kyle Kuzma"
+      ],
+      "question": "クーズマの得点力、バックス浮上の鍵になる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "KYLE KUZMA",
+        "opponent": "vs. KNICKS",
+        "points": 23,
+        "stats": [
+          "8 REB",
+          "4 AST",
+          "2 BLK",
+          "9/15 FG",
+          "3/8 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1283-1.jpg",
+        "https://sixten.jp/assets/ig/1283-2.jpg",
+        "https://sixten.jp/assets/ig/1283-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-03T12:28:34+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "カイル・クーズマが23得点 —— バックス快勝\n\n・クーズマがFG9/15・3P3/8で23得点\n・ヒーロー19点、ウェア18点と援護\n・バックスは114-103でニックスに勝利\n\n💬 クーズマの得点力、バックス浮上の鍵になる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
     }
   ]
 }

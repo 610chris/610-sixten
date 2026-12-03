@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1283-kyle-kuzma-23points-knicks.html",
+    cat: "NBA",
+    title: "カイル・クーズマが23得点 —— バックスはニックス戦を114-103で制す",
+    excerpt: "ミルウォーキー・バックス(Milwaukee Bucks)のカイル・クーズマ(Kyle Kuzma)は現地時間12月2日、本拠地ミルウォーキーでのニューヨーク・ニックス(New York Knicks)戦に30分出場し、フィールドゴール15本中9本・3ポイント8本中3本・フリースロー3本中2本を沈めてアシスト4・リバウンド8を記録し、23得点を挙げた。両チーム通じてこの日の試合最多得点者となり、バックスは114-103でニックスを下した。",
+    date: "2026.12.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1282-coby-white-25points-celtics.html",
     cat: "NBA",
     title: "コービー・ホワイトが25得点 —— ホーネッツはセルティックス戦で99-105の黒星",
