@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1295-bones-hyland-32points-clippers.html",
+    cat: "NBA",
+    title: "ボーンズ・ハイランドが32得点 —— ティンバーウルブズはクリッパーズ戦を124-122で制す",
+    excerpt: "ミネソタ・ティンバーウルブズ(Minnesota Timberwolves)のボーンズ・ハイランド(Bones Hyland)は現地時間12月2日、敵地ロサンゼルスでのLAクリッパーズ(LA Clippers)戦に25分出場し、フィールドゴール17本中11本・3ポイント11本中8本・フリースロー2本中2本を沈めてアシスト3・スティール1を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ティンバーウルブズは124-122でクリッパーズを下した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1294-shimane-susanoo-magic-lets-play-basketball-3.html",
     cat: "JAPAN",
     title: "島根スサノオマジック、松江市内の中学・高校へバスケットボール8球を寄贈 —— 『Let's Play Basketball』第3弾",
