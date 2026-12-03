@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1299-kings-fire-doug-christie-woodson-interim.html",
+    cat: "NBA",
+    title: "キングス、ダグ・クリスティ・ヘッドコーチを解任 —— 2勝19敗でリーグ最悪、マイク・ウッドソンが暫定指揮",
+    excerpt: "サクラメント・キングス(Sacramento Kings)は現地時間12月3日(木)、今季2勝19敗でリーグ最悪の成績に沈む中、ダグ・クリスティ(Doug Christie)ヘッドコーチを解任した。米ESPNのシャムズ・シャラニア(Shams Charania)記者が報じた。アソシエイトコーチのマイク・ウッドソン(Mike Woodson)が暫定ヘッドコーチを務める。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1298-adidas-crazy-energy-flames-jalen-williams.html",
     cat: "KICKS",
     title: "adidas Crazy Energy「Flames」が12月15日発売 —— ジェイレン・ウィリアムズ起用の新色、品番HQ5571",
