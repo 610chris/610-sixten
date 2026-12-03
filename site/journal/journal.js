@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1288-cooper-flagg-28points-magic.html",
+    cat: "NBA",
+    title: "クーパー・フレッグが28得点10アシスト —— マーベリックスはマジック戦で96-104の黒星",
+    excerpt: "ダラス・マーベリックス(Dallas Mavericks)のクーパー・フレッグ(Cooper Flagg)は現地時間12月2日、本拠地ダラスでのオーランド・マジック(Orlando Magic)戦に40分出場し、フィールドゴール24本中10本を沈めてリバウンド8・アシスト10・スティール5を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、マーベリックスは96-104でマジックに敗れた。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1287-victor-wembanyama-34points-raptors.html",
+    cat: "NBA",
+    title: "ヴィクター・ウェンビヤマが34得点 —— スパーズはラプターズ戦を120-109で制す",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のヴィクター・ウェンビヤマ(Victor Wembanyama)は現地時間12月2日、本拠地サンアントニオでのトロント・ラプターズ(Toronto Raptors)戦に35分出場し、フィールドゴール19本中11本を沈めてリバウンド11・アシスト5・スティール2・ブロック2を記録し、34得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは120-109でラプターズを下した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1286-michael-porter-jr-35points-thunder.html",
+    cat: "NBA",
+    title: "マイケル・ポーター・ジュニアが35得点 —— ネッツはサンダー戦で119-111の勝利",
+    excerpt: "ブルックリン・ネッツ(Brooklyn Nets)のマイケル・ポーター・ジュニア(Michael Porter Jr.)は現地時間12月2日、敵地オクラホマシティでのオクラホマシティ・サンダー(Oklahoma City Thunder)戦に41分出場し、フィールドゴール23本中12本・3ポイント12本中6本を沈めてリバウンド7を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ネッツは119-111でサンダーを下した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1285-jalen-johnson-26points-pacers.html",
     cat: "NBA",
     title: "ジェイレン・ジョンソンが26得点 —— ホークスはペイサーズ戦で119-127の黒星",
