@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1294-shimane-susanoo-magic-lets-play-basketball-3.html",
+    cat: "JAPAN",
+    title: "島根スサノオマジック、松江市内の中学・高校へバスケットボール8球を寄贈 —— 『Let's Play Basketball』第3弾",
+    excerpt: "株式会社バンダイナムコ島根スサノオマジック（島根県松江市）は12月2日、子どもたちにバスケットボールに触れる機会を提供する『Let's Play Basketball』プロジェクトの第3弾として、松江市立第二中学校と島根県立松江東高等学校の2校へバスケットボール計8球を寄贈したと発表した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-1294-hero.jpg?v=319a9dcfa1"
+  },
+  {
+    href: "1293-leading-edge-basketball-goal-ag.html",
+    cat: "CULTURE",
+    title: "初心者の全力シュートにも耐える高耐久モデル —— LEADING EDGEの家庭用バスケットゴール「AG」が12月上旬発売",
+    excerpt: "トレーニングブランド「LEADING EDGE（リーディングエッジ）」を展開する株式会社YOCABITO（岐阜県岐阜市、代表取締役・菅野祐介）は12月3日、初心者や部活生の力強いシュートにも耐える高耐久設計の家庭用バスケットゴール「バスケットゴール AG」を2026年12月上旬より発売すると発表した。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-1293-hero.jpg?v=1d09b2cba8"
+  },
+  {
+    href: "1292-suns-pelicans-green-murray-trade.html",
+    cat: "NBA",
+    title: "サンズとペリカンズがトレード成立 —— ジェイレン・グリーンとデジャンテ・マレーを交換",
+    excerpt: "フィニックス・サンズ(Phoenix Suns)とニューオーリンズ・ペリカンズ(New Orleans Pelicans)は現地時間12月2日夜、ジェイレン・グリーン(Jalen Green)をペリカンズへ、デジャンテ・マレー(Dejounte Murray)と2巡目指名権・2巡目指名権交換権をサンズへ送るトレードで合意したと、ESPNのシャムズ・チャラニア(Shams Charania)記者が消息筋の情報として伝えた。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1291-devin-booker-31points-kings.html",
     cat: "NBA",
     title: "デビン・ブッカーが31得点 —— サンズはキングス戦を116-101で制す",
