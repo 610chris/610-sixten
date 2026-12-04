@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1300-klay-thompson-passes-ray-allen-3pt-list.html",
+    cat: "NBA",
+    title: "クレイ・トンプソン、レイ・アレンを抜き3P成功数で歴代3位に —— ウィザーズ戦で達成、カリー・ハーデンに次ぐ",
+    excerpt: "マイアミ・ヒート(Miami Heat)のクレイ・トンプソン(Klay Thompson)は現地時間12月3日(木)、ワシントン・ウィザーズ(Washington Wizards)戦でレイ・アレン(Ray Allen)を抜き、NBA通算3ポイントシュート成功数でステフィン・カリー(Stephen Curry)、ジェームズ・ハーデン(James Harden)に次ぐ歴代3位に浮上した。わずか954試合での到達は歴代2番目の速さ。",
+    date: "2026.12.03",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1299-kings-fire-doug-christie-woodson-interim.html",
     cat: "NBA",
     title: "キングス、ダグ・クリスティ・ヘッドコーチを解任 —— 2勝19敗でリーグ最悪、マイク・ウッドソンが暫定指揮",
