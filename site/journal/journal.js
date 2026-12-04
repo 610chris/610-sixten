@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1304-deni-avdija-27points-jazz.html",
+    cat: "NBA",
+    title: "デニ・アヴディアが27得点10アシスト —— トレイルブレイザーズはジャズ戦を118-109で制す",
+    excerpt: "ポートランド・トレイルブレイザーズ(Portland Trail Blazers)のデニ・アヴディア(Deni Avdija)は現地時間12月3日、本拠地ポートランドでのユタ・ジャズ(Utah Jazz)戦に33分出場し、フィールドゴール11本中6本・3ポイント6本中3本・フリースロー14本中12本を沈めてリバウンド8・アシスト10を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、トレイルブレイザーズは118-109でジャズを下した。",
+    date: "2026.12.04",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1303-donovan-mitchell-22points-bulls.html",
     cat: "NBA",
     title: "ドノバン・ミッチェルが22得点 —— キャバリアーズはブルズ戦を116-104で制す",
