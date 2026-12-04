@@ -4033,6 +4033,19 @@
   "product": "REELS",
   "timestamp": "2022-10-22T08:27:27+0000"
  },
+ "17962987059277756": {
+  "auto": false,
+  "caption_len": 104,
+  "caption_lines": 7,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 4,
+  "headline": "八村塁のシュートを間近で見た高校生。",
+  "permalink": "https://www.instagram.com/reel/Dggy6_yMRty/",
+  "product": "REELS",
+  "timestamp": "2026-12-04T04:00:27+0000"
+ },
  "17963499471218540": {
   "article": "886",
   "auto": true,
@@ -6511,6 +6524,29 @@
   "template": "news",
   "timestamp": "2026-10-19T22:15:08+0000"
  },
+ "18035226461688719": {
+  "article": "1302",
+  "auto": true,
+  "caption_len": 333,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ジャレット・アレンが22得点 —— キャバリアーズ快勝",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DggzbS-qvkP/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Cavaliers vs. Bulls)",
+  "subject": [
+   "Jarrett Allen"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-04T04:04:56+0000"
+ },
  "18036651836913172": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -7994,6 +8030,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-16T00:05:21+0000"
+ },
+ "18087625025708437": {
+  "auto": false,
+  "caption_len": 89,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 加藤ヒロジャベーズ vs 太田善(福大大濠)",
+  "permalink": "https://www.instagram.com/reel/DghVUb-hIHF/",
+  "product": "REELS",
+  "timestamp": "2026-12-04T09:00:07+0000"
  },
  "18088463615306964": {
   "arms": {
@@ -10459,6 +10508,29 @@
   "template": "news",
   "timestamp": "2026-09-29T11:21:22+0000"
  },
+ "18111655619571453": {
+  "article": "1300",
+  "auto": true,
+  "caption_len": 397,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "クレイ・トンプソン、3P成功数で歴代3位に —— レイ・アレンを超える",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DggsU2nMIih/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Klay passes Ray: A sharpshooter's journey to No. 3 all time」",
+  "subject": [
+   "Klay Thompson"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-04T03:02:49+0000"
+ },
  "18111709844143090": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -11349,6 +11421,19 @@
   "template": "score",
   "timestamp": "2026-11-23T03:04:31+0000"
  },
+ "18117187552868560": {
+  "auto": false,
+  "caption_len": 93,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子1回戦 小玉愛莉(桜花学園) vs 吉田凜花(明星学園)",
+  "permalink": "https://www.instagram.com/reel/DghjF4th29q/",
+  "product": "REELS",
+  "timestamp": "2026-12-04T11:00:08+0000"
+ },
  "18117201529804060": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -12019,6 +12104,29 @@
   ],
   "template": "score",
   "timestamp": "2026-11-14T06:28:33+0000"
+ },
+ "18120296849011004": {
+  "article": "1304",
+  "auto": true,
+  "caption_len": 374,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "デニ・アヴディアが27得点10アシスト",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DghAk3YgdOi/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Trail Blazers vs. Jazz・レギュラーシーズン・2026年12月3日)",
+  "subject": [
+   "Deni Avdija"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-04T05:59:31+0000"
  },
  "18120311032980028": {
   "arms": {
@@ -14543,6 +14651,29 @@
   ],
   "template": "score",
   "timestamp": "2026-11-11T05:07:36+0000"
+ },
+ "18139618051655985": {
+  "article": "1301",
+  "auto": true,
+  "caption_len": 337,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ヤニス・アデトクンボが29得点でヒート勝利",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DggzFsXhpxq/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Heat vs. Wizards)",
+  "subject": [
+   "Giannis Antetokounmpo"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-04T04:01:55+0000"
  },
  "18140335555724354": {
   "arms": {
