@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1311-kawhi-leonard-cleared-contact-scrimmage.html",
+    cat: "NBA",
+    title: "カワイ・レナード、12月中の復帰に一歩前進 —— シャムズ「コンタクトを伴う実戦形式の練習も解禁」",
+    excerpt: "ESPNのシャムズ・シャラニア記者は現地時間12月4日、番組「NBA Today」でトロント・ラプターズのカワイ・レナード(Kawhi Leonard)の負傷状況を伝えた。左膝の負傷管理から12月中の実戦復帰に望みがあるとし、すでにコンタクトを伴う実戦形式の練習への参加も解禁されたという。レナードは10月23日以来19試合連続で欠場している。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1310-pacers-quenton-jackson-jones-fracture.html",
     cat: "NBA",
     title: "ペイサーズ、クエントン・ジャクソンが左足ジョーンズ骨折で10〜12週間離脱 —— ハリバートン復帰直後に新たな誤算",
