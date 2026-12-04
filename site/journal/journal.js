@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1307-embiid-injuries-tested-love-basketball.html",
+    cat: "NBA",
+    title: "エンビード「ここ数年はバスケから離れていたいと思っていた」—— 健康な今季、76ersを18勝5敗へ",
+    excerpt: "フィラデルフィア76ersのジョエル・エンビードは現地時間12月4日、敵地アトランタでの試合前取材で、故障に苦しんだここ数年について「バスケから離れていたいと思っていた」と明かした。健康を取り戻した今季は18勝5敗でリーグ最高クラスの成績を支えている。ESPNが伝えた。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1306-fanatics-under-wraps-signed-jersey-box.html",
     cat: "NBA",
     title: "NBA公式直筆サイン入りジャージー、封を開けるまで中身不明の「Under Wraps」第1弾発売 —— ファナティクス",
