@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1308-nike-kobe-6-protro-coals.html",
+    cat: "KICKS",
+    title: "Nike Kobe 6 Protro「Coals」が12月25日発売 —— 品番IO6261-001、AD Protroと対になるクリスマス企画",
+    excerpt: "ナイキは、コービー・ブライアントのシグネチャーシューズ「Nike Kobe 6 Protro」の新色「Coals」(品番IO6261-001)を2026年12月25日に発売する。価格は190ドル。同時期の「Kobe AD Protro」の「Coals」と対になるクリスマス企画。Hypebeastが伝えた。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1307-embiid-injuries-tested-love-basketball.html",
     cat: "NBA",
     title: "エンビード「ここ数年はバスケから離れていたいと思っていた」—— 健康な今季、76ersを18勝5敗へ",
