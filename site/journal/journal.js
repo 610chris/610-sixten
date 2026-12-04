@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1303-donovan-mitchell-22points-bulls.html",
+    cat: "NBA",
+    title: "ドノバン・ミッチェルが22得点 —— キャバリアーズはブルズ戦を116-104で制す",
+    excerpt: "クリーブランド・キャバリアーズ(Cleveland Cavaliers)のドノバン・ミッチェル(Donovan Mitchell)は現地時間12月3日、敵地シカゴでのシカゴ・ブルズ(Chicago Bulls)戦に36分出場し、フィールドゴール21本中9本・3ポイント6本中2本・フリースロー2本中2本を沈めてリバウンド6・アシスト4・スティール3を記録し、22得点を挙げた。チームメイトのジャレット・アレン(Jarrett Allen)と並び両チーム通じてこの日の試合最多得点者となり、キャバリアーズは116-104でブルズを下した。",
+    date: "2026.12.04",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1302-jarrett-allen-22points-bulls.html",
+    cat: "NBA",
+    title: "ジャレット・アレンが22得点 —— キャバリアーズはブルズ戦を116-104で制す",
+    excerpt: "クリーブランド・キャバリアーズ(Cleveland Cavaliers)のジャレット・アレン(Jarrett Allen)は現地時間12月3日、敵地シカゴでのシカゴ・ブルズ(Chicago Bulls)戦に32分出場し、フィールドゴール9本中7本(77.8%)・フリースロー12本中8本を沈めてリバウンド12・ブロック2を記録し、22得点を挙げた。チームメイトのドノバン・ミッチェル(Donovan Mitchell)と並び両チーム通じてこの日の試合最多得点者となり、キャバリアーズは116-104でブルズを下した。",
+    date: "2026.12.04",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1301-giannis-antetokounmpo-29points-wizards.html",
+    cat: "NBA",
+    title: "ヤニス・アデトクンボが29得点 —— ヒートはウィザーズ戦を125-121で制す",
+    excerpt: "マイアミ・ヒート(Miami Heat)のヤニス・アデトクンボ(Giannis Antetokounmpo)は現地時間12月3日、本拠地マイアミでのワシントン・ウィザーズ(Washington Wizards)戦に34分出場し、フィールドゴール20本中13本(65.0%)・3ポイント1本中1本・フリースロー6本中2本を沈めてリバウンド13・アシスト3・ブロック2を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ヒートは125-121でウィザーズを下した。",
+    date: "2026.12.04",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1300-klay-thompson-passes-ray-allen-3pt-list.html",
     cat: "NBA",
     title: "クレイ・トンプソン、レイ・アレンを抜き3P成功数で歴代3位に —— ウィザーズ戦で達成、カリー・ハーデンに次ぐ",
