@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1306-fanatics-under-wraps-signed-jersey-box.html",
+    cat: "NBA",
+    title: "NBA公式直筆サイン入りジャージー、封を開けるまで中身不明の「Under Wraps」第1弾発売 —— ファナティクス",
+    excerpt: "ファナティクス・ジャパンは、NBA選手の直筆サイン入りジャージーがランダムに1枚封入されたコレクターズアイテム「Fanatics Authentic Under Wraps 2026-27 NBA Jerseys Vol.1」を12月4日正午よりNBA公式オンラインストアで発売した。価格は1BOX120,000円(税込)、100名以上の現役・レジェンド選手から封入内容が決まる。",
+    date: "2026.12.04",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1305-groovmix-10th-anniversary-championship.html",
     cat: "CULTURE",
     title: "フリースタイルバスケ「GroovMix」10周年 —— 12月20日、東京で年間王者決定戦「GroovMix 2K26 Championship」開催",
