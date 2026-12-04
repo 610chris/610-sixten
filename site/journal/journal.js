@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1309-air-jordan-3-free-the-youth-desert-pink.html",
+    cat: "KICKS",
+    title: "Air Jordan 3「Desert Pink」が2027年春発売 —— Free The Youthコラボ第2色、品番IU0737-600",
+    excerpt: "Jordan Brandは、ガーナ発のストリートウェア・コレクティブ「Free The Youth」とコラボレーションした「Air Jordan 3 OG」の新色「Desert Pink」(品番IU0737-600)を、2027年春に発売する。鮮やかなピンクのパテントレザーを使った配色で、同コラボの2色目にあたる。Sneaker NewsとSneaker Bar Detroitが伝えた。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1308-nike-kobe-6-protro-coals.html",
     cat: "KICKS",
     title: "Nike Kobe 6 Protro「Coals」が12月25日発売 —— 品番IO6261-001、AD Protroと対になるクリスマス企画",
