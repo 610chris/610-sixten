@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1310-pacers-quenton-jackson-jones-fracture.html",
+    cat: "NBA",
+    title: "ペイサーズ、クエントン・ジャクソンが左足ジョーンズ骨折で10〜12週間離脱 —— ハリバートン復帰直後に新たな誤算",
+    excerpt: "インディアナ・ペイサーズ(Indiana Pacers)は現地時間12月4日、クエントン・ジャクソン(Quenton Jackson)が左足のジョーンズ骨折により10〜12週間の離脱が見込まれると発表した。今季はタイリース・ハリバートンのハムストリング負傷で出場機会を広げていたが、復帰直後のチームに新たな誤算となる。ESPNが伝えた。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1309-air-jordan-3-free-the-youth-desert-pink.html",
     cat: "KICKS",
     title: "Air Jordan 3「Desert Pink」が2027年春発売 —— Free The Youthコラボ第2色、品番IU0737-600",
