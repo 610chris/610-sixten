@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1312-curry-back-practice-nears-return.html",
+    cat: "NBA",
+    title: "ステフィン・カリー、紅白戦で練習合流 —— 月曜ペリカンズ戦が復帰の最有力候補に",
+    excerpt: "ゴールデンステート・ウォリアーズ(Golden State Warriors)のステフィン・カリー(Stephen Curry)は現地時間12月4日、右腹斜筋断裂からの復帰に向けてチーム練習で紅白戦形式のスクリメージに参加した。土曜も同様の調整を行い、月曜のニューオーリンズ・ペリカンズ戦への実戦復帰が最有力候補になっている。ESPNが伝えた。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1311-kawhi-leonard-cleared-contact-scrimmage.html",
     cat: "NBA",
     title: "カワイ・レナード、12月中の復帰に一歩前進 —— シャムズ「コンタクトを伴う実戦形式の練習も解禁」",
