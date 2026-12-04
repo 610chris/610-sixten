@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1305-groovmix-10th-anniversary-championship.html",
+    cat: "CULTURE",
+    title: "フリースタイルバスケ「GroovMix」10周年 —— 12月20日、東京で年間王者決定戦「GroovMix 2K26 Championship」開催",
+    excerpt: "BALLMAN UNION（株式会社TOKO）は、フリースタイルバスケットボール全国大会「GroovMix」の10周年を締めくくる年間王者決定戦「GroovMix 2K26 Championship -10th Anniversary-」を、2026年12月20日（日）に東京・門前仲町のHYPERMIXで開催すると発表した。",
+    date: "2026.12.04",
+    thumb: "../assets/journal-1305-hero.jpg?v=a9cfc075b1"
+  },
+  {
     href: "1304-deni-avdija-27points-jazz.html",
     cat: "NBA",
     title: "デニ・アヴディアが27得点10アシスト —— トレイルブレイザーズはジャズ戦を118-109で制す",
