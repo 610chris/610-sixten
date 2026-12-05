@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1320-air-jordan-3-free-the-youth-black.html",
+    cat: "KICKS",
+    title: "Free the Youth × Air Jordan 3 Retro「Black」が2027年1月22日発売 —— 225ドル、品番IU0737-001はコラボ1色目",
+    excerpt: "ジョーダン ブランドは、ガーナ発のストリートウェア・コレクティブ「Free the Youth」とコラボレーションした「Air Jordan 3 Retro」の新色「Black」(品番IU0737-001)を、2027年1月22日に225ドルで発売する。艶やかな黒のパテントレザーに虹色のパネルを合わせた仕立てで、同コラボの1色目にあたる。Hypebeastが伝えた。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1319-air-jordan-4-pink-thunder.html",
+    cat: "KICKS",
+    title: "Air Jordan 4「Pink Thunder」が12月19日発売 —— 2006年「Thunder」の系譜、20年目にピンクが初登場",
+    excerpt: "ジョーダン ブランドは、「Air Jordan 4」の新色「Pink Thunder」を2026年12月19日に発売する。2006年に「Lightning」と対で登場した定番カラー「Thunder」(黒×黄)の系譜で、以降は赤や白に差し替えた色が出てきたが、20年目にして初めてピンクが使われる。Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1318-wembanyama-best-lineup-spurs.html",
     cat: "NBA",
     title: "ウェンバンヤマ「うちが一番いいラインアップだと思う」—— スパーズ新先発5人、19勝5敗でリーグ最高の滑り出し",
