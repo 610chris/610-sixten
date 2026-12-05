@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1317-victor-wembanyama-40points-mavericks.html",
+    cat: "NBA",
+    title: "ビクター・ウェンバンヤマが40得点 —— スパーズはマーベリックス戦を129-122で制す",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のビクター・ウェンバンヤマ(Victor Wembanyama)は現地時間12月4日、敵地ダラスでのダラス・マーベリックス(Dallas Mavericks)戦に36分出場し、フィールドゴール21本中13本・3ポイント7本中3本・フリースロー13本中11本を沈めてリバウンド6・アシスト2・スティール1・ブロック2を記録し、40得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは129-122でマーベリックスを下した。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1316-lebron-james-28points-hawks.html",
     cat: "NBA",
     title: "レブロン・ジェームズ、ホークス戦で28得点 —— 76ersは98-107で敗戦",
