@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1314-nba-power-rankings-dec2-weaknesses.html",
+    cat: "NBA",
+    title: "スパーズ首位守るも弱点は「ウェンビー不在時」—— ESPN「パワーランキング」最新版、クリッパーズは28位に転落",
+    excerpt: "ESPNは12月2日（現地時間）、NBA30チームの最新「パワーランキング」とともに、各チームの「最大の弱点」を分析した特集を公開した。サンアントニオ・スパーズ(17勝5敗)が首位を維持、ヒューストン・ロケッツが5位から2位へ上昇した一方、八村塁・河村勇輝が所属するLAクリッパーズは24位から28位まで下落している。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1313-maxey-this-is-his-team-sixers.html",
+    cat: "NBA",
+    title: "ジェイレン・ブラウン「これは彼のチームだ」—— タイリース・マクシー、MVP経験者3人を束ねる76ersの絶対的エースに",
+    excerpt: "フィラデルフィア・76ersのジェイレン・ブラウンは現地時間12月4日、チームメートのタイリース・マクシーについて「これは彼のチームだ」と語った。レブロン・ジェームズ、ジョエル・エンビードという2人のMVP経験者とファイナルMVPのブラウン自身を抱える76ersで、26歳のマクシーが絶対的エースとしての地位を確立している。ESPNが特集した。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1312-curry-back-practice-nears-return.html",
     cat: "NBA",
     title: "ステフィン・カリー、紅白戦で練習合流 —— 月曜ペリカンズ戦が復帰の最有力候補に",
