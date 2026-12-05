@@ -1,8 +1,73 @@
 {
- "updated_utc": "2026-12-05 01:18 UTC",
+ "updated_utc": "2026-12-05 09:44 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/nba-cups-knockout-round-experience-should-serve-the-mavericks-well",
+   "url": "https://www.nba.com/mavs/news/nba-cups-knockout-round-experience-should-serve-the-mavericks-well",
+   "canonical_url": "https://mavs.com/mavs/news/nba-cups-knockout-round-experience-should-serve-the-mavericks-well",
+   "title": "NBA Cup's knockout round experience should serve the Mavericks well",
+   "author": "Eddie Sefko",
+   "published_utc": "2026-12-05T06:17:51Z",
+   "tags": [],
+   "summary": "The San Antonio Spurs are one of the NBA’s most successful franchises with four championships in their illustrious history and more superstars than anybody in Dallas cares to remember.",
+   "facts": [
+    "But the Spurs’ return to prominence actually started with some of the experience they gained earlier in the 2025-26 season.",
+    "The quarterfinal losers get roughly $60,000 per player.",
+    "Going to the semifinals guarantees each player roughly $120,000 – more if they reach the title game.",
+    "And he responded with 38 points, eight assists and seven rebounds.",
+    "Houston is 17-5 and tied for second, Memphis is 15-8 and sixth while the Mavericks were 12-9 and seventh.",
+    "It rivals the NFC North in the NFL, where all four teams are over .500 and three of them are 8-3 or better.",
+    "And it’s not just Martin’s 48.8 percent three-point shooting that the Mavericks miss, May said.",
+    "He’s 20-of-41 and to qualify for the shooting percentage lead, a player must be on pace for 82 three-pointers made."
+   ],
+   "quotes": [
+    "It was the first time that we experienced playing a game that had more at stake than just one-of-82,",
+    "It was a nice taste of what that can feel like. But in the moment, I think we were just trying to play hard and compete.",
+    "Especially against a team that without a doubt, barring injuries, is going to be in contention for an NBA championship,",
+    "Any type of playoff environment – there’s a limited number of teams playing tonight – and so anytime we can get this experience with a young group and feel this, it’s nothing but positive for us."
+   ]
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
+   "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
+   "canonical_url": "https://mavs.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
+   "title": "Wembanyama finishes with 40 points as Spurs defeat Mavs, 129-122, in Emirates NBA Cup game",
+   "author": "Dwain Price",
+   "published_utc": "2026-12-05T06:08:36Z",
+   "tags": [
+    "dallas mavericks",
+    "nba"
+   ],
+   "summary": "Victor Wembanyama finished with 40 points, six rebounds and two bocks in leading the San Antonio Spurs to a 129-122 triumph over the Dallas Mavericks on Friday night at American Airlines Center in the Emirates NBA Cup West quarterfinals.",
+   "facts": [
+    "Victor Wembanyama finished with 40 points, six rebounds and two bocks in leading the San Antonio Spurs to a 129-122 triumph over the Dallas Mavericks on Friday night at American Airlines Center in the Emirates NBA Cup We…",
+    "The Mavs, who dropped to 12-10 after suffering their third straight loss, had massively big games from both Cooper Flagg and Daniel Gafford.",
+    "Flagg collected 38 points, seven rebounds and eight assists, and Gafford enjoyed one of the best games of his career as he finished with 32 points, 11 rebounds, five assists and three steals.",
+    "Washington wound up with 18 points and eight reobunds, and Kyrie Irving added 16 points and eight assists.",
+    "Besides Wembanyama, the Spurs got solid performances from Dylan Harper (31 points), De’Aaron Fox (19 points, 13 assists) and Stephon Castle (14 points, nine rebounds, two steals).",
+    "Owners of the NBA's best record at 19-5, the Spurs were up by 17 points in the third quarter, including, 100-86, heading into the fourth quarter.",
+    "But the Mavs staged a huge comeback and tied game at 108 with 4:46 remaining after Washington converted his third three-pointer of the fourth quarter.",
+    "But two three-pointers by Castle, a three-pointer from Harper, five more points from Harper following a pair of crucial Mavs turnovers, and a three-pointer by Wembanyama lifted the Spurs ahead, 125-112, with 2:08 remaini…"
+   ],
+   "quotes": [
+    "I think anyone that has been around the game knows you don’t just shoot consistently all year,",
+    "You get in a shooting funk, then you get hot and you shoot your average. And so, he’s one of the best shooters in the league and he’s going to make shots.",
+    "I think it would give our group confidence, especially against a team that, without a doubt barring injuries, is going to be in contention for an NBA championship,",
+    "Any type of playoff environment – there’s a limited number of teams playing tonight – and so anytime we can get this experience with a young group and feel this, it’s nothing but positive for us. To c…"
+   ]
+  },
   {
    "source": "CHI 公式（nba.com）",
    "team": "CHI",
@@ -1564,172 +1629,6 @@
     "McConnell (14 points and six assists), and Larry Nance Jr. (11 points and six rebounds) all scoring in double figures."
    ],
    "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "quotes",
-   "key": "https://www.nba.com/jazz/news/utah-jazz-114-golden-state-warriors-110-key-takeaways",
-   "url": "https://www.nba.com/jazz/news/utah-jazz-114-golden-state-warriors-110-key-takeaways",
-   "canonical_url": "https://utahjazz.com/news/utah-jazz-114-golden-state-warriors-110-key-takeaways",
-   "title": "Utah Jazz 114, Golden State Warriors 110: Key Takeaways",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-02T06:28:09Z",
-   "tags": [
-    "Ace Bailey",
-    "Brice Sensabaugh",
-    "Cam Thomas",
-    "Keyonte George",
-    "Utah Jazz",
-    "Will Hardy"
-   ],
-   "summary": "Basketball is a game of runs and on Tuesday night, a tale of two halves.",
-   "facts": [
-    "The Utah Jazz struggled in the first half against the Golden State Warriors, with an inability to make shots or avoid turnovers creating an early 21-point hole.",
-    "And yet, a dominant second half from Utah turned the game around and led to a 114-110 road victory.",
-    "The Jazz moved the ball (31 assists), caught fire from three in the second half (11-of-20), and put the screws on defensively, limiting Golden State to 14 points in the third quarter.",
-    "The comeback represented the team's largest on the road since the Miracle in Miami game back in 2010.",
-    "The Jazz struggled to both take care of the ball (eight turnovers) and make shots (37 percent from the field), with Golden State taking advantage of the mistakes from the visitors.",
-    "The Warriors hit six 3-pointers and generated seven fast break points during the first 12 minutes, which helped the home team create a significant 34-18 edge after one.",
-    "During the first quarter, Josh Green was ruled out for the remainder of the night due to an ankle sprain.",
-    "Utah used a 12-6 run as the frame began to mount an initial comeback attempt, but the Warriors continued to have a response."
-   ],
-   "quotes": [
-    "Our ability to take care of the ball in the second half is why we were able to win the game.",
-    "Being down that much in the first half, the guys kept their heads in the game.",
-    "(Brice is) such an offensive threat,",
-    "He has such a good pace about him when he’s not sped up. His teammates did a good job of finding him when he was open."
-   ]
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-recap-20261201",
-   "url": "https://www.nba.com/warriors/news/gameday-recap-20261201",
-   "canonical_url": "https://warriors.com/news/gameday-recap-20261201",
-   "title": "Warriors Fall to Jazz, Snap Nine-Game Home Winning Streak",
-   "author": "Tyler Savitsky",
-   "published_utc": "2026-12-02T05:43:00Z",
-   "tags": [],
-   "summary": "The Golden State Warriors fell 114-110 to the Utah Jazz at Chase Center on Tuesday night. The Warriors led by as many as 21 points in the first half and went into halftime with a 13-point lead. But the Jazz stormed back in the third quarter, outscoring the Warriors 27-14 to tie the game heading into the final 12 minutes.",
-   "facts": [
-    "The Golden State Warriors fell 114-110 to the Utah Jazz at Chase Center on Tuesday night.",
-    "The Warriors led by as many as 21 points in the first half and went into halftime with a 13-point lead.",
-    "But the Jazz stormed back in the third quarter, outscoring the Warriors 27-14 to tie the game heading into the final 12 minutes.",
-    "Golden State shot 4-for-21 from the field in the third quarter, including 1-14 from 3-point range.",
-    "Brice Sensabaugh scored a team-high 10 points for the Jazz in the quarter.",
-    "The Dubs' shooting struggles continued into the fourth quarter, as the team shot 1-for-9 from the 3-point range and were outscored 40-36 in the quarter.",
-    "Utah's offensive splits were drastically different in the two halves, shooting 22 percent from 3-point range (4-for-18) and turning the ball over 18 times in the first half, compared to shooting 55 percent from 3-point r…",
-    "I think they had 17 turnovers in the first half, Utah."
-   ],
-   "quotes": [
-    "Well, the game shifted late in the second quarter,",
-    "It meant a lot. I didn’t think I was going to get it,",
-    "I’m very happy that I got it. I’m honored. Hopefully that’s the first of many. I hope I can continue playing well so I can even be considered Rookie of The Month next time.",
-    "I’m excited, I’m optimistic,"
-   ]
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/rewind-pacers-cavaliers-261201",
-   "url": "https://www.nba.com/pacers/news/rewind-pacers-cavaliers-261201",
-   "canonical_url": "https://pacers.com/news/rewind-pacers-cavaliers-261201",
-   "title": "Game Rewind: Pacers 124, Cavaliers 107",
-   "author": "Madie Chandler-Donahue",
-   "published_utc": "2026-12-02T04:17:00Z",
-   "tags": [
-    "2026-27 Game Rewind"
-   ],
-   "summary": "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena",
-   "facts": [
-    "Tuesday, Dec. 1 at 7:00 PM ET at Rocket Arena Game Recap Pascal Siakam recorded his third 30-point game of the season, and the Pacers snapped a two game losing streak as they defeated the Cleveland Cavaliers, 124-107.",
-    "Indiana reinstated star point guard Tyrese Haliburton into the lineup on Tuesday following a 16-game absence due to a hamstring strain.",
-    "For the first time since October 25 of this season, Indiana sent its full-strength starting lineup onto the floor together.",
-    "The last time the Pacers and Cavaliers met this season, Harden had a season-high 51 points.",
-    "Indiana fell into an early 6-point hole after opening the game 1-for-5 from the free throw line, 16-10, by the 7-minute mark of the first quarter.",
-    "Cleveland led by as many as 12 points through the first nine minutes of action, but the Pacers cut the lead back down to single digits with two minutes remaining in the opening frame.",
-    "Pascal Siakam’s 11 first quarter points gave the Blue and Gold a lift as they cut the lead down to eight points with 30 seconds left in the first quarter.",
-    "Cavaliers’ rookie Meleek Thomas knocked down a triple to close the quarter, and Indiana trailed by 11 heading into the second, 20-31."
-   ],
-   "quotes": [
-    "Glad to be back out here. A lot to get better at, a lot to work on…shoutout to my teammates, they played unbelievably in the second half.",
-    "Things didn’t start out particularly great this game, but we just kept talking about hanging in there, working each possession, trying to get some traction, some leverage.",
-    "[It’s] great to have Tyrese back. Very uplifting, even if it's just for one half. But I thought he played well. He looks great. The game is different when he's out there, and you know we'll build on i…",
-    "He runs the team. The game has a different flow and essence to it offensively, and you know defensively they were coming after him early, and he fought hard and you can tell that he's stronger."
-   ]
-  },
-  {
-   "source": "MIA 公式（nba.com）",
-   "team": "MIA",
-   "team_ja": "ヒート",
-   "team_id": 1610612748,
-   "kind": "quotes",
-   "key": "https://www.nba.com/heat/news/coups-takeaways-klay-catches-fire-physical-clutch-win-hawks-antetokounmpo-adebayo",
-   "url": "https://www.nba.com/heat/news/coups-takeaways-klay-catches-fire-physical-clutch-win-hawks-antetokounmpo-adebayo",
-   "canonical_url": "https://heat.com/news/coups-takeaways-klay-catches-fire-physical-clutch-win-hawks-antetokounmpo-adebayo",
-   "title": "Coup’s Takeaways: Klay Catches Fire, HEAT’s Physicality Closes Out Another Clutch Win",
-   "author": "Couper Moorhead",
-   "published_utc": "2026-12-02T04:12:57Z",
-   "tags": [
-    "Coups Takeaways",
-    "News",
-    "Trending"
-   ],
-   "summary": "1. The HEAT just keep winning games, and finding new ways to win while they’re at it. This one, in particular, felt different. With how physical the game was, both teams most certainly felt it.",
-   "facts": [
-    "No surprise that it was 12-0 Miami at the first timeout after Giannis Antetokounmpo dropped in a three.",
-    "All tied up eventually, Atlanta the aggressor, 55-55 at the break, both sides with 10 turnovers, Thompson 4-of-9 from the arc with the Hawks hitting just 3-of-21.",
-    "Miami’s 101.9 Offensive Rating was their lowest for a first half since a November 5 loss to Golden State, and after averaging over 70 points in the paint against Atlanta over the past two season had just 22 to their name…",
-    "Four-point game through three, Corey Kispert (1-of-7 at the arc at that point) missing an open look at the buzzer.",
-    "Antetokounmpo returns, a Dort three brings it back to one before Antetokounmpo again scores one-on-one with an angled, reverse attack and, a little later, another three.",
-    "All tied up with just over three to play, Miami again working the Thompson (27 points on 21 shots) floppy offense and Johnson keeping the Hawks neck-and-neck.",
-    "Antetokounmpo (27 points on 15 shots), pushing the pace, again took his man to the cup to put Miami up a pair with just under a minute to go, the Hawks stonewalled on their next possession when they tried to run a pick-a…",
-    "An Antetokounmpo offensive board put him on the line with 16.2 to go, first good, second off, now up three with 13.8 left."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHI 公式（nba.com）",
-   "team": "CHI",
-   "team_ja": "ブルズ",
-   "team_id": 1610612741,
-   "kind": "feature",
-   "key": "https://www.nba.com/bulls/news/bulls-rally-from-17-point-deficit-to-defeat-knicks-for-fourth-straight-victory",
-   "url": "https://www.nba.com/bulls/news/bulls-rally-from-17-point-deficit-to-defeat-knicks-for-fourth-straight-victory",
-   "canonical_url": "https://bulls.com/news/bulls-rally-from-17-point-deficit-to-defeat-knicks-for-fourth-straight-victory",
-   "title": "Bulls rally from 17-point deficit to defeat Knicks for fourth straight victory",
-   "author": "Sam Smith",
-   "published_utc": "2026-12-02T01:35:17Z",
-   "tags": [
-    "Game Recap",
-    "Sam Smith"
-   ],
-   "summary": "Maybe come back when you’ve got six of those.",
-   "facts": [
-    "Perhaps not exactly the message the Bulls sent the defending NBA champion New York Knicks Tuesday in a 123-117 Bulls win.",
-    "But in outplaying and outmaneuvering the Knicks most of the game, especially in the fourth quarter home stretch and overcoming a 17-point second half deficit, the Bulls maybe didn’t move themselves into title contention …",
-    "And not Nov. 13 when they began this reversal.",
-    "It’s been impressive with a win last week against Cleveland, whom the Bulls host again Thursday, and now the smug champs, who took an 88-71 third quarter lead.",
-    "Which was then taken away not only with a 37-27 Bulls fourth quarter.",
-    "Hawkins, who was a shot maker for the 2023 UConn NCAA champions and No. 14 pick in that draft by then-Pelicans executive Bryson Graham’s New Orleans Pelicans, is an exceptionally fast, quick-draw Waco Kid-like shooter.",
-    "A Brunson miss and Jose Alvarado turnover later, Hawkins made another for a 112-104 Bulls lead with 4:43 left.",
-    "So it was not surprising the Bulls were the aggressors, 23 free throw attempts to nine for the Knicks."
-   ],
-   "quotes": [
-    "We had to look in the mirror and figure out who we are as a team. And what are you without trials and tribulations?",
-    "We had to take a step back and look in the mirror and figure it out, and that’s what we did. We’re sharing the ball, we’re more connected. I keep saying, ‘We were a new team.’ I knew it would happen.",
-    "is stronger than the doubt in us.",
-    "Early on the season was tough,"
-   ]
   }
  ]
 }
