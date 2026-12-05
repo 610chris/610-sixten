@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1316-lebron-james-28points-hawks.html",
+    cat: "NBA",
+    title: "レブロン・ジェームズ、ホークス戦で28得点 —— 76ersは98-107で敗戦",
+    excerpt: "フィラデルフィア・76ers(Philadelphia 76ers)のレブロン・ジェームズ(LeBron James)は現地時間12月4日、敵地アトランタでのアトランタ・ホークス(Atlanta Hawks)戦に36分出場し、フィールドゴール16本中10本・3ポイント7本中5本・フリースロー3本中3本を沈めてリバウンド4・アシスト4を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、76ersは98-107でホークスに敗れた。",
+    date: "2026.12.05",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1315-trail-blazers-hankins-steps-down.html",
     cat: "NBA",
     title: "トレイルブレイザーズ、ハンキンス事業統括プレジデントが12月31日付で退任 —— モダセンター改修を巡る市との交渉が難航中",
