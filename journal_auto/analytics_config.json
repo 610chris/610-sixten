@@ -7,8 +7,8 @@
       "label": "月間PV（GA4）",
       "source": "ga4",
       "metric": "pageviews",
-      "steps": [3000, 10000, 30000, 100000],
-      "why": "最終10万PV=純広告・タイアップを媒体資料で売り込む目安として610が独自に置いた数字。AdSense公式の参加資格にPV条件は無い（support.google.com/adsense/answer/9724）"
+      "steps": [3000, 10000, 30000, 100000, 300000, 1000000],
+      "why": "最終目標=記事PV 月100万（2026-12-06 クリス確認）。途中の10万PVは純広告・タイアップを媒体資料で売り込む目安として610が独自に置いた数字。AdSense公式の参加資格にPV条件は無い（support.google.com/adsense/answer/9724）"
     },
     {
       "label": "月間 検索クリック（GSC）",
