@@ -1344,7 +1344,9 @@ def photo_face_verify(props, st):
     return {"frames": len(a), "overlap_frames": 0, "crop": info["crop"],
             "zoom_vs_widest": info["zoom_vs_widest"], "faces": len(info["faces_src"]),
             "protect": info.get("protect"), "main_face_out": info.get("main_face_out"),
-            "subject_match": info.get("subject_match"), "layout": info.get("layout", "crop")}
+            "subject_match": info.get("subject_match"), "layout": info.get("layout", "crop"),
+            "upscale": info.get("upscale"), "photo_rect_px": info.get("photo_rect_px"),
+            "margins_px": info.get("margins_px"), "main_face_out_w_px": info.get("main_face_out_w_px")}
 
 
 def build(aid, used=None):

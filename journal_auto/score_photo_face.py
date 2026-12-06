@@ -13,10 +13,10 @@
       膨らみも全コマぶん入る）。
   2. detect_faces(): 元の写真の顔を YuNet で全部取る（縮小版と等倍の2段・しきい値0.5）。
   3. fit(): 切り出し（高さ ch・左上 x0,y0）を探す。条件は
-     - 全ての顔の範囲（YuNet の枠を左右25%・上45%・下15%広げた枠＝髪・あご込み）が、
+     - 全ての顔の範囲（YuNet の枠を FACE_PAD だけ広げた枠。2026-12-07 から左右15%・上15%・下10%）が、
        Ken Burns（1.00→1.06倍・中心基準）の全コマで文字の範囲（16px 余白込み）と重ならない
      - 主役の顔（一番大きい顔／focus_x に近い顔）は全コマで画面内に収まる
-     - 元の写真の画素を MAX_UPSCALE（1.6）倍より引き伸ばさない・主役の顔の幅は MIN_MAIN_W_PX（90px）以上
+     - 元の写真の画素を MAX_UPSCALE（1.65）倍より引き伸ばさない・主役の顔の幅は MIN_MAIN_W_PX（90px）以上
        （2026-12-07 以前は MIN_CH・MIN_CH_RATIO で拡大を絞っていた）
      を満たす中で、できるだけ引き（ch 大）→ 主役の顔が画面の横中央に近い → 元の切り出しから動かさない。
      切り出しだけで置けない寄りの写真は _fit_letterbox(): 写真を画面の幅いっぱいまで縮め（縦は全部見せる）、
@@ -46,8 +46,11 @@ ZOOM_FROM, ZOOM_TO = 1.0, 1.06      # journal_video/src/timeline.ts BACKGROUND_Z
 CELL = 4                            # 文字マスクの1マス（px）。4x4 の中に1画素でも文字があれば文字マス
 TEXT_TH = 40                        # 黒背景で書き出した時、RGB の最大がこれを超える画素を文字とみなす
 TEXT_PAD = 16                       # 文字の範囲の余白（px）
-FACE_PAD = (0.25, 0.45, 0.15)       # 顔の枠の広げ方（左右・上・下 を顔の幅/高さに対する割合で）
-FIT_EXTRA = 0.12                    # 置き方を探す時だけ、さらに四方へ顔の大きさのこの割合を足す。検出の枠はコマごとに
+# 2026-12-07 メイン決定(B): 文字をよける顔の範囲の広げ方を狭くする（探す時の合計 左右37%・上57%・下27% →
+# 左右21%・上21%・下16%）。守る線は 主役の顔の枠そのもの×文字（16px 余白込み）の重なり0・主役の顔の幅90px以上。
+# （以前は FACE_PAD=(0.25, 0.45, 0.15)・FIT_EXTRA=0.12）
+FACE_PAD = (0.15, 0.15, 0.10)       # 顔の枠の広げ方（左右・上・下 を顔の幅/高さに対する割合で）
+FIT_EXTRA = 0.06                    # 置き方を探す時だけ、さらに四方へ顔の大きさのこの割合を足す。検出の枠はコマごとに
                                     # 数%ぶれる（1304 で書き出し後のコマ検出が背景画像の検出より約8%大きく出た）ので、その吸収ぶん
 FACE_SCORE = 0.5
 MIN_FACE_PX = 24                    # 仕上がりでこれより小さい顔（観客の米粒など）は数えない（記録はする）
@@ -63,13 +66,14 @@ LB_DIM = 0.6                        # 上下の余りの明るさ（route_hero_b
 LB_FEATHER = 180                    # 写真の端を溶かす幅（画面 px）。主役の顔はこの幅に入れない
 LB_EDGE_BAND = 0.18                 # 上下の余りを作る写真の端の帯の高さ（写真の高さに対する割合）
 LB_DIM_EDGE = 0.92                  # 境目での余りの明るさ
+LB_DIM_RAMP_MIN = 400               # 余りの暗さを LB_DIM_EDGE→LB_DIM へ変える距離の下限（px・細い余りで急に暗くしない）
 # 2026-12-07 メイン指示（写真版 v7・文字を ScoreVideoV2 の大きさにしたら 1317・1321 が置けなくなった → 案B 置き方の条件を緩める）:
 # 主役の顔は画面の上（ラベルの左右）か下の空きに入れる。そのための縮め・拡大・位置は自由。守る線は
 #  (1) 主役の顔の幅は MIN_MAIN_W_PX 以上（顔が誰か見て分かる大きさ）
 #  (2) 元の写真の画素を MAX_UPSCALE 倍より大きく引き伸ばさない（粗くしない）
 #  (3) 縮めて上下ぼかしの時は v6 の境目のなじませ（_letterbox_image）を使う
 # 以前の拡大の上限（MIN_CH・MIN_CH_RATIO）はこの (2) に置き換えた。
-MAX_UPSCALE = 1.6
+MAX_UPSCALE = 1.65                  # 2026-12-07 メイン決定: 1.6→1.65（1304 v7 の 1.607倍の切り出しが通る）
 MIN_MAIN_W_PX = 90
 
 
@@ -344,7 +348,7 @@ def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None, main=
     main = main if main is not None else pick_main(faces, focus_x, sw)
     ii = _integral(union_mask)
     max_ch = min(sh, sw * 16 / 9)
-    min_ch = min(max_ch, H / MAX_UPSCALE)          # (2) 元の画素を 1.6倍より引き伸ばさない
+    min_ch = min(max_ch, H / MAX_UPSCALE)          # (2) 元の画素を MAX_UPSCALE 倍より引き伸ばさない
     zones = [face_zone(f, FIT_EXTRA) for f in faces]
     mx, my = main[0] + main[2] / 2, main[1] + main[3] / 2
     best = None
@@ -401,127 +405,174 @@ def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None, main=
     cw = ch * 9 / 16
     out = im.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize((W, H), Image.LANCZOS)
     info = {"src_size": [sw, sh], "crop": [round(x0, 1), round(y0, 1), round(cw, 1), round(ch, 1)],
-            "zoom_vs_widest": round(max_ch / ch, 3),
+            "zoom_vs_widest": round(max_ch / ch, 3), "upscale": round(H / ch, 4),
             "faces_src": [[round(v, 1) for v in f] for f in faces],
             "main_face_src": [round(v, 1) for v in main],
-            "main_face_out_h_px": round(main[3] * H / ch, 1)}
+            "main_face_out_h_px": round(main[3] * H / ch, 1), "main_face_out_w_px": round(main[2] * H / ch, 1)}
     return out, info
 
 
 def _fit_letterbox(im, ii, faces, main):
-    """縮めて上下ぼかし（2026-12-07 クリス選択「寄りの写真を縮めて上下を同じ写真のぼかしで埋める」）。
-    写真は画面の幅いっぱい・写真の縦は全部見せる（上下を切らない）大きさまで縮め、上下の余りは同じ写真を
-    画面いっぱいに拡大してぼかし・暗くしたもので埋める。写真の縦位置（上下の余りの配分）と横の切り出しを動かして、
-    全ての顔が Ken Burns 全コマで文字の範囲に当たらない置き方を探す。
-    座標は通常の切り出しと同じ形（crop = x0, y0, cw, ch）で返す。y0 が負＝写真の上にぼかしの余りがある。
-    to_out / overlap_per_frame はそのまま使える（写真の縦は全部画面内なので、写真の顔は全部数える）。"""
+    """縮めてぼかしの余り（2026-12-07 クリス選択「寄りの写真を縮めて上下を同じ写真のぼかしで埋める」）。
+    写真を画面を覆う大きさより縮め、余り（上下・2026-12-07 メイン決定(A)からは左右も）を同じ写真の端の帯の
+    ぼかしで埋める。写真の位置（上下・左右の余りの配分／画面より大きい向きは切り出し位置）を動かして、
+    全ての顔が Ken Burns 全コマで文字の範囲に当たらない置き方を探す。大きい順（余りが少ない順）に試す。
+    座標は通常の切り出しと同じ形（crop = x0, y0, cw, ch）で返す。y0（x0）が負＝写真の上（左）にぼかしの余りがある。
+    to_out / overlap_per_frame はそのまま使える（写真の画面に出ている所の顔だけを数える）。"""
     sw, sh = im.size
-    s_hi = H / sh                   # これ以上大きいと上下の余りが無い（＝通常の切り出しの範囲）
-    s_lo = W / sw                   # 写真の幅が画面の幅ちょうど（これより縮めると左右にも余りが出る）
-    if s_lo >= s_hi:
-        return None, "写真が画面より縦長で上下の余りが作れない"
+    s_full = max(H / sh, W / sw)    # これ以上大きいと余りが無い（＝通常の切り出しの範囲）
     mx = main[0] + main[2] / 2
     main_fits = False               # 主役の顔だけなら空きに入る置き方があったか（理由を分けて残す）
-    s = s_hi * 0.97
-    while s >= s_lo - 1e-9:
+    s = min(s_full * 0.97, MAX_UPSCALE)
+    s_last = s
+    while main[2] * s >= MIN_MAIN_W_PX and main[3] * s >= LB_MIN_MAIN_PX:
+        s_last = s
         cw, ch = W / s, H / s
-        fh = sh * s
-        if main[2] * s >= MIN_MAIN_W_PX and main[3] * s >= LB_MIN_MAIN_PX and s <= MAX_UPSCALE:
-            cands = []
-            nx = 61
-            for yi in range(81):
-                top = (H - fh) * yi / 80                        # 写真の上端の画面位置
-                # 主役の顔は写真の端を溶かす幅（LB_FEATHER）に入れない（余りがある側だけ）
-                if top > 0.5 and main[1] * s < LB_FEATHER:
+        fw, fh = sw * s, sh * s
+        xs = _offsets(sw, cw, 41 if fw < W else 61)
+        ys = _offsets(sh, ch, 81)
+        cands = []
+        for y0 in ys:
+            top = -y0 * s
+            if not _feather_ok(top, fh, H, main[1] * s, (main[1] + main[3]) * s):
+                continue
+            for x0 in xs:
+                left = -x0 * s
+                if not _feather_ok(left, fw, W, main[0] * s, (main[0] + main[2]) * s):
                     continue
-                if top + fh < H - 0.5 and (main[1] + main[3]) * s > fh - LB_FEATHER:
+                r = to_out((main[0], main[1], main[0] + main[2], main[1] + main[3]), x0, y0, ch, ZOOM_TO)
+                if r[0] < 0 or r[1] < 0 or r[2] > W or r[3] > H:
                     continue
-                y0 = -top / s
-                for xi in range(nx):
-                    x0 = (sw - cw) * xi / (nx - 1) if sw > cw else 0.0
-                    r = to_out((main[0], main[1], main[0] + main[2], main[1] + main[3]), x0, y0, ch, ZOOM_TO)
-                    if r[0] < 0 or r[1] < 0 or r[2] > W or r[3] > H:
+                ok = True
+                for f in sorted(faces, key=lambda f: f is not main):
+                    if f[3] * s < MIN_FACE_PX:
                         continue
-                    ok = True
-                    for f in sorted(faces, key=lambda f: f is not main):
-                        if f[3] * s < MIN_FACE_PX:
-                            continue
-                        z = face_zone(f, FIT_EXTRA)
-                        a = to_out(z, x0, y0, ch, ZOOM_FROM)
-                        b = to_out(z, x0, y0, ch, ZOOM_TO)
-                        hull = (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]))
-                        if _rect_sum(ii, hull):
-                            ok = False
-                            break
-                        if f is main:
-                            main_fits = True
-                    if ok:
-                        cx = (mx - x0) * s
-                        # 主役の顔が横の真ん中 → 写真の帯が画面の縦の真ん中に近い（上下の余りが釣り合う）
-                        cands.append((round(abs(cx - W / 2) / 40), abs(top + fh / 2 - H / 2), x0, y0, top))
-            if cands:
-                cands.sort()
-                _, _, x0, y0, top = cands[0]
-                return _letterbox_image(im, x0, top, s, mx), {
-                    "layout": "letterbox", "src_size": [sw, sh],
-                    "crop": [round(x0, 1), round(y0, 1), round(cw, 1), round(ch, 1)],
-                    "photo_band_px": [round(top), round(top + fh)],
-                    "photo_scale": round(s, 4), "zoom_vs_widest": round(s / s_hi, 3),
-                    "faces_src": [[round(v, 1) for v in f] for f in faces],
-                    "main_face_src": [round(v, 1) for v in main],
-                    "main_face_out_h_px": round(main[3] * s, 1)}
+                    z = face_zone(f, FIT_EXTRA)
+                    a = to_out(z, x0, y0, ch, ZOOM_FROM)
+                    b = to_out(z, x0, y0, ch, ZOOM_TO)
+                    hull = (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]))
+                    if _rect_sum(ii, hull):
+                        ok = False
+                        break
+                    if f is main:
+                        main_fits = True
+                if ok:
+                    cx = (mx - x0) * s
+                    # 主役の顔が横の真ん中 → 写真が画面の真ん中に近い（余りが釣り合う）
+                    bal = abs(top + fh / 2 - H / 2) * (fh < H) + abs(left + fw / 2 - W / 2) * (fw < W)
+                    cands.append((round(abs(cx - W / 2) / 40), bal, x0, y0))
+        if cands:
+            cands.sort()
+            _, _, x0, y0 = cands[0]
+            left, top = -x0 * s, -y0 * s
+            rect = [max(0, round(left)), max(0, round(top)), min(W, round(left + fw)), min(H, round(top + fh))]
+            return _letterbox_image(im, x0, y0, s), {
+                "layout": "letterbox", "src_size": [sw, sh],
+                "crop": [round(x0, 1), round(y0, 1), round(cw, 1), round(ch, 1)],
+                "photo_band_px": [rect[1], rect[3]],
+                "photo_rect_px": rect,
+                "margins_px": {"left": rect[0], "right": W - rect[2], "top": rect[1], "bottom": H - rect[3]},
+                "photo_scale": round(s, 4), "upscale": round(s, 4), "zoom_vs_widest": round(s / s_full, 3),
+                "faces_src": [[round(v, 1) for v in f] for f in faces],
+                "main_face_src": [round(v, 1) for v in main],
+                "main_face_out_h_px": round(main[3] * s, 1), "main_face_out_w_px": round(main[2] * s, 1)}
         s *= 0.97
-    others = sum(1 for f in faces if f is not main and f[3] * s_lo >= MIN_FACE_PX)
+    others = sum(1 for f in faces if f is not main and f[3] * s_last >= MIN_FACE_PX)
     if main_fits:
-        return None, (f"主役の顔は文字の空きに入るが、ほかの顔（{others}人・他の選手や観客）が写真の帯の中で文字に当たる"
-                      f"（写真の幅いっぱいまで縮めた）")
-    return None, f"写真の幅いっぱいまで縮めても主役の顔が文字の空きに入らない（主役の顔 {main[3] * s_lo:.0f}px まで）"
+        return None, (f"主役の顔は文字の空きに入るが、ほかの顔（{others}人・他の選手や観客）が写真の中で文字に当たる"
+                      f"（主役の顔の幅 {MIN_MAIN_W_PX}px まで縮めた）")
+    return None, (f"主役の顔の幅 {MIN_MAIN_W_PX}px まで縮めても（左右・上下の余りあり）主役の顔が文字の空きに入らない"
+                  f"（主役の顔 {main[2] * s_last:.0f}x{main[3] * s_last:.0f}px まで）")
 
 
-def _letterbox_image(im, x0, top, s, mx):
-    """写真（幅 W・縦は全部）を top の位置に置き、上下の余りを同じ写真のぼかしで埋めた 1080x1920。
-    余りは写真のその側の端の帯を引き伸ばしてぼかしたもの（境目の両側が同じ色）。暗さは境目から画面の端へ
-    LB_DIM_EDGE→LB_DIM。写真の端（余りがある側）は LB_FEATHER px かけてぼかしへ溶かす（一直線の境目を出さない）。"""
+def _offsets(src, view, n):
+    """写真の一辺 src（元px）を画面の一辺 view（元px）で見る時の、見る位置（元px）の候補。
+    src > view なら 0〜src-view（切り出し）、src < view なら -(view-src)〜0（写真の前に余り）。"""
+    lo, hi = min(0.0, src - view), max(0.0, src - view)
+    if hi - lo < 1e-6:
+        return [0.0]
+    return [lo + (hi - lo) * i / (n - 1) for i in range(n)]
+
+
+def _feather_ok(start, size, full, f0, f1):
+    """写真の帯 [start, start+size)（画面px）・主役の顔 [f0, f1)（写真の端からの画面px）。
+    余りがある側（写真の端が画面の中）では、主役の顔を写真の端を溶かす幅 LB_FEATHER に入れない。"""
+    if start > 0.5 and f0 < LB_FEATHER:
+        return False
+    if start + size < full - 0.5 and f1 > size - LB_FEATHER:
+        return False
+    return True
+
+
+def _letterbox_image(im, x0, y0, s):
+    """写真（倍率 s）を画面の (−x0·s, −y0·s) に置き、余りを同じ写真のぼかしで埋めた 1080x1920。
+    余りは写真のその側の端の帯を引き伸ばしてぼかしたもの（境目の両側が同じ色）。左右の余りを先に作り
+    （写真の高さの帯）、その帯の上下の端から上下の余りを作る（角も同じ色でつながる）。暗さは境目から画面の端へ
+    LB_DIM_EDGE→LB_DIM。写真の端（余りがある側）は LB_FEATHER px かけてぼかしへ溶かす（一直線の境目を出さない）。
+    （v6 の上下のなじませを左右にも同じやり方で広げた・2026-12-07 メイン決定(A)）"""
     from PIL import ImageFilter
-    import numpy as np
     sw, sh = im.size
-    cw = W / s
-    fg = im.crop((round(x0), 0, round(x0 + cw), sh)).resize((W, round(sh * s)), Image.LANCZOS).convert("RGB")
-    fh = fg.height
-    t = int(round(top))
-    b = t + fh                                                  # 写真の下端の画面位置
-    band = max(8, int(fh * LB_EDGE_BAND))
+    # 画面に出る所だけ元の写真から取って拡大
+    sx0, sy0 = max(0.0, x0), max(0.0, y0)
+    sx1, sy1 = min(float(sw), x0 + W / s), min(float(sh), y0 + H / s)
+    L, T = int(round((sx0 - x0) * s)), int(round((sy0 - y0) * s))
+    R, B = min(W, int(round((sx1 - x0) * s))), min(H, int(round((sy1 - y0) * s)))
+    fg = im.crop((round(sx0), round(sy0), round(sx1), round(sy1))).resize((R - L, B - T), Image.LANCZOS).convert("RGB")
+    fw, fh = fg.size
+    bw, bh = max(8, int(fw * LB_EDGE_BAND)), max(8, int(fh * LB_EDGE_BAND))
+    # 左右の余り（写真の高さぶんの帯）
+    strip = Image.new("RGB", (W, fh))
+    if L > 0:
+        strip.paste(fg.crop((0, 0, bw, fh)).resize((L + LB_BLUR * 2, fh), Image.BILINEAR), (-LB_BLUR * 2, 0))
+    if R < W:
+        strip.paste(fg.crop((fw - bw, 0, fw, fh)).resize((W - R + LB_BLUR * 2, fh), Image.BILINEAR), (R, 0))
+    strip.paste(fg, (L, 0))
+    # 上下の余り（左右の余りまで含めた帯の端から）
     canvas = Image.new("RGB", (W, H))
-    if t > 0:
-        canvas.paste(fg.crop((0, 0, W, band)).resize((W, t + LB_BLUR * 2), Image.BILINEAR), (0, -LB_BLUR * 2))
-    if b < H:
-        canvas.paste(fg.crop((0, fh - band, W, fh)).resize((W, H - b + LB_BLUR * 2), Image.BILINEAR), (0, b))
-    canvas.paste(fg, (0, t))
-    # 写真の帯も含めて全体をぼかす（境目のところでぼかしの色が写真の端の色につながる）
+    if T > 0:
+        canvas.paste(strip.crop((0, 0, W, bh)).resize((W, T + LB_BLUR * 2), Image.BILINEAR), (0, -LB_BLUR * 2))
+    if B < H:
+        canvas.paste(strip.crop((0, fh - bh, W, fh)).resize((W, H - B + LB_BLUR * 2), Image.BILINEAR), (0, B))
+    canvas.paste(strip, (0, T))
+    # 写真の所も含めて全体をぼかす（境目のところでぼかしの色が写真の端の色につながる）
     bg = np.asarray(canvas.filter(ImageFilter.GaussianBlur(LB_BLUR)), dtype=np.float32)
-    ys = np.arange(H, dtype=np.float32)
-    dim = np.ones(H, dtype=np.float32)
-    if t > 0:
-        u = np.clip((t - ys) / max(1, t), 0, 1)                 # 境目0 → 画面の上端1
-        dim = np.where(ys < t, LB_DIM_EDGE + (LB_DIM - LB_DIM_EDGE) * u, dim)
-    if b < H:
-        u = np.clip((ys - b) / max(1, H - b), 0, 1)
-        dim = np.where(ys >= b, LB_DIM_EDGE + (LB_DIM - LB_DIM_EDGE) * u, dim)
-    bg = bg * dim[:, None, None]
-    # 写真の端を溶かす重み（1=写真・0=ぼかし）。smoothstep で LB_FEATHER px
-    a = np.zeros(H, dtype=np.float32)
-    a[max(0, t):min(H, b)] = 1.0
+    ys = np.arange(H, dtype=np.float32)[:, None]
+    xs = np.arange(W, dtype=np.float32)[None, :]
+    # 0=写真の中 → 1=画面の端。余りが細い時（LB_DIM_RAMP_MIN 未満）は暗くなる速さを LB_DIM_RAMP_MIN で頭打ちにする
+    # （26px の余りで 0.92→0.6 まで一気に暗くなり、画面の端に暗い帯の段差が出たため。広い余りは v6 と同じ）
+    u = np.zeros((H, W), dtype=np.float32)
+    if T > 0:
+        u = np.maximum(u, np.clip((T - ys) / max(T, LB_DIM_RAMP_MIN), 0, 1) * (ys < T))
+    if B < H:
+        u = np.maximum(u, np.clip((ys - B) / max(H - B, LB_DIM_RAMP_MIN), 0, 1) * (ys >= B))
+    if L > 0:
+        u = np.maximum(u, np.clip((L - xs) / max(L, LB_DIM_RAMP_MIN), 0, 1) * (xs < L))
+    if R < W:
+        u = np.maximum(u, np.clip((xs - R) / max(W - R, LB_DIM_RAMP_MIN), 0, 1) * (xs >= R))
+
     def ss(x):
         x = np.clip(x, 0, 1)
         return x * x * (3 - 2 * x)
-    if t > 0:
-        a = np.where((ys >= t) & (ys < t + LB_FEATHER), ss((ys - t) / LB_FEATHER), a)
-    if b < H:
-        a = np.where((ys < b) & (ys >= b - LB_FEATHER), np.minimum(a, ss((b - ys) / LB_FEATHER)), a)
+
+    def edge_alpha(n, a0, a1):
+        """1次元: 写真の帯 [a0, a1) の中は1・余りがある側の端から LB_FEATHER px で 0 へ"""
+        v = np.arange(n, dtype=np.float32)
+        a = ((v >= a0) & (v < a1)).astype(np.float32)
+        if a0 > 0:
+            a = np.where((v >= a0) & (v < a0 + LB_FEATHER), ss((v - a0) / LB_FEATHER), a)
+        if a1 < n:
+            a = np.where((v < a1) & (v >= a1 - LB_FEATHER), np.minimum(a, ss((a1 - v) / LB_FEATHER)), a)
+        return a
+
+    a = np.minimum(edge_alpha(H, T, B)[:, None], edge_alpha(W, L, R)[None, :])
+    # 暗さ: 余りは LB_DIM_EDGE→LB_DIM。写真の中の溶かす幅ではぼかし側を 1→LB_DIM_EDGE へつなぐ
+    # （写真の端でぼかしの明るさが 1→0.92 と段で変わり、明るい写真で 13 の段差が出たため・2026-12-07）
+    outside = (ys < T) | (ys >= B) | (xs < L) | (xs >= R)
+    dim = np.where(outside, LB_DIM_EDGE + (LB_DIM - LB_DIM_EDGE) * u, LB_DIM_EDGE + (1 - LB_DIM_EDGE) * a)
+    bg = bg * dim[:, :, None]
     sharp = np.zeros((H, W, 3), dtype=np.float32)
-    y_lo, y_hi = max(0, t), min(H, b)
-    sharp[y_lo:y_hi] = np.asarray(fg, dtype=np.float32)[y_lo - t:y_hi - t]
-    out = sharp * a[:, None, None] + bg * (1 - a[:, None, None])
+    sharp[T:B, L:R] = np.asarray(fg, dtype=np.float32)
+    out = sharp * a[:, :, None] + bg * (1 - a[:, :, None])
     return Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8))
 
 
@@ -544,17 +595,17 @@ def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4, m
         s = ch / H
         ii = _integral(union_mask)
         added = 0
-        band = info.get("photo_band_px")
+        rect = info.get("photo_rect_px")
         for f in detect_faces(out):
-            if band and not (band[0] <= f[1] + f[3] / 2 <= band[1]):
-                # 上下のぼかしの所で取れた顔（ぼけた顔）は写真の座標に戻せない。文字に当たるならこの写真は使わない
+            if rect and not (rect[0] <= f[0] + f[2] / 2 <= rect[2] and rect[1] <= f[1] + f[3] / 2 <= rect[3]):
+                # ぼかしの余りの所で取れた顔（ぼけた顔）は写真の座標に戻せない。文字に当たるならこの写真は使わない
                 # （主役だけ守る時は、主役の顔は写真の帯の中にあるので、ぼかしの所の顔は主役の顔ではない）
                 if main is None and f[3] >= MIN_FACE_PX:
                     zr = face_zone(f)
                     for z in (ZOOM_FROM, ZOOM_TO):
                         r = tuple(c + (v - c) * z for v, c in zip(zr, (W / 2, H / 2, W / 2, H / 2)))
                         if _rect_sum(ii, r):
-                            return None, "上下のぼかしの所に顔が見えて文字に当たる"
+                            return None, "ぼかしの余りの所に顔が見えて文字に当たる"
                 continue
             b = (x0 + f[0] * s, y0 + f[1] * s, f[2] * s, f[3] * s, f[4])
             if main is not None and not is_same_face(b, main):
