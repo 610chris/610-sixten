@@ -18,6 +18,9 @@
      - 主役の顔（一番大きい顔／focus_x に近い顔）は全コマで画面内に収まる
      - 拡大しすぎない（切り出し高さ >= MIN_CH かつ 元の最大切り出しの MIN_CH_RATIO 倍）
      を満たす中で、できるだけ引き（ch 大）→ 主役の顔が画面の横中央に近い → 元の切り出しから動かさない。
+     切り出しだけで置けない寄りの写真は _fit_letterbox(): 写真を画面の幅いっぱいまで縮め（縦は全部見せる）、
+     上下の余りを同じ写真の拡大ぼかし（暗く）で埋めて、写真の縦位置と横の切り出しを動かして同じ条件で探す
+     （2026-12-07 クリス選択「寄りの写真を縮めて上下を同じ写真のぼかしで埋める置き方」）。
   4. verify(): 書き出した後、全コマで「顔の範囲 × そのコマの文字の範囲」の重なり画素数を数える（0で合格）。
      顔は ①元写真の検出枠を切り出し＋ズームで写したもの ②仕上がり背景画像を検出し直した枠 の両方で測る。
 
@@ -46,6 +49,10 @@ FACE_SCORE = 0.5
 MIN_FACE_PX = 24                    # 仕上がりでこれより小さい顔（観客の米粒など）は数えない（記録はする）
 MIN_CH = 700                        # 切り出し高さの下限（元画像px）。これ未満は拡大で眠くなる
 MIN_CH_RATIO = 0.45                 # 元の最大切り出し高さに対する下限
+# 縮めて上下ぼかし（切り出しだけでは置けない寄りの写真の時だけ）
+LB_MIN_MAIN_PX = 90                 # 縮めた後の主役の顔の高さ（px）の下限。これより小さいと誰か分からない
+LB_BLUR = 40                        # 上下の余りのぼかし（route_hero_blur と同じ）
+LB_DIM = 0.6                        # 上下の余りの明るさ（route_hero_blur と同じ）
 
 
 # ---------- 1. 文字の範囲 ----------
@@ -249,7 +256,12 @@ def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None):
             break
         ch *= 0.97
     if not best:
-        return None, f"顔をよけて置ける切り出しが無い（拡大 {max_ch / min_ch:.2f}倍まで試した）"
+        # 寄りの写真（顔が大きい）は切り出しだけでは文字の空きに顔が入らない → 写真を縮めて上下をぼかしで埋める
+        out, info = _fit_letterbox(im, ii, faces, main)
+        if out is not None:
+            return out, info
+        return None, (f"顔をよけて置ける切り出しが無い（拡大 {max_ch / min_ch:.2f}倍まで試した）"
+                      f"／縮めて上下ぼかしでも置けない（{info}）")
     x0, y0, ch = best
     cw = ch * 9 / 16
     out = im.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize((W, H), Image.LANCZOS)
@@ -259,6 +271,87 @@ def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None):
             "main_face_src": [round(v, 1) for v in main],
             "main_face_out_h_px": round(main[3] * H / ch, 1)}
     return out, info
+
+
+def _fit_letterbox(im, ii, faces, main):
+    """縮めて上下ぼかし（2026-12-07 クリス選択「寄りの写真を縮めて上下を同じ写真のぼかしで埋める」）。
+    写真は画面の幅いっぱい・写真の縦は全部見せる（上下を切らない）大きさまで縮め、上下の余りは同じ写真を
+    画面いっぱいに拡大してぼかし・暗くしたもので埋める。写真の縦位置（上下の余りの配分）と横の切り出しを動かして、
+    全ての顔が Ken Burns 全コマで文字の範囲に当たらない置き方を探す。
+    座標は通常の切り出しと同じ形（crop = x0, y0, cw, ch）で返す。y0 が負＝写真の上にぼかしの余りがある。
+    to_out / overlap_per_frame はそのまま使える（写真の縦は全部画面内なので、写真の顔は全部数える）。"""
+    sw, sh = im.size
+    s_hi = H / sh                   # これ以上大きいと上下の余りが無い（＝通常の切り出しの範囲）
+    s_lo = W / sw                   # 写真の幅が画面の幅ちょうど（これより縮めると左右にも余りが出る）
+    if s_lo >= s_hi:
+        return None, "写真が画面より縦長で上下の余りが作れない"
+    mx = main[0] + main[2] / 2
+    main_fits = False               # 主役の顔だけなら空きに入る置き方があったか（理由を分けて残す）
+    s = s_hi * 0.97
+    while s >= s_lo - 1e-9:
+        cw, ch = W / s, H / s
+        fh = sh * s
+        if main[3] * s >= LB_MIN_MAIN_PX:
+            cands = []
+            nx = 61
+            for yi in range(81):
+                top = (H - fh) * yi / 80                        # 写真の上端の画面位置
+                y0 = -top / s
+                for xi in range(nx):
+                    x0 = (sw - cw) * xi / (nx - 1) if sw > cw else 0.0
+                    r = to_out((main[0], main[1], main[0] + main[2], main[1] + main[3]), x0, y0, ch, ZOOM_TO)
+                    if r[0] < 0 or r[1] < 0 or r[2] > W or r[3] > H:
+                        continue
+                    ok = True
+                    for f in sorted(faces, key=lambda f: f is not main):
+                        if f[3] * s < MIN_FACE_PX:
+                            continue
+                        z = face_zone(f, FIT_EXTRA)
+                        a = to_out(z, x0, y0, ch, ZOOM_FROM)
+                        b = to_out(z, x0, y0, ch, ZOOM_TO)
+                        hull = (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]))
+                        if _rect_sum(ii, hull):
+                            ok = False
+                            break
+                        if f is main:
+                            main_fits = True
+                    if ok:
+                        cx = (mx - x0) * s
+                        # 主役の顔が横の真ん中 → 写真の帯が画面の縦の真ん中に近い（上下の余りが釣り合う）
+                        cands.append((round(abs(cx - W / 2) / 40), abs(top + fh / 2 - H / 2), x0, y0, top))
+            if cands:
+                cands.sort()
+                _, _, x0, y0, top = cands[0]
+                return _letterbox_image(im, x0, top, s, mx), {
+                    "layout": "letterbox", "src_size": [sw, sh],
+                    "crop": [round(x0, 1), round(y0, 1), round(cw, 1), round(ch, 1)],
+                    "photo_band_px": [round(top), round(top + fh)],
+                    "photo_scale": round(s, 4), "zoom_vs_widest": round(s / s_hi, 3),
+                    "faces_src": [[round(v, 1) for v in f] for f in faces],
+                    "main_face_src": [round(v, 1) for v in main],
+                    "main_face_out_h_px": round(main[3] * s, 1)}
+        s *= 0.97
+    others = sum(1 for f in faces if f is not main and f[3] * s_lo >= MIN_FACE_PX)
+    if main_fits:
+        return None, (f"主役の顔は文字の空きに入るが、ほかの顔（{others}人・他の選手や観客）が写真の帯の中で文字に当たる"
+                      f"（写真の幅いっぱいまで縮めた）")
+    return None, f"写真の幅いっぱいまで縮めても主役の顔が文字の空きに入らない（主役の顔 {main[3] * s_lo:.0f}px まで）"
+
+
+def _letterbox_image(im, x0, top, s, mx):
+    """写真（幅 W・縦は全部）を top の位置に置き、上下の余りを同じ写真の拡大ぼかし（暗く）で埋めた 1080x1920。"""
+    from PIL import ImageFilter
+    sw, sh = im.size
+    cover = max(W / sw, H / sh)
+    big = im.resize((max(W, round(sw * cover)), max(H, round(sh * cover))), Image.LANCZOS)
+    bx = min(max(0, round(mx * cover - W / 2)), big.width - W)
+    bg = big.crop((bx, (big.height - H) // 2, bx + W, (big.height - H) // 2 + H))
+    bg = bg.filter(ImageFilter.GaussianBlur(LB_BLUR))
+    bg = Image.eval(bg, lambda v: int(v * LB_DIM))
+    cw = W / s
+    fg = im.crop((round(x0), 0, round(x0 + cw), sh)).resize((W, round(sh * s)), Image.LANCZOS)
+    bg.paste(fg, (0, round(top)))
+    return bg
 
 
 def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4):
@@ -275,7 +368,17 @@ def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4):
         s = ch / H
         ii = _integral(union_mask)
         added = 0
+        band = info.get("photo_band_px")
         for f in detect_faces(out):
+            if band and not (band[0] <= f[1] + f[3] / 2 <= band[1]):
+                # 上下のぼかしの所で取れた顔（ぼけた顔）は写真の座標に戻せない。文字に当たるならこの写真は使わない
+                if f[3] >= MIN_FACE_PX:
+                    zr = face_zone(f)
+                    for z in (ZOOM_FROM, ZOOM_TO):
+                        r = tuple(c + (v - c) * z for v, c in zip(zr, (W / 2, H / 2, W / 2, H / 2)))
+                        if _rect_sum(ii, r):
+                            return None, "上下のぼかしの所に顔が見えて文字に当たる"
+                continue
             b = (x0 + f[0] * s, y0 + f[1] * s, f[2] * s, f[3] * s, f[4])
             # 仕上がりで取れた顔の範囲が文字に当たるなら、元写真で取れた枠と少しずれているだけでも足して探し直す
             # （確かめ overlap_on_output と同じ条件で落ちないように）
