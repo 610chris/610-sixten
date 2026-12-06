@@ -239,6 +239,10 @@ def motion_cx(path, shot, src_w, src_h):
 # 各条件は True=満たす / False=満たさない / None=機械で判定できない。
 # STRICT（既定）では None も「満たさない」扱い＝条件を満たす場面が足りない → 写真版（メイン指示 #36c）。
 STRICT = os.environ.get("SCORE_CLIP_LENIENT") != "1"
+sys.path.insert(0, HERE)
+import score_detect  # noqa: E402  判定モデル（#38）
+DETECT = score_detect.available() and os.environ.get("SCORE_DETECT_OFF") != "1"
+JUDGE_VER = "v4"       # 判定キャッシュの版（v3: #38 で判定モデル／v4: 枠寄せ・アングル閾値 0.47/0.50）
 FACE_MODELS = os.environ.get("SCORE_FACE_MODELS", os.path.expanduser(
     "~/Desktop/my-ai-agent/.claude/skills/video-analysis/models"))
 SFACE_COS = 0.363      # OpenCV SFace の公式の一致の線（cosine）
@@ -343,7 +347,18 @@ def scorebar_dense(path, shot, work, tag):
     return hits
 
 
-def judge_shot(path, shot, ref, work, tag, rep_png=None):
+STRONG_CLOCK = re.compile(r"\b\d{1,2}:\d{2}\b")
+
+
+def scorebar_verdict(hits):
+    """OCR の当たりから中継スコアバーありと決める（#38）。時計 11:23 形式は1回で、OT/1ST/4.5 など短い手がかり
+    だけの時は2回以上（別の時刻）で「あり」。ノイズから1回だけ拾った「OT」（1316 s16）で弾かないため"""
+    strong = [h for h in hits if STRONG_CLOCK.search(h.split(": ", 1)[-1])]   # h = "46.74s bot: 本文"
+    times = {h.split("s ")[0] for h in hits}
+    return bool(strong) or len(times) >= 2
+
+
+def judge_shot(path, shot, ref, work, tag, rep_png=None, src_wh=None):
     """1場面の判定。conds の各値 True/False/None と、弾いた理由 reasons を返す"""
     import cv2
     a, b = shot
@@ -362,8 +377,9 @@ def judge_shot(path, shot, ref, work, tag, rep_png=None):
     hits = scorebar_dense(path, shot, work, tag)
     band, mid, gfx = static_graphic(path, shot)
     j["values"].update({"scorebar_ocr": hits, "static_edge_band": band, "static_edge_mid": mid})
-    c["no_broadcast_gfx"] = not hits and not gfx
-    if hits:
+    sb = scorebar_verdict(hits)
+    c["no_broadcast_gfx"] = not sb and not gfx
+    if sb:
         j["reasons"].append("中継スコアバー（時計・ピリオドを OCR）")
     if gfx:
         j["reasons"].append(f"中継グラフィックの疑い（帯の動かない輪郭 {band} ＞ 中段 {mid}×3）")
@@ -382,17 +398,21 @@ def judge_shot(path, shot, ref, work, tag, rep_png=None):
                     best = max(best, float(s))
     j["values"].update({"face_frames": f"{nface}/{nfr}", "face_max_h": round(hmax, 3),
                         "self_cos_max": round(best, 3) if best > -1 else None})
-    # R1 アングル: 4種（下から/床/ゴール下/ファントム）かどうかは機械で判定できない。
-    # 顔が十分な大きさで映らない場面は「引き/真上の疑い」で False（弾く）。映っていても種類は None（判定できない）
-    if det is None:
+    # R1 アングル・R7 リング通過・R2/R3 プレーの終わり: 判定モデル score_detect.py（#38）
+    det_r = None
+    if DETECT and src_wh:
+        cx = motion_cx(path, shot, *src_wh)
+        det_r = score_detect.judge(path, a + TRIM, b - TRIM, cx, *src_wh)
+        j["detect"] = det_r
+    if det_r is None:
         c["angle_4types"] = None
-        j["reasons"].append("アングル: 顔検出モデルが無く判定できない")
-    elif hmax < FACE_MIN_H:
-        c["angle_4types"] = False
-        j["reasons"].append(f"アングル: 顔が小さい/映らない（最大 {hmax:.3f}×高さ）＝上からの引き・真上の疑い")
+        j["reasons"].append("アングル: 判定モデル（score_detect）が使えず判定できない")
     else:
-        c["angle_4types"] = None
-        j["reasons"].append("アングル: 引きではなさそう（顔が映る）だが、下から/床/ゴール下/ファントムのどれかは機械で判定できない")
+        c["angle_4types"] = det_r["angle"]
+        if det_r["angle"] is False:
+            j["reasons"].append(f"アングル: 上からの引き/真上（CLIP の真上・引き側 {det_r['angle_ng']} ≥ {score_detect.ANGLE_NG}）")
+        elif det_r["angle"] is None:
+            j["reasons"].append(f"アングル: 判定不可（CLIP の真上・引き側 {det_r['angle_ng']} が {score_detect.ANGLE_OK}〜{score_detect.ANGLE_NG} の間）")
     # R8 本人照合（顔）。背番号は OCR で読めた例がないので使わない
     if ref is None or det is None:
         c["self"] = None
@@ -402,18 +422,55 @@ def judge_shot(path, shot, ref, work, tag, rep_png=None):
     else:
         c["self"] = None
         j["reasons"].append(f"本人照合: 本人の顔と一致する顔なし（最大 cos {best:.3f} ＜ {SFACE_COS}）＝確かめられない")
-    # R7 本人の得点でボールがリングを通る瞬間／R2・R3 プレーが終わってから切れているか: 機械で判定できない
-    c["score_through_rim"] = None
-    j["reasons"].append("得点（ボールがリングを通る）: 機械で判定できない")
-    c["ends_after_play"] = None
-    j["reasons"].append("プレーが終わってから切れているか: 機械で判定できない（元動画の切れ目の手前で止めるだけ）")
+    j["len_raw"] = c["len_2s"]
+    return finalize(j)
+
+
+def finalize(j):
+    """判定モデルの結果（j["detect"]）から 得点・プレーの終わり・切る所・ok を決める。キャッシュの判定にも
+    毎回かけ直す（切る所の決め方を変えても、重いモデルを回し直さなくてよい）"""
+    c, a = j["conds"], j["src_from"]
+    if "len_raw" not in j:
+        if "detect" not in j:   # 短い場面（モデルを回していない）・判定モデルなし
+            return j
+        j["len_raw"] = j["usable_sec"] >= MIN_SHOT   # 古いキャッシュ（#38 の途中版）
+    c["len_2s"] = j["len_raw"]
+    j["reasons"] = [x for x in j["reasons"] if not x.startswith(("得点（", "プレーの終わり", "プレーが終わって", "決まった後で切ると"))]
+    j.pop("use_to", None)
+    det_r = j.get("detect")
+    if det_r is not None:
+        det_r.update(score_detect.end_point(det_r.get("pass_in_crop") or [], a + TRIM, j["src_to"] - TRIM))
+    if det_r is None:
+        c["score_through_rim"] = None
+        j["reasons"].append("得点（ボールがリングを通る）: 判定モデルが使えず判定できない")
+        c["ends_after_play"] = None
+        j["reasons"].append("プレーが終わってから切れているか: 判定モデルが使えず判定できない")
+    else:
+        c["score_through_rim"] = det_r["score"]
+        if det_r["score"] is not True:
+            why = {False: f"リングは見える（{det_r['hoop_seen']:.0%} のコマ）が通過なし",
+                   None: ("通過は縦の枠の外" if det_r["passes"] else f"リングがほとんど見えない（{det_r['hoop_seen']:.0%}）")}[det_r["score"]]
+            j["reasons"].append(f"得点（ボールがリングを通る）: {why}")
+        c["ends_after_play"] = det_r["ends_after_play"]
+        if det_r["ends_after_play"] is None:
+            j["reasons"].append("プレーの終わり: 枠の中の通過が無いので決まった後で切れるか分からない")
+        elif det_r["ends_after_play"] is False:
+            j["reasons"].append(f"プレーの終わり: 通過のあと {score_detect.END_MIN}秒続かずに場面が切れる")
+        else:
+            j["use_to"] = det_r["end_at"]   # 決まって END_AFTER 秒後（または元の切れ目の手前）で切る
+            ul = round(det_r["end_at"] - (a + TRIM), 3)
+            j["values"]["usable_to_end_at"] = ul
+            if ul < MIN_SHOT:
+                c["len_2s"] = False
+                j["reasons"].append(f"決まった後で切ると2秒未満（{ul}s）")
     j["ok"] = all(v is True for v in c.values()) if STRICT else all(v is not False for v in c.values())
     j["ok_lenient"] = all(v is not False for v in c.values())
     return j
 
 
 def pick_shots(shots, flags):
-    """使える場面（flags=False）が続く塊を選ぶ。1つの塊＝1プレーのリプレイ（近似・未検証）"""
+    """使える場面（flags=False）が続く塊を選ぶ。1つの塊＝1プレーのリプレイ（近似・未検証）。
+    #38 からは判定モデルの無い時（SCORE_DETECT_OFF=1 など）だけ使う"""
     groups, cur = [], []
     for i, (s, f) in enumerate(zip(shots, flags)):
         usable = not f and (s[1] - s[0] - 2 * TRIM) >= MIN_SHOT
@@ -442,11 +499,29 @@ def pick_shots(shots, flags):
     return (best[1], best[2]) if best else (None, 0)
 
 
-def build_clip(path, shots, idx, cxs, src_w, src_h, out):
+def pick_made(judged):
+    """#38: 条件を全部満たす場面（＝それぞれの場面の中で本人の得点がリングを通り、決まった後で切れる）から、
+    元動画の順のまま、合計が MIN_TOTAL〜MAX_TOTAL 秒になる組を選ぶ（長い方を優先・同じなら場面の数が多い方）。
+    場面の長さは 頭(切れ目+TRIM)〜use_to（決まって END_AFTER 秒後）。つなぎ目は全部「決まった後」になる（R3）"""
+    ok = [(jd["i"], round(jd["use_to"] - (jd["src_from"] + TRIM), 3)) for jd in judged
+          if jd.get("ok") and jd.get("use_to")]
+    best = None
+    n = len(ok)
+    for m in range(1, 1 << min(n, 16)):
+        sel = [ok[k] for k in range(min(n, 16)) if m >> k & 1]
+        tot = sum(L for _, L in sel)
+        if MIN_TOTAL <= tot <= MAX_TOTAL:
+            key = (round(tot, 2), len(sel))
+            if best is None or key > best[0]:
+                best = (key, [i for i, _ in sel], tot)
+    return (best[1], best[2]) if best else (None, 0)
+
+
+def build_clip(path, shots, idx, cxs, src_w, src_h, out, ends=None):
     cw = round(src_h * 9 / 16 / 2) * 2
     parts, n = [], 0
     for k, i in enumerate(idx):
-        a, b = shots[i][0] + TRIM, shots[i][1] - TRIM
+        a, b = shots[i][0] + TRIM, (ends or {}).get(i) or shots[i][1] - TRIM
         x = int(round(cxs[i] - cw / 2))
         parts.append(f"[0:v]trim=start={a:.3f}:end={b:.3f},setpts=PTS-STARTPTS,"
                      f"crop={cw}:{src_h}:{x}:0,scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1[v{k}]")
@@ -547,7 +622,8 @@ def make(aid, work=None):
             sw, sh, sfps, sdur = probe(src)
             shots = scene_cuts(src, sdur)
             flags, ocrlog, judged = [], {}, []
-            cache_p = os.path.join(work, f"judge_{c['id']}_{'strict' if STRICT else 'lenient'}.json")
+            cache_p = os.path.join(work, f"judge_{c['id']}_{'strict' if STRICT else 'lenient'}"
+                                         f"{'_' + JUDGE_VER if DETECT else ''}.json")
             cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
             if cache.get("shots") != shots or cache.get("ref") != bool(ref is not None):
                 cache = {"shots": shots, "ref": bool(ref is not None), "judged": {}}
@@ -557,16 +633,20 @@ def make(aid, work=None):
                     os.makedirs(rep_dir, exist_ok=True)
                 jd = cache["judged"].get(str(i))
                 if jd is None or (rep and not os.path.exists(rep)):
-                    jd = judge_shot(src, s, ref, work, f"{c['id']}_{i}", rep)
+                    jd = judge_shot(src, s, ref, work, f"{c['id']}_{i}", rep, (sw, sh))
                     cache["judged"][str(i)] = jd
                     json.dump(cache, open(cache_p, "w"), ensure_ascii=False)
                 jd["i"] = i
+                finalize(jd)
                 judged.append(jd)
                 flags.append(not jd["ok"])
                 if jd["values"].get("scorebar_ocr"):
                     ocrlog[i] = jd["values"]["scorebar_ocr"]
             rec.setdefault("shots_judged", {})[c["id"]] = judged
-            idx, tot = pick_shots(shots, flags)
+            if DETECT:
+                idx, tot = pick_made(judged)
+            else:
+                idx, tot = pick_shots(shots, flags)
             lidx, ltot = pick_shots(shots, [not jd["ok_lenient"] for jd in judged])
             rec.setdefault("lenient_pick", {})[c["id"]] = {
                 "idx": lidx, "sec": round(ltot, 2),
@@ -574,13 +654,19 @@ def make(aid, work=None):
             log(f"  {c['channel']} 「{c['title']}」 {sw}x{sh} {sfps:.2f}fps {sdur:.1f}s 場面{len(shots)} "
                 f"使える場面{sum(not f for f in flags)} → 採用 {idx} {tot:.2f}s（参考・判定できないを通すと {lidx}）")
             if not idx:
+                if DETECT:
+                    nok = sum(1 for jd in judged if jd.get("ok"))
+                    raise NoClip(f"条件を全部満たす場面（本人照合・スコアバーなし・アングル・リング通過・決まった後で切れる・"
+                                 f"2秒以上）が {nok} 個で、合計{MIN_TOTAL}〜{MAX_TOTAL}秒にならない（判定不可は満たさない扱い）")
                 raise NoClip(f"条件を全部満たす 2秒以上の場面が続く塊（合計{MIN_TOTAL}秒以上）が無い"
                              f"（機械で判定できない条件＝アングルの種類・得点・プレーの終わり・本人照合 は満たさない扱い）")
             if sh < 1080:
                 raise NoClip(f"元動画が {sh}p（1080p 未満は使わない）")
-            cxs = {i: motion_cx(src, shots[i], sw, sh) for i in idx}
+            jmap = {jd["i"]: jd for jd in judged}
+            cxs = {i: (jmap[i].get("detect") or {}).get("crop_cx") or motion_cx(src, shots[i], sw, sh) for i in idx}
+            ends = {i: jmap[i].get("use_to") for i in idx} if DETECT else None
             clip = os.path.join(work, f"clip_{aid}.mp4")
-            build_clip(src, shots, idx, cxs, sw, sh, clip)
+            build_clip(src, shots, idx, cxs, sw, sh, clip, ends)
             frames = nb_frames(clip)
             seg = clip_segments(clip)
             fz = freeze_count(clip)
@@ -598,18 +684,27 @@ def make(aid, work=None):
                 "ok": ok, "clip": clip,
                 "source": {"url": f"https://www.youtube.com/watch?v={c['id']}", "channel": c["channel"],
                            "title": c["title"], "size": f"{sw}x{sh}", "fps": round(sfps, 3)},
-                "shots_used": [{"src_from": round(shots[i][0] + TRIM, 3), "src_to": round(shots[i][1] - TRIM, 3),
-                                "crop_cx": round(cxs[i])} for i in idx],
+                "shots_used": [{"src_from": round(shots[i][0] + TRIM, 3),
+                                "src_to": round((ends or {}).get(i) or shots[i][1] - TRIM, 3),
+                                "crop_cx": round(cxs[i]),
+                                "ring_pass": (jmap[i].get("detect") or {}).get("pass_in_crop")} for i in idx],
+                "detect": {"on": DETECT, "model": "score_detect.py（OWLv2＋open_clip ViT-L-14）"} ,
                 "shots_all": shots, "scorebar_ocr": ocrlog, "speed": "等速（setpts の速度変更なし）",
                 "checks": checks,
-                "unverified": [
+                "unverified": ([
+                    "R1 アングル: 判定モデル（CLIP ゼロショット・閾値は見本＋前回不合格の場面で決めた）の判定。目視ではない",
+                    "R2/R3/R7: 判定モデル（OWLv2 のボールとリングの位置）で通過を見つけ、通過の END_AFTER 秒後で切った。"
+                    "シュートの外れ（リングに当たって真下に落ちる）を通過と取り違える可能性は残る",
+                    "R4 元動画に入っているスローが決まる所だけか: 判定していない（自分ではスローを足さない）",
+                    "R8 主役が本人か: 顔照合（SFace）。得点した選手そのものの照合ではない（同じ場面に本人の顔が映る）",
+                ] if DETECT else [
                     "R1 アングルの種類（下から/床/ゴール下/ファントム）: スコアバーの無いリプレイ場面を使っただけで種類は判定していない",
                     "R2/R3 プレーが終わってから切れているか: 元動画の場面の切れ目の手前で止めた（近似）",
                     "R4 元動画に入っているスローが決まる所だけか: 判定していない（自分ではスローを足さない）",
                     "R7 本人の得点でボールがリングを通る瞬間が見えるか: 判定していない",
                     "R8 主役が本人か: 公式の本人単独ハイライトだけを使う（題で判定）。場面ごとの背番号は見ていない",
                     "縦切り出しの横位置: 動きの重心（人物の追従ではない）",
-                ],
+                ]),
             })
             if not ok:
                 raise NoClip(f"clip の機械チェック不合格: {checks}")

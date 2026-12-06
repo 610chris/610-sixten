@@ -1,0 +1,261 @@
+#!/usr/bin/env python3
+"""score_detect.py — スコアリール全自動（試合映像版）の判定モデル（2026-12-07 #38）
+
+score_clip.py の judge_shot から呼ぶ。機械で判定できなかった条件を、公開モデルで判定する。
+  - リング通過（R7）: OWLv2（google/owlv2-base-patch16-ensemble・文字で物を指定して探す公開モデル）で
+    各コマの「リング＋ネット」と「ボール」を探し、ボールがリングの上 → リングの中/下（リングの横幅の内側）へ
+    動いた瞬間を「通過」とする。通過が縦切り出しの枠の中で起きたものだけ数える。
+  - プレーの終わり（R2・R3）: 使う場面は「場面の中で通過が起き、通過の END_MIN 秒以上あとに場面が続く」ものだけ。
+    場面の終わりは min(元の切れ目の手前, 通過 + END_AFTER 秒) にする（決まった後で切る）。
+    つなぎ目も同じ（全場面がそれぞれ決まってから切れる＝決まる前で切れた場面を置かない）。
+  - アングル（R1）: open_clip ViT-L-14（laion2b）で、縦切り出しの枠を 0.5秒おきに「下から/床/ゴール下/寄りのスロー」
+    4文と「上からの引きの中継/真上」3文に当て、真上・引き側の確率の平均で決める。
+    ANGLE_NG 以上 → ❌、ANGLE_OK 以下 → ✅、間 → 判定不可（=満たさない）。
+  - 中継スコアバー: score_clip.py の OCR（0.5秒おき）を使う。誤検出対策で「時計 11:23 形式は1回で ❌、
+    OT/1ST/4.5 など短い手がかりだけは2回以上で ❌」に変えた（score_clip.scorebar_verdict）。
+
+使う物: torch・transformers・open_clip_torch（pip。有料API・認証なし。重みは初回に Hugging Face から自動で取る）。
+動かない環境（パッケージが無い）では available()=False を返し、score_clip 側は全部「判定不可＝満たさない」になる。
+"""
+import os
+
+OWL_ID = "google/owlv2-base-patch16-ensemble"
+CLIP_ARCH, CLIP_PRE = "ViT-L-14", "laion2b_s32b_b82k"
+STEP = float(os.environ.get("SCORE_DETECT_STEP", "0.1"))   # リング通過を見るコマの間隔（秒・元動画の時間）
+HOOP_MIN = 0.20     # OWLv2 のリングの確信度の下限
+BALL_MIN = 0.15     # OWLv2 のボールの確信度の下限
+END_MIN = 0.40      # 通過から場面の終わりまで最低これだけ続くこと（決まった直後で切れていない）
+END_AFTER = 1.20    # 通過からこれだけ後で切る（見本: p2 0.43秒・p4 約1秒・ウェンバンヤマ 1.4秒）
+END_MAX = 2.50      # 場面を2秒にするために延ばすのはここまで（次のプレーに入らないため）
+ANGLE_NG = 0.50    # eval_v2（正解20場面）: 引き/真上の正解は 0.514・0.75・0.91、よいアングルは最大 0.456
+ANGLE_OK = 0.47    # 0.47〜0.50 は判定不可（＝使わない）。境目が近いので場面が増えたら測り直す
+
+POS = ["a low angle photo looking up at a basketball player at the hoop",
+       "a courtside floor-level photo of basketball players",
+       "a photo from under the basketball hoop looking up at the backboard",
+       "a slow motion close-up of a basketball player"]
+NEG = ["a wide broadcast camera view of a basketball court from high in the stands",
+       "a bird's-eye view from a camera above the basket looking straight down at the floor and players",
+       "a top-down view of the basketball rim from above, with the court floor below it"]
+
+_m = {}
+
+
+def available():
+    try:
+        import torch, transformers, open_clip  # noqa: F401
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def _dev():
+    import torch
+    return "mps" if torch.backends.mps.is_available() else ("cuda" if torch.cuda.is_available() else "cpu")
+
+
+def _owl():
+    if "owl" not in _m:
+        from transformers import Owlv2Processor, Owlv2ForObjectDetection
+        _m["owlp"] = Owlv2Processor.from_pretrained(OWL_ID)
+        _m["owl"] = Owlv2ForObjectDetection.from_pretrained(OWL_ID).to(_dev()).eval()
+    return _m["owlp"], _m["owl"]
+
+
+def _clip():
+    if "clip" not in _m:
+        import open_clip, torch
+        model, _, pre = open_clip.create_model_and_transforms(CLIP_ARCH, pretrained=CLIP_PRE)
+        model = model.to(_dev()).eval()
+        tok = open_clip.get_tokenizer(CLIP_ARCH)
+        with torch.no_grad():
+            tf = model.encode_text(tok(POS + NEG).to(_dev()))
+            tf /= tf.norm(dim=-1, keepdim=True)
+        _m["clip"], _m["pre"], _m["tf"] = model, pre, tf
+    return _m["clip"], _m["pre"], _m["tf"]
+
+
+def _frames(path, a, b, step):
+    import cv2
+    cap = cv2.VideoCapture(path)
+    fps = cap.get(cv2.CAP_PROP_FPS) or 30
+    cap.set(cv2.CAP_PROP_POS_MSEC, a * 1000)
+    t_next = a
+    while True:
+        t = cap.get(cv2.CAP_PROP_POS_MSEC) / 1000
+        ok, fr = cap.read()
+        if not ok or t > b:
+            break
+        if t + 0.5 / fps >= t_next:
+            yield t, fr
+            t_next += step
+    cap.release()
+
+
+def crop_box(src_w, src_h, cx):
+    cw = round(src_h * 9 / 16 / 2) * 2
+    x = int(round(min(max(cx - cw / 2, 0), src_w - cw)))
+    return x, cw
+
+
+# ---------------- リング・ボールの検出 ----------------
+def track(path, a, b, step=STEP, batch=8):
+    """[{t, hoop:(x1,y1,x2,y2,score)|None, balls:[(x1,y1,x2,y2,score),...]}]（元動画の座標）"""
+    import cv2, torch
+    from PIL import Image
+    proc, owl = _owl()
+    q = ["a basketball hoop rim with net", "a basketball"]
+    out, buf = [], []
+
+    def flush():
+        ims = [Image.fromarray(cv2.cvtColor(f, cv2.COLOR_BGR2RGB)) for _, f in buf]
+        with torch.no_grad():
+            inp = proc(text=[q] * len(ims), images=ims, return_tensors="pt").to(_dev())
+            res = owl(**inp)
+        sizes = torch.tensor([[max(im.size)] * 2 for im in ims])
+        dets = proc.post_process_grounded_object_detection(res, threshold=min(HOOP_MIN, BALL_MIN),
+                                                           target_sizes=sizes)
+        for (t, f), d in zip(buf, dets):
+            hoop, balls = None, []
+            for s, l, bx in zip(d["scores"].tolist(), d["labels"].tolist(), d["boxes"].tolist()):
+                box = (*[float(v) for v in bx], round(s, 3))
+                if l == 0 and s >= HOOP_MIN and (hoop is None or s > hoop[4]):
+                    hoop = box
+                elif l == 1 and s >= BALL_MIN:
+                    balls.append(box)
+            out.append({"t": round(t, 3), "hoop": hoop, "balls": balls})
+        buf.clear()
+
+    for t, f in _frames(path, a, b, step):
+        buf.append((t, f))
+        if len(buf) >= batch:
+            flush()
+    if buf:
+        flush()
+    return out
+
+
+def _smooth_hoop(tr, i, win=3):
+    """前後 win コマのリングの箱の中央値（1コマだけの見落とし・ぶれを埋める）"""
+    import numpy as np
+    hs = [tr[k]["hoop"] for k in range(max(0, i - win), min(len(tr), i + win + 1)) if tr[k]["hoop"]]
+    if not hs:
+        return None
+    return tuple(float(np.median([h[j] for h in hs])) for j in range(4))
+
+
+def ring_passes(tr, crop=None):
+    """ボールがリングの上 → リングの中/下（横幅の内側）へ動いた時刻のリスト。
+    crop=(x, cw) を渡すと、その縦の枠の中でリングが見えている通過だけを返す（R7「画面に見える」）"""
+    above = None   # 直前に「リングの上」にいた時刻
+    passes = []
+    for i, fr in enumerate(tr):
+        h = _smooth_hoop(tr, i)
+        if h is None or not fr["balls"]:
+            continue
+        x1, y1, x2, y2 = h
+        hw, hh, hcx = x2 - x1, y2 - y1, (x1 + x2) / 2
+        if crop and not (crop[0] <= hcx <= crop[0] + crop[1]):
+            continue
+        for b in sorted(fr["balls"], key=lambda b: -b[4]):
+            bw = b[2] - b[0]
+            bcx, bcy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+            if not (0.15 * hw <= bw <= 1.1 * hw):   # リングと同じ奥行きにあるボールだけ
+                continue
+            if bcy < y1 + 0.20 * hh and abs(bcx - hcx) < 1.0 * hw:
+                above = fr["t"]
+                break
+            if above is not None and bcy > y1 + 0.45 * hh and abs(bcx - hcx) < 0.45 * hw \
+                    and fr["t"] - above <= 3.0:
+                if not passes or fr["t"] - passes[-1] > 1.5:   # 同じシュートの続き（ネットの中→下）は1回
+                    passes.append(fr["t"])
+                above = None
+                break
+    return passes
+
+
+def hoop_seen(tr):
+    return sum(1 for f in tr if f["hoop"]) / max(len(tr), 1)
+
+
+# ---------------- アングル ----------------
+def angle_ng(path, a, b, cx, step=0.5):
+    """縦の枠（cx 中心）を step 秒おきに CLIP に当て、真上・引き側の確率の平均と各コマの値を返す"""
+    import cv2, torch
+    from PIL import Image
+    model, pre, tf = _clip()
+    vals = []
+    for t, fr in _frames(path, a, b, step):
+        h, w = fr.shape[:2]
+        if w > h:
+            x, cw = crop_box(w, h, cx)
+            fr = fr[:, x:x + cw]
+        im = pre(Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))).unsqueeze(0).to(_dev())
+        with torch.no_grad():
+            f = model.encode_image(im)
+            f /= f.norm(dim=-1, keepdim=True)
+            p = (100 * f @ tf.T).softmax(-1)[0].cpu().tolist()
+        vals.append(round(sum(p[len(POS):]), 3))
+    m = sum(vals) / len(vals) if vals else None
+    return (round(m, 3) if m is not None else None), vals
+
+
+def angle_verdict(ng):
+    if ng is None:
+        return None
+    if ng >= ANGLE_NG:
+        return False
+    if ng <= ANGLE_OK:
+        return True
+    return None
+
+
+def end_point(inp, a, b, min_len=2.0):
+    """切る所。最後の通過の END_AFTER 秒後（2秒に足りない時は2秒まで延ばす。ただし通過の END_MAX 秒後まで）、
+    元の切れ目の手前 b を超えない。通過のあと END_MIN 秒以上続かない場面は「決まった直後で切れる」＝❌"""
+    if not inp:
+        return {"end_at": None, "ends_after_play": None}
+    last = inp[-1]
+    end = min(b, max(last + END_AFTER, min(a + min_len + 0.05, last + END_MAX)))
+    return {"end_at": round(end, 3), "ends_after_play": (end - last) >= END_MIN}
+
+
+# ---------------- 1場面の判定（score_clip.judge_shot から） ----------------
+def judge(path, a, b, cx, src_w, src_h):
+    """a〜b（元動画の秒・TRIM 済み）の場面について、アングル・リング通過・プレーの終わりを判定する。
+    戻り値: dict(angle_ng, angle_frames, angle, passes, pass_in_crop, hoop_seen, score, end_at, ends_after_play)"""
+    tr = track(path, a, b)
+    allp = ring_passes(tr)
+    x, cw = crop_box(src_w, src_h, cx)
+    inp = ring_passes(tr, (x, cw))
+    if allp and not inp:   # 通過が縦の枠の外 → 最後の通過の時のリングを枠の真ん中に寄せて測り直す
+        k = min(range(len(tr)), key=lambda i: abs(tr[i]["t"] - allp[-1]))
+        h = _smooth_hoop(tr, k)
+        if h:
+            cx = (h[0] + h[2]) / 2
+            x, cw = crop_box(src_w, src_h, cx)
+            inp = ring_passes(tr, (x, cw))
+    seen = hoop_seen(tr)
+    r = {"passes": allp, "pass_in_crop": inp, "hoop_seen": round(seen, 2), "crop_x": x, "crop_cx": round(cx, 1)}
+    if inp:
+        r["score"] = True
+    elif allp:
+        r["score"] = None        # 通過はあるが縦の枠の外（枠を動かせば入るかもしれない）
+    elif seen >= 0.3:
+        r["score"] = False       # リングは見えているのに通過なし
+    else:
+        r["score"] = None        # リングがほとんど見えない＝判定不可
+    r.update(end_point(inp, a, b))
+    # アングルは実際に使う区間（頭〜決まった後で切る所）で測る
+    ng, vals = angle_ng(path, a, r["end_at"] or b, cx)
+    r.update({"angle_ng": ng, "angle_frames": vals, "angle": angle_verdict(ng)})
+    return r
+
+
+if __name__ == "__main__":  # 単体の確認: python score_detect.py 動画 開始秒 終了秒 [cx]
+    import json, sys, cv2
+    p, a, b = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
+    cap = cv2.VideoCapture(p)
+    w, h = int(cap.get(3)), int(cap.get(4))
+    cx = float(sys.argv[4]) if len(sys.argv) > 4 else w / 2
+    print(json.dumps(judge(p, a, b, cx, w, h), ensure_ascii=False))
