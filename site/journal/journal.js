@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1321-jayson-tatum-27points-pistons.html",
+    cat: "NBA",
+    title: "ジェイソン・テイタム、ピストンズ戦で27得点 —— セルティックスが117-103で勝利",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のジェイソン・テイタム(Jayson Tatum)は現地時間12月5日、敵地デトロイトでのデトロイト・ピストンズ(Detroit Pistons)戦に37分出場し、フィールドゴール20本中10本・3ポイント6本中4本・フリースロー4本中3本を沈めてリバウンド6・アシスト6・ブロック3を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは117-103でピストンズを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1320-air-jordan-3-free-the-youth-black.html",
     cat: "KICKS",
     title: "Free the Youth × Air Jordan 3 Retro「Black」が2027年1月22日発売 —— 225ドル、品番IU0737-001はコラボ1色目",
