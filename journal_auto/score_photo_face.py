@@ -21,6 +21,9 @@
      切り出しだけで置けない寄りの写真は _fit_letterbox(): 写真を画面の幅いっぱいまで縮め（縦は全部見せる）、
      上下の余りを同じ写真の拡大ぼかし（暗く）で埋めて、写真の縦位置と横の切り出しを動かして同じ条件で探す
      （2026-12-07 クリス選択「寄りの写真を縮めて上下を同じ写真のぼかしで埋める置き方」）。
+     2026-12-07 メイン判断（クリス「スコアが表示されることによってこの選手の顔に重なってしまう」）: 呼び出し側が
+     本人照合（identify_main・SFace）で主役の顔を決めて fit(main=) に渡した時は、文字をよけるのは主役の顔だけ
+     （観客・相手・味方の顔は文字がかかってよい）。本人照合で主役が特定できない写真は使わない（video_input 側）。
   4. verify(): 書き出した後、全コマで「顔の範囲 × そのコマの文字の範囲」の重なり画素数を数える（0で合格）。
      顔は ①元写真の検出枠を切り出し＋ズームで写したもの ②仕上がり背景画像を検出し直した枠 の両方で測る。
 
@@ -149,6 +152,78 @@ def detect_faces(im):
     return boxes
 
 
+SFACE = os.path.join(HERE, "models", "face_recognition_sface_2021dec.onnx")
+SFACE_TH = 0.363                    # SFace 推奨のコサイン類似度（video_input.FACE_TH と同じ）
+ID_MIN_PX = 40                      # 照合に使う顔の幅の下限（照合用に長辺1600へ縮めた時の px・video_input と同じ）
+_SF = {}
+
+
+def face_feats(im):
+    """PIL → [(元画像の枠 (x, y, w, h, score), 正規化した SFace 特徴量)]。照合用（長辺1600・しきい値0.5）。"""
+    import cv2
+    if "rec" not in _SF:
+        if not os.path.exists(SFACE):   # 本番（Actions）ではリポジトリに無いので video_input と同じ所から取る
+            import urllib.request
+            os.makedirs(os.path.dirname(SFACE), exist_ok=True)
+            url = ("https://github.com/opencv/opencv_zoo/raw/main/models/face_recognition_sface/"
+                   "face_recognition_sface_2021dec.onnx")
+            with urllib.request.urlopen(url, timeout=120) as r, open(SFACE, "wb") as f:
+                f.write(r.read())
+        _SF["rec"] = cv2.FaceRecognizerSF.create(SFACE, "")
+    rec = _SF["rec"]
+    sw, sh = im.size
+    s = min(1.0, 1600 / max(sw, sh))
+    small = im if s == 1.0 else im.resize((round(sw * s), round(sh * s)), Image.LANCZOS)
+    arr = np.ascontiguousarray(np.asarray(small.convert("RGB"))[:, :, ::-1])
+    det = cv2.FaceDetectorYN.create(YUNET, "", (arr.shape[1], arr.shape[0]), score_threshold=FACE_SCORE)
+    _, rows = det.detect(arr)
+    out = []
+    for r in rows if rows is not None else []:
+        if r[2] < ID_MIN_PX:
+            continue
+        f = rec.feature(rec.alignCrop(arr, r)).flatten().astype("float32")
+        out.append(((float(r[0] / s), float(r[1] / s), float(r[2] / s), float(r[3] / s), float(r[14])),
+                    f / (float(np.linalg.norm(f)) + 1e-9)))
+    return out
+
+
+def identify_main(im, refs, faces=None):
+    """本人照合で主役の顔を決める（2026-12-07 メイン判断: 文字をよける顔は主役＝本人照合で本人と判定された顔だけ）。
+    refs: [(名前, 特徴量)]。返り値 (枠, 名前, 類似度) / 特定できなければ (None, 理由, 一番近かった類似度)。
+    枠は detect_faces の枠のうち照合の枠と重なるもの（無ければ照合の枠）。"""
+    refs = [(n, r) for n, r in refs if r is not None]
+    if not refs:
+        return None, "照合用の顔写真なし", None
+    best = None
+    for box, feat in face_feats(im):
+        for n, r in refs:
+            sim = float(feat @ r)
+            if best is None or sim > best[2]:
+                best = (box, n, sim)
+    if best is None:
+        return None, "照合できる大きさの顔なし", None
+    if best[2] < SFACE_TH:
+        return None, f"本人と判定できる顔なし（一番近い {best[1]} {best[2]:.2f}<{SFACE_TH}）", best[2]
+    box = best[0]
+    if faces:
+        m = max(faces, key=lambda f: _iou(f, box))
+        if _iou(m, box) >= 0.3:
+            box = m
+    return box, best[1], best[2]
+
+
+def is_same_face(a, b):
+    """同じ顔の枠か（検出し直しのぶれを吸収: 重なり0.3以上 か 片方の中心がもう片方の顔の範囲に入る）。"""
+    if _iou(a, b) >= 0.3:
+        return True
+    for p, q in ((a, b), (b, a)):
+        cx, cy = p[0] + p[2] / 2, p[1] + p[3] / 2
+        z = face_zone(q)
+        if z[0] <= cx <= z[2] and z[1] <= cy <= z[3] and 0.5 <= p[3] / max(q[3], 1e-9) <= 2.0:
+            return True
+    return False
+
+
 def face_zone(b, extra=0.0):
     """顔の枠 → 文字を入れてはいけない範囲（髪・あご込み）。extra は探す時の上乗せ（確かめは 0）。"""
     x, y, w, h = b[:4]
@@ -203,13 +278,14 @@ def pick_main(faces, focus_x=None, sw=None):
     return max(faces, key=lambda f: f[2] * f[3])
 
 
-def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None):
-    """1回ぶんの探索。返り値 (1080x1920 の PIL Image, info) / 置けなければ (None, 理由)。"""
+def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None, main=None):
+    """1回ぶんの探索。返り値 (1080x1920 の PIL Image, info) / 置けなければ (None, 理由)。
+    main を渡した時（本人照合で決めた主役の顔）は、faces は文字をよける顔（主役の顔とその検出し直しの枠）だけ。"""
     sw, sh = im.size
     faces = detect_faces(im) if faces is None else faces
     if not faces:
         return None, "顔が検出できない（写真版は顔をよける位置を決められない）"
-    main = pick_main(faces, focus_x, sw)
+    main = main if main is not None else pick_main(faces, focus_x, sw)
     ii = _integral(union_mask)
     max_ch = min(sh, sw * 16 / 9)
     min_ch = max(min(MIN_CH, max_ch), max_ch * MIN_CH_RATIO)
@@ -354,14 +430,19 @@ def _letterbox_image(im, x0, top, s, mx):
     return bg
 
 
-def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4):
+def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4, main=None):
     """union_mask: 全コマの文字マスクの和（CELL 単位・余白込み）。
     切り出して拡大すると、元写真では小さくて取れなかった顔（観客など）が取れることがある。
     仕上がり画像で顔を検出し直し、新しく見つかった顔を元写真の座標に戻して足し、もう一度探す（最大 rounds 回）。
-    返り値 (1080x1920 の PIL Image, info) / 置けなければ (None, 理由)。"""
-    faces = list(detect_faces(im) if faces is None else faces)
+    返り値 (1080x1920 の PIL Image, info) / 置けなければ (None, 理由)。
+    main を渡すと（本人照合で決めた主役の顔・元画像 px）、文字をよけるのは主役の顔だけ
+    （2026-12-07 メイン判断: クリス「スコアが表示されることによってこの選手の顔に重なってしまう」
+     「その時に顔に被らないようにするのがルール」＝守るのは主役の選手の顔。観客・相手・味方の顔は文字がかかってよい）。
+    """
+    all_faces = list(detect_faces(im) if faces is None else faces)
+    faces = [main] if main is not None else all_faces
     for k in range(rounds):
-        out, info = _fit_once(im, union_mask, faces, focus_x, default_crop)
+        out, info = _fit_once(im, union_mask, faces, focus_x, default_crop, main)
         if out is None:
             return None, info
         x0, y0, _, ch = info["crop"]
@@ -372,7 +453,8 @@ def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4):
         for f in detect_faces(out):
             if band and not (band[0] <= f[1] + f[3] / 2 <= band[1]):
                 # 上下のぼかしの所で取れた顔（ぼけた顔）は写真の座標に戻せない。文字に当たるならこの写真は使わない
-                if f[3] >= MIN_FACE_PX:
+                # （主役だけ守る時は、主役の顔は写真の帯の中にあるので、ぼかしの所の顔は主役の顔ではない）
+                if main is None and f[3] >= MIN_FACE_PX:
                     zr = face_zone(f)
                     for z in (ZOOM_FROM, ZOOM_TO):
                         r = tuple(c + (v - c) * z for v, c in zip(zr, (W / 2, H / 2, W / 2, H / 2)))
@@ -380,6 +462,8 @@ def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4):
                             return None, "上下のぼかしの所に顔が見えて文字に当たる"
                 continue
             b = (x0 + f[0] * s, y0 + f[1] * s, f[2] * s, f[3] * s, f[4])
+            if main is not None and not is_same_face(b, main):
+                continue        # 主役以外の顔（観客・相手・味方）は文字がかかってよい
             # 仕上がりで取れた顔の範囲が文字に当たるなら、元写真で取れた枠と少しずれているだけでも足して探し直す
             # （確かめ overlap_on_output と同じ条件で落ちないように）
             hit = False
@@ -392,7 +476,11 @@ def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4):
                 faces.append(b)
                 added += 1
         info["refit_rounds"] = k + 1
+        info["protect"] = "main_only" if main is not None else "all_faces"
+        info["faces_detected_src"] = len(all_faces)
         if not added:
+            m = info["main_face_src"]
+            info["main_face_out"] = [round(v, 1) for v in to_out((m[0], m[1], m[0] + m[2], m[1] + m[3]), x0, y0, ch, 1.0)]
             return out, info
     return None, f"検出し直すたびに新しい顔が出て置き方が決まらない（{rounds}回）"
 
@@ -418,9 +506,18 @@ def overlap_per_frame(masks, faces_src, crop, min_face_px=MIN_FACE_PX):
     return res
 
 
-def overlap_on_output(masks, bg_out):
-    """仕上がり背景画像（1080x1920）で顔を検出し直し、各コマのズームで写して重なりマス数を数える。"""
+def main_out_box(main_face_out):
+    """info["main_face_out"]（x1, y1, x2, y2）→ (x, y, w, h)"""
+    x1, y1, x2, y2 = main_face_out
+    return (x1, y1, x2 - x1, y2 - y1)
+
+
+def overlap_on_output(masks, bg_out, main_out=None):
+    """仕上がり背景画像（1080x1920）で顔を検出し直し、各コマのズームで写して重なりマス数を数える。
+    main_out（主役の顔の画面上の枠 x, y, w, h・ズーム1.0）を渡すと、主役の顔と同じ所で取れた顔だけ数える。"""
     faces = detect_faces(bg_out)
+    if main_out is not None:
+        faces = [f for f in faces if is_same_face(f, main_out)]
     n = masks.shape[0]
     res = []
     for i in range(n):

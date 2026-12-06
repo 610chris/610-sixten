@@ -440,6 +440,25 @@ def subject_check(im, names):
         return False, f"本人確認できない: {e}"
 
 
+def subject_refs():
+    return [(n, ref_feat(n)) for n in split_names(SUBJECT)[:3]]
+
+
+def subject_on_main(fitted, info):
+    """置き直した仕上がりで、よけた主役の顔（info の main_face_out）が本人照合で本人か → (OK?, 説明)"""
+    try:
+        import score_photo_face as spf
+        box, n, sim = spf.identify_main(fitted, subject_refs())
+        if box is None:
+            return False, f"本人確認: {n}"
+        mo = info.get("main_face_out")
+        if mo and not spf.is_same_face(box, spf.main_out_box(mo)):
+            return False, f"本人確認: 本人（{n} {sim:.2f}）がよけた顔と別の所にいる"
+        return True, f"本人確認 {n} {sim:.2f}"
+    except Exception as e:
+        return False, f"本人確認できない: {e}"
+
+
 def overlay_text(ocr, box):
     """ocr: 索引の [[x, y, w, h, 文字], ...]（写真比）・box: 切り抜き範囲（写真比 x0, y0, x1, y1）→ 焼き込み文字 or None"""
     x0, y0, x1, y1 = box
@@ -505,7 +524,7 @@ def portrait_from(data, min_crop_h, focus_x=None, face_y=FACE_Y, face_max=None, 
             if t:
                 return None, f"顔よけの切り出しに文字入り「{t}」"
         if SUBJECT:
-            ok, why = subject_check(fitted, SUBJECT)  # 置き直した後も主役本人が写っているか
+            ok, why = subject_on_main(fitted, info)  # 置き直した後も、よけた顔が主役本人か
             if not ok:
                 return None, f"顔よけの切り出しで{why}"
         return fitted, f"元{sw}x{sh}→顔よけ切り抜き{fcw:.0f}x{fch:.0f}（拡大{info['zoom_vs_widest']}倍）"
@@ -1210,7 +1229,16 @@ def photo_face_setup(video):
     st = {"spf": spf, "union": union, "fits": {}}
 
     def _fit(im, focus_x=None):
-        out, info = spf.fit(im, union, focus_x=focus_x)
+        main = None
+        if SUBJECT:
+            # 文字をよけるのは本人照合で本人と判定された主役の顔だけ。特定できない写真は使わない
+            # （2026-12-07 メイン判断: どれが本人か分からないままでは顔をよけたと言えない）
+            main, n, sim = spf.identify_main(im, subject_refs(), spf.detect_faces(im))
+            if main is None:
+                return None, f"本人照合で主役の顔が特定できない（{n}）"
+        out, info = spf.fit(im, union, focus_x=focus_x, main=main)
+        if out is not None and main is not None:
+            info["subject_match"] = f"{n} {sim:.2f}"
         if out is not None:
             st["fits"][id(out)] = (out, info)
         return out, info
@@ -1226,11 +1254,16 @@ def photo_face_finish(got, st):
     if id(img) in st["fits"]:
         st["chosen"] = st["fits"][id(img)]
         return got
-    out, info = st["spf"].fit(img, st["union"])
+    main = None
+    if SUBJECT:
+        main, n, _ = st["spf"].identify_main(img, subject_refs(), st["spf"].detect_faces(img))
+        if main is None:
+            raise NoPhoto(f"写真版: 本人照合で主役の顔が特定できない（{n}）")
+    out, info = st["spf"].fit(img, st["union"], main=main)
     if out is None:
         raise NoPhoto(f"写真版: 顔をよけて置けない（{info}）")
     if SUBJECT:
-        ok, why = subject_check(out, SUBJECT)
+        ok, why = subject_on_main(out, info)
         if not ok:
             raise NoPhoto(f"写真版: 顔よけの切り出しで{why}")
     st["chosen"] = (out, info)
@@ -1243,13 +1276,16 @@ def photo_face_verify(props, st):
     out, info = st["chosen"]
     masks = spf.dilate(spf.text_masks(props))
     a = spf.overlap_per_frame(masks, info["faces_src"], info["crop"])
-    b, _ = spf.overlap_on_output(masks, out)
+    main_out = spf.main_out_box(info["main_face_out"]) if info.get("protect") == "main_only" else None
+    b, _ = spf.overlap_on_output(masks, out, main_out)
     bad_a, bad_b = sum(1 for v in a if v), sum(1 for v in b if v)
     log(f"  顔よけの確認: 全{len(a)}コマ 重なりコマ 元写真の顔={bad_a} 仕上がりで検出し直した顔={bad_b}")
     if bad_a or bad_b:
         raise NoPhoto(f"写真版: 顔と文字が重なるコマがある（{bad_a}/{bad_b}コマ）")
     return {"frames": len(a), "overlap_frames": 0, "crop": info["crop"],
-            "zoom_vs_widest": info["zoom_vs_widest"], "faces": len(info["faces_src"])}
+            "zoom_vs_widest": info["zoom_vs_widest"], "faces": len(info["faces_src"]),
+            "protect": info.get("protect"), "main_face_out": info.get("main_face_out"),
+            "subject_match": info.get("subject_match"), "layout": info.get("layout", "crop")}
 
 
 def build(aid, used=None):
