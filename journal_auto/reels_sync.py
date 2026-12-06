@@ -223,6 +223,15 @@ def _cdp(args, timeout=180):
     return out
 
 
+def _cdp_new_bg_tab():
+    """背景タブ(前面に出ない・Target.createTarget background:true)を作って id を返す。"""
+    out = _cdp(["newtab", "about:blank"], timeout=90)
+    m = re.search(r"newtab:\s*([0-9A-Fa-f]{16,})", out)
+    if not m:
+        raise RuntimeError("背景タブを作れなかった")
+    return m.group(1)
+
+
 def _cdp_tab():
     """9222 の Chrome から Instagram を開けるタブを1つ確保する。"""
     for attempt in range(2):
@@ -248,13 +257,14 @@ def _cdp_js(tab, script):
     return val if isinstance(val, str) else ""
 
 
-def fetch_via_cdp():
+def fetch_via_cdp(fresh_tab=False):
     """9222 の Chrome に @sixten のグリッドと各リールを描画させて読み取る。
 
     collab（共同投稿で招待された側）の投稿はここにしか出ない。
     戻りは Graph API と同じ形の dict のリスト。
     """
-    tab = _cdp_tab()
+    # 既存タブが裏で固まって応答しない朝がある(2026-12-06)。その時は背景タブで再試行する
+    tab = _cdp_new_bg_tab() if fresh_tab else _cdp_tab()
     _cdp(["open", f"https://www.instagram.com/{GRID_USER}/", "--tab", tab])
     links = ""
     for wait in (5, 4, 6):
@@ -307,13 +317,15 @@ def fetch_via_cdp():
 
 def fetch_media_list():
     """第1経路=ブラウザ描画、駄目なら第2経路=web_profile_info 直叩き。"""
-    try:
-        media = fetch_via_cdp()
-        if len([m for m in media if m["media_product_type"] == "REELS"]) >= WANT:
-            return media
-        sys.stderr.write("WARN: ブラウザ経路で REELS が足りなかった。直叩きを試す\n")
-    except Exception as e:
-        sys.stderr.write(f"WARN: ブラウザ経路が使えなかった（{e}）。直叩きを試す\n")
+    for attempt, fresh in enumerate((False, True)):
+        try:
+            media = fetch_via_cdp(fresh_tab=fresh)
+            if len([m for m in media if m["media_product_type"] == "REELS"]) >= WANT:
+                return media
+            sys.stderr.write("WARN: ブラウザ経路で REELS が足りなかった\n")
+        except Exception as e:
+            sys.stderr.write(f"WARN: ブラウザ経路が使えなかった（試行{attempt + 1}: {str(e)[-200:]}）\n")
+    sys.stderr.write("WARN: 直叩きを試す\n")
     return fetch_grid()
 
 
