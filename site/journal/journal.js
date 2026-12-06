@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1323-lu-dort-shoulder-contusion-hawks.html",
+    cat: "NBA",
+    title: "ルゲンツ・ドート、NBAカップ準々決勝の76ers戦で左肩打撲 —— ホークスは107-98で準決勝進出、近日中に再評価",
+    excerpt: "アトランタ・ホークス(Atlanta Hawks)のルゲンツ・ドート(Luguentz Dort)は現地時間12月4日、NBAカップ準々決勝のフィラデルフィア・76ers(Philadelphia 76ers)戦の第1クオーター終盤、スクリーンで強く当たり左肩を負傷してロッカールームへ下がり、そのまま試合に戻らなかった。チームはこの負傷を左肩打撲と発表し近日中に再評価するとした一方、ホークスはドート抜きで107-98と76ersを下し、NBAカップ準決勝進出を決めた。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1322-ja-morant-26points-grizzlies.html",
     cat: "NBA",
     title: "ジャ・モラント、グリズリーズ戦で26得点 —— トレイルブレイザーズは88-102の黒星",
