@@ -1,3 +1,4 @@
+import type { ScoreVideoV2Props } from "./ScoreVideoV2";
 /**
  * input/ に置いた JSON を NewsVideoProps に変換する。
  * Remotion Studio（Root.tsx）とレンダリングスクリプト（scripts/render.ts）の両方から使う。
@@ -274,6 +275,45 @@ export const parseRankingVideoInput = (
 };
 
 /**
+ * 得点の型 V2（試合映像が背景）。値は ScoreVideoV2.tsx がそのまま使う。
+ * ここでは「描画時に落ちる・黙って黒くなる」入力だけ弾く（見た目の値は props で変えない＝正本 R19）。
+ */
+export const parseScoreV2VideoInput = (
+  raw: Record<string, unknown>,
+  source: string,
+): ScoreVideoV2Props => {
+  const player = requiredString(raw, "player", source);
+  if (typeof raw.points !== "number" || !Number.isFinite(raw.points)) {
+    fail(source, "points は数値にしてください");
+  }
+  const video = requiredString(raw, "video", source);
+  const stats = Array.isArray(raw.stats) ? raw.stats : [];
+  if (stats.length > SCORE_MAX_STATS) {
+    fail(source, `stats は ${SCORE_MAX_STATS} 行までです`);
+  }
+  const d = raw.durationInFrames;
+  if (typeof d !== "number" || !Number.isInteger(d) || d <= 0) {
+    fail(source, "durationInFrames（背景映像のコマ数）は正の整数にしてください");
+  }
+  if ("scoreStartSec" in raw || "countHit" in raw) {
+    fail(source, "scoreStartSec / countHit は使えません（スコアリール正本 R10・R17）");
+  }
+  const faces = isRecord(raw.faces)
+    ? (raw.faces as ScoreVideoV2Props["faces"])
+    : { width: 1080, height: 1920, frames: [] };
+  return {
+    ...(raw as Partial<ScoreVideoV2Props>),
+    player,
+    points: raw.points as number,
+    video,
+    stats: stats as ScoreVideoV2Props["stats"],
+    faces,
+    durationInFrames: d as number,
+    brandTag: raw.brandTag === undefined ? DEFAULT_BRAND_TAG : parseBrandTag(raw.brandTag, source),
+  };
+};
+
+/**
  * JSON 1本を読んで、どの型で描くかと props を返す。
  * "template" が無い JSON は従来どおりニュース型（既存の自動パイプラインはこれ）。
  */
@@ -286,6 +326,8 @@ export const parseVideoInput = (raw: unknown, source: string): VideoInput => {
       return { template: "news", props: parseNewsVideoInput(raw, source) };
     case "score":
       return { template: "score", props: parseScoreVideoInput(raw, source) };
+    case "score2":
+      return { template: "score2", props: parseScoreV2VideoInput(raw, source) };
     case "quote":
       return { template: "quote", props: parseQuoteVideoInput(raw, source) };
     case "ranking":
@@ -296,7 +338,7 @@ export const parseVideoInput = (raw: unknown, source: string): VideoInput => {
     default:
       return fail(
         source,
-        'template は "news" / "score" / "quote" / "ranking" のどれかです',
+        'template は "news" / "score" / "score2" / "quote" / "ranking" のどれかです',
       );
   }
 };

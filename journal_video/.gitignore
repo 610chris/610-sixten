@@ -3,3 +3,6 @@ out/
 # video_input.py が記事ごとに自動生成する入力と背景（動画は GitHub Release に置く）
 input/auto/
 public/assets/journal/auto/
+
+# 得点の型 V2: video_input.py が score_clips/<id>.json の clip を記事ごとにコピーする（動画は Release に置く）
+public/video/auto/

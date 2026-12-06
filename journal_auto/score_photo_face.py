@@ -75,12 +75,53 @@ def _black_png():
     return rel
 
 
+def _black_mp4():
+    rel = "video/auto/_mask_black.mp4"
+    p = os.path.join(VIDEO, "public", rel)
+    if not os.path.exists(p):
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=black:s={W}x{H}:r={FPS}",
+                        "-t", "1", "-pix_fmt", "yuv420p", p], check=True)
+    return rel
+
+
+def photo_video(bg_path, out_path, frames):
+    """写真版を得点の型 V2（ScoreVideoV2・背景は映像だけ）で出すための背景映像を作る。
+    仕上がり背景画像（W x H）を、旧 ScoreVideo の Background と同じ Ken Burns（画面中心基準・
+    BACKGROUND_ZOOM 1.00→1.06 を全コマで線形）で動かした映像にする。置き方の確認（fit・verify）が
+    前提にしているズームと同じなので、顔よけの結果はそのまま効く。"""
+    im = Image.open(bg_path).convert("RGB")
+    if im.size != (W, H):
+        raise RuntimeError(f"背景画像の大きさが {im.size}（{W}x{H} のはず）")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    pr = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "14",
+                           "-preset", "medium", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out_path],
+                          stdin=subprocess.PIPE)
+    for f in range(frames):
+        z = zoom_at(f, frames)
+        w, h = W / z, H / z
+        box = ((W - w) / 2, (H - h) / 2, (W + w) / 2, (H + h) / 2)
+        pr.stdin.write(im.resize((W, H), Image.LANCZOS, box=box).tobytes())
+    pr.stdin.close()
+    if pr.wait() != 0:
+        raise RuntimeError("写真の背景映像の書き出しに失敗")
+    return out_path
+
+
 def text_masks(props, keep_mp4=None):
     """props と同じ文字を黒背景で書き出し、全コマの文字マスク（CELL 単位の bool 配列 [N, H/CELL, W/CELL]）を返す。
     余白 TEXT_PAD は入れない（呼び出し側で dilate）。"""
     import cv2
     p = dict(props)
-    p["background"] = {"type": "image", "src": _black_png()}
+    if p.get("template") == "score2":
+        # 得点の型 V2（ScoreVideoV2）: overlayOnly で背景・暗転・音なしの文字だけを黒の上に描く（テンプレは変えない）。
+        # render.ts は props.video の実体を確かめるので、黒い仮の映像を渡す
+        p["video"] = _black_mp4()
+        p["overlayOnly"] = True
+        p.pop("countTick", None)
+    else:
+        p["background"] = {"type": "image", "src": _black_png()}
     p.pop("bgm", None)
     os.makedirs(os.path.join(VIDEO, "input", "auto"), exist_ok=True)
     with tempfile.NamedTemporaryFile("w", suffix=".json", dir=os.path.join(VIDEO, "input", "auto"),

@@ -12,6 +12,7 @@ import {
 import { QuoteVideo } from "./QuoteVideo";
 import { RankingVideo } from "./RankingVideo";
 import { ScoreVideo } from "./ScoreVideo";
+import { ScoreVideoV2, scoreV2Duration, scoreV2Sample } from "./ScoreVideoV2";
 import { VIDEO } from "./theme";
 import {
   computeQuoteDuration,
@@ -118,6 +119,19 @@ export const RemotionRoot: React.FC = () => (
           computeRankingDuration(props.rows.length, !!props.total),
           props.durationInSeconds,
         ),
+      })}
+    />
+    <Composition
+      id="ScoreVideoV2"
+      component={ScoreVideoV2}
+      fps={VIDEO.fps}
+      width={VIDEO.width}
+      height={VIDEO.height}
+      durationInFrames={scoreV2Duration(scoreV2Sample)}
+      defaultProps={scoreV2Sample}
+      calculateMetadata={({ props }) => ({
+        // 尺は背景映像に合わせる（props.durationInFrames）
+        durationInFrames: scoreV2Duration(props),
       })}
     />
   </>

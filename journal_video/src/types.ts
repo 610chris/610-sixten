@@ -1,3 +1,4 @@
+import type { ScoreVideoV2Props } from "./ScoreVideoV2";
 /**
  * 610ジャーナル ニュース動画の入力型。
  * 1本の動画はこの props だけで完全に決まる。
@@ -92,12 +93,18 @@ export type RankingVideoProps = CommonProps & {
   total?: { name: string; value: string };
 };
 
-export type TemplateId = "news" | "score" | "quote" | "ranking";
+/**
+ * "score2" = 得点の型 V2（その試合の映像が背景・ScoreVideoV2.tsx）。
+ * ig_queue の item.video.template は "score" のまま。video_input.py が映像を用意できた記事だけ
+ * 書き出し用 JSON を "score2" にする（取れない日は従来の写真版 "score"）。
+ */
+export type TemplateId = "news" | "score" | "score2" | "quote" | "ranking";
 
 /** JSON 1本を読んだ結果。template で描画する Composition が決まる */
 export type VideoInput =
   | { template: "news"; props: NewsVideoProps }
   | { template: "score"; props: ScoreVideoProps }
+  | { template: "score2"; props: ScoreVideoV2Props }
   | { template: "quote"; props: QuoteVideoProps }
   | { template: "ranking"; props: RankingVideoProps };
 

@@ -26,6 +26,7 @@ const PUBLIC_DIR = path.join(ROOT, "public");
 const COMPOSITION_ID: Record<TemplateId, string> = {
   news: "NewsVideo",
   score: "ScoreVideo",
+  score2: "ScoreVideoV2",
   quote: "QuoteVideo",
   ranking: "RankingVideo",
 };
@@ -174,7 +175,12 @@ const loadInput = (jsonPath: string): VideoInput => {
   const { props } = input;
 
   // public/ 配下に実体があるか先に確かめる（無いと真っ黒な動画ができてしまう）
-  const assets = [props.background.src, props.bgm].filter(
+  // score2（得点の型 V2）は背景が写真でなく映像（props.video）＋数え上げのティック音
+  const media =
+    input.template === "score2"
+      ? [input.props.video, input.props.countTick]
+      : [input.props.background.src];
+  const assets = [...media, props.bgm].filter(
     (v): v is string => typeof v === "string",
   );
   if (typeof props.brandTag === "object" && props.brandTag.type === "logo") {
@@ -187,7 +193,9 @@ const loadInput = (jsonPath: string): VideoInput => {
       );
     }
   }
-  warnIfBackgroundTooSmall(props.background, source);
+  if (input.template !== "score2") {
+    warnIfBackgroundTooSmall(input.props.background, source);
+  }
   return input;
 };
 

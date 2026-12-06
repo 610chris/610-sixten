@@ -1218,15 +1218,74 @@ def route_photo(aid, item, names, kicks, used):
 FACE_FIT_CREDIT = "写真: " + "W" * 120
 
 
-def photo_face_setup(video):
-    """得点型なら、文字の範囲（全コマ）を測って PHOTO_FIT を入れる。得点型でなければ None。"""
+# ---------------- 写真版も得点の型 V2（ScoreVideoV2）で出す ----------------
+# 2026-12-07 クリス（写真版 v6 を見て）「ただサイズとか音とかはダメだよ」＋メイン追加指示「正本 R1〜R20 全部に合わせる」。
+# 写真版は旧テンプレ ScoreVideo（文字が小さい・BGM bgm_score・ティックなし・ロゴ小）で出ていた。
+# 文字・影・暗転・音・ロゴ・タイミングは確定5本と同じ ScoreVideoV2（テンプレは変えない＝正本 R19）で描き、
+# 背景は「顔よけで置いた写真」を旧 ScoreVideo と同じ Ken Burns（1.00→1.06）で動かした映像にする（写真の選び方・置き方は変えない）。
+# 値は正本 journal_video/スコアリール_ルール.md と確定5本の props（BGM・ティック・ロゴ・高さ70）。wt_v2 の score2 と同じ値。
+SCORE_V2_BGM = "audio/kings_rising.mp3"          # R20（確定5本と同じファイル）
+SCORE_V2_TICK = "audio/count_tick_v13c.wav"      # R17（音色 C・countHit は入れない）
+SCORE_V2_LOGO = "assets/610journal-logo-white.png"  # R13（本番の白ロゴ 2650x600）
+SCORE_V2_LOGO_RATIO = round(2650 / 600, 4)
+
+
+def score_photo_frames(n_stats):
+    """写真版の尺（コマ）。写真にはハイライトの長さが無いので、旧 ScoreVideo と同じ尺
+    （timeline.ts computeScoreDuration＝ロゴが出きってから OUTRO_HOLD 3秒）を durationInFrames に入れる（R19）。"""
+    import subprocess
+    js = ('import {computeScoreDuration, sec} from "./src/timeline"; '
+          f'console.log(sec(computeScoreDuration({int(n_stats)})))')
+    out = subprocess.run(["npx", "tsx", "-e", js], cwd=VIDEO, check=True, capture_output=True, text=True)
+    return int(out.stdout.strip().splitlines()[-1])
+
+
+def score_photo_label(video, pick):
+    """ラベル: ig_queue の label があればそれ、無ければ試合日（確定5本・score2 と同じ形 例 NOV 29, 2026）"""
+    if video.get("label"):
+        return video["label"]
+    d = (pick or {}).get("game")
+    if not d:
+        return None
+    return f"{d:%b}".upper() + f" {d.day}, {d.year}"
+
+
+def score_photo_props(video, pick, video_rel=None):
+    """得点型の写真版の書き出し props（template score2）。video_rel は背景映像（public 相対）。"""
+    stats = video.get("stats", [])
+    props = {
+        "template": "score2",
+        "player": video["player"],
+        "opponent": video.get("opponent"),
+        "points": video["points"],
+        "unit": video.get("unit", "PTS"),
+        "stats": stats,
+        "video": video_rel or "video/auto/_mask_black.mp4",
+        "faces": {"width": 1080, "height": 1920, "frames": []},
+        "durationInFrames": score_photo_frames(len(stats)),
+        "countTick": SCORE_V2_TICK,
+        "brandTag": {"type": "logo", "src": SCORE_V2_LOGO, "heightPx": 70},
+        "logoRatio": SCORE_V2_LOGO_RATIO,
+        "overlayOnly": False,
+        "bgm": SCORE_V2_BGM,
+    }
+    label = score_photo_label(video, pick)
+    if label:
+        props["label"] = label
+    return props
+
+
+def photo_face_setup(video, pick=None):
+    """得点型なら、文字の範囲（全コマ）を測って PHOTO_FIT を入れる。得点型でなければ None。
+    文字は書き出しと同じ ScoreVideoV2（score_photo_props）で測る。"""
     props, _ = template_props(video)
     if not props or props.get("template") != "score":
         return None
     import score_photo_face as spf
-    masks = spf.dilate(spf.text_masks({**props, "credit": FACE_FIT_CREDIT}))
+    v2 = score_photo_props(video, pick)
+    masks = spf.dilate(spf.text_masks(v2))
     union = masks.any(axis=0)
-    st = {"spf": spf, "union": union, "fits": {}}
+    st = {"spf": spf, "union": union, "fits": {}, "v2": v2}
 
     def _fit(im, focus_x=None):
         main = None
@@ -1306,8 +1365,9 @@ def build(aid, used=None):
         log(f"  重いニュース（{heavy}）→ 静かなBGM {BGM_SERIOUS}")
     kicks = item.get("category") == "KICKS"
     SUBJECT[:] = [] if kicks else names
-    face_fit = photo_face_setup(item.get("video"))
-    if face_fit and names and not kicks:
+    is_score = (template_props(item.get("video"))[0] or {}).get("template") == "score"
+    pick = None
+    if is_score and names and not kicks:
         import score_photo_pick as spk
         try:
             pick = spk.windows(split_names(names)[0], datetime.fromisoformat(item["date"][:10]).date())
@@ -1320,6 +1380,8 @@ def build(aid, used=None):
         globals()["SCORE_PICK"] = pick
         log(f"  写真版の写真の条件: 本人のチーム {pick['team']}・" + " / ".join(
             f"{w[3]}（投稿 {w[1]}〜{w[2]}）" for w in pick["windows"]))
+    # 文字の範囲はラベル（試合日）込みで測るので、試合が決まってから測る（以前は試合を決める前に測っていた）
+    face_fit = photo_face_setup(item.get("video"), pick)
     try:
         got = route_photo(aid, item, names, kicks, used)
     finally:
@@ -1338,7 +1400,13 @@ def build(aid, used=None):
     img.save(bg_path, "JPEG", quality=90, optimize=True)
 
     props, why = template_props(item.get("video"))
-    if props:
+    if props and face_fit:
+        # 得点型の写真版は ScoreVideoV2（score2）で出す。背景は置いた写真を Ken Burns で動かした映像
+        vid_rel = f"video/auto/{aid}-photo.mp4"
+        props = dict(face_fit["v2"], video=vid_rel, credit=credit)
+        face_fit["spf"].photo_video(bg_path, os.path.join(VIDEO, "public", vid_rel), props["durationInFrames"])
+        props["_photo_bg"] = bg_rel
+    elif props:
         props.update({"background": {"type": "image", "src": bg_rel}, "credit": credit})
     else:
         if item.get("video"):
@@ -1358,7 +1426,7 @@ def build(aid, used=None):
             "credit": credit,
         }
         props.update(TEXT_OVERRIDES.get(aid, {}))
-    bgm = BGM_SERIOUS if heavy else BGM.get(props.get("template", "news"), BGM["news"])
+    bgm = BGM_SERIOUS if heavy else props.get("bgm") or BGM.get(props.get("template", "news"), BGM["news"])
     if not os.path.exists(os.path.join(VIDEO, "public", bgm)):
         raise RuntimeError(f"BGM が無い（BGMなしでは書き出さない）: journal_video/public/{bgm}")
     props.update({"bgm": bgm, "_article": item["url"], "_route": route})
