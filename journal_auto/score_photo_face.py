@@ -56,6 +56,12 @@ MIN_CH_RATIO = 0.45                 # 元の最大切り出し高さに対する
 LB_MIN_MAIN_PX = 90                 # 縮めた後の主役の顔の高さ（px）の下限。これより小さいと誰か分からない
 LB_BLUR = 40                        # 上下の余りのぼかし（route_hero_blur と同じ）
 LB_DIM = 0.6                        # 上下の余りの明るさ（route_hero_blur と同じ）
+# 境目のなじませ（2026-12-07 目視指摘「写真の下端とぼかしの境目が一直線に見える・下のぼかしがほぼ真っ黒」）:
+# 上下の余りは写真のその側の端の帯を引き伸ばしてぼかす（境目の両側が同じ色になる）。暗くするのは境目から
+# 離れるほど強く（境目では LB_DIM_EDGE・画面の端で LB_DIM）。写真の端は LB_FEATHER px かけてぼかしへ溶かす。
+LB_FEATHER = 180                    # 写真の端を溶かす幅（画面 px）。主役の顔はこの幅に入れない
+LB_EDGE_BAND = 0.18                 # 上下の余りを作る写真の端の帯の高さ（写真の高さに対する割合）
+LB_DIM_EDGE = 0.92                  # 境目での余りの明るさ
 
 
 # ---------- 1. 文字の範囲 ----------
@@ -372,6 +378,11 @@ def _fit_letterbox(im, ii, faces, main):
             nx = 61
             for yi in range(81):
                 top = (H - fh) * yi / 80                        # 写真の上端の画面位置
+                # 主役の顔は写真の端を溶かす幅（LB_FEATHER）に入れない（余りがある側だけ）
+                if top > 0.5 and main[1] * s < LB_FEATHER:
+                    continue
+                if top + fh < H - 0.5 and (main[1] + main[3]) * s > fh - LB_FEATHER:
+                    continue
                 y0 = -top / s
                 for xi in range(nx):
                     x0 = (sw - cw) * xi / (nx - 1) if sw > cw else 0.0
@@ -415,19 +426,50 @@ def _fit_letterbox(im, ii, faces, main):
 
 
 def _letterbox_image(im, x0, top, s, mx):
-    """写真（幅 W・縦は全部）を top の位置に置き、上下の余りを同じ写真の拡大ぼかし（暗く）で埋めた 1080x1920。"""
+    """写真（幅 W・縦は全部）を top の位置に置き、上下の余りを同じ写真のぼかしで埋めた 1080x1920。
+    余りは写真のその側の端の帯を引き伸ばしてぼかしたもの（境目の両側が同じ色）。暗さは境目から画面の端へ
+    LB_DIM_EDGE→LB_DIM。写真の端（余りがある側）は LB_FEATHER px かけてぼかしへ溶かす（一直線の境目を出さない）。"""
     from PIL import ImageFilter
+    import numpy as np
     sw, sh = im.size
-    cover = max(W / sw, H / sh)
-    big = im.resize((max(W, round(sw * cover)), max(H, round(sh * cover))), Image.LANCZOS)
-    bx = min(max(0, round(mx * cover - W / 2)), big.width - W)
-    bg = big.crop((bx, (big.height - H) // 2, bx + W, (big.height - H) // 2 + H))
-    bg = bg.filter(ImageFilter.GaussianBlur(LB_BLUR))
-    bg = Image.eval(bg, lambda v: int(v * LB_DIM))
     cw = W / s
-    fg = im.crop((round(x0), 0, round(x0 + cw), sh)).resize((W, round(sh * s)), Image.LANCZOS)
-    bg.paste(fg, (0, round(top)))
-    return bg
+    fg = im.crop((round(x0), 0, round(x0 + cw), sh)).resize((W, round(sh * s)), Image.LANCZOS).convert("RGB")
+    fh = fg.height
+    t = int(round(top))
+    b = t + fh                                                  # 写真の下端の画面位置
+    band = max(8, int(fh * LB_EDGE_BAND))
+    canvas = Image.new("RGB", (W, H))
+    if t > 0:
+        canvas.paste(fg.crop((0, 0, W, band)).resize((W, t + LB_BLUR * 2), Image.BILINEAR), (0, -LB_BLUR * 2))
+    if b < H:
+        canvas.paste(fg.crop((0, fh - band, W, fh)).resize((W, H - b + LB_BLUR * 2), Image.BILINEAR), (0, b))
+    canvas.paste(fg, (0, t))
+    # 写真の帯も含めて全体をぼかす（境目のところでぼかしの色が写真の端の色につながる）
+    bg = np.asarray(canvas.filter(ImageFilter.GaussianBlur(LB_BLUR)), dtype=np.float32)
+    ys = np.arange(H, dtype=np.float32)
+    dim = np.ones(H, dtype=np.float32)
+    if t > 0:
+        u = np.clip((t - ys) / max(1, t), 0, 1)                 # 境目0 → 画面の上端1
+        dim = np.where(ys < t, LB_DIM_EDGE + (LB_DIM - LB_DIM_EDGE) * u, dim)
+    if b < H:
+        u = np.clip((ys - b) / max(1, H - b), 0, 1)
+        dim = np.where(ys >= b, LB_DIM_EDGE + (LB_DIM - LB_DIM_EDGE) * u, dim)
+    bg = bg * dim[:, None, None]
+    # 写真の端を溶かす重み（1=写真・0=ぼかし）。smoothstep で LB_FEATHER px
+    a = np.zeros(H, dtype=np.float32)
+    a[max(0, t):min(H, b)] = 1.0
+    def ss(x):
+        x = np.clip(x, 0, 1)
+        return x * x * (3 - 2 * x)
+    if t > 0:
+        a = np.where((ys >= t) & (ys < t + LB_FEATHER), ss((ys - t) / LB_FEATHER), a)
+    if b < H:
+        a = np.where((ys < b) & (ys >= b - LB_FEATHER), np.minimum(a, ss((b - ys) / LB_FEATHER)), a)
+    sharp = np.zeros((H, W, 3), dtype=np.float32)
+    y_lo, y_hi = max(0, t), min(H, b)
+    sharp[y_lo:y_hi] = np.asarray(fg, dtype=np.float32)[y_lo - t:y_hi - t]
+    out = sharp * a[:, None, None] + bg * (1 - a[:, None, None])
+    return Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8))
 
 
 def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4, main=None):
