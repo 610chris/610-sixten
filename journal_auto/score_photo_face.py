@@ -1,0 +1,359 @@
+#!/usr/bin/env python3
+"""得点型（score）の写真版: スコア・スタッツ・ロゴを選手の顔にかぶせない写真の置き方を決める。
+
+2026-12-06 クリス「もしそのプレイ映像がない場合は多分画像、その試合の画像に写真になってくると思うし、
+…その時に顔に被らないようにするのがルールです。」「場所は元のところに戻せ」
+「タイミングを変えろなんて言った覚えはない」
+→ 文字（ScoreVideo の位置・タイミング）は一切動かさない。写真の方（切り出し位置・拡大）を動かして、
+   顔が文字の範囲に入らない切り出しを探す。見つからない写真は使わない（呼び出し側が次の候補へ進む）。
+
+流れ（書き出しの前に自動で走る）:
+  1. text_masks(): 同じ props で背景だけ真っ黒にした版を書き出し、全コマの「文字のある画素」を取る
+     （ラベル・選手名・下線・相手・得点・スタッツ・ブランドロゴ・クレジットすべて。出る動き・数え上げの
+      膨らみも全コマぶん入る）。
+  2. detect_faces(): 元の写真の顔を YuNet で全部取る（縮小版と等倍の2段・しきい値0.5）。
+  3. fit(): 切り出し（高さ ch・左上 x0,y0）を探す。条件は
+     - 全ての顔の範囲（YuNet の枠を左右25%・上45%・下15%広げた枠＝髪・あご込み）が、
+       Ken Burns（1.00→1.06倍・中心基準）の全コマで文字の範囲（16px 余白込み）と重ならない
+     - 主役の顔（一番大きい顔／focus_x に近い顔）は全コマで画面内に収まる
+     - 拡大しすぎない（切り出し高さ >= MIN_CH かつ 元の最大切り出しの MIN_CH_RATIO 倍）
+     を満たす中で、できるだけ引き（ch 大）→ 主役の顔が画面の横中央に近い → 元の切り出しから動かさない。
+  4. verify(): 書き出した後、全コマで「顔の範囲 × そのコマの文字の範囲」の重なり画素数を数える（0で合格）。
+     顔は ①元写真の検出枠を切り出し＋ズームで写したもの ②仕上がり背景画像を検出し直した枠 の両方で測る。
+
+使い方（単体で試す）:
+  python3 score_photo_face.py <props.json> <元写真> <出力背景.jpg> [--focus-x 0.5]
+"""
+
+import json, math, os, subprocess, sys, tempfile
+
+import numpy as np
+from PIL import Image, ImageOps
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+VIDEO = os.path.join(os.path.dirname(HERE), "journal_video")
+YUNET = os.path.join(HERE, "models", "face_detection_yunet_2023mar.onnx")
+
+W, H, FPS = 1080, 1920, 30
+ZOOM_FROM, ZOOM_TO = 1.0, 1.06      # journal_video/src/timeline.ts BACKGROUND_ZOOM と同じ値
+CELL = 4                            # 文字マスクの1マス（px）。4x4 の中に1画素でも文字があれば文字マス
+TEXT_TH = 40                        # 黒背景で書き出した時、RGB の最大がこれを超える画素を文字とみなす
+TEXT_PAD = 16                       # 文字の範囲の余白（px）
+FACE_PAD = (0.25, 0.45, 0.15)       # 顔の枠の広げ方（左右・上・下 を顔の幅/高さに対する割合で）
+FIT_EXTRA = 0.12                    # 置き方を探す時だけ、さらに四方へ顔の大きさのこの割合を足す。検出の枠はコマごとに
+                                    # 数%ぶれる（1304 で書き出し後のコマ検出が背景画像の検出より約8%大きく出た）ので、その吸収ぶん
+FACE_SCORE = 0.5
+MIN_FACE_PX = 24                    # 仕上がりでこれより小さい顔（観客の米粒など）は数えない（記録はする）
+MIN_CH = 700                        # 切り出し高さの下限（元画像px）。これ未満は拡大で眠くなる
+MIN_CH_RATIO = 0.45                 # 元の最大切り出し高さに対する下限
+
+
+# ---------- 1. 文字の範囲 ----------
+
+def _black_png():
+    rel = "assets/journal/auto/_mask_black.png"
+    p = os.path.join(VIDEO, "public", rel)
+    if not os.path.exists(p):
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        Image.new("RGB", (W, H), (0, 0, 0)).save(p)
+    return rel
+
+
+def text_masks(props, keep_mp4=None):
+    """props と同じ文字を黒背景で書き出し、全コマの文字マスク（CELL 単位の bool 配列 [N, H/CELL, W/CELL]）を返す。
+    余白 TEXT_PAD は入れない（呼び出し側で dilate）。"""
+    import cv2
+    p = dict(props)
+    p["background"] = {"type": "image", "src": _black_png()}
+    p.pop("bgm", None)
+    os.makedirs(os.path.join(VIDEO, "input", "auto"), exist_ok=True)
+    with tempfile.NamedTemporaryFile("w", suffix=".json", dir=os.path.join(VIDEO, "input", "auto"),
+                                     prefix="_mask_", delete=False, encoding="utf-8") as f:
+        json.dump(p, f, ensure_ascii=False)
+        jpath = f.name
+    mp4 = os.path.join(VIDEO, "out", os.path.basename(jpath)[:-5] + ".mp4")
+    try:
+        subprocess.run(["npx", "tsx", "scripts/render.ts", os.path.relpath(jpath, VIDEO)],
+                       cwd=VIDEO, check=True, stdout=subprocess.DEVNULL)
+        cap = cv2.VideoCapture(mp4)
+        out = []
+        while True:
+            ok, img = cap.read()
+            if not ok:
+                break
+            m = img.max(axis=2) > TEXT_TH
+            out.append(m.reshape(H // CELL, CELL, W // CELL, CELL).any(axis=(1, 3)))
+        cap.release()
+    finally:
+        os.remove(jpath)
+        if keep_mp4:
+            os.replace(mp4, keep_mp4)
+        elif os.path.exists(mp4):
+            os.remove(mp4)
+    if not out:
+        raise RuntimeError("文字マスクの書き出しが空")
+    return np.stack(out)
+
+
+def dilate(mask, px=TEXT_PAD):
+    """CELL 単位のマスクを px ぶん太らせる（2D でも 3D[N,...] でも）。"""
+    r = math.ceil(px / CELL)
+    m = mask.copy()
+    for ax in (-2, -1):
+        n = m.shape[ax]
+        pad = [(0, 0)] * m.ndim
+        pad[ax] = (r, r)
+        p = np.pad(m, pad)
+        acc = np.zeros_like(m)
+        for d in range(0, 2 * r + 1):
+            sl = [slice(None)] * m.ndim
+            sl[ax] = slice(d, d + n)
+            acc |= p[tuple(sl)]
+        m = acc
+    return m
+
+
+# ---------- 2. 顔 ----------
+
+def _iou(a, b):
+    ax2, ay2, bx2, by2 = a[0] + a[2], a[1] + a[3], b[0] + b[2], b[1] + b[3]
+    iw = max(0, min(ax2, bx2) - max(a[0], b[0]))
+    ih = max(0, min(ay2, by2) - max(a[1], b[1]))
+    inter = iw * ih
+    return inter / (a[2] * a[3] + b[2] * b[3] - inter + 1e-9)
+
+
+def detect_faces(im):
+    """PIL Image の顔を全部返す [(x, y, w, h, score)]（元画像 px）。縮小版（長辺1024）と等倍の両方で測って合わせる。"""
+    import cv2
+    rgb = np.asarray(im.convert("RGB"))
+    bgr = np.ascontiguousarray(rgb[:, :, ::-1])
+    sh, sw = bgr.shape[:2]
+    boxes = []
+    for s in sorted({min(1.0, 1024 / max(sw, sh)), 1.0}):
+        w, h = max(1, round(sw * s)), max(1, round(sh * s))
+        img = bgr if s == 1.0 else cv2.resize(bgr, (w, h), interpolation=cv2.INTER_AREA)
+        det = cv2.FaceDetectorYN.create(YUNET, "", (w, h), score_threshold=FACE_SCORE)
+        _, faces = det.detect(img)
+        for f in faces if faces is not None else []:
+            b = (float(f[0] / s), float(f[1] / s), float(f[2] / s), float(f[3] / s), float(f[14]))
+            if all(_iou(b, o) < 0.3 for o in boxes):
+                boxes.append(b)
+    return boxes
+
+
+def face_zone(b, extra=0.0):
+    """顔の枠 → 文字を入れてはいけない範囲（髪・あご込み）。extra は探す時の上乗せ（確かめは 0）。"""
+    x, y, w, h = b[:4]
+    l, t, d = (v + extra for v in FACE_PAD)
+    return (x - w * l, y - h * t, x + w * (1 + l), y + h * (1 + d))
+
+
+# ---------- 3. 置き方 ----------
+
+def zoom_at(frame, n):
+    return ZOOM_FROM + (ZOOM_TO - ZOOM_FROM) * min(1.0, frame / max(1, n - 1))
+
+
+def to_out(rect, x0, y0, ch, z):
+    """元画像の矩形 → 仕上がり画面（ズーム z）の矩形。"""
+    s = H / ch
+    return tuple(c + (v - c) * z for v, c in zip(
+        ((rect[0] - x0) * s, (rect[1] - y0) * s, (rect[2] - x0) * s, (rect[3] - y0) * s),
+        (W / 2, H / 2, W / 2, H / 2)))
+
+
+def _cells(r):
+    """画面矩形 → マスクのマス範囲（外側に丸める・画面外は切る）。空なら None。"""
+    c0 = max(0, math.floor(r[0] / CELL)); c1 = min(W // CELL, math.ceil(r[2] / CELL))
+    r0 = max(0, math.floor(r[1] / CELL)); r1 = min(H // CELL, math.ceil(r[3] / CELL))
+    if c0 >= c1 or r0 >= r1:
+        return None
+    return r0, r1, c0, c1
+
+
+def _rect_sum(ii, r):
+    c = _cells(r)
+    if c is None:
+        return 0
+    r0, r1, c0, c1 = c
+    return int(ii[r1, c1] - ii[r0, c1] - ii[r1, c0] + ii[r0, c0])
+
+
+def _integral(mask2d):
+    ii = np.zeros((mask2d.shape[0] + 1, mask2d.shape[1] + 1), np.int64)
+    ii[1:, 1:] = mask2d.astype(np.int64).cumsum(0).cumsum(1)
+    return ii
+
+
+def pick_main(faces, focus_x=None, sw=None):
+    if not faces:
+        return None
+    if focus_x is not None and sw:
+        near = [f for f in faces if abs((f[0] + f[2] / 2) / sw - focus_x) < 0.1]
+        if near:
+            return max(near, key=lambda f: f[2] * f[3])
+    return max(faces, key=lambda f: f[2] * f[3])
+
+
+def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None):
+    """1回ぶんの探索。返り値 (1080x1920 の PIL Image, info) / 置けなければ (None, 理由)。"""
+    sw, sh = im.size
+    faces = detect_faces(im) if faces is None else faces
+    if not faces:
+        return None, "顔が検出できない（写真版は顔をよける位置を決められない）"
+    main = pick_main(faces, focus_x, sw)
+    ii = _integral(union_mask)
+    max_ch = min(sh, sw * 16 / 9)
+    min_ch = max(min(MIN_CH, max_ch), max_ch * MIN_CH_RATIO)
+    zones = [face_zone(f, FIT_EXTRA) for f in faces]
+    mx, my = main[0] + main[2] / 2, main[1] + main[3] / 2
+    best = None
+    ch = max_ch
+    while ch >= min_ch - 1e-6:
+        cw = ch * 9 / 16
+        s = H / ch
+        cands = []
+        nx, ny = 61, 81
+        for yi in range(ny):
+            y0 = (sh - ch) * yi / (ny - 1) if sh > ch else 0.0
+            for xi in range(nx):
+                x0 = (sw - cw) * xi / (nx - 1) if sw > cw else 0.0
+                # 主役の顔は最大ズームでも画面内
+                r = to_out((main[0], main[1], main[0] + main[2], main[1] + main[3]), x0, y0, ch, ZOOM_TO)
+                if r[0] < 0 or r[1] < 0 or r[2] > W or r[3] > H:
+                    continue
+                ok = True
+                for f, z in zip(faces, zones):
+                    if f[3] * s < MIN_FACE_PX:
+                        continue
+                    a = to_out(z, x0, y0, ch, ZOOM_FROM)
+                    b = to_out(z, x0, y0, ch, ZOOM_TO)
+                    hull = (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]))
+                    if _rect_sum(ii, hull):
+                        ok = False
+                        break
+                if ok:
+                    cx = (mx - x0) * s
+                    move = 0.0
+                    if default_crop:
+                        dx0, dy0, dch = default_crop
+                        move = abs((x0 + cw / 2) - (dx0 + dch * 9 / 32)) + abs((y0 + ch / 2) - (dy0 + dch / 2))
+                    cands.append((abs(cx - W / 2), move, x0, y0))
+            if sh <= ch:
+                break
+        if cands:
+            cands.sort()
+            _, _, x0, y0 = cands[0]
+            best = (x0, y0, ch)
+            break
+        ch *= 0.97
+    if not best:
+        return None, f"顔をよけて置ける切り出しが無い（拡大 {max_ch / min_ch:.2f}倍まで試した）"
+    x0, y0, ch = best
+    cw = ch * 9 / 16
+    out = im.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch))).resize((W, H), Image.LANCZOS)
+    info = {"src_size": [sw, sh], "crop": [round(x0, 1), round(y0, 1), round(cw, 1), round(ch, 1)],
+            "zoom_vs_widest": round(max_ch / ch, 3),
+            "faces_src": [[round(v, 1) for v in f] for f in faces],
+            "main_face_src": [round(v, 1) for v in main],
+            "main_face_out_h_px": round(main[3] * H / ch, 1)}
+    return out, info
+
+
+def fit(im, union_mask, faces=None, focus_x=None, default_crop=None, rounds=4):
+    """union_mask: 全コマの文字マスクの和（CELL 単位・余白込み）。
+    切り出して拡大すると、元写真では小さくて取れなかった顔（観客など）が取れることがある。
+    仕上がり画像で顔を検出し直し、新しく見つかった顔を元写真の座標に戻して足し、もう一度探す（最大 rounds 回）。
+    返り値 (1080x1920 の PIL Image, info) / 置けなければ (None, 理由)。"""
+    faces = list(detect_faces(im) if faces is None else faces)
+    for k in range(rounds):
+        out, info = _fit_once(im, union_mask, faces, focus_x, default_crop)
+        if out is None:
+            return None, info
+        x0, y0, _, ch = info["crop"]
+        s = ch / H
+        ii = _integral(union_mask)
+        added = 0
+        for f in detect_faces(out):
+            b = (x0 + f[0] * s, y0 + f[1] * s, f[2] * s, f[3] * s, f[4])
+            # 仕上がりで取れた顔の範囲が文字に当たるなら、元写真で取れた枠と少しずれているだけでも足して探し直す
+            # （確かめ overlap_on_output と同じ条件で落ちないように）
+            hit = False
+            if f[3] >= MIN_FACE_PX:
+                zr = face_zone(f, FIT_EXTRA)
+                for z in (ZOOM_FROM, ZOOM_TO):
+                    r = tuple(c + (v - c) * z for v, c in zip(zr, (W / 2, H / 2, W / 2, H / 2)))
+                    hit = hit or bool(_rect_sum(ii, r))
+            if hit or all(_iou(b, o) < 0.3 for o in faces):
+                faces.append(b)
+                added += 1
+        info["refit_rounds"] = k + 1
+        if not added:
+            return out, info
+    return None, f"検出し直すたびに新しい顔が出て置き方が決まらない（{rounds}回）"
+
+
+# ---------- 4. 確かめ ----------
+
+def overlap_per_frame(masks, faces_src, crop, min_face_px=MIN_FACE_PX):
+    """全コマ: 各顔の範囲（そのコマのズームで写したもの）とそのコマの文字マス（余白込み）の重なりマス数。"""
+    x0, y0, _, ch = crop
+    n = masks.shape[0]
+    res = []
+    for i in range(n):
+        z = zoom_at(i, n)
+        tot = 0
+        for f in faces_src:
+            if f[3] * H / ch < min_face_px:
+                continue
+            c = _cells(to_out(face_zone(f), x0, y0, ch, z))
+            if c:
+                r0, r1, c0, c1 = c
+                tot += int(masks[i, r0:r1, c0:c1].sum())
+        res.append(tot)
+    return res
+
+
+def overlap_on_output(masks, bg_out):
+    """仕上がり背景画像（1080x1920）で顔を検出し直し、各コマのズームで写して重なりマス数を数える。"""
+    faces = detect_faces(bg_out)
+    n = masks.shape[0]
+    res = []
+    for i in range(n):
+        z = zoom_at(i, n)
+        tot = 0
+        for f in faces:
+            if f[3] < MIN_FACE_PX:
+                continue
+            zr = face_zone(f)
+            r = tuple(c + (v - c) * z for v, c in zip(zr, (W / 2, H / 2, W / 2, H / 2)))
+            c = _cells(r)
+            if c:
+                r0, r1, c0, c1 = c
+                tot += int(masks[i, r0:r1, c0:c1].sum())
+        res.append(tot)
+    return res, faces
+
+
+def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("props")
+    ap.add_argument("src")
+    ap.add_argument("out")
+    ap.add_argument("--focus-x", type=float)
+    a = ap.parse_args()
+    props = json.load(open(a.props, encoding="utf-8"))
+    im = ImageOps.exif_transpose(Image.open(a.src)).convert("RGB")
+    masks = dilate(text_masks(props))
+    out, info = fit(im, masks.any(axis=0), focus_x=a.focus_x)
+    if out is None:
+        raise SystemExit(info)
+    out.save(a.out, "JPEG", quality=90)
+    ov = overlap_per_frame(masks, info["faces_src"], info["crop"])
+    print(json.dumps({**info, "frames": len(ov), "overlap_frames": sum(1 for v in ov if v)}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

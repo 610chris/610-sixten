@@ -107,6 +107,10 @@ SFACE = os.path.join(HERE, "models", "face_recognition_sface_2021dec.onnx")
 SFACE_URL = "https://github.com/opencv/opencv_zoo/raw/main/models/face_recognition_sface/face_recognition_sface_2021dec.onnx"
 FACE_TH = 0.363          # SFace 推奨のコサイン類似度（~/.claude/scripts/nba_photo_library/reclassify.py と同じ）
 SUBJECT = []             # build() が記事の主役の名前を入れる。空なら照合しない（KICKS の靴写真など）
+# 得点型の写真版だけ build() が入れる（score_photo_face.fit を包んだ関数）。写真の切り出しを「スコア・スタッツ・ロゴが
+# 顔にかぶらない位置」に置き直す。置けない写真は不採用＝候補の次の写真へ進む（2026-12-06 クリス「もしそのプレイ映像がない
+# 場合は多分画像、その試合の画像に写真になってくると思うし、…その時に顔に被らないようにするのがルールです。」）
+PHOTO_FIT = None
 # チーム公式の写真にも「76 First 1/2 Snaps PRESENTED BY parx」のような焼き込み文字がある（同日 645 マクシー）。
 # Mac 側（publish_photolib.py）が全写真を OCR して索引の "ocr" に [x, y, w, h, 文字]（写真に対する比率）を載せる。
 # 切り抜いた範囲の上下の端にある文字・見出し風のフレーズ（2語以上で大きめ）があれば使わない。
@@ -486,6 +490,20 @@ def portrait_from(data, min_crop_h, focus_x=None, face_y=FACE_Y, face_max=None, 
         ok, why = subject_check(out, SUBJECT)
         if not ok:
             return None, why
+    if PHOTO_FIT:
+        fitted, info = PHOTO_FIT(im, focus_x)
+        if fitted is None:
+            return None, info
+        fx0, fy0, fcw, fch = info["crop"]
+        if ocr:
+            t = overlay_text(ocr, (fx0 / sw, fy0 / sh, (fx0 + fcw) / sw, (fy0 + fch) / sh))
+            if t:
+                return None, f"顔よけの切り出しに文字入り「{t}」"
+        if SUBJECT:
+            ok, why = subject_check(fitted, SUBJECT)  # 置き直した後も主役本人が写っているか
+            if not ok:
+                return None, f"顔よけの切り出しで{why}"
+        return fitted, f"元{sw}x{sh}→顔よけ切り抜き{fcw:.0f}x{fch:.0f}（拡大{info['zoom_vs_widest']}倍）"
     return out, f"元{sw}x{sh}→切り抜き{cw:.0f}x{ch:.0f}（顔 上から{(fy - y) / ch * 100:.0f}%）"
 
 
@@ -1091,6 +1109,78 @@ def route_override(aid):
     return img, f"写真: {credit}", f"override {img_url} {how}"
 
 
+def route_photo(aid, item, names, kicks, used):
+    """写真の経路（順番は従来のまま）。"""
+    got = route_override(aid)
+    if not got and kicks:
+        got = route_kicks(item, used)
+    if not got and not (kicks and is_shoe_release(item)):
+        if names:
+            got = route_library(names, item, used) or route_espn_athlete(names, item)
+        got = got or route_source(item)
+        if not got and not FREE_PHOTO.search(item.get("photo_credit", "")):
+            got = route_hero_source(item)
+    return got
+
+
+# クレジットの文字は写真が決まるまで分からないので、置き方を決める時は画面の幅いっぱいの仮の文字で測る（広い側＝安全側）。
+# 写真が決まったら本当のクレジットで測り直して確かめる（photo_face_verify）
+FACE_FIT_CREDIT = "写真: " + "W" * 120
+
+
+def photo_face_setup(video):
+    """得点型なら、文字の範囲（全コマ）を測って PHOTO_FIT を入れる。得点型でなければ None。"""
+    props, _ = template_props(video)
+    if not props or props.get("template") != "score":
+        return None
+    import score_photo_face as spf
+    masks = spf.dilate(spf.text_masks({**props, "credit": FACE_FIT_CREDIT}))
+    union = masks.any(axis=0)
+    st = {"spf": spf, "union": union, "fits": {}}
+
+    def _fit(im, focus_x=None):
+        out, info = spf.fit(im, union, focus_x=focus_x)
+        if out is not None:
+            st["fits"][id(out)] = (out, info)
+        return out, info
+
+    globals()["PHOTO_FIT"] = _fit
+    log(f"  写真版の顔よけ: 文字の範囲を {masks.shape[0]}コマぶん測った")
+    return st
+
+
+def photo_face_finish(got, st):
+    """portrait_from を通らない経路（ネタ元の写真など）の写真は、仕上がり画像そのものを元にして置き直す。"""
+    img, credit, route = got
+    if id(img) in st["fits"]:
+        st["chosen"] = st["fits"][id(img)]
+        return got
+    out, info = st["spf"].fit(img, st["union"])
+    if out is None:
+        raise NoPhoto(f"写真版: 顔をよけて置けない（{info}）")
+    if SUBJECT:
+        ok, why = subject_check(out, SUBJECT)
+        if not ok:
+            raise NoPhoto(f"写真版: 顔よけの切り出しで{why}")
+    st["chosen"] = (out, info)
+    return out, credit, route + " ＋顔よけ置き直し"
+
+
+def photo_face_verify(props, st):
+    """本当の props（クレジット込み）で全コマの文字の範囲を測り直し、顔の範囲との重なりを数える。1コマでもあれば作らない。"""
+    spf = st["spf"]
+    out, info = st["chosen"]
+    masks = spf.dilate(spf.text_masks(props))
+    a = spf.overlap_per_frame(masks, info["faces_src"], info["crop"])
+    b, _ = spf.overlap_on_output(masks, out)
+    bad_a, bad_b = sum(1 for v in a if v), sum(1 for v in b if v)
+    log(f"  顔よけの確認: 全{len(a)}コマ 重なりコマ 元写真の顔={bad_a} 仕上がりで検出し直した顔={bad_b}")
+    if bad_a or bad_b:
+        raise NoPhoto(f"写真版: 顔と文字が重なるコマがある（{bad_a}/{bad_b}コマ）")
+    return {"frames": len(a), "overlap_frames": 0, "crop": info["crop"],
+            "zoom_vs_widest": info["zoom_vs_widest"], "faces": len(info["faces_src"])}
+
+
 def build(aid, used=None):
     """used: ライブラリ写真の key → 使用回数（video_build.py が library_used() で渡す）"""
     aid = str(aid).zfill(3)
@@ -1109,15 +1199,13 @@ def build(aid, used=None):
         log(f"  重いニュース（{heavy}）→ 静かなBGM {BGM_SERIOUS}")
     kicks = item.get("category") == "KICKS"
     SUBJECT[:] = [] if kicks else names
-    got = route_override(aid)
-    if not got and kicks:
-        got = route_kicks(item, used)
-    if not got and not (kicks and is_shoe_release(item)):
-        if names:
-            got = route_library(names, item, used) or route_espn_athlete(names, item)
-        got = got or route_source(item)
-        if not got and not FREE_PHOTO.search(item.get("photo_credit", "")):
-            got = route_hero_source(item)
+    face_fit = photo_face_setup(item.get("video"))
+    try:
+        got = route_photo(aid, item, names, kicks, used)
+    finally:
+        globals()["PHOTO_FIT"] = None
+    if got and face_fit:
+        got = photo_face_finish(got, face_fit)
     if not got:
         raise NoPhoto("権利フリー以外の、記事に合う写真が見つからない（フリー画像では作らない）")
     img, credit, route = got
@@ -1153,6 +1241,8 @@ def build(aid, used=None):
     if not os.path.exists(os.path.join(VIDEO, "public", bgm)):
         raise RuntimeError(f"BGM が無い（BGMなしでは書き出さない）: journal_video/public/{bgm}")
     props.update({"bgm": bgm, "_article": item["url"], "_route": route})
+    if face_fit:
+        props["_face_check"] = photo_face_verify(props, face_fit)
     json_path = os.path.join(VIDEO, "input", "auto", f"{item['slug']}.json")
     os.makedirs(os.path.dirname(json_path), exist_ok=True)
     with open(json_path, "w", encoding="utf-8") as f:
