@@ -4,7 +4,6 @@ import { EASE, fadeSlideIn, progressIn } from "./animation";
 import { Background } from "./components/Background";
 import { Bgm } from "./components/Bgm";
 import { BrandTag } from "./components/BrandTag";
-import { Credit } from "./components/Credit";
 import { Label } from "./components/Label";
 import { Overlay } from "./components/Overlay";
 import { Scrim } from "./components/Scrim";
@@ -96,7 +95,6 @@ export const ScoreVideo: React.FC<ScoreVideoProps> = ({
   background,
   brandTag,
   bgm,
-  credit,
 }) => {
   const frame = useCurrentFrame();
   const underline = progressIn(
@@ -209,7 +207,7 @@ export const ScoreVideo: React.FC<ScoreVideoProps> = ({
         align="center"
       />
 
-      {credit ? <Credit text={credit} /> : null}
+      {/* 出典（credit）は画面に出さない（スコアリール_ルール R12）。props の credit は記録用に残す */}
 
       {bgm ? <Bgm src={bgm} /> : null}
     </AbsoluteFill>
