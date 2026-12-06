@@ -16,7 +16,8 @@
      - 全ての顔の範囲（YuNet の枠を左右25%・上45%・下15%広げた枠＝髪・あご込み）が、
        Ken Burns（1.00→1.06倍・中心基準）の全コマで文字の範囲（16px 余白込み）と重ならない
      - 主役の顔（一番大きい顔／focus_x に近い顔）は全コマで画面内に収まる
-     - 拡大しすぎない（切り出し高さ >= MIN_CH かつ 元の最大切り出しの MIN_CH_RATIO 倍）
+     - 元の写真の画素を MAX_UPSCALE（1.6）倍より引き伸ばさない・主役の顔の幅は MIN_MAIN_W_PX（90px）以上
+       （2026-12-07 以前は MIN_CH・MIN_CH_RATIO で拡大を絞っていた）
      を満たす中で、できるだけ引き（ch 大）→ 主役の顔が画面の横中央に近い → 元の切り出しから動かさない。
      切り出しだけで置けない寄りの写真は _fit_letterbox(): 写真を画面の幅いっぱいまで縮め（縦は全部見せる）、
      上下の余りを同じ写真の拡大ぼかし（暗く）で埋めて、写真の縦位置と横の切り出しを動かして同じ条件で探す
@@ -62,6 +63,14 @@ LB_DIM = 0.6                        # 上下の余りの明るさ（route_hero_b
 LB_FEATHER = 180                    # 写真の端を溶かす幅（画面 px）。主役の顔はこの幅に入れない
 LB_EDGE_BAND = 0.18                 # 上下の余りを作る写真の端の帯の高さ（写真の高さに対する割合）
 LB_DIM_EDGE = 0.92                  # 境目での余りの明るさ
+# 2026-12-07 メイン指示（写真版 v7・文字を ScoreVideoV2 の大きさにしたら 1317・1321 が置けなくなった → 案B 置き方の条件を緩める）:
+# 主役の顔は画面の上（ラベルの左右）か下の空きに入れる。そのための縮め・拡大・位置は自由。守る線は
+#  (1) 主役の顔の幅は MIN_MAIN_W_PX 以上（顔が誰か見て分かる大きさ）
+#  (2) 元の写真の画素を MAX_UPSCALE 倍より大きく引き伸ばさない（粗くしない）
+#  (3) 縮めて上下ぼかしの時は v6 の境目のなじませ（_letterbox_image）を使う
+# 以前の拡大の上限（MIN_CH・MIN_CH_RATIO）はこの (2) に置き換えた。
+MAX_UPSCALE = 1.6
+MIN_MAIN_W_PX = 90
 
 
 # ---------- 1. 文字の範囲 ----------
@@ -335,7 +344,7 @@ def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None, main=
     main = main if main is not None else pick_main(faces, focus_x, sw)
     ii = _integral(union_mask)
     max_ch = min(sh, sw * 16 / 9)
-    min_ch = max(min(MIN_CH, max_ch), max_ch * MIN_CH_RATIO)
+    min_ch = min(max_ch, H / MAX_UPSCALE)          # (2) 元の画素を 1.6倍より引き伸ばさない
     zones = [face_zone(f, FIT_EXTRA) for f in faces]
     mx, my = main[0] + main[2] / 2, main[1] + main[3] / 2
     best = None
@@ -343,6 +352,9 @@ def _fit_once(im, union_mask, faces=None, focus_x=None, default_crop=None, main=
     while ch >= min_ch - 1e-6:
         cw = ch * 9 / 16
         s = H / ch
+        if main[2] * s < MIN_MAIN_W_PX:              # (1) 主役の顔が小さすぎる引きは使わない（寄ると大きくなる）
+            ch *= 0.97
+            continue
         cands = []
         nx, ny = 61, 81
         for yi in range(ny):
@@ -414,7 +426,7 @@ def _fit_letterbox(im, ii, faces, main):
     while s >= s_lo - 1e-9:
         cw, ch = W / s, H / s
         fh = sh * s
-        if main[3] * s >= LB_MIN_MAIN_PX:
+        if main[2] * s >= MIN_MAIN_W_PX and main[3] * s >= LB_MIN_MAIN_PX and s <= MAX_UPSCALE:
             cands = []
             nx = 61
             for yi in range(81):
