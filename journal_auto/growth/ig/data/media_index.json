@@ -3424,6 +3424,19 @@
   "template": "news",
   "timestamp": "2026-10-02T10:18:48+0000"
  },
+ "17948562621363470": {
+  "auto": false,
+  "caption_len": 473,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "KOBE CAMP開幕。フィル・ハンディが最初に言ったのは「量というより質」",
+  "permalink": "https://www.instagram.com/reel/DglyU_xhtOK/",
+  "product": "REELS",
+  "timestamp": "2026-12-06T02:30:07+0000"
+ },
  "17948670279325127": {
   "article": "340",
   "auto": true,
@@ -7950,6 +7963,29 @@
   "template": "news",
   "timestamp": "2026-11-30T22:59:28+0000"
  },
+ "18081164378487139": {
+  "article": "1318",
+  "auto": true,
+  "caption_len": 326,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ウェンバンヤマ「うちが一番いいラインアップ」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgjzEGttxRR/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-05T07:59:25+0000"
+ },
  "18081318725711831": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -10047,6 +10083,19 @@
   ],
   "template": "score",
   "timestamp": "2026-10-27T02:43:33+0000"
+ },
+ "18108517796160026": {
+  "auto": false,
+  "caption_len": 452,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "小さい選手はスペースを見つける",
+  "permalink": "https://www.instagram.com/reel/Dgl5HVCB2et/",
+  "product": "REELS",
+  "timestamp": "2026-12-06T03:30:06+0000"
  },
  "18108570026247827": {
   "article": "320",
@@ -17266,6 +17315,19 @@
   "product": "REELS",
   "timestamp": "2022-04-12T04:37:54+0000"
  },
+ "18237187057324111": {
+  "auto": false,
+  "caption_len": 456,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "「相手が大きい時のジャンパーは？」佐藤久遠がキャンプで質問",
+  "permalink": "https://www.instagram.com/reel/Dgl1wB9hUHs/",
+  "product": "REELS",
+  "timestamp": "2026-12-06T03:00:06+0000"
+ },
  "18237391108323047": {
   "article": "1149",
   "auto": true,
@@ -17288,6 +17350,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-25T00:11:46+0000"
+ },
+ "18243502747316784": {
+  "auto": false,
+  "caption_len": 452,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "午前を終えて、誰よりも早くコートに戻る佐藤久遠",
+  "permalink": "https://www.instagram.com/reel/Dgl8i6kB3I4/",
+  "product": "REELS",
+  "timestamp": "2026-12-06T04:00:07+0000"
  },
  "18247256785065198": {
   "auto": false,
@@ -19326,6 +19401,29 @@
   ],
   "template": "news",
   "timestamp": "2026-11-03T13:12:58+0000"
+ },
+ "18656888452012043": {
+  "article": "1317",
+  "auto": true,
+  "caption_len": 408,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ビクター・ウェンバンヤマが40得点 —— スパーズがマーベリックス戦を制す",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgjlFb_NxlN/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Mavericks vs. Spurs・2026年12月4日)",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-05T05:57:16+0000"
  },
  "18658919416017233": {
   "article": "1264",
