@@ -15,6 +15,11 @@ on:
   schedule:
     # UTC 22:00 = JST 7:00。Actions の cron は数分〜十数分遅れることがある
     - cron: '0 22 * * *'
+    # UTC 12:05 = JST 21:05 と UTC 13:35 = JST 22:35。投稿時刻の実験（T1・2026-12-07〜12-20）の B 群
+    # （ニュース型の半分）は JST 21:00〜23:59 にだけ投稿するので、その時間に新しい記事が無くても出せるように起こす。
+    # 2回あるのは cron の遅れ・取りこぼしの保険。実験の期間外は「投稿するリールはない」で終わるだけ。
+    - cron: '5 12 * * *'
+    - cron: '35 13 * * *'
   workflow_dispatch:
     inputs:
       ids:
@@ -71,9 +76,12 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_ACCESS_TOKEN_KICKS: ${{ secrets.IG_TOKEN_KICKS }}
         # 7:00 の schedule 起動は静音時間を抜けた直後なので、深夜にたまったぶんを多めに出し切る
+        # 21時台の schedule 起動（T1 の B 群）も、昼の間に待たせたぶんを多めに出す（静音時間の解除はしない）
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event.schedule }}" = "0 22 * * *" ]; then
             python3 journal_auto/reel_post.py --ignore-quiet --max 12
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            python3 journal_auto/reel_post.py --max 12
           else
             python3 journal_auto/reel_post.py
           fi

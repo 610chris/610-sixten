@@ -17,6 +17,10 @@ GitHub Actions（.github/workflows/video-build.yml）が動画を書き出した
     - POST_FROM より前に書き出された動画（切り替え前の過去動画を一斉に流さない）
     - キューで state=skipped の記事（ig_queue.py skip 134 で止められる）
     - 投稿済み（reel_media_id あり）・3回失敗したもの
+    - 実験で今は出さないもの（ig_experiments.hold・2026-12-07〜）
+        T1 ニュース型の B 群: JST 21:00〜23:59 以外の実行では待つ（失敗にしない。21時台の schedule で出す）
+        T3 得点型を出さない週: t3_skipped を付けて以後も出さない（失敗にしない・溜めて後から出さない）
+      記事番号を指定した実行・--test は実験の振り分けを通さない（手で出す時はそのまま出る）
 
     python3 journal_auto/reel_post.py              # 未投稿を最大 MAX_PER_RUN 本
     python3 journal_auto/reel_post.py 309          # 記事番号を指定（POST_FROM の判定は外す）
@@ -188,9 +192,10 @@ def post_one(item, st, tok, test=False, collab=None):
         raise RuntimeError(f"動画が Release に上がっていない: {st['url']}")
     caption = reel_caption(item, st.get("credit", ""))
     if ig_experiments:
-        caption, arms = ig_experiments.apply(caption, item, datetime.now(VB.JST))
+        caption, arms = ig_experiments.apply(caption, item, datetime.now(VB.JST), st)
         if arms:
             st["exp_arms"] = arms   # どのアームで出したか（video_status.json に残る）
+    caption = Q.cap_hashtags(caption)   # ハッシュタグは全SNSで5個まで（手書きキャプションも含めて最後に保証）
     in_grid = (item.get("video") or {}).get("template") not in NO_GRID_TEMPLATES
     params = {"media_type": "REELS", "video_url": st["url"],
               "caption": caption,
@@ -280,9 +285,11 @@ def main():
     start = datetime.fromisoformat(POST_FROM)
 
     todo, kicks_todo = [], []
+    exp_dirty = False
     for aid, st in sorted(status.items()):
         it = items.get(aid)
-        if not it or it.get("state") == "skipped" or st.get("no_photo") or (st.get("mix_dropped") and not want):
+        if not it or it.get("state") == "skipped" or st.get("no_photo") or \
+                ((st.get("mix_dropped") or st.get("t3_skipped")) and not want):
             continue
         if not st.get("reel_media_id") and not reel_gate.check(it, items=list(items.values()))[0]:
             continue   # 中身のない怪我・欠場記事（reel_gate.py）。未投稿ならここで止める
@@ -309,7 +316,20 @@ def main():
             continue
         if datetime.fromisoformat(st["built_at"]) < start:
             continue
+        if not args.test and ig_experiments:
+            why, msg = ig_experiments.hold(it, st, datetime.now(VB.JST))
+            if why == "t3_skip":
+                st["t3_skipped"] = f"{datetime.now(VB.JST):%Y-%m-%d %H:%M} {msg}"
+                st["exp_arms"] = dict(st.get("exp_arms") or {}, **{ig_experiments.T3_ID: "B"})
+                exp_dirty = True
+                print(f"[T3] {aid} 見送り（{msg}・失敗には数えない）")
+                continue
+            if why == "t1_wait":
+                print(f"[T1] {aid} 保留（{msg}）")
+                continue
         todo.append(aid)
+    if exp_dirty:
+        VB.save_status(status, True)
     if want or args.test:
         todo = todo[: args.max]
     else:

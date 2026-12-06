@@ -18,7 +18,7 @@ fetch_ig.py が貯めた data/ を読んで毎日作り直す（外部ライブ�
     python3 journal_auto/growth/ig/report.py
 """
 
-import json, random, statistics as S
+import json, math, random, statistics as S
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -361,6 +361,10 @@ def sec_experiments(auto, now):
             else:
                 verdict = f"データ集め中（5日以上そろった週 A {len(per['A'])} / B {len(per['B'])}・各2週で判定）"
             L += ["", f"**判定: {verdict}**", "", "※ 日別は確定に1〜2日かかるので、直近の週は小さく出る。", ""]
+        elif e.get("kind") == "per_post_time":
+            L += sec_t1(e, auto, now)
+        elif e.get("kind") == "per_week_score":
+            L += sec_t3(e, auto, daily, now)
         else:
             ok = [r for r in auto if r["at72"] and r["t"].date() >= start]
             allok = [r for r in auto if r["at72"]]
@@ -374,6 +378,108 @@ def sec_experiments(auto, now):
             if e["id"] == MIX_EXP:
                 L += decide_mix(auto, now)
     return L
+
+
+def sec_t1(e, auto, now):
+    """T1 投稿時刻（ニュース型だけ・記事番号ハッシュで A/B）。72時間値で比べる"""
+    start, end = date.fromisoformat(e["started"]), date.fromisoformat(e["ends"])
+    lo, hi = e.get("window_jst") or (21, 24)
+    g = defaultdict(list)
+    for r in auto:
+        if not start <= r["t"].date() <= end + timedelta(days=1):
+            continue
+        g[(r.get("arms") or {}).get(e["id"], "記録なし")].append(r)
+    L = ["| アーム | 投稿数 | うち72h以上 | views中央値 | reach中央値 | スキップ率中央値 | %d〜%d時台に出た割合 |" % (lo, hi - 1),
+         "|---|---:|---:|---:|---:|---:|---:|"]
+    for arm in ("A", "B", "na", "記録なし"):
+        rs = g.get(arm, [])
+        if not rs and arm in ("na", "記録なし"):
+            continue
+        ok = [r for r in rs if r["at72"]]
+        sk = med([r["at72"].get("skip_rate") for r in ok])
+        inw = sum(1 for r in rs if lo <= r["t"].hour < hi)
+        L.append(f"| {arm} | {len(rs)} | {len(ok)} | {f0(med([r['at72'].get('views') for r in ok]))} | "
+                 f"{f0(med([r['at72'].get('reach') for r in ok]))} | {f1(sk)}{'%' if sk is not None else ''} | "
+                 f"{(inw / len(rs) * 100 if rs else 0):.0f}% |")
+    a = [r for r in g.get("A", []) if r["at72"]]
+    b = [r for r in g.get("B", []) if r["at72"]]
+    if len(a) >= 30 and len(b) >= 30:
+        va, vb = med([r["at72"].get("views") for r in a]), med([r["at72"].get("views") for r in b])
+        p = perm_test([math.log1p(r["at72"].get("views") or 0) for r in a],
+                      [math.log1p(r["at72"].get("views") or 0) for r in b])
+        if va and vb >= va * 1.25 and p is not None and p < 0.10:
+            verdict = f"B（{lo}〜{hi - 1}時台）を採用候補（views中央値 A {va:,.0f} → B {vb:,.0f}・p={p:.2f}）"
+        elif va and vb < va * 0.85:
+            verdict = f"止める（B の views 中央値が A の {vb / va:.0%}）"
+        else:
+            verdict = f"まだ差と言えない（views中央値 A {f0(va)} / B {f0(vb)}・p={p if p is None else round(p, 2)}）"
+        if now.date() > end and verdict.startswith("まだ"):
+            verdict = "期限切れ・差なし → 今どおり（A）に戻す"
+    else:
+        verdict = f"データ集め中（72時間以上たった投稿 A {len(a)} 本 / B {len(b)} 本・各30本で判定）"
+    return L + ["", f"**判定: {verdict}**", "",
+                "※ アームは reel_post.py が投稿時に video_status.json の exp_arms に記録したもの。"
+                "views の差の検定は log(1+views) の並べ替え検定。", ""]
+
+
+def _followers_at(snaps_acc, d):
+    """その日の終わり（JST）までで最後のフォロワー数"""
+    best = None
+    for at, f in snaps_acc:
+        if at.date() <= d:
+            best = f
+    return best
+
+
+def sec_t3(e, auto, daily, now):
+    """T3 得点型1週おき（ISO 週の偶数=出す A／奇数=出さない B）。週ごとのアカウント全体の数字で比べる"""
+    start, end = date.fromisoformat(e["started"]), date.fromisoformat(e["ends"])
+    acc = []
+    for line in (DATA / "account_snapshots.jsonl").read_text(encoding="utf-8").splitlines() \
+            if (DATA / "account_snapshots.jsonl").exists() else []:
+        try:
+            x = json.loads(line)
+            acc.append((datetime.fromisoformat(x["at"]).astimezone(JST), x["followers"]))
+        except (ValueError, KeyError):
+            continue
+    L = ["| ISO週 | 期間 | アーム | 得点型の投稿 | 日数 | リーチ | フォロー | 解除 | フォロワー増（実数の差） |",
+         "|---|---|---|---:|---:|---:|---:|---:|---:|"]
+    per = defaultdict(list)
+    d = start
+    while d <= end:
+        w0, w1 = d, min(d + timedelta(days=6), end)
+        wk = d.isocalendar()[1]
+        arm = "A" if wk % 2 == 0 else "B"
+        x = defaultdict(float)
+        for k, v in daily.items():
+            if w0 <= date.fromisoformat(k) <= w1:
+                for m in ("reach", "follows", "unfollows"):
+                    x[m] += v.get(m) or 0
+                x["days"] += 1
+        n_score = sum(1 for r in auto if r.get("template") == "score" and w0 <= r["t"].date() <= w1)
+        fa, fb = _followers_at(acc, w0 - timedelta(days=1)), _followers_at(acc, w1)
+        diff = fb - fa if (fa is not None and fb is not None and now.date() > w0) else None
+        if x["days"] >= 5:
+            per[arm].append((x["reach"], diff))
+        label = "出す" if arm == "A" else "出さない"
+        L.append(f"| {wk} | {w0:%m/%d}〜{w1:%m/%d} | {arm} {label} | {n_score} | {x['days']:.0f} | {f0(x['reach'])} | "
+                 f"{f0(x['follows'])} | {f0(x['unfollows'])} | {'—' if diff is None else f'{diff:+,}'} |")
+        d = w1 + timedelta(days=1)
+    if len(per["A"]) >= 2 and len(per["B"]) >= 2:
+        ra, rb = S.mean(v[0] for v in per["A"]), S.mean(v[0] for v in per["B"])
+        da = [v[1] for v in per["A"] if v[1] is not None]
+        db = [v[1] for v in per["B"] if v[1] is not None]
+        ga, gb = (S.mean(da) if da else None), (S.mean(db) if db else None)
+        if ra and rb >= ra * 1.10 and ga is not None and gb is not None and gb >= ga:
+            verdict = f"得点型を減らす提案（参考値: 週リーチ A {ra:,.0f} → B {rb:,.0f}・フォロワー増 A {ga:+.0f} / B {gb:+.0f}）"
+        else:
+            verdict = (f"差なし（参考値: 週リーチ A {ra:,.0f} / B {rb:,.0f}・フォロワー増 "
+                       f"A {'—' if ga is None else f'{ga:+.0f}'} / B {'—' if gb is None else f'{gb:+.0f}'}）")
+    else:
+        verdict = f"データ集め中（5日以上そろった週 A {len(per['A'])} / B {len(per['B'])}・各2週で判定）"
+    return L + ["", f"**判定: {verdict}**", "",
+                "※ B 週に回ってきた得点型は reel_post.py が t3_skipped を付けて出さない（失敗に数えない・後から出さない）。"
+                "B 週の「得点型の投稿」が 0 本なら振り分けは効いている。日別は確定に1〜2日かかるので直近の週は小さく出る。", ""]
 
 
 MIX = HERE / "mix.json"

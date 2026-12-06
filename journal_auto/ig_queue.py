@@ -40,14 +40,53 @@ JOURNAL_DIR = os.path.join(ROOT, "site", "journal")
 ASSETS_DIR = os.path.join(ROOT, "site", "assets")
 SITE = "https://sixten.jp"
 
-TAGS_BASE = ["#610", "#sixten", "#バスケ", "#バスケットボール", "#basketball"]
+# ハッシュタグは全SNSで5個まで（#PR込み・クリスのルール）。2026-12-06 に 8個（KICKS は9個）→ 5個へ。
+# 残し方: 共通3（#sixten＝ブランド・#バスケ＝日本語の総称・#basketball＝英語の総称）＋カテゴリの話題2。
+# 落としたもの: #610（数字だけで他の話題と混ざる）・#バスケットボール（#バスケと同じ意味）・
+# #nba（#NBA の表記違い）・#bleague・#kicks・#sneakers（日本語の話題タグを優先）。
+# 根拠と集計は journal_auto/growth/ig/experiments.json の hashtags_2026-12-06。
+MAX_HASHTAGS = 5
+TAGS_BASE = ["#sixten", "#バスケ", "#basketball"]
 TAGS_BY_CAT = {
-    "NBA": ["#NBA", "#nba", "#バスケ好きと繋がりたい"],
-    "JAPAN": ["#Bリーグ", "#bleague", "#日本バスケ"],
-    "KICKS": ["#バッシュ", "#スニーカー", "#kicks", "#sneakers"],
+    "NBA": ["#NBA", "#バスケ好きと繋がりたい"],
+    "JAPAN": ["#Bリーグ", "#日本バスケ"],
+    "KICKS": ["#バッシュ", "#スニーカー"],
     "CULTURE": ["#バスケカルチャー", "#hoops"],
-    "REPORT": ["#バスケ", "#hoops"],
+    "REPORT": ["#hoops"],
 }
+_HASHTAG_RE = re.compile(r"(?<![\w&])#[^\s#]+")
+
+
+def hashtags_for(category):
+    """キャプション末尾のタグ（重複なし・必ず MAX_HASHTAGS 個以内）"""
+    return list(dict.fromkeys(TAGS_BASE + TAGS_BY_CAT.get(category or "", [])))[:MAX_HASHTAGS]
+
+
+def cap_hashtags(text, limit=MAX_HASHTAGS):
+    """キャプション全体のハッシュタグを先頭から limit 個までに切る（手書きキャプション・実験の差し込みも含めて保証）。
+
+    limit 個目より後のタグは消し、タグだけだった行が空になったら行ごと落とす。上限内なら何も変えない。
+    """
+    if len(_HASHTAG_RE.findall(text)) <= limit:
+        return text
+    seen = 0
+    out = []
+    for line in text.split("\n"):
+        had_tag = bool(_HASHTAG_RE.search(line))
+
+        def keep(m):
+            nonlocal seen
+            seen += 1
+            return m.group(0) if seen <= limit else ""
+        new = _HASHTAG_RE.sub(keep, line)
+        if had_tag:
+            new = re.sub(r"[ 　]{2,}", " ", new).rstrip()
+            if not new.strip():
+                continue
+        out.append(new)
+    while out and not out[-1].strip():
+        out.pop()
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------- 記事HTML読み
@@ -173,8 +212,8 @@ def build_caption(item):
     if credit:
         lines.append(credit if credit.startswith(("写真", "撮影")) else f"写真: {credit}")
     lines.append("")
-    lines.append(" ".join(dict.fromkeys(TAGS_BASE + TAGS_BY_CAT.get(item.get("category", ""), []))))
-    return "\n".join(lines)
+    lines.append(" ".join(hashtags_for(item.get("category"))))
+    return cap_hashtags("\n".join(lines))
 
 
 VIDEO_TEMPLATES = ("score", "quote", "ranking")
@@ -237,7 +276,7 @@ def cmd_add(args):
         "ig_media_id": None,
         "error": None,
     }
-    item["caption"] = args.caption or build_caption(item)
+    item["caption"] = cap_hashtags(args.caption) if args.caption else build_caption(item)
 
     # 中身のない怪我・欠場記事はリールにしない（reel_gate.py・2026-12-06）。記事は公開のまま、キューだけ skipped にする。
     # 続報で記事を直して add し直した時に通れば、gate 理由の skipped は自動で pending に戻る。
@@ -263,7 +302,7 @@ def cmd_add(args):
         if not item["question"] and not item["no_question"]:
             item["question"] = old.get("question", "")
             item["no_question"] = old.get("no_question", False)
-            item["caption"] = args.caption or build_caption(item)
+            item["caption"] = cap_hashtags(args.caption) if args.caption else build_caption(item)
         if not item["video"]:
             item["video"] = old.get("video")
         data["items"] = [item if x["id"] == aid else x for x in data["items"]]
