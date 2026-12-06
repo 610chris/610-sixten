@@ -18,6 +18,7 @@ from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import video_input  # noqa: E402
+import score_v2_check  # noqa: E402
 import reel_gate  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
@@ -108,6 +109,24 @@ def main():
             rel = os.path.relpath(res["json"], video_input.VIDEO)
             subprocess.run(["npx", "tsx", "scripts/render.ts", rel], cwd=video_input.VIDEO, check=True)
             mp4 = os.path.join(video_input.VIDEO, "out", f"{res['slug']}.mp4")
+            v2check = None
+            if res["template"] == "score2":
+                # 得点の型 V2: チェック表の機械の行を全部測る。1行でも ❌ なら写真版で作り直す（クリス選択「取れない日＝写真版」）
+                chk = score_v2_check.check(res["json"], mp4)
+                v2check = {k: v for k, v in chk["rows"].items()}
+                with open(os.path.join(video_input.VIDEO, "out", f"{res['slug']}.check.json"), "w",
+                          encoding="utf-8") as f:
+                    json.dump(chk, f, ensure_ascii=False, indent=2)
+                bad = [k for k, v in chk["rows"].items() if v["ok"] is False]
+                if bad:
+                    print(f"[v2] {it['id']} 機械チェック不合格 {bad} → 写真版で作り直す")
+                    res = video_input.build(it["id"], used=video_input.library_used(status, it["id"]),
+                                            photo_only=True)
+                    rel = os.path.relpath(res["json"], video_input.VIDEO)
+                    subprocess.run(["npx", "tsx", "scripts/render.ts", rel], cwd=video_input.VIDEO, check=True)
+                    mp4 = os.path.join(video_input.VIDEO, "out", f"{res['slug']}.mp4")
+                else:
+                    print(f"[v2] {it['id']} 機械チェック合格（画像係の行は未判定）")
             url = ""
             if upload:
                 gh("release", "upload", TAG, mp4, "--clobber")
@@ -116,6 +135,8 @@ def main():
                 # Surge の容量上限を圧迫したため、動画は Release だけに置く。
             status[it["id"]] = {"slug": res["slug"], "url": url or mp4, "route": res["route"],
                                 "credit": res["credit"], "template": res["template"],
+                                **({"v2_fail": [k for k, v in v2check.items() if v["ok"] is False]}
+                                   if v2check else {}),
                                 "built_at": datetime.now(JST).isoformat(timespec="seconds")}
             save_status(status, upload)
             print(f"[done] {it['id']} {url or mp4}")

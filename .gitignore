@@ -22,3 +22,6 @@ site/assets/ig/preview-*.jpg
 
 # Claude Codeのセッション内部状態（worktree等）。リポジトリ内容ではない
 .claude/
+
+# 得点の型 V2: Mac の score_clip.py の記録（ローカルのパスを含む・届け方は未決＝maker_autopost.md）
+journal_auto/score_clips/

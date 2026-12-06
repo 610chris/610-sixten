@@ -1091,8 +1091,77 @@ def route_override(aid):
     return img, f"写真: {credit}", f"override {img_url} {how}"
 
 
-def build(aid, used=None):
-    """used: ライブラリ写真の key → 使用回数（video_build.py が library_used() で渡す）"""
+# ---------------- 得点の型 V2（試合映像が背景・2026-12-06 クリス選択「案1 全自動」） ----------------
+# Mac の score_clip.py が作った記録（score_clips/<id>.json・ok=true）がある記事だけ V2（template "score2"）で作る。
+# 無い・不合格の記事は従来の写真版（クリス選択「取れない日＝今の写真版で出す」）。
+# 値は正本 journal_video/スコアリール_ルール.md と確定5本の props（BGM・ティック・ロゴ・高さ70）に合わせる。
+SCORE_CLIPS = os.path.join(HERE, "score_clips")
+SCORE_V2_BGM = "audio/kings_rising.mp3"          # R20（確定5本と同じファイル）
+SCORE_V2_TICK = "audio/count_tick_v13c.wav"      # R17（音色 C・countHit は入れない）
+SCORE_V2_LOGO = "assets/610journal-logo-white.png"  # R13（本番の白ロゴ 2650x600）
+SCORE_V2_LOGO_RATIO = round(2650 / 600, 4)
+
+
+def route_clip(item):
+    """score_clips/<id>.json（ok=true）→ (public 相対の clip, コマ数, 記録)。使えなければ None"""
+    if (item.get("video") or {}).get("template") != "score":
+        return None
+    p = os.path.join(SCORE_CLIPS, f"{item['id']}.json")
+    if not os.path.exists(p):
+        log("  V2: 試合映像の記録なし → 写真版")
+        return None
+    rec = json.load(open(p, encoding="utf-8"))
+    if not rec.get("ok"):
+        log(f"  V2: 試合映像が使えない（{rec.get('why', '')[:120]}）→ 写真版")
+        return None
+    rel = f"video/auto/{item['id']}.mp4"
+    dest = os.path.join(VIDEO, "public", rel)
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    src = rec.get("clip", "")
+    try:
+        if src.startswith("http"):
+            with open(dest, "wb") as f:
+                f.write(http_get(src, 120))
+        elif os.path.exists(src):
+            import shutil
+            shutil.copyfile(src, dest)
+        else:
+            log(f"  V2: clip の実体が無い（{src}）→ 写真版")
+            return None
+    except Exception as e:
+        log(f"  V2: clip を取れない（{e}）→ 写真版")
+        return None
+    return rel, int(rec["checks"]["frames"]), rec
+
+
+def score_v2_props(item, rel, frames, rec):
+    v = item["video"]
+    label = v.get("label")
+    if not label:
+        d = datetime.fromisoformat(rec["game"]["date_et"])
+        label = f"{d:%b}".upper() + f" {d.day}, {d.year}"  # 確定5本と同じ形（例 NOV 29, 2026）
+    return {
+        "template": "score2",
+        "label": label,
+        "player": v["player"],
+        "opponent": v.get("opponent"),
+        "points": v["points"],
+        "unit": v.get("unit", "PTS"),
+        "stats": v.get("stats", []),
+        "video": rel,
+        "faces": {"width": 1080, "height": 1920, "frames": []},
+        "durationInFrames": frames,          # R19: 尺は背景映像に合わせる
+        "countTick": SCORE_V2_TICK,
+        "brandTag": {"type": "logo", "src": SCORE_V2_LOGO, "heightPx": 70},
+        "logoRatio": SCORE_V2_LOGO_RATIO,
+        "overlayOnly": False,
+        "bgm": SCORE_V2_BGM,
+    }
+
+
+def build(aid, used=None, photo_only=False):
+    """used: ライブラリ写真の key → 使用回数（video_build.py が library_used() で渡す）
+    photo_only: 得点の型 V2 を使わず写真版で作る（V2 の書き出しが機械チェックで落ちた時の作り直し）"""
     aid = str(aid).zfill(3)
     item = find_item(aid)
     names = [s for s in item.get("subject") or [] if s.strip()]
@@ -1109,6 +1178,20 @@ def build(aid, used=None):
         log(f"  重いニュース（{heavy}）→ 静かなBGM {BGM_SERIOUS}")
     kicks = item.get("category") == "KICKS"
     SUBJECT[:] = [] if kicks else names
+    clip = None if (photo_only or heavy) else route_clip(item)
+    if clip:
+        rel, frames, rec = clip
+        props = score_v2_props(item, rel, frames, rec)
+        props.update({"_article": item["url"], "_route": f"clip {rec['source']['url']}",
+                      "_source": rec["source"], "_game": rec["game"]})
+        json_path = os.path.join(VIDEO, "input", "auto", f"{item['slug']}.json")
+        os.makedirs(os.path.dirname(json_path), exist_ok=True)
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(props, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        log(f"  型: score2（試合映像）\n  背景: {rel}（{frames}コマ）\n  映像: {rec['source']['channel']} {rec['source']['url']}")
+        return {"json": json_path, "route": props["_route"], "credit": "", "slug": item["slug"],
+                "template": "score2"}
     got = route_override(aid)
     if not got and kicks:
         got = route_kicks(item, used)
