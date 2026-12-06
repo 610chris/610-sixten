@@ -16,6 +16,16 @@ YouTube はデータセンターIP（GitHub Actions）だとサインインを�
   4. 2秒以上の場面だけ（R6）・元動画の切れ目の手前で終える（R2・R3 の近似）・等速のまま（自分でスローを足さない）
   5. 縦 1080x1920・30fps に切り出し（横位置は動きの重心）→ freezedetect・隣コマ差・場面長・焼き込み文字OCR を測る
 機械で判定できないもの（アングルの種類・本人か・リング通過・プレー終わり）は "unverified" に書き、合格にしない。
+
+2026-12-07 #36c 場面選びの弾く条件（judge_shot。各条件 True/False/None＝判定できない）:
+  - 2秒未満 → 弾く（R6）
+  - 中継スコアバー（0.5秒おき OCR）・中継グラフィック（上下の帯に動かない輪郭）→ 弾く（R9-d）
+  - アングル（R1）: 顔が十分な大きさで映らない＝上からの引き・真上の疑い → 弾く。映っても 4種のどれかは None
+  - 本人照合（R8）: ESPN の顔写真と SFace で照合（照合だけに使い画面には出さない）。一致しなければ None
+  - 得点でボールがリングを通る（R7）・プレーが終わってから切れているか（R2・R3）: None（機械で判定できない）
+  STRICT（既定）は None も満たさない扱い → 条件を満たす場面が足りない → 写真版（メイン指示 #36c）。
+  SCORE_CLIP_LENIENT=1 で None を通す（参考用。書き出しの判断はメイン）。各場面の判定は rec["shots_judged"]。
+  SCORE_CLIP_REP_DIR を指定すると場面ごとの代表コマ（真ん中）を png で残す。
 """
 
 import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
@@ -225,8 +235,185 @@ def motion_cx(path, shot, src_w, src_h):
     return min(max(cx, half), src_w - half)
 
 
+# ---------------- 3b. 場面ごとの弾く条件（2026-12-07 #36c） ----------------
+# 各条件は True=満たす / False=満たさない / None=機械で判定できない。
+# STRICT（既定）では None も「満たさない」扱い＝条件を満たす場面が足りない → 写真版（メイン指示 #36c）。
+STRICT = os.environ.get("SCORE_CLIP_LENIENT") != "1"
+FACE_MODELS = os.environ.get("SCORE_FACE_MODELS", os.path.expanduser(
+    "~/Desktop/my-ai-agent/.claude/skills/video-analysis/models"))
+SFACE_COS = 0.363      # OpenCV SFace の公式の一致の線（cosine）
+FACE_MIN_H = 0.04      # 顔の高さがフレーム高のこの割合未満しか映らない場面＝引き/真上の疑い（近似）
+_face = {}
+
+
+def _face_models():
+    import cv2
+    if "det" not in _face:
+        yn = os.path.join(FACE_MODELS, "face_detection_yunet_2023mar.onnx")
+        sf = os.path.join(FACE_MODELS, "face_recognition_sface_2021dec.onnx")
+        if not (os.path.exists(yn) and os.path.exists(sf)):
+            _face["det"] = _face["rec"] = None
+        else:
+            _face["det"] = cv2.FaceDetectorYN.create(yn, "", (320, 320), 0.7, 0.3, 5000)
+            _face["rec"] = cv2.FaceRecognizerSF.create(sf, "")
+    return _face["det"], _face["rec"]
+
+
+def _faces(img):
+    det, rec = _face_models()
+    if det is None:
+        return []
+    h, w = img.shape[:2]
+    det.setInputSize((w, h))
+    _, f = det.detect(img)
+    return [] if f is None else list(f)
+
+
+def ref_face(game, work):
+    """本人照合の基準: ESPN の本人の顔写真（照合にだけ使う・画面には出さない＝R9-c の対象外）。取れなければ None"""
+    import cv2, numpy as np
+    det, rec = _face_models()
+    if det is None or not game.get("athlete_id"):
+        return None, "顔照合モデルが無い／ESPN の選手IDが無い"
+    p = os.path.join(work, f"ref_{game['athlete_id']}.png")
+    try:
+        if not os.path.exists(p):
+            req = urllib.request.Request(
+                f"https://a.espncdn.com/i/headshots/nba/players/full/{game['athlete_id']}.png", headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r, open(p, "wb") as f:
+                f.write(r.read())
+        im = cv2.imread(p, cv2.IMREAD_UNCHANGED)
+        if im is not None and im.ndim == 3 and im.shape[2] == 4:
+            a = im[:, :, 3:4].astype(np.float32) / 255
+            im = (im[:, :, :3] * a + 255 * (1 - a)).astype(np.uint8)
+        fs = _faces(im) if im is not None else []
+        if not fs:
+            return None, "ESPN の顔写真で顔が見つからない"
+        fs.sort(key=lambda f: -f[2] * f[3])
+        return rec.feature(rec.alignCrop(im, fs[0])), p
+    except Exception as e:  # noqa: BLE001
+        return None, f"ESPN の顔写真を取れない: {e}"
+
+
+def _frames(path, a, b, step):
+    import cv2
+    cap = cv2.VideoCapture(path)
+    t = a
+    while t < b:
+        cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000)
+        ok, fr = cap.read()
+        if ok:
+            yield t, fr
+        t += step
+    cap.release()
+
+
+def static_graphic(path, shot):
+    """上15%・下25% の帯に「動かない輪郭」（中継グラフィックの特徴）が中段より明らかに多いか。
+    固定カメラの背景でも出るので、出たら弾く側に倒す（保守的）"""
+    import cv2, numpy as np
+    a, b = shot[0] + TRIM, shot[1] - TRIM
+    fr = [cv2.cvtColor(cv2.resize(f, (480, 270)), cv2.COLOR_BGR2GRAY).astype(np.float32)
+          for _, f in _frames(path, a, b, max((b - a) / 8, 0.2))]
+    if len(fr) < 3:
+        return 0.0, 0.0, False
+    st = np.stack(fr)
+    sd = st.std(axis=0)
+    gx = cv2.Sobel(st.mean(axis=0), cv2.CV_32F, 1, 0)
+    gy = cv2.Sobel(st.mean(axis=0), cv2.CV_32F, 0, 1)
+    edge = (np.hypot(gx, gy) > 120) & (sd < 4)
+    band = np.concatenate([edge[:40].ravel(), edge[202:].ravel()]).mean()
+    mid = edge[80:190].mean()
+    return round(float(band), 4), round(float(mid), 4), bool(band > 0.004 and band > 3 * mid)
+
+
+def scorebar_dense(path, shot, work, tag):
+    """場面の頭から終わりまで 0.5秒おきに、下25%・上15% を OCR（中継スコアバーが途中から出る場面も拾う）"""
+    a, b = shot[0] + TRIM, shot[1] - TRIM
+    hits, t, k = [], a, 0
+    while t < b:
+        for name, vf in (("bot", "crop=iw:ih*0.25:0:ih*0.75,scale=iw*2:-2"), ("top", "crop=iw:ih*0.15:0:0,scale=iw*2:-2")):
+            png = os.path.join(work, f"ocr_{tag}_{k}_{name}.png")
+            if grab(path, t, png, vf):
+                txt = ocr(png)
+                if CLOCK.search(txt.upper()):
+                    hits.append(f"{t:.2f}s {name}: {' '.join(txt.split())[:60]}")
+        t += 0.5
+        k += 1
+    return hits
+
+
+def judge_shot(path, shot, ref, work, tag, rep_png=None):
+    """1場面の判定。conds の各値 True/False/None と、弾いた理由 reasons を返す"""
+    import cv2
+    a, b = shot
+    length = round(b - a - 2 * TRIM, 3)
+    j = {"src_from": a, "src_to": b, "usable_sec": length, "conds": {}, "reasons": [], "values": {}}
+    c = j["conds"]
+    c["len_2s"] = length >= MIN_SHOT
+    if not c["len_2s"]:
+        j["reasons"].append(f"2秒未満（{length}s）")
+    if rep_png:
+        grab(path, (a + b) / 2, rep_png, "scale=640:-2")
+        j["rep_png"] = rep_png
+    if not c["len_2s"]:  # 短い場面は他の条件を測らない（どのみち使わない）
+        j["ok"] = j["ok_lenient"] = False
+        return j
+    hits = scorebar_dense(path, shot, work, tag)
+    band, mid, gfx = static_graphic(path, shot)
+    j["values"].update({"scorebar_ocr": hits, "static_edge_band": band, "static_edge_mid": mid})
+    c["no_broadcast_gfx"] = not hits and not gfx
+    if hits:
+        j["reasons"].append("中継スコアバー（時計・ピリオドを OCR）")
+    if gfx:
+        j["reasons"].append(f"中継グラフィックの疑い（帯の動かない輪郭 {band} ＞ 中段 {mid}×3）")
+    # 顔: 大きさ（アングルの近似）と本人照合
+    det, rec = _face_models()
+    hmax, best, nfr, nface = 0.0, -1.0, 0, 0
+    if det is not None:
+        for t, fr in _frames(path, a + TRIM, b - TRIM, 0.25):
+            nfr += 1
+            fs = _faces(fr)
+            nface += bool(fs)
+            for f in fs:
+                hmax = max(hmax, float(f[3]) / fr.shape[0])
+                if ref is not None and f[3] >= 24:
+                    s = rec.match(ref, rec.feature(rec.alignCrop(fr, f)), cv2.FaceRecognizerSF_FR_COSINE)
+                    best = max(best, float(s))
+    j["values"].update({"face_frames": f"{nface}/{nfr}", "face_max_h": round(hmax, 3),
+                        "self_cos_max": round(best, 3) if best > -1 else None})
+    # R1 アングル: 4種（下から/床/ゴール下/ファントム）かどうかは機械で判定できない。
+    # 顔が十分な大きさで映らない場面は「引き/真上の疑い」で False（弾く）。映っていても種類は None（判定できない）
+    if det is None:
+        c["angle_4types"] = None
+        j["reasons"].append("アングル: 顔検出モデルが無く判定できない")
+    elif hmax < FACE_MIN_H:
+        c["angle_4types"] = False
+        j["reasons"].append(f"アングル: 顔が小さい/映らない（最大 {hmax:.3f}×高さ）＝上からの引き・真上の疑い")
+    else:
+        c["angle_4types"] = None
+        j["reasons"].append("アングル: 引きではなさそう（顔が映る）だが、下から/床/ゴール下/ファントムのどれかは機械で判定できない")
+    # R8 本人照合（顔）。背番号は OCR で読めた例がないので使わない
+    if ref is None or det is None:
+        c["self"] = None
+        j["reasons"].append("本人照合: 基準の顔が無く判定できない")
+    elif best >= SFACE_COS:
+        c["self"] = True
+    else:
+        c["self"] = None
+        j["reasons"].append(f"本人照合: 本人の顔と一致する顔なし（最大 cos {best:.3f} ＜ {SFACE_COS}）＝確かめられない")
+    # R7 本人の得点でボールがリングを通る瞬間／R2・R3 プレーが終わってから切れているか: 機械で判定できない
+    c["score_through_rim"] = None
+    j["reasons"].append("得点（ボールがリングを通る）: 機械で判定できない")
+    c["ends_after_play"] = None
+    j["reasons"].append("プレーが終わってから切れているか: 機械で判定できない（元動画の切れ目の手前で止めるだけ）")
+    j["ok"] = all(v is True for v in c.values()) if STRICT else all(v is not False for v in c.values())
+    j["ok_lenient"] = all(v is not False for v in c.values())
+    return j
+
+
 def pick_shots(shots, flags):
-    """スコアバーの無い 2秒以上の場面が続く塊を選ぶ。1つの塊＝1プレーのリプレイ（近似・未検証）"""
+    """使える場面（flags=False）が続く塊を選ぶ。1つの塊＝1プレーのリプレイ（近似・未検証）"""
     groups, cur = [], []
     for i, (s, f) in enumerate(zip(shots, flags)):
         usable = not f and (s[1] - s[0] - 2 * TRIM) >= MIN_SHOT
@@ -349,23 +536,46 @@ def make(aid, work=None):
         err.rec = rec
         raise err
     last_err = None
+    ref, ref_src = ref_face(game, work)
+    rec["self_ref"] = ref_src if ref is not None else None
+    if ref is None:
+        rec["self_ref_why"] = ref_src
+    rep_dir = os.environ.get("SCORE_CLIP_REP_DIR")
     for c in cands[:2]:
         try:
             src = download(c["id"], work)
             sw, sh, sfps, sdur = probe(src)
             shots = scene_cuts(src, sdur)
-            flags, ocrlog = [], {}
+            flags, ocrlog, judged = [], {}, []
+            cache_p = os.path.join(work, f"judge_{c['id']}_{'strict' if STRICT else 'lenient'}.json")
+            cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
+            if cache.get("shots") != shots or cache.get("ref") != bool(ref is not None):
+                cache = {"shots": shots, "ref": bool(ref is not None), "judged": {}}
             for i, s in enumerate(shots):
-                long_enough = (s[1] - s[0] - 2 * TRIM) >= MIN_SHOT
-                hits = scorebar_in(src, s, work, f"{c['id']}_{i}") if long_enough else []
-                flags.append(bool(hits))
-                if hits:
-                    ocrlog[i] = hits
+                rep = os.path.join(rep_dir, f"{aid}_{c['id']}_s{i:02d}.png") if rep_dir else None
+                if rep:
+                    os.makedirs(rep_dir, exist_ok=True)
+                jd = cache["judged"].get(str(i))
+                if jd is None or (rep and not os.path.exists(rep)):
+                    jd = judge_shot(src, s, ref, work, f"{c['id']}_{i}", rep)
+                    cache["judged"][str(i)] = jd
+                    json.dump(cache, open(cache_p, "w"), ensure_ascii=False)
+                jd["i"] = i
+                judged.append(jd)
+                flags.append(not jd["ok"])
+                if jd["values"].get("scorebar_ocr"):
+                    ocrlog[i] = jd["values"]["scorebar_ocr"]
+            rec.setdefault("shots_judged", {})[c["id"]] = judged
             idx, tot = pick_shots(shots, flags)
+            lidx, ltot = pick_shots(shots, [not jd["ok_lenient"] for jd in judged])
+            rec.setdefault("lenient_pick", {})[c["id"]] = {
+                "idx": lidx, "sec": round(ltot, 2),
+                "note": "参考: 『判定できない』を通した場合に選ばれる場面（書き出しには使っていない）"}
             log(f"  {c['channel']} 「{c['title']}」 {sw}x{sh} {sfps:.2f}fps {sdur:.1f}s 場面{len(shots)} "
-                f"スコアバーあり{sum(flags)} → 採用 {idx} {tot:.2f}s")
+                f"使える場面{sum(not f for f in flags)} → 採用 {idx} {tot:.2f}s（参考・判定できないを通すと {lidx}）")
             if not idx:
-                raise NoClip(f"スコアバーの無い 2秒以上の場面が続く塊（合計{MIN_TOTAL}秒以上）が無い")
+                raise NoClip(f"条件を全部満たす 2秒以上の場面が続く塊（合計{MIN_TOTAL}秒以上）が無い"
+                             f"（機械で判定できない条件＝アングルの種類・得点・プレーの終わり・本人照合 は満たさない扱い）")
             if sh < 1080:
                 raise NoClip(f"元動画が {sh}p（1080p 未満は使わない）")
             cxs = {i: motion_cx(src, shots[i], sw, sh) for i in idx}
