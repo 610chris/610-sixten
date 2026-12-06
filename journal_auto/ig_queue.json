@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:53:37+09:00",
+  "updated": "2026-12-06T14:56:15+09:00",
   "items": [
     {
       "id": "134",
@@ -44460,6 +44460,52 @@
       "ig_media_id": null,
       "error": null,
       "caption": "テイタムが27得点 —— セルティックスがピストンズ戦を制す\n\n・フィールドゴール20本中10本・3ポイント6本中4本で27得点\n・プラスマイナス+10、セルティックスは117-103で勝利\n・ピストンズのトンプソンは18得点13リバウンド10アシストとトリプルダブルに迫る\n\n💬 テイタムのこの試合、MVP級だった？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Celtics vs. Pistons・2026年12月5日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1322",
+      "slug": "1322-ja-morant-26points-grizzlies",
+      "category": "NBA",
+      "date": "2026-12-06",
+      "headline": "ジャ・モラント、グリズリーズ戦で26得点",
+      "excerpt": "ポートランド・トレイルブレイザーズ(Portland Trail Blazers)のジャ・モラント(Ja Morant)は現地時間12月5日、本拠地でのメンフィス・グリズリーズ(Memphis Grizzlies)戦に33分出場し、フィールドゴール21本中10本・3ポイント8本中4本・フリースロー3本中2本を沈めてリバウンド3・アシスト1・スティール1を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、トレイルブレイザーズは88-102でグリズリーズに敗れた。",
+      "points": [
+        "33分出場でFG10/21・3P4/8、26得点",
+        "リバウンド3・アシスト1・スティール1",
+        "トレイルブレイザーズは88-102で敗戦"
+      ],
+      "source": "ESPN ボックススコア(Trail Blazers vs. Grizzlies・2026年12月5日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1322-ja-morant-26points-grizzlies.html",
+      "hero_path": "",
+      "subject": [
+        "Ja Morant"
+      ],
+      "question": "この試合、モラントの26得点どう見る？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JA MORANT",
+        "opponent": "vs. GRIZZLIES",
+        "points": 26,
+        "stats": [
+          "3 REB",
+          "1 AST",
+          "10/21 FG",
+          "4/8 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1322-1.jpg",
+        "https://sixten.jp/assets/ig/1322-2.jpg",
+        "https://sixten.jp/assets/ig/1322-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-06T14:56:13+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジャ・モラント、グリズリーズ戦で26得点\n\n・33分出場でFG10/21・3P4/8、26得点\n・リバウンド3・アシスト1・スティール1\n・トレイルブレイザーズは88-102で敗戦\n\n💬 この試合、モラントの26得点どう見る？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Trail Blazers vs. Grizzlies・2026年12月5日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#610 #sixten #バスケ #バスケットボール #basketball #NBA #nba #バスケ好きと繋がりたい"
     }
   ]
 }

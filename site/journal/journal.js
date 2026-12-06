@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1322-ja-morant-26points-grizzlies.html",
+    cat: "NBA",
+    title: "ジャ・モラント、グリズリーズ戦で26得点 —— トレイルブレイザーズは88-102の黒星",
+    excerpt: "ポートランド・トレイルブレイザーズ(Portland Trail Blazers)のジャ・モラント(Ja Morant)は現地時間12月5日、本拠地でのメンフィス・グリズリーズ(Memphis Grizzlies)戦に33分出場し、フィールドゴール21本中10本・3ポイント8本中4本・フリースロー3本中2本を沈めてリバウンド3・アシスト1・スティール1を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、トレイルブレイザーズは88-102でグリズリーズに敗れた。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1321-jayson-tatum-27points-pistons.html",
     cat: "NBA",
     title: "ジェイソン・テイタム、ピストンズ戦で27得点 —— セルティックスが117-103で勝利",
