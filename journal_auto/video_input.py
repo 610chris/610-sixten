@@ -298,11 +298,35 @@ def article_body(aid):
         em += n
         if em >= BODY_TARGET_EM:
             break
-    head = ""
+    head, pts = "", []
     try:
-        head = find_item(aid)["headline"]
+        it = find_item(aid)
+        head, pts = it["headline"], it.get("points") or []
     except SystemExit:
         pass
+    # 2026-12-06 クリス指示「ESPN がランキングを発表しただけで、そこに何の中身もない」。ESPN の順位・選出・パワーランキング
+    # 記事は、ページ本文に順位と名前があるのにリールの先頭1文が「ESPNは◯日、…を公開した。」だけになっていた。
+    # 「発表／公開／選出／伝えた」が主役で、見出し＋本文に名前の並び・順位・数字が足りない時は、その文を主役にせず、
+    # 記事の後ろの文（無ければ要点）から「順位・名前・数字」のある文に差し替える。無ければ reel_gate が止める。
+    if body and reel_gate.is_announce_sentence(body[0]) and not reel_gate.is_concrete(head + "".join(body)):
+        cands = [t for t in sentences[1:] if not reel_gate.is_announce_sentence(t)]
+        cands += [re.sub(r"[。]*$", "。", drop_en_paren(p)) for p in pts]
+        cands.sort(key=lambda t: -(reel_gate.concrete_items(t)[0] > 0 or reel_gate.concrete_items(t)[2] > 0))
+        picked, em2 = [], 0
+        for t in cands:
+            r, n, f = reel_gate.concrete_items(t)
+            if n < 1 and r < 1 and f < 1:
+                continue
+            if says_same(t, picked) or body_em(t) > BODY_MAX_EM:
+                continue
+            if picked and em2 + body_em(t) > BODY_MAX_EM:
+                continue
+            picked.append(t)
+            em2 += body_em(t)
+            if em2 >= BODY_TARGET_EM:
+                break
+        if picked and reel_gate.is_concrete(head + "".join(picked)):
+            body = picked
     if reel_gate.is_injury(head, body) and not reel_gate.PART.search(head + "".join(body)):
         for t in sentences:
             if t in body or not reel_gate.PART.search(drop_en_paren(t)):

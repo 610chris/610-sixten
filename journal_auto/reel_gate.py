@@ -57,6 +57,70 @@ OUTLOOK = re.compile(
 META = re.compile(r"(?:伝えた|報じた|語った|明かした|明らかにした|述べた|言及した|コメントした)。?$")
 
 
+# ---- 2026-12-06 追加: 「〇〇が発表した／伝えた／選出した」型で、画面に具体（順位・名前の並び・数字）が無い記事 ----
+# クリス指示「ESPN が発表したランキングとかニュースの記事あったけど、それも別に中身ないじゃん。ESPN がランキングを
+# 発表しただけで、そこに何の中身もない。なんであんなものが上がってんのか分かんない」。
+# 実物: ESPN の NBA Rank／パワーランキング／「注目の10人」型の記事は記事ページ本文に順位と理由があるのに、
+# リールの本文は先頭1文「ESPNは◯日、…を公開した。」だけで、順位も名前も画面に出ていなかった（267・334・473・805・1125 ほか）。
+ANNOUNCE_END = re.compile(
+    r"(?:発表|公開|掲載|選出|公表|表明|報じ|伝え|明らかに|格付け|ランク付け|解説|紹介)"
+    r"(?:した|している|しました|しており|し)?[」』）)]*。?$")
+HEAD_ANNOUNCE = re.compile(
+    r"(?:発表|公開|選出|公表|表明|報じる|伝える)(?:へ|した|か)?$|ESPNが選|が選ぶ|ESPNが(?:発表|公開|格付け)")
+_DATE = re.compile(r"(?:現地時間)?\d+月\d+日(?:[（(][^）)]*[）)])?|\d+日[（(]現地時間[）)]|\d+日(?=、)|現地時間|\d{4}-\d{2}|\d{4}年")
+RANK_TOKEN = re.compile(r"\d+位|首位|トップ\d+|最下位|\d+番目")
+FIG_TOKEN = re.compile(r"\d+(?:\.\d+)?(?:得点|点|アシスト|リバウンド|勝|敗|%|％|億|万|ドル|ユーロ|試合|年|本|倍|ポイント|週間|カ月|クラブ|球団)")
+KANA = re.compile(r"[ァ-ヶー]{3,}(?:・[ァ-ヶー]{2,})*")
+KANA_STOP = {"ランキング", "パワーランキング", "フューチャー", "プレビュー", "ヘッドコーチ", "カンファレンス", "シーズン",
+             "オールスター", "ゲーム", "ウィークエンド", "ポッドキャスト", "インタビュー", "メディアデー", "チーム", "グループ",
+             "ルーキー", "ベテラン", "ファン", "リーグ", "ニュース", "ガード", "センター", "フォワード", "コーチ", "ユニフォーム",
+             "ネットレーティング", "トレード", "アシスタント", "コート", "デザイン", "プロジェクト", "コメント"}
+
+
+def concrete_items(text):
+    """画面の文字に含まれる具体: (順位語の数, 名前らしいカタカナの種類数, 数字つき事実の数)"""
+    t = _DATE.sub("", _strip_en(text))
+    ranks = len(RANK_TOKEN.findall(t))
+    names = {k for k in KANA.findall(t) if k not in KANA_STOP and not k.endswith("ランキング")}
+    figs = len(FIG_TOKEN.findall(t))
+    # 日本人名（漢字）: 「須田侑太郎選手」「大野HC」のように肩書き付きの漢字名
+    names |= set(re.findall(r"[一-龥々]{2,5}(?=選手|氏|HC|ヘッドコーチ|監督|コーチ|キャプテン|代表)", t))
+    return ranks, len(names), figs
+
+
+def is_concrete(text):
+    """名前が3種類以上、または 名前2種類＋（順位か数字つき事実）が1つ以上（順位だけ・数字だけでは具体と見なさない）"""
+    r, n, f = concrete_items(text)
+    return n >= 3 or (n >= 2 and (f >= 1 or r >= 1))
+
+
+# 型の内訳を数えるための語（判定には使わない・2026-12-06 全ルート一般化）
+MEDIA_SUBJ = re.compile(r"ESPN|記者|ランキング|ランク|格付け|選出|選ぶ|選んだ|プレビュー|診断|採点|トップ\d+|ベスト\d+|番組")
+
+
+def is_announce_sentence(t):
+    """文が「ESPNが△△を発表／公開／選出／伝えた」で終わる（メディアが発表した事実そのものが主役）"""
+    return bool(ANNOUNCE_END.search(t.strip()))
+
+
+# 水増しの定型句（「今後の動向に注目」型）。記事本文の文のうち、これを含む文の文字数の割合
+FILLER = re.compile(r"今後の(?:動向|展開|行方)|引き続き|注目したい|注目が集まる|注目される|見守り|期待したい|追っていく|目が離せない|どう動くか|どうなるか")
+FILLER_MAX = 0.35
+
+
+def filler_ratio(aid):
+    """記事ページ本文（出典・フッター除く）のうち、水増し定型句を含む文が占める文字の割合"""
+    path = _article_path(aid)
+    if not path:
+        return 0.0
+    doc = open(path, encoding="utf-8").read()
+    ps = [_plain(m) for m in re.findall(r"<p[^>]*>(.*?)</p>", doc, re.S)]
+    ps = [p for p in ps if p and not p.startswith("出典") and "610バスケットボールジャーナル" not in p]
+    sents = [x for p in ps for x in re.split(r"(?<=。)", p) if x.strip()]
+    tot = sum(len(x) for x in sents)
+    return sum(len(x) for x in sents if FILLER.search(x)) / tot if tot else 0.0
+
+
 def _article_path(aid):
     aid = str(aid).zfill(3)
     if not os.path.isdir(SITE_JOURNAL):
@@ -182,6 +246,12 @@ def check(item, body=None, items=None):
     # 怪我に限らず: リール本文が「〜を伝えた。」だけで、数字も固有の事実も無い
     if body and len(body) == 1 and is_empty_sentence(body[0]):
         reasons.append("リール本文が「〇〇が△△を伝えた」の1文だけで、何が起きたか（事実）が画面に無い")
+    # 「発表した／公開した／選出した／伝えた」が主役の見出し・リードで、画面に順位・名前の並び・数字が無い
+    if body and (HEAD_ANNOUNCE.search(head) or is_announce_sentence(body[0])) and not is_concrete(screen):
+        r, n, f = concrete_items(screen)
+        reasons.append(f"見出し・リードが「発表／公開／選出／伝えた」型で、画面に具体（順位{r}・名前{n}種・数字{f}）が足りない")
+    if item.get("id") and filler_ratio(item["id"]) >= FILLER_MAX:
+        reasons.append(f"本文の{filler_ratio(item['id']):.0%}が「今後の動向に注目」型の水増し文")
     if not body_txt:
         pass  # 本文が取れない時は points から作られる。ここでは止めない
     return (not reasons), reasons
