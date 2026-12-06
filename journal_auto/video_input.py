@@ -65,7 +65,7 @@ ROOT = os.path.dirname(HERE)
 VIDEO = os.path.join(ROOT, "journal_video")
 QUEUE = os.path.join(HERE, "ig_queue.json")
 SOURCES = os.path.join(HERE, "hero_sources.json")
-LIBRARY = os.path.join(HERE, "photolib_index.json")
+LIBRARY = os.environ.get("PHOTOLIB_INDEX") or os.path.join(HERE, "photolib_index.json")  # 環境変数は手元の見本作り用
 LIBRARY_MEDIADAY_EVENTS = {"メディアデー", "メディアデー期間"}
 KICKS_LIBRARY_TEAMS = {"SKICKS"}  # 靴写真のアカウント（選手記事では後回し・KICKS 記事は route_kicks_library が引く）
 # NBA.com の選手顔写真（headshot）は背景に使わない（2026-09-29 クリス「あの種類の画像は2度と使うな」）
@@ -111,6 +111,11 @@ SUBJECT = []             # build() が記事の主役の名前を入れる。空
 # 顔にかぶらない位置」に置き直す。置けない写真は不採用＝候補の次の写真へ進む（2026-12-06 クリス「もしそのプレイ映像がない
 # 場合は多分画像、その試合の画像に写真になってくると思うし、…その時に顔に被らないようにするのがルールです。」）
 PHOTO_FIT = None
+# 得点型の写真版だけ build() が入れる（score_photo_pick.windows の結果）。入っている間は、写真を
+# 「その試合（無理なら直近の試合）で、本人が自分のチームのユニフォームでプレーしている写真」に限る（工程37b・2026-12-07）。
+# クリス「選手の画像がやっぱ古いかったりとか関係なかったりとかする。できればその試合の画像とかが出回るから、
+# そういうのから作ってほしい」。条件の中身は score_photo_pick.py の冒頭。
+SCORE_PICK = None
 # チーム公式の写真にも「76 First 1/2 Snaps PRESENTED BY parx」のような焼き込み文字がある（同日 645 マクシー）。
 # Mac 側（publish_photolib.py）が全写真を OCR して索引の "ocr" に [x, y, w, h, 文字]（写真に対する比率）を載せる。
 # 切り抜いた範囲の上下の端にある文字・見出し風のフレーズ（2語以上で大きめ）があれば使わない。
@@ -588,6 +593,13 @@ def shared_sources(aid, url):
     return same
 
 
+def read_url(url, timeout=60):
+    """索引の url が手元のパス（PHOTOLIB_INDEX で見本を作る時）ならファイルを読む"""
+    if os.path.isabs(url) and os.path.exists(url):
+        return open(url, "rb").read()
+    return http_get(url, timeout)
+
+
 def http_get(url, timeout=30):
     req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -722,9 +734,19 @@ def route_library(names, item, used=None, face_y=FACE_Y, face_max=None):
     mediaday = is_mediaday(item)
     want = [norm_name(n) for n in split_names(names)]
     best = {}  # key → (候補の並び順キー, 写真)
+    skipped = Counter()
     for e in lib:
         if HEADSHOT.search(e.get("url", "")) or HEADSHOT.search(e.get("source_url", "")):
             continue
+        tier = None
+        if SCORE_PICK:
+            import score_photo_pick as spk
+            try:
+                tier = spk.tier_of(datetime.fromisoformat(e.get("date", "")[:10]).date(), SCORE_PICK)
+            except ValueError:
+                tier = None
+            if tier is None:
+                continue
         if e.get("text") or (OVERLAY_ACCOUNTS.search(e.get("credit") or "") and e.get("text") is not False):
             continue
         if "ocr" not in e and e.get("team") not in KICKS_LIBRARY_TEAMS:
@@ -739,15 +761,30 @@ def route_library(names, item, used=None, face_y=FACE_Y, face_max=None):
         # @nba（リーグ公式）の投稿は写真に大きな文字を載せた加工画像が多いので、チーム公式の後に回す
         # ESPN 由来（espn-*）は日付が「記事の日付」で、写真は移籍前のことがある（362 クリッパーズ記事に
         # レイカーズ時代の八村が出た）。使い回しになってもチーム公式IGの写真を先にする。
-        order = (e.get("team") in KICKS_LIBRARY_TEAMS, e["key"].startswith("espn-"), n_used > 0, rank, n_used, len(ps) > 1, (e.get("credit") or "").startswith("nba "),
+        order = (tier or 0, e.get("team") in KICKS_LIBRARY_TEAMS, e["key"].startswith("espn-"), n_used > 0, rank, n_used, len(ps) > 1, (e.get("credit") or "").startswith("nba "),
                  mediaday and e.get("event") not in LIBRARY_MEDIADAY_EVENTS,
                  -int(re.sub(r"\D", "", e.get("date", "")) or 0))
         best[e["key"]] = (order, e)
     cands = [e for _, e in sorted(best.values(), key=lambda t: t[0])]
     log(f"  Ⓛ ライブラリ「{' / '.join(split_names(names))}」: 候補{len(cands)}")
+    if SCORE_PICK:
+        import score_photo_pick as spk
+        ok = []
+        for e in cands:
+            why = spk.meta_ng(e, SCORE_PICK)
+            if why:
+                log(f"    不採用（その試合の写真の条件: {why}）{e['key']}")
+            else:
+                ok.append(e)
+        cands = ok
     for e in cands[:MAX_TRY]:
         try:
-            data = http_get(e["url"], 60)
+            data = read_url(e["url"])
+            if SCORE_PICK:
+                why, rec = spk.image_ng(spk.load(data), SCORE_PICK, e.get("ocr"))
+                if why:
+                    log(f"    不採用（その試合の写真の条件: {why}）{e['key']} {rec}")
+                    continue
             # 複数人の写真は顔の並びの中央で切る（一番大きい顔＝主役とは限らない）
             fx = group_focus_x(data) if len(e.get("players") or []) > 1 else None
             img, how = portrait_from(data, MIN_CROP_H_SOURCE, fx, face_y, face_max, e.get("ocr"))
@@ -757,7 +794,11 @@ def route_library(names, item, used=None, face_y=FACE_Y, face_max=None):
         if img is None:
             log(f"    不採用({how}) {e['key']}")
             continue
-        return img, f"写真: {e['credit']}", f"library {e['key']} {e.get('event', '')} {e.get('date', '')} {how}"
+        tag = ""
+        if SCORE_PICK:
+            t = spk.tier_of(datetime.fromisoformat(e["date"][:10]).date(), SCORE_PICK)
+            tag = f" [{SCORE_PICK['windows'][t][3]}・投稿 {e.get('source_url', '')}]"
+        return img, f"写真: {e['credit']}", f"library {e['key']} {e.get('event', '')} {e.get('date', '')} {how}{tag}"
     return None
 
 
@@ -785,24 +826,49 @@ def route_espn_athlete(names, item):
             news = json.loads(http_get(f"https://now.core.api.espn.com/v1/sports/news?athletes={pid}&limit=50"))
         except Exception as e:
             log(f"  Ⓔ 取得失敗 {name}: {e}")
-            continue
+            if not SCORE_PICK:
+                continue
+            news = {}  # 得点型は選手のニュースが取れなくても、その試合のページの写真は見る
         last = name.split()[-1].lower()
         cands = {}
-        for h in news.get("headlines") or []:
+        heads = list(news.get("headlines") or [])
+        if SCORE_PICK and SCORE_PICK.get("event"):
+            import score_photo_pick as spk
+            try:  # その試合の ESPN ページに載っている写真も候補にする
+                heads.append({"images": spk.game_summary_images(SCORE_PICK["event"])})
+            except Exception as e:
+                log(f"  Ⓔ 試合ページの写真が取れない: {e}")
+        for h in heads:
             for im in h.get("images") or []:
                 url, cap = im.get("url") or "", (im.get("caption") or "").lower()
+                if SCORE_PICK:  # 写真説明が空で name/alt に選手名だけ入っていることが多い
+                    cap = " ".join(str(im.get(k) or "") for k in ("caption", "name", "alt")).lower()
                 dm = ESPN_PHOTO_DATE.search(url)
                 if not dm or last not in cap:
                     continue
                 taken = datetime(int(dm[1]), int(dm[2]), int(dm[3]), tzinfo=timezone.utc)
                 if (art - taken).days >= SOURCE_MAX_AGE:
                     continue
+                if SCORE_PICK:
+                    import score_photo_pick as spk
+                    # ESPN の写真URLの日付は載せた日（米国）。その試合〜翌々日（無ければ直近の試合）の写真だけ
+                    if spk.tier_of(taken.date(), SCORE_PICK) is None:
+                        continue
                 full = re.sub(r"_\d+x\d+(_[\d-]+)?(\.jpg)$", r"\2", url)
                 cands[full] = (taken, im.get("credit") or "ESPN")
         log(f"  Ⓔ ESPN「{name}」: 写真説明に名前があり直近{SOURCE_MAX_AGE}日の写真 {len(cands)}枚")
-        for full, (taken, credit) in sorted(cands.items(), key=lambda t: t[1][0], reverse=True)[:MAX_TRY]:
+        key = (lambda t: (-__import__("score_photo_pick").tier_of(t[1][0].date(), SCORE_PICK), t[1][0])) if SCORE_PICK \
+            else (lambda t: t[1][0])
+        for full, (taken, credit) in sorted(cands.items(), key=key, reverse=True)[:MAX_TRY]:
             try:
-                img, how = portrait_from(http_get(full, 60), MIN_CROP_H_SOURCE)
+                data = http_get(full, 60)
+                if SCORE_PICK:
+                    import score_photo_pick as spk
+                    why, rec = spk.image_ng(spk.load(data), SCORE_PICK, None)
+                    if why:
+                        log(f"    不採用（その試合の写真の条件: {why}）{full} {rec}")
+                        continue
+                img, how = portrait_from(data, MIN_CROP_H_SOURCE)
             except Exception as e:
                 log(f"    取得失敗 {full}: {e}")
                 continue
@@ -1112,6 +1178,11 @@ def route_override(aid):
 def route_photo(aid, item, names, kicks, used):
     """写真の経路（順番は従来のまま）。"""
     got = route_override(aid)
+    if SCORE_PICK:
+        # 得点型の写真版: その試合の写真が日付で確かめられる経路だけ（ライブラリ＝投稿日・ESPN＝写真URLの日付）。
+        # ネタ元・ヒーローの写真は撮影日が分からないので使わない
+        return got or (route_library(names, item, used) if names else None) or \
+            (route_espn_athlete(names, item) if names else None)
     if not got and kicks:
         got = route_kicks(item, used)
     if not got and not (kicks and is_shoe_release(item)):
@@ -1200,10 +1271,24 @@ def build(aid, used=None):
     kicks = item.get("category") == "KICKS"
     SUBJECT[:] = [] if kicks else names
     face_fit = photo_face_setup(item.get("video"))
+    if face_fit and names and not kicks:
+        import score_photo_pick as spk
+        try:
+            pick = spk.windows(split_names(names)[0], datetime.fromisoformat(item["date"][:10]).date())
+        except Exception as e:
+            pick = None
+            log(f"  試合の日が取れない: {e}")
+        if not pick:
+            globals()["PHOTO_FIT"] = None
+            raise NoPhoto("写真版: その試合の日が分からない（ESPN の所属・日程が取れない）ので写真を選べない")
+        globals()["SCORE_PICK"] = pick
+        log(f"  写真版の写真の条件: 本人のチーム {pick['team']}・" + " / ".join(
+            f"{w[3]}（投稿 {w[1]}〜{w[2]}）" for w in pick["windows"]))
     try:
         got = route_photo(aid, item, names, kicks, used)
     finally:
         globals()["PHOTO_FIT"] = None
+        globals()["SCORE_PICK"] = None
     if got and face_fit:
         got = photo_face_finish(got, face_fit)
     if not got:
