@@ -195,6 +195,17 @@ def parse_video(raw):
 
 # ---------------------------------------------------------------- コマンド
 
+def _gate(item, items):
+    """reel_gate.check。ゲート自体が壊れていても記事の積み込みは止めない（通す）"""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import reel_gate
+        return reel_gate.check(item, items=items)
+    except Exception as e:  # noqa: BLE001
+        print(f"[gate] 判定に失敗したので通す: {e}")
+        return True, []
+
+
 def cmd_add(args):
     data = load()
     aid = str(args.id).zfill(3)
@@ -228,12 +239,24 @@ def cmd_add(args):
     }
     item["caption"] = args.caption or build_caption(item)
 
+    # 中身のない怪我・欠場記事はリールにしない（reel_gate.py・2026-12-06）。記事は公開のまま、キューだけ skipped にする。
+    # 続報で記事を直して add し直した時に通れば、gate 理由の skipped は自動で pending に戻る。
+    gate_ok, gate_why = _gate(item, data["items"])
+    if not gate_ok:
+        item["state"] = "skipped"
+        item["error"] = "gate: " + " / ".join(gate_why)
+        print(f"[gate] {aid} はリールにしない: {item['error']}")
+
     old = find(data, aid)
     if old:
         if old["state"] == "posted":
             print(f"[skip] {aid} は投稿済みなので触らない")
             return
         item["state"] = old["state"]
+        if not gate_ok:
+            item["state"] = "skipped" if old["state"] != "posted" else old["state"]
+        elif old["state"] == "skipped" and str(old.get("error") or "").startswith("gate:"):
+            item["state"] = "pending"   # 以前 gate で止めたが、直して通った
         item["images"] = old["images"]
         if not item["subject"]:
             item["subject"] = old.get("subject", [])

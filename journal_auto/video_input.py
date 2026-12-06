@@ -279,6 +279,14 @@ def article_body(aid):
         if m.group(1).strip() not in BODY_P_ATTR:
             continue
         sentences += sentences_of(text)
+    # 2026-12-06 クリス指示（リール DgivfNPsNbT・記事1311）:「怪我の状況を伝えたって怪我何だったのか分かんない」。
+    # 「〇〇記者が△△の負傷状況を伝えた。」のように事実の中身が無い文は、ほかに文があれば載せない。
+    # 怪我の記事で、載せる文に部位・診断名が1つも無い時は、記事の後ろにある「部位・診断名を含む文」を探して足す
+    # （reel_gate.py と同じ判定語。載せる文が無ければ reel_gate.check がリールを止める）。
+    import reel_gate
+    if len(sentences) > 1:
+        kept = [t for t in sentences if not reel_gate.is_empty_sentence(t)]
+        sentences = kept or sentences
     body, em = [], 0
     for t in sentences:
         if says_same(t, body):
@@ -290,6 +298,19 @@ def article_body(aid):
         em += n
         if em >= BODY_TARGET_EM:
             break
+    head = ""
+    try:
+        head = find_item(aid)["headline"]
+    except SystemExit:
+        pass
+    if reel_gate.is_injury(head, body) and not reel_gate.PART.search(head + "".join(body)):
+        for t in sentences:
+            if t in body or not reel_gate.PART.search(drop_en_paren(t)):
+                continue
+            if body_em(t) <= BODY_MAX_EM:
+                # 先頭の1文（誰が・いつ）は残し、部位・診断名の文を2文目に入れる
+                body = body[:1] + [t]
+                break
     return body
 
 NOT_SOURCE = re.compile(r"fonts\.(googleapis|gstatic)\.com|sixten\.jp|instagram\.com/sixten|"

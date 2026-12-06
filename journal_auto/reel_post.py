@@ -36,6 +36,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import ig_queue as Q  # noqa: E402
 import video_build as VB  # noqa: E402
+import reel_gate  # noqa: E402
 try:  # キャプションの A/B 実験（growth/ig/experiments.json）。読めなくても投稿は続ける
     import ig_experiments  # noqa: E402
 except Exception:
@@ -283,6 +284,8 @@ def main():
         it = items.get(aid)
         if not it or it.get("state") == "skipped" or st.get("no_photo") or (st.get("mix_dropped") and not want):
             continue
+        if not st.get("reel_media_id") and not reel_gate.check(it, items=list(items.values()))[0]:
+            continue   # 中身のない怪我・欠場記事（reel_gate.py）。未投稿ならここで止める
         if it.get("category") == KICKS_CAT:
             # KICKS は Kicks Yeet 側の投稿状況（kicks_media_id）で判定する。下の mix 配分（@sixten 用）は通さない
             if not ktok:

@@ -18,6 +18,7 @@ from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import video_input  # noqa: E402
+import reel_gate  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
 TAG = "videos"
@@ -82,6 +83,15 @@ def main():
     cand = [it for it in items
             if (not want or it["id"] in want) and it.get("state") != "skipped"
             and (args.force or it["id"] not in status)]
+    # 中身のない怪我・欠場記事は動画にしない（reel_gate.py・2026-12-06）。作らなければ投稿もされない
+    passed = []
+    for it in cand:
+        ok, why = reel_gate.check(it, items=items)
+        if ok:
+            passed.append(it)
+        else:
+            print(f"[gate] {it['id']} はリールにしない: {' / '.join(why)}")
+    cand = passed
     todo = cand[:limit]
     if len(cand) > len(todo):
         rest = [it["id"] for it in cand[len(todo):]]
