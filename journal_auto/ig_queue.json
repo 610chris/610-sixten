@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:39:52+09:00",
+  "updated": "2026-12-07T08:00:37+09:00",
   "items": [
     {
       "id": "134",
@@ -44541,6 +44541,51 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ルゲンツ・ドート、NBAカップ準々決勝で左肩打撲\n\n・①左肩打撲、第1Qのスクリーン接触で負傷\n・②近日中に再評価、復帰時期は未発表\n・③ホークスは107-98で76ersを下し準決勝進出\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Hawks' Lu Dort exits NBA Cup game vs. 76ers with left shoulder contusion」\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1324",
+      "slug": "1324-alperen-sengun-35points-suns",
+      "category": "NBA",
+      "date": "2026-12-06",
+      "headline": "シェングン、サンズ戦で35得点13リバウンド8アシスト",
+      "excerpt": "ヒューストン・ロケッツ(Houston Rockets)のアルペラン・シェングン(Alperen Sengun)は現地時間12月6日、本拠地ヒューストンでのフェニックス・サンズ(Phoenix Suns)戦に37分出場し、フィールドゴール25本中15本・3ポイント5本中1本・フリースロー4本中4本を沈めてリバウンド13・アシスト8・スティール1を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ロケッツは121-110でサンズを下した。",
+      "points": [
+        "シェングンが25本中15本・35得点、リバウンド13・アシスト8のほぼトリプルダブル",
+        "2Qにロケッツが41得点で主導権、以降は守り切る",
+        "ロケッツは121-110で勝利、18勝5敗に"
+      ],
+      "source": "ESPN ボックススコア(Rockets vs. Suns)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1324-alperen-sengun-35points-suns.html",
+      "hero_path": "",
+      "subject": [
+        "Alperen Sengun"
+      ],
+      "question": "この試合、シェングンのMVPっぽさどう見た？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "ALPEREN SENGUN",
+        "opponent": "vs. SUNS",
+        "points": 35,
+        "stats": [
+          "13 REB",
+          "8 AST",
+          "15/25 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1324-1.jpg",
+        "https://sixten.jp/assets/ig/1324-2.jpg",
+        "https://sixten.jp/assets/ig/1324-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-07T08:00:37+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "シェングン、サンズ戦で35得点13リバウンド8アシスト\n\n・シェングンが25本中15本・35得点、リバウンド13・アシスト8のほぼトリプルダブル\n・2Qにロケッツが41得点で主導権、以降は守り切る\n・ロケッツは121-110で勝利、18勝5敗に\n\n💬 この試合、シェングンのMVPっぽさどう見た？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Rockets vs. Suns)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

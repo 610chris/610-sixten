@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1324-alperen-sengun-35points-suns.html",
+    cat: "NBA",
+    title: "アルペラン・シェングン、サンズ戦で35得点 —— ロケッツは121-110で勝利",
+    excerpt: "ヒューストン・ロケッツ(Houston Rockets)のアルペラン・シェングン(Alperen Sengun)は現地時間12月6日、本拠地ヒューストンでのフェニックス・サンズ(Phoenix Suns)戦に37分出場し、フィールドゴール25本中15本・3ポイント5本中1本・フリースロー4本中4本を沈めてリバウンド13・アシスト8・スティール1を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ロケッツは121-110でサンズを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1323-lu-dort-shoulder-contusion-hawks.html",
     cat: "NBA",
     title: "ルゲンツ・ドート、NBAカップ準々決勝の76ers戦で左肩打撲 —— ホークスは107-98で準決勝進出、近日中に再評価",
