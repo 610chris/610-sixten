@@ -1,16 +1,22 @@
-"""推移リール（得点ランキングのバーチャートレース）の毎朝の指揮。.github/workflows/race-reel.yml が呼ぶ。
+"""推移リール（ランキングのバーチャートレース）の毎朝の指揮。.github/workflows/race-reel.yml が呼ぶ。
 
-  1. 状態を Release「race-reels」から取る（race_status.json / race_gamelog.json / race_names_ja.json）
-  2. race_data.py: ESPN から直近の試合を取り直して集計 → journal_video/src/race-data-v2.json, race-meta.json
-     前回作った日付と同じなら作らない（--force で作り直す）
+  0. 今日が作る日か: race_config.json の interval_days（3日）。前に作った日（JST）からその日数たっていなければ
+     何もしない（ESPN も叩かない・Release にも書かない）。作る日はテーマを rotation の順に選ぶ
+     （今の一巡でまだ作っていない最初のテーマ・enabled=false は飛ばす・全部作ったら一巡リセット）。
+     同じテーマが max_theme_failures 回続けて作れなければ（写真が無い等）そのテーマを今の一巡では飛ばす。
+     状態は race_status.json の theme_cycle（{done, last_built_date, last_theme, fail}）。
+  1. 状態を Release「race-reels」から取る（race_status.json / race_gamelog.json / race_names_ja.json / race_rookies.json）
+  2. race_data.py: ESPN から直近の試合を取り直して、そのテーマで集計 → journal_video/src/race-data-v2.json, race-meta.json
   3. scripts/race_cuts.ts: この動画で1位になる選手 → race_photos.py: 写真ライブラリから背景写真
      最初の1位の写真が無ければ作らない（status に no_photo）
   4. scripts/render_race.ts: 書き出し（BGM＋効果音。音声が無ければ失敗にする）
-  5. Release に race-pts-<日付>.mp4 と race-pts-latest.mp4 を置く・status を更新
-  6. 投稿は RACE_POST（GitHub のリポジトリ変数・on/off・未設定=off）が on で、race_config.json の頻度に当たる日だけ
-     （または workflow_dispatch の post=true）。同じデータ日付で二重に出さない・1日1本・失敗3回で止める
+  5. Release に race-<テーマ>-<日付>.mp4 と race-<テーマ>-latest.mp4 を置く・status を更新
+  6. 投稿は RACE_POST（GitHub のリポジトリ変数・on/off・未設定=off）が on の時。post_frequency=each_build（既定）は
+     作った日ごと（=3日に1本）・weekly は post_weekday の日だけ・daily は毎回（または workflow_dispatch の post=true）。
+     同じテーマ×データ日付で二重に出さない・1日1本・失敗3回で止める
 
-手元で試す: python3 journal_auto/race_reel.py --local --state-dir <dir> [--out <mp4>]
+手元で試す: python3 journal_auto/race_reel.py --local --state-dir <dir> [--out <mp4>] [--theme 3pm] [--force true]
+  --theme は順番を無視してそのテーマで作る（作る日かの判定も飛ばす）。--force true は作る日かの判定を飛ばす。
   --local は Release・IG に一切触らない（gh を呼ばない・投稿しない）。投稿するかの判定だけ表示する。
 状態は commit しない（video_build.py と同じ方針: commit すると push で他の workflow が空振りで起動する）。
 """
@@ -30,7 +36,7 @@ TICK = os.path.join(VIDEO, "public", "audio", "race_tick.wav")
 JST = timezone(timedelta(hours=9))
 TAG = "race-reels"
 REPO_URL = "https://github.com/610chris/610-sixten/releases/download"
-STATE_FILES = ("race_status.json", "race_gamelog.json", "race_names_ja.json")
+STATE_FILES = ("race_status.json", "race_gamelog.json", "race_names_ja.json", "race_rookies.json")
 MAX_ATTEMPTS = 3
 WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
@@ -45,8 +51,12 @@ def gh(*args, check=True):
 
 def load_config():
     cfg = json.load(open(CONFIG, encoding="utf-8"))
-    assert cfg["post_frequency"] in ("weekly", "daily"), cfg["post_frequency"]
+    assert cfg["post_frequency"] in ("each_build", "weekly", "daily"), cfg["post_frequency"]
     assert cfg["post_weekday"] in WEEKDAYS, cfg["post_weekday"]
+    assert int(cfg["interval_days"]) >= 1, cfg["interval_days"]
+    for t in cfg["rotation"]:
+        assert t in cfg["themes"], f"rotation の {t} が themes に無い"
+    assert any(cfg["themes"][t].get("enabled") for t in cfg["rotation"]), "rotation に enabled のテーマが無い"
     # cron（UTC）と build_time_jst の食い違いを止める
     if os.path.exists(WORKFLOW):
         m = re.search(r"cron:\s*'(\d+) (\d+) \* \* \*'", open(WORKFLOW, encoding="utf-8").read())
@@ -56,6 +66,39 @@ def load_config():
                 raise SystemExit(f"race_config.json の build_time_jst {cfg['build_time_jst']} と race-reel.yml の cron "
                                  f"（JST {h:02d}:{mi:02d}）が違う。両方を同じ時刻にする")
     return cfg
+
+
+def make_day(cfg, cyc, today):
+    """→ (今日作るか, 理由)。前に作った日（JST の日付）から interval_days 日たっていれば作る"""
+    last = cyc.get("last_built_date")
+    if not last:
+        return True, "まだ1本も作っていない"
+    gap = (today - datetime.fromisoformat(last).date()).days
+    if gap >= int(cfg["interval_days"]):
+        return True, f"前に作った日（{last}）から{gap}日"
+    return False, f"前に作った日（{last}）から{gap}日（{cfg['interval_days']}日ごと）"
+
+
+def next_theme(cfg, cyc):
+    """今の一巡でまだ作っていない最初のテーマ。全部済みなら一巡リセット（cyc['done'] を空にして先頭から）"""
+    on = [t for t in cfg["rotation"] if cfg["themes"][t].get("enabled")]
+    left = [t for t in on if t not in cyc.get("done", [])]
+    if not left:
+        cyc["done"] = []
+        left = on
+    return left[0]
+
+
+def theme_failed(cfg, cyc, theme):
+    """作れなかった（写真が無い等）。同じテーマが max_theme_failures 回続いたら今の一巡では飛ばす"""
+    f = cyc.setdefault("fail", {})
+    f[theme] = f.get(theme, 0) + 1
+    if f[theme] >= int(cfg.get("max_theme_failures", 3)):
+        cyc.setdefault("done", []).append(theme)
+        cyc.setdefault("skipped", []).append(theme)
+        f.pop(theme)
+        return f"{cfg['max_theme_failures']}回続けて作れなかったので今の一巡では飛ばす"
+    return f"失敗 {f[theme]}回目（次の朝も同じテーマで作り直す）"
 
 
 def switch_on(env_value):
@@ -70,7 +113,7 @@ def post_decision(cfg, status, data_through, now, force_post, switch):
     if not force_post and cfg["post_frequency"] == "weekly" and WEEKDAYS[now.weekday()] != cfg["post_weekday"]:
         return False, f"週1（{cfg['post_weekday']}）の日ではない"
     if status.get("posted_data_through") == data_through:
-        return False, f"このデータ日付（{data_through}）は投稿済み"
+        return False, f"このテーマ×データ日付（{data_through}）は投稿済み"
     if (status.get("reel_posted_at") or "")[:10] == now.date().isoformat():
         return False, "今日はもう1本出した"
     if status.get("reel_attempts", 0) >= MAX_ATTEMPTS and status.get("attempt_data_through") == data_through:
@@ -101,7 +144,8 @@ def main():
     ap.add_argument("--state-dir", help="状態の置き場（--local の時は必須）")
     ap.add_argument("--out", help="書き出し先 mp4（既定 journal_video/out/race-pts.mp4）")
     ap.add_argument("--post", default="false", help="true でスイッチに関係なくこの実行で投稿（workflow_dispatch 用）")
-    ap.add_argument("--force", default="false", help="true で同じデータ日付でも作り直す")
+    ap.add_argument("--force", default="false", help="true で作る日でなくても作る")
+    ap.add_argument("--theme", default="", help="このテーマで作る（順番と作る日の判定を無視・手元の試しと workflow_dispatch 用）")
     a = ap.parse_args()
     force = a.force == "true"
     force_post = a.post == "true" and not a.local
@@ -117,13 +161,27 @@ def main():
 
     if remote:
         if gh("release", "view", TAG, check=False).returncode != 0:
-            gh("release", "create", TAG, "--title", "610 推移リール（得点ランキング）",
-               "--notes", "journal_auto/race_reel.py が毎朝置く推移型リール（1080x1920）と状態ファイル。")
+            gh("release", "create", TAG, "--title", "610 推移リール（ランキング推移）",
+               "--notes", "journal_auto/race_reel.py が3日ごとに置く推移型リール（1080x1920・テーマは順番に替わる）と状態ファイル。")
         for fn in STATE_FILES:
             gh("release", "download", TAG, "-p", fn, "-D", state, "--clobber", check=False)
     sp = os.path.join(state, "race_status.json")
     status = json.load(open(sp)) if os.path.exists(sp) else {}
     now = datetime.now(JST)
+    cyc = status.setdefault("theme_cycle", {"done": [], "last_built_date": None, "last_theme": None, "fail": {}})
+    if a.theme:
+        if a.theme not in cfg["themes"]:
+            raise SystemExit(f"--theme {a.theme} が race_config.json の themes に無い")
+        theme, why_day = a.theme, f"--theme {a.theme} の指定"
+    else:
+        go_day, why_day = make_day(cfg, cyc, now.date())
+        if not go_day and not force:
+            # 出さない日は何も作らない（ESPN も Release も触らない）
+            summary(["## 推移リール", f"- 今日は作らない: {why_day}"])
+            return 0
+        theme = next_theme(cfg, cyc)
+    tcfg = cfg["themes"][theme]
+    log(f"テーマ {theme}（{tcfg['title']}）・{why_day}")
 
     def save_state(upload=remote):
         json.dump(status, open(sp, "w"), ensure_ascii=False, indent=1)
@@ -132,17 +190,18 @@ def main():
                 if os.path.exists(os.path.join(state, fn)):
                     gh("release", "upload", TAG, os.path.join(state, fn), "--clobber")
 
-    meta = race_data.build(state, force=True)
+    meta = race_data.build(state, theme, force=True)
     if meta is None:
-        status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "skipped_no_games"}
+        status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "skipped_no_games", "theme": theme}
         save_state()
         summary(["## 推移リール", "- レギュラーシーズンの試合がまだ無いので作らない"])
         return 0
     through = meta["data_through"]
-    if status.get("data_through") == through and not force:
-        status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "skipped_no_new_day"}
+    key = f"{theme}:{through}"  # 同じテーマ×同じデータ日付は作り直さない（テーマが違えば同じデータ日付でも作る）
+    if status.get("built_key") == key and not force:
+        status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "skipped_same_theme_and_day"}
         save_state()
-        summary(["## 推移リール", f"- 新しい日が無い（最終日 {through}）ので作り直さない"])
+        summary(["## 推移リール", f"- {theme} は最終日 {through} で作り済み"])
         return 0
 
     cuts_json = os.path.join(state, "race_cuts.json")
@@ -154,12 +213,13 @@ def main():
         used[h] = used.get(h, 0) + 1
     photos, record = race_photos.build(cuts, used)
     if photos is None:
-        status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "no_photo", "photos": record}
+        what = theme_failed(cfg, cyc, theme) if not a.theme else "（--theme 指定なので順番の状態は変えない）"
+        status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "no_photo", "theme": theme, "photos": record}
         save_state()
-        summary(["## 推移リール", f"- 最初の1位（{cuts[0]['en']}）の写真が写真ライブラリから取れないので作らない"])
+        summary(["## 推移リール", f"- {theme}: 最初の1位（{cuts[0]['en']}）の写真が写真ライブラリから取れないので作らない・{what}"])
         return 1
 
-    out = os.path.abspath(a.out or os.path.join(VIDEO, "out", "race-pts.mp4"))
+    out = os.path.abspath(a.out or os.path.join(VIDEO, "out", f"race-{theme}.mp4"))
     t0 = datetime.now()
     subprocess.run(["npx", "tsx", "scripts/render_race.ts", out], cwd=VIDEO, check=True, stdin=subprocess.DEVNULL)
     render_sec = (datetime.now() - t0).total_seconds()
@@ -170,8 +230,8 @@ def main():
     url = None
     if remote:
         tmp = tempfile.mkdtemp()
-        dated = os.path.join(tmp, f"race-pts-{through.replace('-', '')}.mp4")
-        latest = os.path.join(tmp, "race-pts-latest.mp4")
+        dated = os.path.join(tmp, f"race-{theme}-{through.replace('-', '')}.mp4")
+        latest = os.path.join(tmp, f"race-{theme}-latest.mp4")
         shutil.copy(out, dated)
         shutil.copy(out, latest)
         gh("release", "upload", TAG, dated, latest, "--clobber")
@@ -182,7 +242,13 @@ def main():
     import race_post
     cap = race_post.caption(data, meta, list(dict.fromkeys(credits)))
     open(os.path.join(state, "race_caption.txt"), "w", encoding="utf-8").write(cap)
+    if not a.theme:  # 順番どおりに作った時だけ一巡の状態を進める
+        cyc.setdefault("done", []).append(theme)
+        cyc["last_built_date"] = now.date().isoformat()
+        cyc["last_theme"] = theme
+        cyc.setdefault("fail", {}).pop(theme, None)
     status.update({
+        "theme": theme, "built_key": key,
         "data_through": through, "built_at": now.isoformat(timespec="seconds"), "url": url,
         "leaders": [c["en"] for c in cuts], "photos": record, "names_missing": meta["names_missing"],
         "render_sec": round(render_sec), "caption": cap,
@@ -190,7 +256,7 @@ def main():
     })
     status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "built"}
 
-    go, why = post_decision(cfg, status, through, now, force_post, switch_on(os.environ.get("RACE_POST")))
+    go, why = post_decision(cfg, status, key, now, force_post, switch_on(os.environ.get("RACE_POST")))
     if a.local and go:
         go, why = False, "--local なので投稿しない（スイッチ判定は「投稿する」）"
     posted = ""
@@ -200,12 +266,12 @@ def main():
             go, why = False, "IG トークンが無いので投稿は飛ばす（動画は作った）"
     if go:
         import race_post as RPo
-        if status.get("attempt_data_through") != through:
+        if status.get("attempt_data_through") != key:
             status["reel_attempts"] = 0
-        status["attempt_data_through"] = through
+        status["attempt_data_through"] = key
         try:
             rid, sid = RPo.post(url, cap, cfg["share_to_feed"], cfg["story"])
-            status.update(reel_media_id=rid, story_media_id=sid, posted_data_through=through,
+            status.update(reel_media_id=rid, story_media_id=sid, posted_data_through=key,
                           reel_posted_at=datetime.now(JST).isoformat(timespec="seconds"))
             status.pop("reel_error", None)
             posted = f"投稿した reel={rid} story={sid}"
@@ -216,8 +282,9 @@ def main():
     save_state()
     summary([
         "## 推移リール",
+        f"- テーマ: {theme}（{tcfg['title']}）・{why_day}・今の一巡で済み {cyc.get('done', [])}",
         f"- データ: {meta['display_start']}〜{through}（現地・{meta['days']}日・{meta['games']}試合）",
-        f"- 最終の1位: {meta['leaders_final'][0]['ja'] or meta['leaders_final'][0]['en']}（{meta['leaders_final'][0]['ppg']:.2f}点）",
+        f"- 最終の1位: {meta['leaders_final'][0]['ja'] or meta['leaders_final'][0]['en']}（{meta['leaders_final'][0]['value']}{tcfg['unit']}）",
         f"- 背景の1位: {' → '.join(c['en'] for c in cuts)}",
         f"- 写真: " + " / ".join(f"{r['player']}={r['photo']['key'] + ' ' + r['photo']['credit'] if r['photo'] else '無し'}" for r in record),
         f"- 名前が辞書に無い選手: {', '.join(meta['names_missing']) or 'なし'}（名前の出どころ {meta['names_source']}）",

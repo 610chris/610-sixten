@@ -214,7 +214,10 @@ for (let f = 0; f < SIM.totalFrames; f++) {
     scale = s.pos;
     scaleVel = s.vel;
   }
-  FRAMES.push({ u, dateIdx, rows, scale, leader: order[0] });
+  // 棒が右端からはみ出さない下限（工程32）: 累計テーマは値の伸びが速く、ばねの追従が遅れて1位の棒と数字が画面の外へ出たため。
+  // ばね自体（scale/scaleVel）は変えず、表示に使う値だけ「表にいる最大の値 ÷ 余白」より小さくしない。得点（平均）では効かない
+  const maxShown = rows.reduce((m, r) => Math.max(m, r.value), 0);
+  FRAMES.push({ u, dateIdx, rows, scale: Math.max(scale, maxShown / SIM.scaleHeadroom), leader: order[0] });
 }
 /** 1位の写真の切替: 新1位が20フレーム以上続いた時だけ。切替は24フレームのクロスフェード */
 export type PhotoCut = { pid: string | null; start: number }; // start = フェード開始フレーム

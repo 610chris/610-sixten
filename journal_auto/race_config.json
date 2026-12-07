@@ -1,8 +1,77 @@
 {
- "_about": "推移リール（得点ランキングのバーチャートレース）の設定はここ1か所。race_reel.py が読む。投稿するかどうかのスイッチだけは GitHub のリポジトリ変数 RACE_POST（on / off・未設定=off）。build_time_jst を変えたら .github/workflows/race-reel.yml の cron も同じ時刻に直す（race_reel.py が食い違いを見つけたら止まる）。既定値はクリス未確認（工程25で仮に決めた値）",
- "post_frequency": "weekly",
+ "_about": "推移リール（ランキングのバーチャートレース）の設定はここ1か所。race_reel.py が読む。毎朝のジョブは「前に作った日から interval_days 日たった日」だけ作り、作る日は rotation の順に、まだ今の一巡で作っていない最初のテーマを選ぶ（一巡したら最初に戻る・同じテーマを一巡するまで繰り返さない）。enabled=false のテーマは飛ばす。状態（どのテーマを作ったか）は Release「race-reels」の race_status.json の theme_cycle（commit しない）。投稿するかのスイッチは GitHub のリポジトリ変数 RACE_POST（on / off・未設定=off）。build_time_jst を変えたら .github/workflows/race-reel.yml の cron も同じ時刻に直す（race_reel.py が食い違いを見つけたら止まる）。各値はクリス未確認（工程25・32で仮に決めた値。間隔3日はクリス 2026-12-07「3日に1回ぐらい」）",
+ "interval_days": 3,
+ "rotation": ["ppg", "3pm", "stl_avg", "g30", "ast_avg", "reb_avg", "dd", "rookie_ppg", "team_wins"],
+ "max_theme_failures": 3,
+ "post_frequency": "each_build",
  "post_weekday": "mon",
  "share_to_feed": true,
  "story": true,
- "build_time_jst": "07:40"
+ "build_time_jst": "07:40",
+ "themes": {
+  "ppg": {
+   "enabled": true, "scope": "player", "stat": "pts", "agg": "avg", "qual": true,
+   "title": "得点ランキング推移", "subtitle": "1試合平均得点 TOP10",
+   "unit": "点", "decimals": 1, "bar_unit": false,
+   "caption_title": "得点ランキング推移", "caption_note": "1試合平均得点（規定到達者のみ）",
+   "question": "今季のスコアリング王は誰だと思う？"
+  },
+  "3pm": {
+   "enabled": true, "scope": "player", "stat": "tpm", "agg": "sum", "qual": false,
+   "title": "3ポイント成功数推移", "subtitle": "3ポイント成功数 TOP10",
+   "unit": "本", "decimals": 0, "bar_unit": false,
+   "caption_title": "3ポイント成功数ランキング推移", "caption_note": "3ポイント成功数の累計（同じ本数は試合数が少ない方を上）",
+   "question": "今季の3ポイント王は誰だと思う？"
+  },
+  "stl_avg": {
+   "enabled": true, "scope": "player", "stat": "stl", "agg": "avg", "qual": true,
+   "title": "スティール王争い推移", "subtitle": "1試合平均スティール TOP10",
+   "unit": "個", "decimals": 1, "bar_unit": false,
+   "caption_title": "スティール王争い推移", "caption_note": "1試合平均スティール（規定到達者のみ）",
+   "question": "今季のスティール王は誰だと思う？"
+  },
+  "g30": {
+   "enabled": true, "scope": "player", "stat": "g30", "agg": "sum", "qual": false,
+   "title": "30点ゲーム回数推移", "subtitle": "30得点以上の試合数 TOP10",
+   "unit": "回", "decimals": 0, "bar_unit": false,
+   "caption_title": "30点ゲーム回数ランキング推移", "caption_note": "30得点以上を取った試合の数（同じ回数は試合数が少ない方を上）",
+   "question": "30点ゲームを一番重ねるのは誰だと思う？"
+  },
+  "ast_avg": {
+   "enabled": true, "scope": "player", "stat": "ast", "agg": "avg", "qual": true,
+   "title": "アシスト王争い推移", "subtitle": "1試合平均アシスト TOP10",
+   "unit": "本", "decimals": 1, "bar_unit": false,
+   "caption_title": "アシスト王争い推移", "caption_note": "1試合平均アシスト（規定到達者のみ）",
+   "question": "今季のアシスト王は誰だと思う？"
+  },
+  "reb_avg": {
+   "enabled": true, "scope": "player", "stat": "reb", "agg": "avg", "qual": true,
+   "title": "リバウンド王争い推移", "subtitle": "1試合平均リバウンド TOP10",
+   "unit": "本", "decimals": 1, "bar_unit": false,
+   "caption_title": "リバウンド王争い推移", "caption_note": "1試合平均リバウンド（規定到達者のみ）",
+   "question": "今季のリバウンド王は誰だと思う？"
+  },
+  "dd": {
+   "enabled": true, "scope": "player", "stat": "dd", "agg": "sum", "qual": false,
+   "title": "ダブルダブル回数推移", "subtitle": "ダブルダブルの回数 TOP10",
+   "unit": "回", "decimals": 0, "bar_unit": false,
+   "caption_title": "ダブルダブル回数ランキング推移", "caption_note": "得点・リバウンド・アシスト・スティール・ブロックのうち2つで10以上の試合の数（同じ回数は試合数が少ない方を上）",
+   "question": "ダブルダブル王は誰だと思う？"
+  },
+  "rookie_ppg": {
+   "enabled": true, "scope": "player", "stat": "pts", "agg": "avg", "qual": true, "filter": "rookie",
+   "title": "新人王争い推移", "subtitle": "ルーキー1試合平均得点 TOP10",
+   "unit": "点", "decimals": 1, "bar_unit": false,
+   "caption_title": "新人王争い（ルーキー得点ランキング推移）", "caption_note": "ルーキーの1試合平均得点（規定到達者のみ）",
+   "question": "今季の新人王は誰だと思う？"
+  },
+  "team_wins": {
+   "enabled": false, "scope": "team", "stat": "win", "agg": "sum", "qual": false,
+   "_note": "チーム単位は写真・ロゴ・チーム名の出し方が未実装（選手の写真ライブラリが使えない）。実装するまで enabled=false で飛ばす",
+   "title": "勝ち数ランキング推移", "subtitle": "チーム勝ち数 TOP10",
+   "unit": "勝", "decimals": 0, "bar_unit": false,
+   "caption_title": "勝ち数ランキング推移", "caption_note": "チームの勝ち数",
+   "question": "今季一番勝つチームはどこだと思う？"
+  }
+ }
 }

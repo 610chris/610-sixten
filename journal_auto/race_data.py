@@ -1,7 +1,9 @@
-"""推移リール（得点ランキングのバーチャートレース）のデータを作る。
+"""推移リール（ランキングのバーチャートレース）のデータを作る。テーマ（スタッツ）は race_config.json の themes から選ぶ。
 
 ESPN 公開API（site.api.espn.com・score_scan.py と同じホスト）から NBA レギュラーシーズンの
-選手別1試合ログを集め、全選手×全日の「その日までの1試合平均得点」と規定到達フラグを出す。
+選手別1試合ログ（得点・3P成功・リバウンド・アシスト・スティール・ブロック）を集め、全選手×全日の
+「その日までの値」（agg=avg: 1試合平均／agg=sum: 累計）と規定到達フラグ（qual=true の時だけ規定、false は出場1試合以上）を出す。
+テーマの一覧・足切り・単位・桁: race_config.json の themes（案件 out/31_テーマ一覧.md §5 の表）。
 
 出力（journal_video/src/ に上書き・RaceVideo.tsx が静的 import する）:
   race-data-v2.json  {dates, players:{pid:{en,ja,team,v,q}}}
@@ -10,6 +12,7 @@ ESPN 公開API（site.api.espn.com・score_scan.py と同じホスト）から N
 状態（state_dir・Actions では Release race-reels の添付・手元では --state-dir）:
   race_gamelog.json  取得済みの試合ログ（毎回は直近だけ取り直す）
   race_names_ja.json Wikidata で引けた名前（次回読む）
+  race_rookies.json  今季ルーキーの ESPN id（rookie フィルタのテーマだけ・各チームの roster の experience.years==0）
 
 仕様の出どころ: 案件 20261206_610リール参考分析 out/24_仕組み設計.md §5（デモの fetch_espn.py /
 build_race_all.py / export_race_all.py と同じ計算）。
@@ -30,6 +33,9 @@ QUAL_MIN_GP = 3           # 規定: 3試合以上
 START_TEAM_GAMES = 3      # 表示開始日 = 全チームがこの試合数をこなした最初の日
 KEEP_TOP = 20             # 書き出す選手 = いずれかの日に規定内でこの順位以内に入った選手（表は10位まで）
 NAME_TOP = 15             # カタカナ名を用意する範囲（いずれかの日の規定内 上位15）
+GAMELOG_SCHEMA = 2        # 2 = 行に pts/tpm/reb/ast/stl/blk を持つ（1 = pts だけ）。違えば全試合を取り直す
+CONFIG = os.path.join(HERE, "race_config.json")
+TIE_EPS = 0.001           # 累計テーマの同数: 試合数が少ない方を上（値から 試合数×これ を引く。表示は整数に丸めるので見えない）
 SKIP_STATUS = {"STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_SUSPENDED", "STATUS_FORFEIT"}
 
 
@@ -77,20 +83,67 @@ def scoreboard_day(d):
     return complete, games
 
 
+def load_themes():
+    return json.load(open(CONFIG, encoding="utf-8"))["themes"]
+
+
+def _num(x):
+    try:
+        return int(str(x).split("-")[0])  # "3PT" は "成功-試投"。左が成功数
+    except ValueError:
+        return 0
+
+
 def box(game_id, date):
     s = get(f"{API}/summary?event={game_id}")
     rows = []
+    cols = {"pts": "PTS", "tpm": "3PT", "reb": "REB", "ast": "AST", "stl": "STL", "blk": "BLK"}
     for t in (s.get("boxscore") or {}).get("players", []):
         abbr = t["team"]["abbreviation"]
         for st in t["statistics"]:
             labels = st["labels"]
-            ip = labels.index("PTS")
+            idx = {k: labels.index(v) for k, v in cols.items()}
             for a in st["athletes"]:
                 if a.get("didNotPlay") or not a.get("stats"):
                     continue
-                rows.append({"date": date, "game": game_id, "team": abbr, "pid": a["athlete"]["id"],
-                             "name": a["athlete"]["displayName"], "pts": int(a["stats"][ip])})
+                row = {"date": date, "game": game_id, "team": abbr, "pid": a["athlete"]["id"],
+                       "name": a["athlete"]["displayName"]}
+                row.update({k: _num(a["stats"][i]) for k, i in idx.items()})
+                rows.append(row)
     return rows
+
+
+def stat_of(r, stat):
+    """1試合の行 → テーマの値。g30=30得点以上なら1・dd=得点/REB/AST/STL/BLK のうち2つ以上が10以上なら1"""
+    if stat == "g30":
+        return 1 if r["pts"] >= 30 else 0
+    if stat == "dd":
+        return 1 if sum(r[k] >= 10 for k in ("pts", "reb", "ast", "stl", "blk")) >= 2 else 0
+    return r[stat]
+
+
+def fetch_rookies(state_dir, season):
+    """今季ルーキー（各チーム roster の experience.years == 0）の ESPN id。state に1週間とっておく"""
+    path = os.path.join(state_dir, "race_rookies.json")
+    if os.path.exists(path):
+        c = json.load(open(path))
+        age = datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(c["fetched_at"])
+        if c.get("season") == season and age < datetime.timedelta(days=7):
+            return set(c["ids"])
+    teams = [t["team"]["abbreviation"] for t in get(f"{API}/teams")["sports"][0]["leagues"][0]["teams"]]
+    ids = []
+    for ab in teams:
+        r = get(f"{API}/teams/{ab.lower()}/roster")
+        aths = r.get("athletes", [])
+        if aths and "items" in aths[0]:  # 位置ごとにまとまった形の時
+            aths = [x for g in aths for x in g["items"]]
+        ids += [a["id"] for a in aths if (a.get("experience") or {}).get("years") == 0]
+    if len(teams) < 30 or not ids:
+        raise SystemExit(f"検算NG: roster が取れない（チーム {len(teams)}・ルーキー {len(ids)}）")
+    json.dump({"season": season, "ids": ids, "fetched_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")},
+              open(path, "w"))
+    log(f"ルーキー {len(ids)}人（{len(teams)}チームの roster）")
+    return set(ids)
 
 
 def update_gamelog(state_dir, today_et=None):
@@ -101,6 +154,9 @@ def update_gamelog(state_dir, today_et=None):
     gl = json.load(open(path)) if os.path.exists(path) else {}
     if gl.get("season") != season:
         gl = {"season": season, "days": {}, "rows": {}}
+    if gl.get("schema") != GAMELOG_SCHEMA:  # 行の項目が足りない古いログ → 試合ログだけ全部取り直す
+        gl["rows"] = {}
+        gl["schema"] = GAMELOG_SCHEMA
     prev_through = gl.get("data_through")
     prev_games = sum(len(v["games"]) for v in gl["days"].values())
     done = sorted(d for d, v in gl["days"].items() if v.get("complete"))
@@ -141,8 +197,12 @@ def update_gamelog(state_dir, today_et=None):
     return gl, through, through != prev_through
 
 
-def aggregate(gl):
-    """デモの build_race_all.py + export_race_all.py と同じ計算"""
+def aggregate(gl, theme, only=None):
+    """デモの build_race_all.py + export_race_all.py と同じ計算（ppg）を、テーマの stat / agg / qual で一般化。
+    only: この ESPN id の選手だけ並べる（rookie）。チーム試合数・表示開始日は全選手の行で数える"""
+    if theme["scope"] != "player":
+        raise SystemExit(f"scope={theme['scope']} のテーマはまだ作れない（チーム単位は未実装）")
+    stat, avg, qual = theme["stat"], theme["agg"] == "avg", theme["qual"]
     rows = [r for gid, rs in gl["rows"].items() for r in rs]
     dates = sorted({r["date"] for r in rows})
     by_date = collections.defaultdict(list)
@@ -156,17 +216,23 @@ def aggregate(gl):
             if k not in seen:
                 seen.add(k)
                 team_games[r["team"]] += 1
-            p = pl.setdefault(r["pid"], {"en": r["name"], "team": r["team"], "gp": 0, "pts": 0})
+            if only is not None and r["pid"] not in only:
+                continue
+            p = pl.setdefault(r["pid"], {"en": r["name"], "team": r["team"], "gp": 0, "tot": 0})
             p["gp"] += 1
-            p["pts"] += r["pts"]
+            p["tot"] += stat_of(r, stat)
             p["team"] = r["team"]
             if r["pid"] not in V:
                 V[r["pid"]] = [None] * len(dates)
                 Q[r["pid"]] = [0] * len(dates)
                 GP[r["pid"]] = [0] * len(dates)
         for pid, p in pl.items():
-            V[pid][di] = round(p["pts"] / p["gp"], 3)
-            Q[pid][di] = 1 if p["gp"] >= max(1, math.ceil(team_games[p["team"]] * QUAL_RATE)) else 0
+            if avg:
+                V[pid][di] = round(p["tot"] / p["gp"], 3)
+                Q[pid][di] = 1 if p["gp"] >= max(1, math.ceil(team_games[p["team"]] * QUAL_RATE)) else 0
+            else:
+                V[pid][di] = p["tot"] - p["gp"] * TIE_EPS
+                Q[pid][di] = 1
             GP[pid][di] = p["gp"]
         TG.append(dict(team_games))
     teams = {r["team"] for r in rows}
@@ -177,14 +243,14 @@ def aggregate(gl):
     players = {}
     for pid, p in pl.items():
         v = V[pid][S:]
-        q = [qq if g >= QUAL_MIN_GP else 0 for qq, g in zip(Q[pid][S:], GP[pid][S:])]
+        q = [qq if (g >= QUAL_MIN_GP or not qual) and g >= 1 else 0 for qq, g in zip(Q[pid][S:], GP[pid][S:])]
         if all(x is None for x in v):
             continue
         first = next(x for x in v if x is not None)
         filled, last = [], first
         for x in v:
             last = x if x is not None else last
-            filled.append(round(last, 2))
+            filled.append(round(last, 2 if avg else 4))
         players[pid] = {"en": p["en"], "ja": None, "team": p["team"], "v": filled, "q": q}
     return {"dates": out_dates, "players": players}, dates[0]
 
@@ -245,9 +311,22 @@ def attach_names(data, state_dir, use_wikidata=True):
     return sorted(missing), dict(how)
 
 
-def build(state_dir, today_et=None, force=False, use_wikidata=True):
+def outro_text(p):
+    """締めの1行。今までのデモ（ドンチッチを止めるのは誰？）と同じ形で、最終日の1位の名前（カナの最後の語）を入れる"""
+    sfx = {"ジュニア", "シニア", "2世", "3世", "Jr.", "Sr.", "II", "III", "IV"}
+    parts = [x for x in ((p["ja"] or "").split("・") if p["ja"] else p["en"].split()) if x]
+    while len(parts) > 1 and parts[-1] in sfx:  # 「アカフ・ジュニア」は「アカフ」
+        parts.pop()
+    return f"{parts[-1]}を止めるのは誰？"
+
+
+def build(state_dir, theme_id="ppg", today_et=None, force=False, use_wikidata=True):
     """データ更新→ src/race-data-v2.json と src/race-meta.json を書く → meta を返す（新しい日が無ければ None）"""
     os.makedirs(state_dir, exist_ok=True)
+    themes = load_themes()
+    if theme_id not in themes:
+        raise SystemExit(f"テーマ {theme_id} が race_config.json の themes に無い")
+    theme = themes[theme_id]
     gl, through, changed = update_gamelog(state_dir, today_et)
     if not through:
         log("レギュラーシーズンの試合がまだ無い")
@@ -255,7 +334,8 @@ def build(state_dir, today_et=None, force=False, use_wikidata=True):
     if not changed and not force:
         log(f"新しい日が無い（最終日 {through}）")
         return None
-    data, opening = aggregate(gl)
+    only = fetch_rookies(state_dir, gl["season"]) if theme.get("filter") == "rookie" else None
+    data, opening = aggregate(gl, theme, only)
     keep = top_ever(data, KEEP_TOP)
     data["players"] = {pid: p for pid, p in data["players"].items() if pid in keep}
     last = len(data["dates"]) - 1
@@ -264,7 +344,12 @@ def build(state_dir, today_et=None, force=False, use_wikidata=True):
         raise SystemExit(f"検算NG: 最終日の規定到達が10人未満（{len(qual_last)}）")
     missing, how = attach_names(data, state_dir, use_wikidata)
     order = sorted(qual_last, key=lambda x: -data["players"][x]["v"][last])
+    dec = theme["decimals"]
+    shown = lambda v: round(v, dec) if dec else int(round(v))  # 累計は同数の並べ用の端数を落として整数
     meta = {
+        "theme": {"id": theme_id, **{k: theme[k] for k in ("title", "subtitle", "unit", "decimals", "bar_unit", "agg",
+                                                         "caption_title", "caption_note", "question")}},
+        "outro": outro_text(data["players"][order[0]]),
         "season": gl["season"],
         "opening": opening,
         "display_start": data["dates"][0],
@@ -275,12 +360,12 @@ def build(state_dir, today_et=None, force=False, use_wikidata=True):
         "names_missing": missing,
         "names_source": how,
         "leaders_final": [{"en": data["players"][p]["en"], "ja": data["players"][p]["ja"],
-                           "team": data["players"][p]["team"], "ppg": data["players"][p]["v"][last]} for p in order[:10]],
+                           "team": data["players"][p]["team"], "value": shown(data["players"][p]["v"][last])} for p in order[:10]],
         "built_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
     }
     json.dump(data, open(os.path.join(SRC, "race-data-v2.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(meta, open(os.path.join(SRC, "race-meta.json"), "w"), ensure_ascii=False, indent=1)
-    log(f"データ: {meta['display_start']}〜{through}（{meta['days']}日・{meta['players']}人）・"
+    log(f"テーマ {theme_id}（{theme['title']}）・データ: {meta['display_start']}〜{through}（{meta['days']}日・{meta['players']}人）・"
         f"名前 {how}・未登録 {missing}")
     return meta
 
@@ -289,6 +374,7 @@ if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--state-dir", required=True)
+    ap.add_argument("--theme", default="ppg")
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
-    print(json.dumps(build(a.state_dir, force=a.force), ensure_ascii=False, indent=1))
+    print(json.dumps(build(a.state_dir, a.theme, force=a.force), ensure_ascii=False, indent=1))

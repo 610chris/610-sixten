@@ -33,7 +33,7 @@ FACE_W = 0.9                # 顔の枠の幅＝高さ×これ（YuNet の枠は
 ZOOM_END = 1.06             # RaceVideo の背景の拡大（1→1.06・頭の位置が中心）
 # 文字・棒・ロゴの範囲（画面px・x0,y0,x1,y1）。文字だけの書き出し（RACE_LAYER=text）900フレームの和を実測し14px足した。
 # 主役の顔も主役以外の顔もここに入れない。y1452〜1583 は出典（写真のクレジット行が増える分も含む）
-TEXT_RECTS = (
+TEXT_RECTS_BASE = (
     (421, 152, 659, 205),    # RANKING（実測 435-645 × 166-191）
     (274, 227, 804, 360),    # 見出し2行（実測 288-790 × 241-346）
     (354, 374, 729, 501),    # 日付（実測 368-715 × 388-487）
@@ -41,6 +41,7 @@ TEXT_RECTS = (
     (46, 588, 1041, 1468),   # 表・棒・数字・締めの文字・ロゴ（実測 65-1027 × 602-1454。棒は日によって伸びるので右端は広め）
     (46, 1452, 1034, 1583),  # 出典（実測 211-869 × 1494-1569＋写真の行）
 )
+TEXT_RECTS = TEXT_RECTS_BASE  # build() がテーマの見出しの長さで [1] を広げる
 # 頭を置く候補（画面px）。右上（今まで）→右上の上下→左上。主役の顔は TEXT_RECTS に入らない所だけ使う
 ANCHORS = [(925, 335), (925, 310), (925, 290), (945, 335), (905, 335), (925, 270), (940, 250),
            (155, 335), (155, 310), (155, 290), (135, 335), (175, 335), (155, 270), (140, 250)]
@@ -264,8 +265,31 @@ def pick(name, team, used):
     return None, None
 
 
+def _text_w(text, px):
+    """1行の幅の見積もり（画面px）。全角=1字、半角=0.56字（得点の見出し9字＝504px が実測 502px と合う）"""
+    return sum(0.56 if ord(ch) < 0x2000 else 1.0 for ch in text) * px
+
+
+def header_rect(meta_path=os.path.join(VIDEO, "src", "race-meta.json")):
+    """見出し2行の範囲。テーマで見出しの長さが変わるので、得点（実測 288-790）より広い時だけ横に広げる"""
+    x0, y0, x1, y1 = TEXT_RECTS_BASE[1]
+    try:
+        m = json.load(open(meta_path, encoding="utf-8"))
+        th = m.get("theme") or {}
+        w = max(_text_w(th.get("title", ""), 56), _text_w(f"{m['season']} NBA・{th.get('subtitle', '')}", 28))
+    except (OSError, KeyError, ValueError):
+        return TEXT_RECTS_BASE[1]
+    if w <= 504:  # 得点の見出し（9字＝504px）以下なら今までの実測の範囲のまま
+        return TEXT_RECTS_BASE[1]
+    half = w / 2 + 14 + 10  # 実測に足した14px＋見積もりの誤差10px
+    return (min(x0, int(540 - half)), y0, max(x1, int(540 + half)), y1)
+
+
 def build(cuts, used=None):
     """cuts: race_cuts.ts の出力の cuts（1位の選手の順）→ (photos, 記録)。最初の1位が取れなければ (None, 記録)"""
+    global TEXT_RECTS
+    TEXT_RECTS = (TEXT_RECTS_BASE[0], header_rect()) + TEXT_RECTS_BASE[2:]
+    log(f"見出しの範囲 {TEXT_RECTS[1]}")
     used = used or {}
     photos, record = {}, []
     for i, c in enumerate(cuts):

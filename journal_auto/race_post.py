@@ -10,7 +10,6 @@ import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-QUESTION = "今季のスコアリング王は誰だと思う？"
 TAGS = ["#sixten", "#バスケ", "#basketball", "#NBA", "#バスケ好きと繋がりたい"]  # ig_queue の NBA と同じ・5個
 
 
@@ -30,7 +29,7 @@ def facts(data, meta):
 
     name = lambda pid: P[pid]["ja"] or P[pid]["en"]
     now = ranking(last)
-    out = {"leader": name(now[0]), "leader_ppg": P[now[0]]["v"][last], "gap": P[now[0]]["v"][last] - P[now[1]]["v"][last],
+    out = {"leader": name(now[0]), "leader_value": P[now[0]]["v"][last], "gap": P[now[0]]["v"][last] - P[now[1]]["v"][last],
            "second": name(now[1])}
     # 1週間前（最終日の7日前以前で一番新しい日）
     import datetime
@@ -48,14 +47,18 @@ def facts(data, meta):
 def caption(data, meta, photo_credits):
     f = facts(data, meta)
     d = md(meta["data_through"])
-    lines = [f"【得点ランキング推移】{d}時点の1位は{f['leader']}（{f['leader_ppg']:.1f}点）", ""]
-    pts = [f"・1位{f['leader']}、2位{f['second']}との差は{f['gap']:.1f}点"]
+    th = meta["theme"]
+    num = lambda v: f"{v:.{th['decimals']}f}" if th["decimals"] else f"{int(round(v))}"  # 累計は同数用の端数を落とす
+    lines = [f"【{th['caption_title']}】{d}時点の1位は{f['leader']}（{num(f['leader_value'])}{th['unit']}）", ""]
+    gap = num(f["gap"])
+    pts = [f"・1位{f['leader']}、2位{f['second']}との差は{gap}{th['unit']}" if float(gap) > 0
+           else f"・1位{f['leader']}と2位{f['second']}は同じ{num(f['leader_value'])}{th['unit']}"]
     if f.get("riser"):
         r = f["riser"]
         pts.append(f"・この1週間で一番順位を上げたのは{r['name']}（{r['from']}位→{r['to']}位）")
-    pts.append(f"・{meta['season']}シーズン開幕{md(meta['opening'])}からの1試合平均得点（規定到達者のみ）")
+    pts.append(f"・{meta['season']}シーズン開幕{md(meta['opening'])}からの{th['caption_note']}")
     lines += pts + [""]
-    lines += [f"💬 {QUESTION}", "👇 コメントで教えて！", ""]
+    lines += [f"💬 {th['question']}", "👇 コメントで教えて！", ""]
     lines.append("👉 最新のバスケニュースは @sixten をフォローしてチェック")
     lines.append("")
     lines.append(f"出典: ESPN（現地{d}までの試合）")

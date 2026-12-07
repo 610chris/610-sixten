@@ -26,7 +26,8 @@ import raceMeta from "./race-meta.json";
 import racePhotos from "./race-photos.json";
 
 /**
- * 推移型（得点ランキングのバーチャートレース）v2。
+ * 推移型（ランキングのバーチャートレース）v2。見出し・副題・小数桁・締めの1行はテーマ設定（race-meta.json の theme / outro・
+ * journal_auto/race_config.json の themes から race_data.py が書く）から読む。デザイン・動き・音は全テーマ共通。
  * 仕様: 案件 out/5_動きとデザイン仕様.md（D章）。動きの計算は race-sim.ts。
  * 0〜0.5秒 冒頭 / 0.5〜25秒 日付を線形に進める / 25〜28秒 最終順位 / 28〜30秒 締め
  */
@@ -61,7 +62,18 @@ const PHOTO_SCALE = 1;
 /** 写真が無い選手の切替は飛ばす（直前の写真を出したまま） */
 const CUTS = PHOTO_CUTS.filter((c) => c.pid && PHOTOS[PLAYERS[c.pid].en]);
 /** 実際に出る写真のクレジットだけ並べる */
-const META = raceMeta as unknown as { season: string; opening: string; display_start: string };
+const META = raceMeta as unknown as {
+  season: string;
+  opening: string;
+  display_start: string;
+  theme?: { id: string; title: string; subtitle: string; unit: string; decimals: number; bar_unit?: boolean };
+  outro?: string;
+};
+/** テーマ（theme が無い古い meta は今までの得点のまま） */
+const THEME = META.theme ?? { id: "ppg", title: "得点ランキング推移", subtitle: "1試合平均得点 TOP10", unit: "点", decimals: 1, bar_unit: false };
+const OUTRO = META.outro ?? "ドンチッチを止めるのは誰？";
+/** 棒の横の数字。累計（小数0桁）は同数の並べ用の端数があるので四捨五入して整数 */
+const fmtValue = (v: number) => v.toFixed(THEME.decimals) + (THEME.bar_unit ? THEME.unit : "");
 
 /** A版の効果音: 行き先の段が上へ変わるフレーム（デモ dump_swaps_v7.ts と同じ数え方）を
  *  6f以内は1回にまとめ・10f以上あけて「ポッ」（race_tick.wav・ピーク -12dBFS で書き出し済み）を鳴らす */
@@ -192,9 +204,9 @@ export const RaceVideo: React.FC<{ layer?: string }> = ({ layer = "all" }) => {
       <div style={{ opacity: chartOp, textShadow: "0 2px 10px rgba(0,0,0,0.75)" }}>
         {/* 見出し（中央揃え・顔 x≧845 にかからない） */}
         <div style={{ position: "absolute", left: 0, right: 0, top: 236, textAlign: "center", textShadow: "0 2px 12px rgba(0,0,0,0.6)" }}>
-          <div style={{ fontSize: 56, fontWeight: 900, lineHeight: 1.1 }}>得点ランキング推移</div>
+          <div style={{ fontSize: 56, fontWeight: 900, lineHeight: 1.1 }}>{THEME.title}</div>
           <div style={{ marginTop: 14, fontSize: 28, fontWeight: 500, opacity: 0.85 }}>
-            {META.season} NBA・1試合平均得点 TOP10
+            {META.season} NBA・{THEME.subtitle}
           </div>
         </div>
 
@@ -330,7 +342,7 @@ export const RaceVideo: React.FC<{ layer?: string }> = ({ layer = "all" }) => {
                       fontVariantNumeric: "tabular-nums",
                     }}
                   >
-                    {v.toFixed(1)}
+                    {fmtValue(v)}
                   </span>
                 </div>
               </div>
@@ -357,7 +369,7 @@ export const RaceVideo: React.FC<{ layer?: string }> = ({ layer = "all" }) => {
           >
             <div style={{ width: 180, height: 6, background: W, marginBottom: 26 }} />
             <div style={{ fontSize: 68, fontWeight: 900, lineHeight: 1.3, textAlign: "center" }}>
-              ドンチッチを止めるのは誰？
+              {OUTRO}
             </div>
           </div>
         </AbsoluteFill>
