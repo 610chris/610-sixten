@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1337-jordan-tatum-5-metallic-silver-rio-teal.html",
+    cat: "KICKS",
+    title: "Jordan Tatum 5「Metallic Silver/Rio Teal」が12月10日発売 —— ジェイソン・テイタムの最新シグネチャーに新色",
+    excerpt: "ジェイソン・テイタムの5代目シグネチャー「Jordan Tatum 5」に、新色「Metallic Silver/Rio Teal」(品番IO1746-004)が2026年12月10日に発売される。Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1336-michael-jordan-20million-legacy-fund.html",
     cat: "NBA",
     title: "マイケル・ジョーダン、NBA退役選手支援基金に2000万ドル寄付 —— 新プログラム「ジョーダン・アシスト」始動",
