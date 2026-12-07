@@ -29,6 +29,16 @@ END_AFTER = 1.20    # 通過からこれだけ後で切る（見本: p2 0.43秒�
 END_MAX = 2.50      # 場面を2秒にするために延ばすのはここまで（次のプレーに入らないため）
 ANGLE_NG = 0.50    # eval_v2（正解20場面）: 引き/真上の正解は 0.514・0.75・0.91、よいアングルは最大 0.456
 ANGLE_OK = 0.47    # 0.47〜0.50 は判定不可（＝使わない）。境目が近いので場面が増えたら測り直す
+# 決まる瞬間のアングル（#36d-1・2026-12-07）: 場面全体の平均だけだと、寄り/背中のコマが多い場面で
+# 「上からの引きの中継で決まる」場面を通してしまった（1295 s7・s18、check_visual_scorebar_1295 R1）。
+# 枠の中の最後の通過の PASS_PRE 秒前〜PASS_POST 秒後を PASS_STEP 秒おきに測る（out/detect/pass_window_exp.json）。
+#   ① 決まる瞬間の平均 ≥ ANGLE_PASS_NG → ❌（eval_v5 23場面: 正解側の最大 0.444 wemby seg1／引きの 1295 s7 0.546・s18 0.553・1322 s17 0.805。
+#      アングル 23/23・通過 17/17）
+#   ② 決まる瞬間の平均 ≥ WIDE_PASS_NG かつ 通過時のリングの横幅が枠の高さの WIDE_HOOP_W 未満 → ❌（遠くの引きの中継）
+#      （1295 s7 0.068・s18 0.072。正解側でリングが小さいのは wemby seg3 0.077 だけで、その CLIP は 0.02）
+PASS_PRE, PASS_POST, PASS_STEP = 0.25, 0.75, 0.25
+ANGLE_PASS_NG = float(os.environ.get("SCORE_ANGLE_PASS_NG", "0.50"))
+WIDE_PASS_NG, WIDE_HOOP_W = 0.35, 0.10
 
 POS = ["a low angle photo looking up at a basketball player at the hoop",
        "a courtside floor-level photo of basketball players",
@@ -144,11 +154,13 @@ def _smooth_hoop(tr, i, win=3):
     return tuple(float(np.median([h[j] for h in hs])) for j in range(4))
 
 
-def ring_passes(tr, crop=None):
+def ring_passes(tr, crop=None, last=False):
     """ボールがリングの上 → リングの中/下（横幅の内側）へ動いた時刻のリスト。
-    crop=(x, cw) を渡すと、その縦の枠の中でリングが見えている通過だけを返す（R7「画面に見える」）"""
+    crop=(x, cw) を渡すと、その縦の枠の中でリングが見えている通過だけを返す（R7「画面に見える」）。
+    1.5秒以内に続く通過は同じシュートとして1回に数える。last=True なら各シュートの最後の通過の時刻を返す
+    （スローの中でリングの上で一度沈んでから決まる場面＝1322 TikTok で、最初の時刻だと決まる前で切れたため）"""
     above = None   # 直前に「リングの上」にいた時刻
-    passes = []
+    passes, lasts = [], []
     for i, fr in enumerate(tr):
         h = _smooth_hoop(tr, i)
         if h is None or not fr["balls"]:
@@ -167,11 +179,24 @@ def ring_passes(tr, crop=None):
                 break
             if above is not None and bcy > y1 + 0.45 * hh and abs(bcx - hcx) < 0.45 * hw \
                     and fr["t"] - above <= 3.0:
-                if not passes or fr["t"] - passes[-1] > 1.5:   # 同じシュートの続き（ネットの中→下）は1回
+                if not passes or fr["t"] - lasts[-1] > 1.5:   # 同じシュートの続き（ネットの中→下）は1回
                     passes.append(fr["t"])
+                    lasts.append(fr["t"])
+                else:
+                    lasts[-1] = fr["t"]
                 above = None
                 break
-    return passes
+    return lasts if last else passes
+
+
+def hoop_size_at(tr, t, crop_h):
+    """時刻 t（通過）のリングの横幅（前後のコマの中央値）を、切り出す枠の高さに対する割合で返す。
+    上からの引きの中継はリングが小さく映る（1295 s18: CLIP では見分けられなかった）"""
+    if t is None or not tr:
+        return None
+    k = min(range(len(tr)), key=lambda i: abs(tr[i]["t"] - t))
+    h = _smooth_hoop(tr, k)
+    return round((h[2] - h[0]) / crop_h, 4) if h else None
 
 
 def hoop_seen(tr):
@@ -179,31 +204,51 @@ def hoop_seen(tr):
 
 
 # ---------------- アングル ----------------
-def angle_ng(path, a, b, cx, step=0.5):
-    """縦の枠（cx 中心）を step 秒おきに CLIP に当て、真上・引き側の確率の平均と各コマの値を返す"""
+def clip_ng(fr):
+    """1コマ（切り出し済み）の 真上・引き側の確率"""
     import cv2, torch
     from PIL import Image
     model, pre, tf = _clip()
-    vals = []
-    for t, fr in _frames(path, a, b, step):
-        h, w = fr.shape[:2]
-        if w > h:
-            x, cw = crop_box(w, h, cx)
-            fr = fr[:, x:x + cw]
-        im = pre(Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))).unsqueeze(0).to(_dev())
-        with torch.no_grad():
-            f = model.encode_image(im)
-            f /= f.norm(dim=-1, keepdim=True)
-            p = (100 * f @ tf.T).softmax(-1)[0].cpu().tolist()
-        vals.append(round(sum(p[len(POS):]), 3))
+    im = pre(Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))).unsqueeze(0).to(_dev())
+    with torch.no_grad():
+        f = model.encode_image(im)
+        f /= f.norm(dim=-1, keepdim=True)
+        p = (100 * f @ tf.T).softmax(-1)[0].cpu().tolist()
+    return round(sum(p[len(POS):]), 3)
+
+
+def _cut(fr, cx=None, win=None):
+    if win is not None:
+        x, y, w, h = win
+        return fr[y:y + h, x:x + w]
+    h, w = fr.shape[:2]
+    if w > h:
+        x, cw = crop_box(w, h, cx)
+        return fr[:, x:x + cw]
+    return fr
+
+
+def angle_ng(path, a, b, cx, step=0.5, win=None):
+    """縦の枠（cx 中心・または win=(x,y,w,h)）を step 秒おきに CLIP に当て、真上・引き側の確率の平均と各コマの値を返す"""
+    vals = [clip_ng(_cut(fr, cx, win)) for t, fr in _frames(path, a, b, step)]
     m = sum(vals) / len(vals) if vals else None
     return (round(m, 3) if m is not None else None), vals
 
 
-def angle_verdict(ng):
+def angle_at_pass(path, passes, a, b, cx=None, win=None):
+    """決まる瞬間（枠の中の最後の通過）の前後のアングル。通過が無ければ (None, [])"""
+    if not passes:
+        return None, []
+    t = passes[-1]
+    return angle_ng(path, max(a, t - PASS_PRE), min(b, t + PASS_POST), cx, PASS_STEP, win)
+
+
+def angle_verdict(ng, pass_ng=None, hoop_w=None):
     if ng is None:
         return None
-    if ng >= ANGLE_NG:
+    if ng >= ANGLE_NG or (pass_ng is not None and pass_ng >= ANGLE_PASS_NG):
+        return False
+    if pass_ng is not None and hoop_w is not None and pass_ng >= WIDE_PASS_NG and hoop_w < WIDE_HOOP_W:
         return False
     if ng <= ANGLE_OK:
         return True
@@ -236,7 +281,8 @@ def judge(path, a, b, cx, src_w, src_h):
             x, cw = crop_box(src_w, src_h, cx)
             inp = ring_passes(tr, (x, cw))
     seen = hoop_seen(tr)
-    r = {"passes": allp, "pass_in_crop": inp, "hoop_seen": round(seen, 2), "crop_x": x, "crop_cx": round(cx, 1)}
+    r = {"passes": allp, "pass_in_crop": inp, "hoop_seen": round(seen, 2), "crop_x": x, "crop_cx": round(cx, 1),
+         "hoop_w_pass": hoop_size_at(tr, inp[-1] if inp else None, src_h)}
     if inp:
         r["score"] = True
     elif allp:
@@ -245,10 +291,14 @@ def judge(path, a, b, cx, src_w, src_h):
         r["score"] = False       # リングは見えているのに通過なし
     else:
         r["score"] = None        # リングがほとんど見えない＝判定不可
+    if inp:   # 記録だけ。中継ハイライトの切る所は最初の通過で決める（最後の通過にすると p4 S2 が 7.43秒＝正解 5.9〜7.1 の外になった・eval_v4）
+        r["pass_last_in_crop"] = [t for t in ring_passes(tr, (x, cw), last=True)]
     r.update(end_point(inp, a, b))
     # アングルは実際に使う区間（頭〜決まった後で切る所）で測る
     ng, vals = angle_ng(path, a, r["end_at"] or b, cx)
-    r.update({"angle_ng": ng, "angle_frames": vals, "angle": angle_verdict(ng)})
+    png, pvals = angle_at_pass(path, inp, a, b, cx)
+    r.update({"angle_ng": ng, "angle_frames": vals, "angle_pass_ng": png, "angle_pass_frames": pvals,
+              "angle": angle_verdict(ng, png, r["hoop_w_pass"])})
     return r
 
 

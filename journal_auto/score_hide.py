@@ -21,7 +21,7 @@ PAD = 0.012                # バーの箱の外側に足す余白（画面の幅
 HOOP_MARGIN = 0.10         # 通過の時のリングの中心が、枠の端からこれだけ内側にあること（枠の幅・高さの割合）
 BAND_TOP, BAND_BOT = 0.20, 0.70   # バーを探す帯（判定の OCR 帯 上15%・下25% より少し広く）
 CLOCK = re.compile(r"\b\d{1,2}:\d{2}\b|\b(1ST|2ND|3RD|4TH|OT)\b|\b\d{1,2}\.\d\b")
-VER = "hide_v3"
+VER = "hide_v4"   # v4: 決まる瞬間のアングル（score_detect.angle_at_pass）
 
 
 def _hit_times(hits):
@@ -179,20 +179,7 @@ def find_window(sw, sh, bars, hoops, cx0):
 
 
 def _angle(path, a, b, win, step=0.5):
-    import cv2, torch
-    from PIL import Image
-    model, pre, tf = D._clip()
-    x, y, w, h = win
-    vals = []
-    for t, fr in D._frames(path, a, b, step):
-        im = pre(Image.fromarray(cv2.cvtColor(fr[y:y + h, x:x + w], cv2.COLOR_BGR2RGB))).unsqueeze(0).to(D._dev())
-        with torch.no_grad():
-            f = model.encode_image(im)
-            f /= f.norm(dim=-1, keepdim=True)
-            p = (100 * f @ tf.T).softmax(-1)[0].cpu().tolist()
-        vals.append(round(sum(p[len(D.POS):]), 3))
-    m = round(sum(vals) / len(vals), 3) if vals else None
-    return m, vals
+    return D.angle_ng(path, a, b, None, step, win)
 
 
 def _gfx_except(path, a, b, bars, sw, sh):
@@ -268,8 +255,9 @@ def plan(path, jd, sw, sh, trim, self_cos, sface_cos):
     inp = [p for p in D.ring_passes(tr, (x, w)) if _hy_in(p)]
     tr2 = [dict(f, hoop=f["hoop"] if f["hoop"] and x <= (f["hoop"][0] + f["hoop"][2]) / 2 <= x + w
                 and y <= (f["hoop"][1] + f["hoop"][3]) / 2 <= y + h else None) for f in tr]
-    ep = D.end_point(inp, a, b)
+    ep = D.end_point(inp, a, b)   # 中継ハイライトは最初の通過で切る（score_detect.judge と同じ・eval_v4 p4 S2）
     ng, vals = _angle(path, a, ep["end_at"] or b, (x, y, w, h))
+    png, pvals = D.angle_at_pass(path, inp, a, b, win=(x, y, w, h))
     best = -1.0
     for t, fr in D._frames(path, a, ep["end_at"] or b, 0.25):
         sub = fr[y:y + h, x:x + w].copy()
@@ -279,7 +267,9 @@ def plan(path, jd, sw, sh, trim, self_cos, sface_cos):
     gb, gm, gfx = _gfx_except(path, a, b, bars, sw, sh)
     det = {"passes": allp, "pass_in_crop": inp, "hoop_seen": round(D.hoop_seen(tr2), 2), "crop_x": x,
            "crop_cx": round(x + w / 2, 1), "score": True if inp else (None if not tr2 else False),
-           "angle_ng": ng, "angle_frames": vals, "angle": D.angle_verdict(ng), **ep}
+           "angle_ng": ng, "angle_frames": vals, "angle_pass_ng": png, "angle_pass_frames": pvals,
+           "hoop_w_pass": D.hoop_size_at(tr, inp[-1] if inp else None, h),
+           "angle": D.angle_verdict(ng, png, D.hoop_size_at(tr, inp[-1] if inp else None, h)), **ep}
     conds = {"score_through_rim": bool(inp), "ends_after_play": ep["ends_after_play"] is True,
              "angle_4types": det["angle"] is True, "self": best >= sface_cos, "other_gfx_none": not gfx}
     r.update({"detect": det, "self_cos_max": round(best, 3), "gfx_except_bar": [gb, gm, gfx], "conds": conds})
