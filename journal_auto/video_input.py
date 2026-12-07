@@ -1095,7 +1095,7 @@ def route_override(aid):
 # Mac の score_clip.py が作った記録（score_clips/<id>.json・ok=true）がある記事だけ V2（template "score2"）で作る。
 # 無い・不合格の記事は従来の写真版（クリス選択「取れない日＝今の写真版で出す」）。
 # 値は正本 journal_video/スコアリール_ルール.md と確定5本の props（BGM・ティック・ロゴ・高さ70）に合わせる。
-SCORE_CLIPS = os.path.join(HERE, "score_clips")
+SCORE_CLIPS = os.environ.get("SCORE_CLIPS_DIR") or os.path.join(HERE, "score_clips")   # 検証用に置き場所を変えられる
 SCORE_V2_BGM = "audio/kings_rising.mp3"          # R20（確定5本と同じファイル）
 SCORE_V2_TICK = "audio/count_tick_v13c.wav"      # R17（音色 C・countHit は入れない）
 SCORE_V2_LOGO = "assets/610journal-logo-white.png"  # R13（本番の白ロゴ 2650x600）

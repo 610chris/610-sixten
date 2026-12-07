@@ -106,6 +106,7 @@ def find_game(item):
                             "athlete_id": ath["id"], "jersey": ath.get("jersey"),
                             "team": me["team"]["displayName"], "opponent": opp["team"]["displayName"],
                             "opponent_name": opp["team"].get("name", ""),
+                            "abbrs": [me["team"].get("abbreviation", ""), opp["team"].get("abbreviation", "")],
                             "plays": [{"period": p["period"]["number"], "clock": p["clock"]["displayValue"],
                                        "type": p["type"]["text"], "text": p["text"]} for p in plays]}
     raise NoClip(f"ESPN で試合が見つからない（{want} {pts}点・{base}±2日）")
@@ -241,6 +242,8 @@ def motion_cx(path, shot, src_w, src_h):
 STRICT = os.environ.get("SCORE_CLIP_LENIENT") != "1"
 sys.path.insert(0, HERE)
 import score_detect  # noqa: E402  判定モデル（#38）
+import score_hide  # noqa: E402  中継スコアバーを消して使う（2026-12-07）
+HIDE = os.environ.get("SCORE_HIDE_OFF") != "1"
 DETECT = score_detect.available() and os.environ.get("SCORE_DETECT_OFF") != "1"
 JUDGE_VER = "v4"       # 判定キャッシュの版（v3: #38 で判定モデル／v4: 枠寄せ・アングル閾値 0.47/0.50）
 FACE_MODELS = os.environ.get("SCORE_FACE_MODELS", os.path.expanduser(
@@ -517,14 +520,53 @@ def pick_made(judged):
     return (best[1], best[2]) if best else (None, 0)
 
 
-def build_clip(path, shots, idx, cxs, src_w, src_h, out, ends=None):
+def self_cos(img, ref):
+    """画像（枠の中）に映る顔と本人の顔の一致の最大（cos）。顔なし・基準なしは -1"""
+    import cv2
+    det, rec = _face_models()
+    if det is None or ref is None or img.size == 0:
+        return -1.0
+    best = -1.0
+    for f in _faces(img):
+        if f[3] >= 24:
+            best = max(best, float(rec.match(ref, rec.feature(rec.alignCrop(img, f)), cv2.FaceRecognizerSF_FR_COSINE)))
+    return best
+
+
+def hide_candidate(jd):
+    """中継スコアバー（またはバーと思われる動かない輪郭）だけで落ちた場面か。他の条件は元の枠で全部 True のもの"""
+    c = jd["conds"]
+    if c.get("no_broadcast_gfx") is not False or not jd.get("use_to"):
+        return False
+    if any(v is not True for k, v in c.items() if k != "no_broadcast_gfx"):
+        return False
+    return True
+
+
+def apply_hide(jd, h):
+    """消し方 h（score_hide.plan の結果・ok）を場面の判定に当てた写しを返す"""
+    import copy
+    j = copy.deepcopy(jd)
+    j["detect_before_hide"] = j.get("detect")
+    j["detect"] = dict(h["detect"])
+    j["conds"]["no_broadcast_gfx"] = True
+    j["conds"]["angle_4types"] = h["detect"]["angle"]
+    j["conds"]["self"] = True
+    j["hide"] = {k: h[k] for k in ("method", "window", "zoom", "upscale", "fill", "bars")}
+    j["reasons"] = [x for x in j["reasons"] if not x.startswith(("中継スコアバー", "中継グラフィック"))]
+    j["reasons"].append(f"中継スコアバーを消して使う（{h['method']}）")
+    return finalize(j)
+
+
+def build_clip(path, shots, idx, cxs, src_w, src_h, out, ends=None, wins=None, fills=None):
     cw = round(src_h * 9 / 16 / 2) * 2
     parts, n = [], 0
     for k, i in enumerate(idx):
         a, b = shots[i][0] + TRIM, (ends or {}).get(i) or shots[i][1] - TRIM
-        x = int(round(cxs[i] - cw / 2))
-        parts.append(f"[0:v]trim=start={a:.3f}:end={b:.3f},setpts=PTS-STARTPTS,"
-                     f"crop={cw}:{src_h}:{x}:0,scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1[v{k}]")
+        x, y, w, h = (wins or {}).get(i) or (int(round(cxs[i] - cw / 2)), 0, cw, src_h)
+        dl = "".join(f"delogo=x={fx}:y={fy}:w={fw}:h={fh}," for fx, fy, fw, fh in (fills or {}).get(i) or [])
+        parts.append(f"[0:v]trim=start={a:.3f}:end={b:.3f},setpts=PTS-STARTPTS,{dl}"
+                     f"crop={w}:{h}:{x}:{y},scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1[v{k}]")
         n += 1
     fc = ";".join(parts) + ";" + "".join(f"[v{k}]" for k in range(n)) + f"concat=n={n}:v=1:a=0[out]"
     r = run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", path, "-filter_complex", fc,
@@ -642,32 +684,73 @@ def make(aid, work=None):
                 flags.append(not jd["ok"])
                 if jd["values"].get("scorebar_ocr"):
                     ocrlog[i] = jd["values"]["scorebar_ocr"]
+            if HIDE and DETECT:   # 中継スコアバーだけで落ちた場面: 枠をずらす/拡大する → ダメなら埋める（score_hide.py）
+                hcache = cache.setdefault("hide", {})
+                for k, jd in enumerate(judged):
+                    if not hide_candidate(jd):
+                        continue
+                    h = hcache.get(str(jd["i"]))
+                    if h is None or h.get("ver") != score_hide.VER:
+                        log(f"  s{jd['i']}: 中継スコアバーを消せるか測る")
+                        h = score_hide.plan(src, jd, sw, sh, TRIM, lambda im: self_cos(im, ref), SFACE_COS)
+                        hcache[str(jd["i"])] = h
+                        json.dump(cache, open(cache_p, "w"), ensure_ascii=False)
+                    rec.setdefault("hide_tried", {}).setdefault(c["id"], {})[str(jd["i"])] = {
+                        x: h.get(x) for x in ("ok", "method", "why", "window", "zoom", "upscale", "fill", "bars",
+                                              "bar_evidence", "self_cos_max", "gfx_except_bar", "conds")}
+                    if h.get("ok"):
+                        judged[k] = apply_hide(jd, h)
+                        flags[k] = not judged[k]["ok"]
             rec.setdefault("shots_judged", {})[c["id"]] = judged
-            if DETECT:
-                idx, tot = pick_made(judged)
-            else:
-                idx, tot = pick_shots(shots, flags)
             lidx, ltot = pick_shots(shots, [not jd["ok_lenient"] for jd in judged])
             rec.setdefault("lenient_pick", {})[c["id"]] = {
                 "idx": lidx, "sec": round(ltot, 2),
-                "note": "参考: 『判定できない』を通した場合に選ばれる場面（書き出しには使っていない）"}
-            log(f"  {c['channel']} 「{c['title']}」 {sw}x{sh} {sfps:.2f}fps {sdur:.1f}s 場面{len(shots)} "
-                f"使える場面{sum(not f for f in flags)} → 採用 {idx} {tot:.2f}s（参考・判定できないを通すと {lidx}）")
-            if not idx:
+                "note": "参考: 『判定できない』を通した場面（書き出しには使っていない）"}
+            banned = {}   # 全コマ OCR でスコアバーの文字が残った場面 → 使わない
+            for attempt in range(4):
                 if DETECT:
-                    nok = sum(1 for jd in judged if jd.get("ok"))
-                    raise NoClip(f"条件を全部満たす場面（本人照合・スコアバーなし・アングル・リング通過・決まった後で切れる・"
-                                 f"2秒以上）が {nok} 個で、合計{MIN_TOTAL}〜{MAX_TOTAL}秒にならない（判定不可は満たさない扱い）")
-                raise NoClip(f"条件を全部満たす 2秒以上の場面が続く塊（合計{MIN_TOTAL}秒以上）が無い"
-                             f"（機械で判定できない条件＝アングルの種類・得点・プレーの終わり・本人照合 は満たさない扱い）")
-            if sh < 1080:
-                raise NoClip(f"元動画が {sh}p（1080p 未満は使わない）")
-            jmap = {jd["i"]: jd for jd in judged}
-            cxs = {i: (jmap[i].get("detect") or {}).get("crop_cx") or motion_cx(src, shots[i], sw, sh) for i in idx}
-            ends = {i: jmap[i].get("use_to") for i in idx} if DETECT else None
-            clip = os.path.join(work, f"clip_{aid}.mp4")
-            build_clip(src, shots, idx, cxs, sw, sh, clip, ends)
-            frames = nb_frames(clip)
+                    idx, tot = pick_made([jd for jd in judged if jd["i"] not in banned])
+                else:
+                    idx, tot = pick_shots(shots, flags)
+                log(f"  {c['channel']} 「{c['title']}」 {sw}x{sh} {sfps:.2f}fps {sdur:.1f}s 場面{len(shots)} "
+                    f"使える場面{sum(1 for jd in judged if jd.get('ok') and jd['i'] not in banned)} → 採用 {idx} {tot:.2f}s"
+                    f"（参考・判定できないを通すと {lidx}）")
+                if not idx:
+                    if DETECT:
+                        nok = sum(1 for jd in judged if jd.get("ok") and jd["i"] not in banned)
+                        raise NoClip(f"条件を全部満たす場面（本人照合・スコアバーなし/消せる・アングル・リング通過・決まった後で切れる・"
+                                     f"2秒以上）が {nok} 個で、合計{MIN_TOTAL}〜{MAX_TOTAL}秒にならない（判定不可は満たさない扱い）"
+                                     + (f"。全コマ OCR で文字が残り外した場面 {sorted(banned)}" if banned else ""))
+                    raise NoClip(f"条件を全部満たす 2秒以上の場面が続く塊（合計{MIN_TOTAL}秒以上）が無い"
+                                 f"（機械で判定できない条件＝アングルの種類・得点・プレーの終わり・本人照合 は満たさない扱い）")
+                if sh < 1080:
+                    raise NoClip(f"元動画が {sh}p（1080p 未満は使わない）")
+                jmap = {jd["i"]: jd for jd in judged}
+                cxs = {i: (jmap[i].get("detect") or {}).get("crop_cx") or motion_cx(src, shots[i], sw, sh) for i in idx}
+                ends = {i: jmap[i].get("use_to") for i in idx} if DETECT else None
+                wins = {i: jmap[i]["hide"]["window"] for i in idx if jmap[i].get("hide")}
+                fills = {i: jmap[i]["hide"]["fill"] for i in idx if jmap[i].get("hide")}
+                clip = os.path.join(work, f"clip_{aid}.mp4")
+                build_clip(src, shots, idx, cxs, sw, sh, clip, ends, wins, fills)
+                frames = nb_frames(clip)
+                # 全コマ OCR: 時計・ピリオド・両チームの略称が1コマでも読めたら、そのコマの場面を外して選び直す
+                allocr = score_hide.ocr_all_frames(clip, work, game.get("abbrs") or [], FPS)
+                if allocr["hits"]:
+                    bounds, t0 = [], 0
+                    for i in idx:
+                        L = round(((ends or {}).get(i) or shots[i][1] - TRIM) - (shots[i][0] + TRIM), 3)
+                        bounds.append((i, round(t0 * FPS), round((t0 + L) * FPS)))
+                        t0 += L
+                    for fno, hh in allocr["hits"].items():
+                        who = next((i for i, f0, f1 in bounds if f0 <= fno < f1), idx[-1])
+                        banned.setdefault(who, []).append(f"{fno}: {'／'.join(hh)[:80]}")
+                    rec.setdefault("ocr_retry", []).append({"idx": idx, "hits": {str(k): v for k, v in allocr["hits"].items()}})
+                    log(f"  全コマ OCR で文字あり {len(allocr['hits'])}コマ → 外す場面 {sorted(banned)}")
+                    continue
+                break
+            else:
+                raise NoClip(f"全コマ OCR で文字が残る（4回選び直し）: {sorted(banned)}")
+            rec["ocr_banned"] = {str(k): v[:10] for k, v in banned.items()}
             seg = clip_segments(clip)
             fz = freeze_count(clip)
             same, dmin = min_frame_diff(clip)
@@ -676,17 +759,21 @@ def make(aid, work=None):
                 "frames": frames, "seconds": round(frames / FPS, 3),
                 "segments_sec": seg, "R6_all_ge_2s": all(x >= MIN_SHOT for x in seg),
                 "R5a_freezedetect": fz, "R5b_same_frames": same, "R5b_min_diff": round(dmin, 3),
-                "R9d_scorebar_ocr_in_used_shots": 0,
+                "R9d_scorebar_ocr_all_frames": {"frames": allocr["frames"], "hit_frames": len(allocr["hits"])},
                 "burned_text_ocr": txt,
             }
-            ok = checks["R6_all_ge_2s"] and fz == 0 and same == 0 and not txt
+            ok = checks["R6_all_ge_2s"] and fz == 0 and same == 0 and not txt and not allocr["hits"]
             rec.update({
                 "ok": ok, "clip": clip,
                 "source": {"url": f"https://www.youtube.com/watch?v={c['id']}", "channel": c["channel"],
                            "title": c["title"], "size": f"{sw}x{sh}", "fps": round(sfps, 3)},
-                "shots_used": [{"src_from": round(shots[i][0] + TRIM, 3),
+                "shots_used": [{"i": i, "src_from": round(shots[i][0] + TRIM, 3),
                                 "src_to": round((ends or {}).get(i) or shots[i][1] - TRIM, 3),
                                 "crop_cx": round(cxs[i]),
+                                "scorebar": (jmap[i].get("hide") or {}).get("method") or "なし",
+                                "window": (jmap[i].get("hide") or {}).get("window"),
+                                "zoom": (jmap[i].get("hide") or {}).get("zoom", 1.0),
+                                "fill": (jmap[i].get("hide") or {}).get("fill") or [],
                                 "ring_pass": (jmap[i].get("detect") or {}).get("pass_in_crop")} for i in idx],
                 "detect": {"on": DETECT, "model": "score_detect.py（OWLv2＋open_clip ViT-L-14）"} ,
                 "shots_all": shots, "scorebar_ocr": ocrlog, "speed": "等速（setpts の速度変更なし）",
@@ -697,6 +784,8 @@ def make(aid, work=None):
                     "シュートの外れ（リングに当たって真下に落ちる）を通過と取り違える可能性は残る",
                     "R4 元動画に入っているスローが決まる所だけか: 判定していない（自分ではスローを足さない）",
                     "R8 主役が本人か: 顔照合（SFace）。得点した選手そのものの照合ではない（同じ場面に本人の顔が映る）",
+                    "R9-d 中継スコアバーを消した場面（scorebar=shift/zoom/fill）: 消えたかは全コマ OCR（時計・ピリオド・略称）で確認。"
+                    "埋めた所（fill）の見た目の自然さは判定していない",
                 ] if DETECT else [
                     "R1 アングルの種類（下から/床/ゴール下/ファントム）: スコアバーの無いリプレイ場面を使っただけで種類は判定していない",
                     "R2/R3 プレーが終わってから切れているか: 元動画の場面の切れ目の手前で止めた（近似）",
