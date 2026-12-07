@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1339-alperen-sengun-player-of-the-week.html",
+    cat: "NBA",
+    title: "アルペラン・シェングン、西カンファレンス週間MVPに選出 —— ロケッツ3連勝、2.74のアシスト/失点比は自己最高",
+    excerpt: "NBAは12月7日、ヒューストン・ロケッツのアルペラン・シェングンを西カンファレンス週間MVP(Player of the Week)に選出したと発表した。11月30日〜12月6日の週にロケッツは3連勝し、シェングンは平均27.0得点・8.3リバウンド・8.0アシスト、FG59.3%を記録。自身3度目の受賞で、今季はNBA史上8人目となる22+9+7の平均値を記録中。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1338-franz-wagner-player-of-the-week.html",
+    cat: "NBA",
+    title: "フランツ・ワグナー、東カンファレンス週間MVPに選出 —— 敵地2連勝で2試合平均31.5得点、マジックは9戦11勝",
+    excerpt: "NBAは12月7日、オーランド・マジックのフランツ・ワグナーを東カンファレンス週間MVP(Player of the Week)に選出したと発表した。マーベリックス・キャバリアーズ戦の敵地2連勝で2試合平均31.5得点・9.5リバウンド・6.5アシストを記録。自身2度目の受賞で、マジック所属選手としてパオロ・バンケロ以来の受賞となる。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1337-jordan-tatum-5-metallic-silver-rio-teal.html",
     cat: "KICKS",
     title: "Jordan Tatum 5「Metallic Silver/Rio Teal」が12月10日発売 —— ジェイソン・テイタムの最新シグネチャーに新色",
