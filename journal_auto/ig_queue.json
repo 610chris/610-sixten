@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:01:11+09:00",
+  "updated": "2026-12-07T11:57:45+09:00",
   "items": [
     {
       "id": "134",
@@ -44804,6 +44804,144 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ブランソン、ウィザーズ戦で37得点も3点差惜敗\n\n・FG26本中15本・3P7本中3本で37得点\n・アシスト7も記録\n・ニックスは112-115で敗戦、本拠地7勝6敗\n\n💬 ブランソン37点でも負けたこの試合、どこが敗因？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Wizards vs. Knicks)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1330",
+      "slug": "1330-rui-hachimura-7points-timberwolves",
+      "category": "NBA",
+      "date": "2026-12-06",
+      "headline": "八村塁、ティンバーウルブズ戦で7得点",
+      "excerpt": "LAクリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月6日、敵地ミネアポリスでのミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に24分出場し、フィールドゴール8本中3本(3ポイント5本中1本)を沈めて7得点・リバウンド2・スティール2を記録した。クリッパーズはブランドン・イングラム(Brandon Ingram)の35得点にもかかわらず、ミネソタに104-105の1点差で惜敗した。",
+      "points": [
+        "八村は24分出場でFG8本中3本・7得点",
+        "スティール2を記録するもリバウンド2に留まる",
+        "クリッパーズはイングラムの35得点届かず104-105で惜敗"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1330-rui-hachimura-7points-timberwolves.html",
+      "hero_path": "",
+      "subject": [
+        "Rui Hachimura"
+      ],
+      "question": "この僅差の試合、何が分かれ目だった？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RUI HACHIMURA",
+        "opponent": "vs. TIMBERWOLVES",
+        "points": 7,
+        "stats": [
+          "2 REB",
+          "2 STL",
+          "3/8 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1330-1.jpg",
+        "https://sixten.jp/assets/ig/1330-2.jpg",
+        "https://sixten.jp/assets/ig/1330-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-07T11:57:31+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "八村塁、ティンバーウルブズ戦で7得点\n\n・八村は24分出場でFG8本中3本・7得点\n・スティール2を記録するもリバウンド2に留まる\n・クリッパーズはイングラムの35得点届かず104-105で惜敗\n\n💬 この僅差の試合、何が分かれ目だった？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1331",
+      "slug": "1331-brandon-ingram-35points-timberwolves",
+      "category": "NBA",
+      "date": "2026-12-06",
+      "headline": "ブランドン・イングラム、35得点で試合最多",
+      "excerpt": "LAクリッパーズ(LA Clippers)のブランドン・イングラム(Brandon Ingram)は現地時間12月6日、敵地ミネアポリスでのミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に37分出場し、フィールドゴール21本中12本・3ポイント4本中2本・フリースロー10本中9本を沈めてリバウンド4・アシスト4・ブロック2を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、クリッパーズはミネソタに104-105の1点差で惜敗した。",
+      "points": [
+        "イングラムはFG21本中12本・35得点で試合最多得点者",
+        "FT10本中9本の高確率、リバウンド4・アシスト4・ブロック2も記録",
+        "クリッパーズはミネソタに104-105の1点差で惜敗"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1331-brandon-ingram-35points-timberwolves.html",
+      "hero_path": "",
+      "subject": [
+        "Brandon Ingram"
+      ],
+      "question": "35得点でも負けた試合、イングラムは何点ならチームを勝たせられる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "BRANDON INGRAM",
+        "opponent": "vs. TIMBERWOLVES",
+        "points": 35,
+        "stats": [
+          "4 REB",
+          "4 AST",
+          "2 BLK",
+          "12/21 FG",
+          "2/4 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1331-1.jpg",
+        "https://sixten.jp/assets/ig/1331-2.jpg",
+        "https://sixten.jp/assets/ig/1331-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-07T11:57:38+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ブランドン・イングラム、35得点で試合最多\n\n・イングラムはFG21本中12本・35得点で試合最多得点者\n・FT10本中9本の高確率、リバウンド4・アシスト4・ブロック2も記録\n・クリッパーズはミネソタに104-105の1点差で惜敗\n\n💬 35得点でも負けた試合、イングラムは何点ならチームを勝たせられる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1332",
+      "slug": "1332-luka-doncic-27points-thunder",
+      "category": "NBA",
+      "date": "2026-12-06",
+      "headline": "ルカ・ドンチッチ、サンダー戦で27得点",
+      "excerpt": "ロサンゼルス・レイカーズ(Los Angeles Lakers)のルカ・ドンチッチ(Luka Doncic)は現地時間12月6日、敵地オクラホマシティでのオクラホマシティ・サンダー(Oklahoma City Thunder)戦に37分出場し、フィールドゴール22本中8本・3ポイント10本中3本・フリースロー10本中8本を沈めてリバウンド10・アシスト8・スティール1を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、レイカーズは117-113でサンダーを下した。",
+      "points": [
+        "ドンチッチはリバウンド10・アシスト8・27得点で試合最多得点者",
+        "FT10本中8本、サンダーに第1Qで38点先行されるも逆転",
+        "レイカーズは117-113でサンダーを下す"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1332-luka-doncic-27points-thunder.html",
+      "hero_path": "",
+      "subject": [
+        "Luka Doncic"
+      ],
+      "question": "この逆転勝利、一番の功労者は誰？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "LUKA DONCIC",
+        "opponent": "vs. THUNDER",
+        "points": 27,
+        "stats": [
+          "10 REB",
+          "8 AST",
+          "1 STL",
+          "8/22 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1332-1.jpg",
+        "https://sixten.jp/assets/ig/1332-2.jpg",
+        "https://sixten.jp/assets/ig/1332-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-07T11:57:45+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ルカ・ドンチッチ、サンダー戦で27得点\n\n・ドンチッチはリバウンド10・アシスト8・27得点で試合最多得点者\n・FT10本中8本、サンダーに第1Qで38点先行されるも逆転\n・レイカーズは117-113でサンダーを下す\n\n💬 この逆転勝利、一番の功労者は誰？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1332-luka-doncic-27points-thunder.html",
+    cat: "NBA",
+    title: "ルカ・ドンチッチ、サンダー戦で27得点 —— レイカーズが117-113で勝利",
+    excerpt: "ロサンゼルス・レイカーズ(Los Angeles Lakers)のルカ・ドンチッチ(Luka Doncic)は現地時間12月6日、敵地オクラホマシティでのオクラホマシティ・サンダー(Oklahoma City Thunder)戦に37分出場し、フィールドゴール22本中8本・3ポイント10本中3本・フリースロー10本中8本を沈めてリバウンド10・アシスト8・スティール1を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、レイカーズは117-113でサンダーを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1331-brandon-ingram-35points-timberwolves.html",
+    cat: "NBA",
+    title: "ブランドン・イングラム、ティンバーウルブズ戦で35得点 —— クリッパーズは104-105で惜敗",
+    excerpt: "LAクリッパーズ(LA Clippers)のブランドン・イングラム(Brandon Ingram)は現地時間12月6日、敵地ミネアポリスでのミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に37分出場し、フィールドゴール21本中12本・3ポイント4本中2本・フリースロー10本中9本を沈めてリバウンド4・アシスト4・ブロック2を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、クリッパーズはミネソタに104-105の1点差で惜敗した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1330-rui-hachimura-7points-timberwolves.html",
+    cat: "NBA",
+    title: "八村塁、ティンバーウルブズ戦で7得点 —— クリッパーズは104-105で惜敗",
+    excerpt: "LAクリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月6日、敵地ミネアポリスでのミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に24分出場し、フィールドゴール8本中3本(3ポイント5本中1本)を沈めて7得点・リバウンド2・スティール2を記録した。クリッパーズはブランドン・イングラム(Brandon Ingram)の35得点にもかかわらず、ミネソタに104-105の1点差で惜敗した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1326-yokohama-excellence-sweep-fukui.html",
     cat: "JAPAN",
     title: "横浜エクセレンス、福井に連勝 —— B.LEAGUE ONE第13節、主力2人欠くも河合HC「自分達の本来のバスケットのスタイルで戦えた」",
