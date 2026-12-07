@@ -1,8 +1,141 @@
 {
- "updated_utc": "2026-12-07 00:35 UTC",
+ "updated_utc": "2026-12-07 08:52 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+   "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+   "canonical_url": "https://nuggets.com/news/nuggets-get-wire-to-wire-win-over-kings",
+   "title": "Nuggets get wire-to-wire win over Kings",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-07T05:07:14Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets got back in the win column and defeated the Sacramento Kings, 115-102. Denver never trailed on Sunday, securing their third wire-to-wire victory of the season.",
+   "facts": [
+    "The Denver Nuggets got back in the win column and defeated the Sacramento Kings, 115-102.",
+    "Nikola Jokić led the Nuggets with 30 points on 12-of-23 shooting from the field, 13 rebounds, and 10 assists.",
+    "This was the 204th triple-double of his career, and he now trails the NBA's all-time leader, Russell Westbrook, by just four triple-doubles.",
+    "Their reserves outscored Sacramento's, 51-20, thanks largely to DeMar DeRozan.",
+    "The veteran guard scored 19 points on 7-of-11 shooting from the field and 5-of-6 from the free-throw line.",
+    "Ryan Nembhard was another standout among the reserves, and he finished with 11 points on 5-of-6 shooting.",
+    "DeRozan commended Nembhard for his poise after the win, stating the five-foot-11 point guard \"plays like he's six-foot-five.\" He also told reporters he's been a fan of Nembhard's game \"for years.\""
+   ],
+   "quotes": [
+    " midrange shot and a running floater in the third quarter. DeRozan commended Nembhard for his poise after the win, stating the five-foot-11 point guard ",
+    " He also told reporters he's been a fan of Nembhard's game "
+   ]
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+   "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+   "canonical_url": "https://orlandomagic.com/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+   "title": "Another Stifling Defensive Effort Leads to Orlando Magic Winning Fourth Straight",
+   "author": "Josh Cohen",
+   "published_utc": "2026-12-07T02:43:26Z",
+   "tags": [
+    "Game Recap",
+    "Josh Cohen",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "Franz also delivers sensational fourth quarter",
+   "facts": [
+    "Franz also delivers sensational fourth quarter CLEVELAND - The Cleveland Cavaliers came into Sunday’s action averaging 48.2 points in the paint.",
+    "And the reason for that is because they only accumulated 34 points in the paint Sunday against the Orlando Magic, who continue to be amongst the best at defending the paint.",
+    "That stat, along with Franz Wagner delivering a spectacular all-around performance, led to the Magic winning their fourth straight – all on the road – in a 118-105 victory at Rocket Arena.",
+    "Since Nov. 10, Orlando ranks No. 1 in opponent points in the paint.",
+    "Wagner was the catalyst in that, scoring 21 of his game-high 37 points in that final frame and also finishing with seven rebounds and seven assists.",
+    "It was his sixth game this season with 30-plus points, five-plus rebounds and five-plus assists.",
+    "He’s now the first player in franchise history with multiple 20-plus-point fourth quarters in the same season.",
+    "He had 21 also in Orlando’s win in New York on Oct. 25."
+   ],
+   "quotes": [
+    "Wendell (Carter), first and foremost, the way he’s playing defensively, leading the charge there,",
+    "Just continue to make the right play,",
+    "Obviously, as the game goes on you kind of know what to expect from the defense. That helps sometimes a little bit. Just continue to be aggressive, try to get to my spot and make the right play."
+   ]
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/opposing-defenses-have-made-a-habit-of-zeroing-in-on-irving",
+   "url": "https://www.nba.com/mavs/news/opposing-defenses-have-made-a-habit-of-zeroing-in-on-irving",
+   "canonical_url": "https://mavs.com/mavs/news/opposing-defenses-have-made-a-habit-of-zeroing-in-on-irving",
+   "title": "Opposing defenses have made a habit of zeroing in on Irving",
+   "author": "Eddie Sefko",
+   "published_utc": "2026-12-07T01:59:17Z",
+   "tags": [],
+   "summary": "The Mavericks have two major offensive forces in their arsenal, Cooper Flagg and Kyrie Irving.",
+   "facts": [
+    "That, as the first 22 games have shown, is usually Kyrie Irving.",
+    "At least, not this early in the season, Dusty May said on the team’s recent three-game trip when they went 3-0.",
+    "Since their return home, they are 0-3 and defenses have occasionally backed off of jumping Irving as their primary defensive scheme.",
+    "He’s averaged 20.3 points and 4.9 assists and has played 18 of the Mavericks’ 22 games.",
+    "The Mavericks then will pick up the schedule on Dec. 14 against Milwaukee at AAC.",
+    "That means this will end up being a five-game home stand spanning 15 days.",
+    "The Mavericks also will play 42 home games during the regular season and 40 road games.",
+    "In the 2024-25 season, the Mavericks played 40 home games and 42 on the road because of a similar circumstance regarding NBA Cup games."
+   ],
+   "quotes": [
+    "He’s generated some real quality possessions for us,",
+    "That would make his life a little easier.",
+    "We continue to search and we actually felt like we did it a few times and the ball found certain guys for open shots,",
+    "When they don’t go in, you question what you did. But we’re searching for different ways to get him space and more distractions off the ball where he can create."
+   ]
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "quotes",
+   "key": "https://www.nba.com/jazz/news/utah-jazz-136-milwaukee-bucks-109-key-takeaways",
+   "url": "https://www.nba.com/jazz/news/utah-jazz-136-milwaukee-bucks-109-key-takeaways",
+   "canonical_url": "https://utahjazz.com/news/utah-jazz-136-milwaukee-bucks-109-key-takeaways",
+   "title": "Utah Jazz 136, Milwaukee Bucks 109: Key Takeaways",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-12-07T01:02:11Z",
+   "tags": [
+    "Ace Bailey",
+    "Isaiah Collier",
+    "Jaxson Hayes",
+    "Utah Jazz",
+    "Will Hardy"
+   ],
+   "summary": "A return home to the Delta Center came with a bounceback performance for the Utah Jazz.",
+   "facts": [
+    "A return home to the Delta Center came with a bounceback performance for the Utah Jazz.",
+    "After an uneven opening quarter, the Jazz wrestled away control of the game and secured a 136-109 victory.",
+    "The 136 points set a new season-high for Utah.",
+    "Ace Bailey led Utah with 23 points (10-of-17 shooting) while also serving as the team's primary option against Tyler Herro.",
+    "Milwaukee relied on the long ball to fuel most of its offense during the first 12 minutes, with the visitors shooting 6-of-12 from deep.",
+    "Herro led the charge with 14 points on 4-of-5 shooting from downtown.",
+    "When the Jazz weren’t turning it over (six in the frame), they generated quality looks and shot 50 percent from the field.",
+    "After one, the Bucks held a 32-30 lead."
+   ],
+   "quotes": [
+    "That was a really good overall performance by the guys,",
+    "I thought our tempo offensively was way better. The ball was moving and everybody did a good job of making simple reads.",
+    "He changed the game tonight. His tempo with the ball, his ball movement, getting us easy looks… He finished with 11 points and five assists, but his impact was much greater than that."
+   ]
+  },
   {
    "source": "LAC 公式（nba.com）",
    "team": "LAC",
@@ -850,107 +983,6 @@
     "Adem Bona and Justin Edwards added 14 points each, season highs for both players, while Bona contributed a career-high-tying 15 rebounds for his first double-double of the season."
    ],
    "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "quotes",
-   "key": "https://www.nba.com/jazz/news/utah-jazz-fall-short-in-loss-to-trail-blazers-key-takeaways",
-   "url": "https://www.nba.com/jazz/news/utah-jazz-fall-short-in-loss-to-trail-blazers-key-takeaways",
-   "canonical_url": "https://utahjazz.com/news/utah-jazz-fall-short-in-loss-to-trail-blazers-key-takeaways",
-   "title": "Utah Jazz Fall Short in Loss to Trail Blazers: Key Takeaways",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-04T05:58:39Z",
-   "tags": [
-    "Cam Thomas",
-    "Darryn Peterson",
-    "Jaxson Hayes",
-    "Utah Jazz",
-    "Will Hardy"
-   ],
-   "summary": "On some nights, the old adage of the NBA being a make-or-miss league can ring true.",
-   "facts": [
-    "As the Utah Jazz ended their brief road trip Thursday night against the Portland Trail Blazers, the visitors provided stingy defense and benefitted from ice-cold shooting from the home team during the first quarter as th…",
-    "However, Portland’s shooting fortunes reversed in subsequent quarters and the Trail Blazers controlled the possession game as they carved out a 118-109 victory.",
-    "Utah’s initial defensive activity impressed throughout the night (14 steals and nine blocks), but Portland grabbed 19 offensive rebounds and knocked down 16 threes to just eight for the Jazz.",
-    "Darryn Peterson led Utah with 22 points and six blocks in the loss.",
-    "The Trail Blazers went 3-of-24 from the field (0-of-13 from deep) and committed eight turnovers during the first 12 minutes, as the Jazz provided physical resistence on initial contests.",
-    "However, Portland did generate 11 offensive rebounds in the first frame, a key strength of Micah Nori’s squad.",
-    "Luckily for Utah, those second-chance opportunities didn’t harm them during the quarter, as the visitors built a 23-13 edge after one.",
-    "Many of those turnovers were of the live-ball variety, as the Jazz racked up 10 steals in the first half."
-   ],
-   "quotes": [
-    "The game was decided from a statistical standpoint at the 3-point line,",
-    "I think a reason for that tonight was that we didn’t do a good job of handling their pressure at the point of attack… I don’t want the team to be discouraged, that’s a good team we played.",
-    "I thought our activity defensively was tremendous,",
-    "They went 0-of-13 from three in the first quarter and I don’t want to act like all of those were perfectly defended. But our ability to navigate screens is getting better and better."
-   ]
-  },
-  {
-   "source": "MIA 公式（nba.com）",
-   "team": "MIA",
-   "team_ja": "ヒート",
-   "team_id": 1610612748,
-   "kind": "quotes",
-   "key": "https://www.nba.com/heat/news/coups-takeaways-zone-threes-mitchell-conwell-clutch-washington-dybantsa",
-   "url": "https://www.nba.com/heat/news/coups-takeaways-zone-threes-mitchell-conwell-clutch-washington-dybantsa",
-   "canonical_url": "https://heat.com/news/coups-takeaways-zone-threes-mitchell-conwell-clutch-washington-dybantsa",
-   "title": "Coup’s Takeaways: HEAT Start Cold, Close Hot As Mitchell, Conwell Finish Comeback Against Wizards",
-   "author": "Couper Moorhead",
-   "published_utc": "2026-12-04T04:32:57Z",
-   "tags": [
-    "Coups Takeaways",
-    "News",
-    "Trending"
-   ],
-   "summary": "1. The HEAT keep finding different ways to win, even if we’ve seen this script play out before.",
-   "facts": [
-    "Just about full rosters for both teams, Washington’s youth now flanked by Trae Young and Anthony Davis, and early on all eyes were on Klay Thompson as he sat one three behind Ray Allen for the No. 3 spot on the All-Time …",
-    "Naturally, then, the first play – as it often does these days – went right to Thompson, but he was off as No. 1 pick AJ Dybantsa immediately made you notice him with a handful of smooth, powerful drives.",
-    "Even with a couple missed short ones at the cup, the Wizards had absolutely nothing for Giannis Antetokounmpo or Bam Adebayo, former No. 2 pick Alex Sarr getting dusted on a number of drives and Davis unable to rotate ov…",
-    "With Adebayo finally getting Miami on the board from the arc with a corner look, he and Antetokounmpo combined for 24 of Miami’s first 28 points.",
-    "Turnovers didn’t help, but the difference was Miami hitting just 3-of-19 from deep, Washington up to 8-of-21 thanks to Johnson’s late surge.",
-    "Wizards up, 62-51, at the break, Miami’s halfcourt numbers not nearly at the level it’s been over the past month.",
-    "Pelle Larsson had to leave early in the third after rolling his ankle, and things weren’t going much better on the scoreboard, Miami suddenly down 16, until Thompson hit the three to tie Ray Allen from the right corner (…",
-    "On a night when the free-throws weren’t dropping, Antetokounmpo still found the range for a three to bring it back down to 12, but with Adebayo also missing at the line (the team was 6-of-15 at this stage) Miami wasn’t a…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-spurs-preview-emirates-nba-cup-provides-pride-money-and-prestige",
-   "url": "https://www.nba.com/mavs/news/mavericks-spurs-preview-emirates-nba-cup-provides-pride-money-and-prestige",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-spurs-preview-emirates-nba-cup-provides-pride-money-and-prestige",
-   "title": "Mavericks-Spurs preview: Emirates NBA Cup provides pride, prestige -- and money",
-   "author": "Dwain Price",
-   "published_utc": "2026-12-04T01:36:54Z",
-   "tags": [
-    "dallas mavericks",
-    "nba"
-   ],
-   "summary": "The overall importance of the Emirates NBA Cup is not lost on Dallas Mavericks coach Dusty May. The significance of it and everything that it entails, May believes, could serve as a catalyst for his program.",
-   "facts": [
-    "Each member of the championship team will receive $604,985, each player on the runner-up squad gets $241,994, while the players on the semifinals teams each will be paid $120,997, and every quarterfinals participant earn…",
-    "Players on two-way contracts will receive half of the aforementioned amounts.",
-    "And if the Mavs win that game, they’ll meet the Eastern Conference survivor in the championship game on Dec. 11 at Hinkle Fieldhouse in Indianapolis on the campus of Butler University.",
-    "And the Mavs know they have a tall task in the quarterfinals as they’re set to engage in basketball warfare against 7-4 Spurs center Victor Wembanyama.",
-    "The last time the Mavs played the Spurs, on Nov. 4 in San Antonio, Wembanyama finished with 52 points, 24 rebounds and eight blocked shots.",
-    "He was 16-of-28 from the field and 19-of-23 from the free throw line, but the Spurs only eked out a 112-111 victory.",
-    "In addition to being third in the NBA in scoring, he’s first in blocks (3.8), first in dunks (91) and fourth in rebounds (12.5).",
-    "Martin has missed the past two games after suffering a left ankle sprain a week ago."
-   ],
-   "quotes": [
-    "Obviously it’s big if we have an opportunity to play some more games and win it all,",
-    "We know that the Spurs are going to come in with a clear agenda to get revenge from last year’s Cup. They’ve said it. They lost last year, but they felt like it accelerated their growth with their you…",
-    "From everything that I’ve heard and researched, the level of intensity now in the Cup rounds is greater than the regular season and on par with playoff games,",
-    "So, we need as many playoff-type of games as we can get."
-   ]
   }
  ]
 }
