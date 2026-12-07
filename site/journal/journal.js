@@ -11,6 +11,14 @@ const ARTICLES = [
     thumb: "../assets/journal-1333-hero.jpg?v=a92a019320"
   },
   {
+    href: "1334-nikola-jokic-30points-kings.html",
+    cat: "NBA",
+    title: "ニコラ・ヨキッチ、キングス戦でトリプルダブル30得点 —— ナゲッツが115-102で勝利",
+    excerpt: "デンバー・ナゲッツ(Denver Nuggets)のニコラ・ヨキッチ(Nikola Jokic)は現地時間12月6日、本拠地でのサクラメント・キングス(Sacramento Kings)戦に35分出場し、フィールドゴール23本中12本・3ポイント7本中2本・フリースロー4本中4本を沈めてリバウンド13・アシスト10を記録し、トリプルダブルとなる30得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ナゲッツは115-102でキングスを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1332-luka-doncic-27points-thunder.html",
     cat: "NBA",
     title: "ルカ・ドンチッチ、サンダー戦で27得点 —— レイカーズが117-113で勝利",
