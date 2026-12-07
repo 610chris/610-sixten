@@ -8,7 +8,7 @@
   1. 状態を Release「race-reels」から取る（race_status.json / race_gamelog.json / race_names_ja.json / race_rookies.json）
   2. race_data.py: ESPN から直近の試合を取り直して、そのテーマで集計 → journal_video/src/race-data-v2.json, race-meta.json
   3. scripts/race_cuts.ts: この動画で1位になる選手 → race_photos.py: 写真ライブラリから背景写真
-     最初の1位の写真が無ければ作らない（status に no_photo）
+     工程41: 写真が無くても止めない（最初の1位が無理なら次に1位になる選手の写真で始める・誰も無ければ写真なしの黒背景）
   4. scripts/render_race.ts: 書き出し（BGM＋効果音。音声が無ければ失敗にする）
   5. Release に race-<テーマ>-<日付>.mp4 と race-<テーマ>-latest.mp4 を置く・status を更新
   6. 投稿は RACE_POST（GitHub のリポジトリ変数・on/off・未設定=off）が on の時。post_frequency=each_build（既定）は
@@ -212,7 +212,7 @@ def main():
     for h in status.get("photo_history", [])[-20:]:
         used[h] = used.get(h, 0) + 1
     photos, record = race_photos.build(cuts, used)
-    if photos is None:
+    if photos is None:  # 工程41から build は None を返さない（念のため残す）
         what = theme_failed(cfg, cyc, theme) if not a.theme else "（--theme 指定なので順番の状態は変えない）"
         status["last_run"] = {"at": now.isoformat(timespec="seconds"), "result": "no_photo", "theme": theme, "photos": record}
         save_state()
