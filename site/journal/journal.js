@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1333-bambitious-nara-oyodo-basketball-donation.html",
+    cat: "JAPAN",
+    title: "バンビシャス奈良、大淀町の小学校3校へバスケットボール12球を寄贈 —— パートナー企業・三木ホームとの初の相互交流事業",
+    excerpt: "B.LEAGUE所属の株式会社バンビシャス奈良は、オフィシャルパートナーである株式会社三木ホームの協力により、奈良県大淀町立の小学校3校へバスケットボール5号球を各校4球ずつ、計12球寄贈した。11月20日には大淀桜ヶ丘小学校でマスコットの「シカッチェ」が児童会に直接ボールを手渡した。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-1333-hero.jpg?v=a92a019320"
+  },
+  {
     href: "1332-luka-doncic-27points-thunder.html",
     cat: "NBA",
     title: "ルカ・ドンチッチ、サンダー戦で27得点 —— レイカーズが117-113で勝利",
