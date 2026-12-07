@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1335-austin-reaves-no2-role-lakers-doncic.html",
+    cat: "NBA",
+    title: "オースティン・リーブス、ドンチッチとのコンビでNBA最高の128.3得点/100 —— レブロン退団後のレイカーズを支える「名実ともに2番目の男」",
+    excerpt: "ロサンゼルス・レイカーズのオースティン・リーブス(Austin Reaves)とルカ・ドンチッチ(Luka Doncic)がともにコートに立つ時間、レイカーズは100ポゼンス当たり128.3得点を記録している。250分以上出場した2人組としてNBA最高の数字で、ESPN Researchの集計による。レブロン・ジェームズが退団したレイカーズで、リーブスが「名実ともに2番目の男」としての役割を担っている。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1333-bambitious-nara-oyodo-basketball-donation.html",
     cat: "JAPAN",
     title: "バンビシャス奈良、大淀町の小学校3校へバスケットボール12球を寄贈 —— パートナー企業・三木ホームとの初の相互交流事業",
