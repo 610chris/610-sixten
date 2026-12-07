@@ -21,7 +21,7 @@ PAD = 0.012                # バーの箱の外側に足す余白（画面の幅
 HOOP_MARGIN = 0.10         # 通過の時のリングの中心が、枠の端からこれだけ内側にあること（枠の幅・高さの割合）
 BAND_TOP, BAND_BOT = 0.20, 0.70   # バーを探す帯（判定の OCR 帯 上15%・下25% より少し広く）
 CLOCK = re.compile(r"\b\d{1,2}:\d{2}\b|\b(1ST|2ND|3RD|4TH|OT)\b|\b\d{1,2}\.\d\b")
-VER = "hide_v4"   # v4: 決まる瞬間のアングル（score_detect.angle_at_pass）
+VER = "hide_v5"   # v4: 決まる瞬間のアングル（score_detect.angle_at_pass）／v5: 窓とリング幅（eval_v5）
 
 
 def _hit_times(hits):

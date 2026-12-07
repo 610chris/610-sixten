@@ -1102,11 +1102,28 @@ SCORE_V2_LOGO = "assets/610journal-logo-white.png"  # R13（本番の白ロゴ 2
 SCORE_V2_LOGO_RATIO = round(2650 / 600, 4)
 
 
+SCORE_CLIP_TAG = "score-clips"   # score_clip.py REL_TAG と同じ
+
+
+def _release_get(asset, dest, tag=SCORE_CLIP_TAG):
+    """Release の添付ファイルを gh で取る（Actions は GH_TOKEN・手元は gh のログイン）。取れたら True"""
+    import subprocess
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    try:
+        r = subprocess.run(["gh", "release", "download", tag, "-p", asset, "-O", dest, "--clobber"],
+                           capture_output=True, text=True, timeout=180, cwd=ROOT)
+    except Exception:  # noqa: BLE001
+        return False
+    return r.returncode == 0 and os.path.exists(dest)
+
+
 def route_clip(item):
     """score_clips/<id>.json（ok=true）→ (public 相対の clip, コマ数, 記録)。使えなければ None"""
     if (item.get("video") or {}).get("template") != "score":
         return None
     p = os.path.join(SCORE_CLIPS, f"{item['id']}.json")
+    if not os.path.exists(p) and not os.environ.get("SCORE_CLIPS_DIR"):
+        _release_get(f"{item['id']}.json", p)   # Mac の score_clip.py --publish が置いた記録（#36d）
     if not os.path.exists(p):
         log("  V2: 試合映像の記録なし → 写真版")
         return None
@@ -1119,7 +1136,11 @@ def route_clip(item):
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     src = rec.get("clip", "")
     try:
-        if src.startswith("http"):
+        if rec.get("clip_release"):
+            cr = rec["clip_release"]
+            if not _release_get(cr["asset"], dest, cr.get("tag", SCORE_CLIP_TAG)):
+                raise RuntimeError(f"Release {cr} を取れない")
+        elif src.startswith("http"):
             with open(dest, "wb") as f:
                 f.write(http_get(src, 120))
         elif os.path.exists(src):

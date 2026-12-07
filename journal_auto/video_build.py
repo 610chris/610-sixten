@@ -93,6 +93,30 @@ def main():
         else:
             print(f"[gate] {it['id']} はリールにしない: {' / '.join(why)}")
     cand = passed
+    # 得点型（#36d）: Mac の score_clip.py が試合映像の記録を Release「score-clips」に置くまで、作られて
+    # SCORE_CLIP_WAIT_H 時間は作らずに待つ（待つ間に写真版で出してしまわない）。過ぎたら記録が無くても写真版で作る。
+    # Mac は置いた後に video-build.yml を ids 指定で起動する。0 なら待たない（従来どおり）。
+    wait_h = float(os.environ.get("SCORE_CLIP_WAIT_H", "26"))
+    if wait_h > 0 and not want:
+        have = None
+        keep = []
+        now = datetime.now(JST)
+        for it in cand:
+            if (it.get("video") or {}).get("template") == "score":
+                if have is None:
+                    r = gh("release", "view", video_input.SCORE_CLIP_TAG, "--json", "assets", "-q", ".assets[].name",
+                           check=False)
+                    have = set(r.stdout.split()) if r.returncode == 0 else set()
+                local = os.path.exists(os.path.join(video_input.SCORE_CLIPS, f"{it['id']}.json"))
+                try:
+                    age_h = (now - datetime.fromisoformat(it["created"])).total_seconds() / 3600
+                except (KeyError, ValueError):
+                    age_h = wait_h
+                if not local and f"{it['id']}.json" not in have and age_h < wait_h:
+                    print(f"[score] {it['id']} は試合映像の記録待ち（{age_h:.1f}/{wait_h:g} 時間）→ 今回は作らない")
+                    continue
+            keep.append(it)
+        cand = keep
     todo = cand[:limit]
     if len(cand) > len(todo):
         rest = [it["id"] for it in cand[len(todo):]]

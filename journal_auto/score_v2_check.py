@@ -68,11 +68,39 @@ def same_frames(path):
     return int((d < 0.3).sum()), round(float(d.min()), 3)
 
 
+def _gray_frames(path, a, b):
+    import numpy as np
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{max(a, 0):.3f}", "-to", f"{b:.3f}",
+                        "-i", path, "-vf", "scale=192:108,format=gray", "-f", "rawvideo", "-"], capture_output=True)
+    fr = np.frombuffer(r.stdout, np.uint8)
+    n = fr.size // (192 * 108)
+    return fr[: n * 192 * 108].reshape(n, 108, 192).astype(np.float32)
+
+
+def is_flash(path, t):
+    """切れ目 t がカメラのフラッシュ（数コマだけ画面全体が明るくなり、同じ絵に戻る）か。
+    1322 TikTok（0.5倍）で観客のフラッシュ 2か所を切れ目と拾った（maker_alt1322 §4）ため 2026-12-07 追加。
+    条件: 切れ目の直前のコマより平均の明るさが 35 以上上がるコマがあり、0.25秒以内に明るさが直前±15 に戻り、
+    戻ったコマと直前のコマの差（平均の絶対差）が 30 未満（同じカメラの続き）"""
+    fr = _gray_frames(path, t - 0.20, t + 0.35)   # 明るくなる所・戻る所のどちらで拾われても入る幅
+    if len(fr) < 4:
+        return False
+    m = fr.mean(axis=(1, 2))
+    k0 = next((i for i in range(len(m)) if i + 1 < len(m) and m[i + 1] - m[i] >= 35), None)
+    if k0 is None:
+        return False
+    for k in range(k0 + 2, len(m)):
+        if abs(m[k] - m[k0]) <= 15:
+            return float(abs(fr[k] - fr[k0]).mean()) < 30
+    return False
+
+
 def segments(path):
     dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path]).stdout)
     r = run(["ffmpeg", "-hide_banner", "-i", path, "-vf", "scale=480:-2,select='gt(scene,0.12)',showinfo",
              "-an", "-f", "null", "-"])
-    cuts = [0.0] + [float(t) for t in re.findall(r"pts_time:([\d.]+)", r.stderr) if float(t) > 0.05] + [dur]
+    ts = [float(t) for t in re.findall(r"pts_time:([\d.]+)", r.stderr) if float(t) > 0.05]
+    cuts = [0.0] + [t for t in ts if not is_flash(path, t)] + [dur]
     return [round(b - a, 3) for a, b in zip(cuts, cuts[1:]) if b - a > 0.05]
 
 

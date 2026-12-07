@@ -32,7 +32,9 @@ import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-QUEUE = os.path.join(HERE, "ig_queue.json")
+# Mac の定期実行（reels_sync_local.sh）は手元の checkout が古いことがあるので、origin/main の ig_queue.json を
+# 書き出して SCORE_CLIP_QUEUE で渡す
+QUEUE = os.environ.get("SCORE_CLIP_QUEUE") or os.path.join(HERE, "ig_queue.json")
 OUT_DIR = os.path.join(HERE, "score_clips")
 API = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
 UA = "curl/8.4.0"  # score_scan.py と同じ（ESPN は Mozilla 系 UA に 403 を返すことがある）
@@ -105,6 +107,8 @@ def find_game(item):
                     return {"event": ev["id"], "date_et": day.isoformat(), "player": ath["displayName"],
                             "athlete_id": ath["id"], "jersey": ath.get("jersey"),
                             "team": me["team"]["displayName"], "opponent": opp["team"]["displayName"],
+                            "team_id": me["team"]["id"], "start": comp.get("date") or ev.get("date"),
+                            "team_name": me["team"].get("name", ""),
                             "opponent_name": opp["team"].get("name", ""),
                             "abbrs": [me["team"].get("abbreviation", ""), opp["team"].get("abbreviation", "")],
                             "plays": [{"period": p["period"]["number"], "clock": p["clock"]["displayValue"],
@@ -243,9 +247,11 @@ STRICT = os.environ.get("SCORE_CLIP_LENIENT") != "1"
 sys.path.insert(0, HERE)
 import score_detect  # noqa: E402  判定モデル（#38）
 import score_hide  # noqa: E402  中継スコアバーを消して使う（2026-12-07）
+import score_alt  # noqa: E402  公式 TikTok / Shorts の単発（#36d）
 HIDE = os.environ.get("SCORE_HIDE_OFF") != "1"
 DETECT = score_detect.available() and os.environ.get("SCORE_DETECT_OFF") != "1"
-JUDGE_VER = "v4"       # 判定キャッシュの版（v3: #38 で判定モデル／v4: 枠寄せ・アングル閾値 0.47/0.50）
+ALT = os.environ.get("SCORE_ALT_OFF") != "1"   # #36d 公式 TikTok / Shorts の単発（score_alt.py）
+JUDGE_VER = "v6"       # 判定キャッシュの版（v3: #38 で判定モデル／v4: 枠寄せ・アングル閾値 0.47/0.50／v5: 決まる瞬間のアングル／v6: 決まる瞬間 0.25秒前〜0.75秒後・リング幅）
 FACE_MODELS = os.environ.get("SCORE_FACE_MODELS", os.path.expanduser(
     "~/Desktop/my-ai-agent/.claude/skills/video-analysis/models"))
 SFACE_COS = 0.363      # OpenCV SFace の公式の一致の線（cosine）
@@ -413,7 +419,8 @@ def judge_shot(path, shot, ref, work, tag, rep_png=None, src_wh=None):
     else:
         c["angle_4types"] = det_r["angle"]
         if det_r["angle"] is False:
-            j["reasons"].append(f"アングル: 上からの引き/真上（CLIP の真上・引き側 {det_r['angle_ng']} ≥ {score_detect.ANGLE_NG}）")
+            j["reasons"].append(f"アングル: 上からの引き/真上（CLIP の真上・引き側 場面 {det_r['angle_ng']}（≥{score_detect.ANGLE_NG}で❌）"
+                                f"・決まる瞬間 {det_r.get('angle_pass_ng')}（≥{score_detect.ANGLE_PASS_NG}で❌））")
         elif det_r["angle"] is None:
             j["reasons"].append(f"アングル: 判定不可（CLIP の真上・引き側 {det_r['angle_ng']} が {score_detect.ANGLE_OK}〜{score_detect.ANGLE_NG} の間）")
     # R8 本人照合（顔）。背番号は OCR で読めた例がないので使わない
@@ -442,7 +449,8 @@ def finalize(j):
     j.pop("use_to", None)
     det_r = j.get("detect")
     if det_r is not None:
-        det_r.update(score_detect.end_point(det_r.get("pass_in_crop") or [], a + TRIM, j["src_to"] - TRIM))
+        det_r.update(score_detect.end_point(det_r.get("pass_in_crop") or [],
+                                            a + TRIM, j["src_to"] - TRIM))
     if det_r is None:
         c["score_through_rim"] = None
         j["reasons"].append("得点（ボールがリングを通る）: 判定モデルが使えず判定できない")
@@ -599,8 +607,9 @@ def min_frame_diff(path):
 
 
 def clip_segments(path):
-    dur = probe(path)[3]
-    return [round(b - a, 3) for a, b in scene_cuts(path, dur)]
+    """場面長（カメラのフラッシュは切れ目にしない＝score_v2_check.segments と同じ）"""
+    import score_v2_check
+    return score_v2_check.segments(path)
 
 
 def burned_text(path, work, dur):
@@ -646,17 +655,29 @@ def make(aid, work=None):
     log(f"[{aid}] {game['player']} {game['date_et']} vs {game['opponent']} event {game['event']} FG成功 {len(game['plays'])}")
     if not game["plays"]:
         raise NoClip("本人の FG 成功が ESPN の記録に無い（R7 を満たせない）")
-    cands, allv = search_official(game)
-    rec["search"] = allv
-    if not cands:
-        err = NoClip("公式の本人単独ハイライト（題に名前と試合日）が見つからない")
-        err.rec = rec
-        raise err
-    last_err = None
     ref, ref_src = ref_face(game, work)
     rec["self_ref"] = ref_src if ref is not None else None
     if ref is None:
         rec["self_ref_why"] = ref_src
+    # #36d: まず NBA 公式 TikTok / YouTube Shorts の単発（見本 1322_tt_v1）。だめなら公式の本人ハイライト → 写真版
+    if ALT and DETECT:
+        try:
+            r = score_alt.make_alt(sys.modules[__name__], aid, game, work, ref)
+            rec.update(r)
+            log(f"  alt ✓ {r['source']['url']} {r['checks']['seconds']}s")
+            return rec
+        except NoClip as e:
+            rec["alt"] = getattr(e, "alt", None)
+            rec["alt_why"] = str(e)[:300]
+            log(f"  alt なし: {e}")
+    cands, allv = search_official(game)
+    rec["search"] = allv
+    if not cands:
+        err = NoClip("公式の本人単独ハイライト（題に名前と試合日）が見つからない"
+                     + (f"／単発: {rec['alt_why']}" if rec.get("alt_why") else ""))
+        err.rec = rec
+        raise err
+    last_err = None
     rep_dir = os.environ.get("SCORE_CLIP_REP_DIR")
     for c in cands[:2]:
         try:
@@ -764,7 +785,7 @@ def make(aid, work=None):
             }
             ok = checks["R6_all_ge_2s"] and fz == 0 and same == 0 and not txt and not allocr["hits"]
             rec.update({
-                "ok": ok, "clip": clip,
+                "ok": ok, "clip": os.path.abspath(clip),
                 "source": {"url": f"https://www.youtube.com/watch?v={c['id']}", "channel": c["channel"],
                            "title": c["title"], "size": f"{sw}x{sh}", "fps": round(sfps, 3)},
                 "shots_used": [{"i": i, "src_from": round(shots[i][0] + TRIM, 3),
@@ -807,15 +828,73 @@ def make(aid, work=None):
     raise err
 
 
+# ---------------- 5. Actions への渡し方（#36d・2026-12-07） ----------------
+# clip と記録は GitHub Release「score-clips」に <id>.mp4・<id>.json として置く（git には commit しない＝push で
+# 他の workflow を起こさない。video_build.py の video_status.json と同じ考え方）。
+# Actions 側は video_input.route_clip が Release から <id>.json → <id>.mp4 を取る。
+# 置いた後、その記事の動画がまだ作られていなければ video-build.yml を ids 指定で起動する（作成済みの記事は
+# video_build.py が飛ばすので二重投稿にならない）。
+REL_TAG = "score-clips"
+
+
+def gh(*args, check=False):
+    return subprocess.run(["gh", *args], capture_output=True, text=True, check=check, cwd=ROOT)
+
+
+def release_assets():
+    r = gh("release", "view", REL_TAG, "--json", "assets", "-q", ".assets[].name")
+    if r.returncode != 0:
+        return None
+    return set(r.stdout.split())
+
+
+def publish(aid, rec, path):
+    if release_assets() is None:
+        gh("release", "create", REL_TAG, "--title", "610 JOURNAL 得点リールの試合映像（score_clip.py）",
+           "--notes", "Mac の journal_auto/score_clip.py が置く背景 clip と記録。video_input.route_clip が読む。", check=True)
+    if rec.get("ok") and rec.get("clip") and os.path.exists(rec["clip"]):
+        up = os.path.join(tempfile.mkdtemp(), f"{aid}.mp4")
+        shutil.copyfile(rec["clip"], up)
+        gh("release", "upload", REL_TAG, up, "--clobber", check=True)
+        rec["clip_release"] = {"tag": REL_TAG, "asset": f"{aid}.mp4"}
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(rec, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    gh("release", "upload", REL_TAG, path, "--clobber", check=True)
+    log(f"[{aid}] Release {REL_TAG} に置いた（ok={rec.get('ok')}）")
+
+
+def pending_ids(hours):
+    """得点型で、作られて hours 時間以内・まだ Release に記録が無い記事"""
+    have = release_assets() or set()
+    now = dt.datetime.now(dt.timezone.utc)
+    ids = []
+    for it in json.load(open(QUEUE, encoding="utf-8"))["items"]:
+        if (it.get("video") or {}).get("template") != "score" or it.get("state") == "skipped":
+            continue
+        try:
+            made = dt.datetime.fromisoformat(it["created"])
+        except (KeyError, ValueError):
+            continue
+        if (now - made).total_seconds() <= hours * 3600 and f"{it['id']}.json" not in have:
+            ids.append(it["id"])
+    return ids
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("ids", nargs="+")
+    ap.add_argument("ids", nargs="*")
     ap.add_argument("--work")
     ap.add_argument("--out-dir", default=OUT_DIR)
+    ap.add_argument("--pending", type=float, default=0,
+                    help="ids の代わりに、作られてこの時間以内でまだ Release に記録の無い得点記事を全部")
+    ap.add_argument("--publish", action="store_true",
+                    help="Release「score-clips」に置き、video-build.yml を ids 指定で起動する（本番用）")
     a = ap.parse_args()
     os.makedirs(a.out_dir, exist_ok=True)
-    for aid in a.ids:
-        aid = str(aid).zfill(3)
+    ids = [str(i).zfill(3) for i in a.ids] + (pending_ids(a.pending) if a.pending else [])
+    done = []
+    for aid in ids:
         path = os.path.join(a.out_dir, f"{aid}.json")
         try:
             rec = make(aid, os.path.join(a.work, aid) if a.work else None)
@@ -823,10 +902,19 @@ def main():
             rec = dict(getattr(e, "rec", None) or {"id": aid})
             rec.update({"ok": False, "why": str(e)[:500]})
             log(f"[{aid}] clip なし → 写真版: {e}")
+        except Exception as e:  # noqa: BLE001  1本の失敗で他の記事を止めない
+            rec = {"id": aid, "ok": False, "why": f"score_clip の失敗: {type(e).__name__}: {e}"[:500]}
+            log(f"[{aid}] 失敗 → 写真版: {e}")
         with open(path, "w", encoding="utf-8") as f:
             json.dump(rec, f, ensure_ascii=False, indent=2)
             f.write("\n")
         log(f"[{aid}] → {path} ok={rec.get('ok')}")
+        if a.publish:
+            publish(aid, rec, path)
+            done.append(aid)
+    if a.publish and done:
+        r = gh("workflow", "run", "video-build.yml", "-f", f"ids={' '.join(done)}")
+        log(f"video-build.yml を起動 ids={' '.join(done)} → {'ok' if r.returncode == 0 else r.stderr.strip()[-200:]}")
 
 
 if __name__ == "__main__":
