@@ -1,0 +1,8 @@
+{
+ "_about": "推移リール（得点ランキングのバーチャートレース）の設定はここ1か所。race_reel.py が読む。投稿するかどうかのスイッチだけは GitHub のリポジトリ変数 RACE_POST（on / off・未設定=off）。build_time_jst を変えたら .github/workflows/race-reel.yml の cron も同じ時刻に直す（race_reel.py が食い違いを見つけたら止まる）。既定値はクリス未確認（工程25で仮に決めた値）",
+ "post_frequency": "weekly",
+ "post_weekday": "mon",
+ "share_to_feed": true,
+ "story": true,
+ "build_time_jst": "07:40"
+}
