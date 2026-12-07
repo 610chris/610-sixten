@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:00:37+09:00",
+  "updated": "2026-12-07T09:48:36+09:00",
   "items": [
     {
       "id": "134",
@@ -44586,6 +44586,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "シェングン、サンズ戦で35得点13リバウンド8アシスト\n\n・シェングンが25本中15本・35得点、リバウンド13・アシスト8のほぼトリプルダブル\n・2Qにロケッツが41得点で主導権、以降は守り切る\n・ロケッツは121-110で勝利、18勝5敗に\n\n💬 この試合、シェングンのMVPっぽさどう見た？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Rockets vs. Suns)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1325",
+      "slug": "1325-ace-bailey-23points-bucks",
+      "category": "NBA",
+      "date": "2026-12-07",
+      "headline": "エース・ベイリー、バックス戦で23得点",
+      "excerpt": "ユタ・ジャズ(Utah Jazz)のエース・ベイリー(Ace Bailey)は現地時間12月6日、本拠地ソルトレイクシティでのミルウォーキー・バックス(Milwaukee Bucks)戦に32分出場し、フィールドゴール17本中10本・3ポイント4本中2本・フリースロー1本中1本を沈めてリバウンド5・アシスト2・スティール1・ブロック2を記録し、23得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ジャズは136-109でバックスを下した。",
+      "points": [
+        "32分出場でFG17本中10本・3P4本中2本",
+        "リバウンド5・ブロック2、+/-は+27",
+        "ジャズが136-109で勝利、6勝18敗に"
+      ],
+      "source": "ESPN ボックススコア(Jazz vs. Bucks)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1325-ace-bailey-23points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Ace Bailey"
+      ],
+      "question": "ベイリー、このままブレイクアウトシーズンいける？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "ACE BAILEY",
+        "opponent": "vs. BUCKS",
+        "points": 23,
+        "stats": [
+          "5 REB",
+          "2 AST",
+          "2 BLK",
+          "10/17 FG",
+          "2/4 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1325-1.jpg",
+        "https://sixten.jp/assets/ig/1325-2.jpg",
+        "https://sixten.jp/assets/ig/1325-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-07T09:48:32+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "エース・ベイリー、バックス戦で23得点\n\n・32分出場でFG17本中10本・3P4本中2本\n・リバウンド5・ブロック2、+/-は+27\n・ジャズが136-109で勝利、6勝18敗に\n\n💬 ベイリー、このままブレイクアウトシーズンいける？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Jazz vs. Bucks)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
