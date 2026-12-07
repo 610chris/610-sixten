@@ -61,7 +61,6 @@ const PHOTO_SCALE = 1;
 /** 写真が無い選手の切替は飛ばす（直前の写真を出したまま） */
 const CUTS = PHOTO_CUTS.filter((c) => c.pid && PHOTOS[PLAYERS[c.pid].en]);
 /** 実際に出る写真のクレジットだけ並べる */
-const PHOTO_CREDITS = [...new Set(CUTS.map((c) => PHOTOS[PLAYERS[c.pid!].en].credit).filter(Boolean))].join("／");
 const META = raceMeta as unknown as { season: string; opening: string; display_start: string };
 
 /** A版の効果音: 行き先の段が上へ変わるフレーム（デモ dump_swaps_v7.ts と同じ数え方）を
@@ -380,26 +379,7 @@ export const RaceVideo: React.FC<{ layer?: string }> = ({ layer = "all" }) => {
         />
       ) : null}
 
-      {/* 出典・注記（4行・最下部・下端 y≒1572） */}
-      <div
-        style={{
-          position: "absolute",
-          left: 65,
-          right: 65,
-          bottom: 1920 - 1572,
-          textAlign: "center",
-          fontSize: 19,
-          fontWeight: 500,
-          lineHeight: 1.45,
-          color: SUB,
-          textShadow: "0 1px 6px rgba(0,0,0,0.8)",
-        }}
-      >
-        <div>データ: ESPN（各試合のボックススコアを集計）開幕{fmtDate(META.opening)}からの累計・現地</div>
-        <div>規定: 3試合以上かつチーム試合数の70%以上に出場した選手</div>
-        <div>表示: 全チームが3試合を終えた{fmtDate(META.display_start)}から</div>
-        {PHOTO_CREDITS ? <div>写真: {PHOTO_CREDITS}</div> : null}
-      </div>
+      {/* 出典・注記の表記はクリス指示13（2026-12-07「それいらねえ」）で削除 */}
 
       </>}
       <Bgm src="audio/bgm_race.mp3" />
