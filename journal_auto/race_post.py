@@ -3,7 +3,7 @@
 投稿の手順は reel_post.py と同じ（me/media REELS → FINISHED 待ち → media_publish → 同じ動画をストーリーにも）。
 reel_post.post_one はキュー（記事）の item を要求するので使わず、関数（token / call / wait_finished /
 thumb_offset_ms / post_story）だけ借りる。呼ぶのは race_reel.py だけ（スイッチ RACE_POST が許した時）。
-キャプションの書式は ig_queue.build_caption と同じ並び（見出し→要点3行→💬問いかけ→👉フォロー→出典・写真→タグ）。
+キャプションの書式は ig_queue.build_caption と同じ並び（見出し→要点3行→💬問いかけ→👉フォロー→写真→タグ。出典の行は入れない＝クリス指示）。
 """
 import os, sys
 
@@ -61,7 +61,6 @@ def caption(data, meta, photo_credits):
     lines += [f"💬 {th['question']}", "👇 コメントで教えて！", ""]
     lines.append("👉 最新のバスケニュースは @sixten をフォローしてチェック")
     lines.append("")
-    lines.append(f"出典: ESPN（現地{d}までの試合）")
     if photo_credits:
         lines.append("写真: " + "／".join(photo_credits))
     lines.append("")
