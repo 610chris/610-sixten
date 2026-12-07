@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1326-yokohama-excellence-sweep-fukui.html",
+    cat: "JAPAN",
+    title: "横浜エクセレンス、福井に連勝 —— B.LEAGUE ONE第13節、主力2人欠くも河合HC「自分達の本来のバスケットのスタイルで戦えた」",
+    excerpt: "横浜エクセレンスは12月5日・6日、アウェーの福井ブローウィンズ戦(B.LEAGUE ONE 2026-27シーズン第13節)でGame1を76-90、Game2を70-79で連勝した。主力のエライジャ・ウィリアムスと長谷川比源を欠く中での白星。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-1326-hero.jpg?v=ea73267d85"
+  },
+  {
     href: "1325-ace-bailey-23points-bucks.html",
     cat: "NBA",
     title: "エース・ベイリー、バックス戦で23得点 —— ジャズが136-109で勝利",
