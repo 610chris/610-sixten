@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1336-michael-jordan-20million-legacy-fund.html",
+    cat: "NBA",
+    title: "マイケル・ジョーダン、NBA退役選手支援基金に2000万ドル寄付 —— 新プログラム「ジョーダン・アシスト」始動",
+    excerpt: "マイケル・ジョーダン(Michael Jordan)は現地時間12月7日、NBAとNBA選手会(NBPA)が運営する「NBAプレーヤーズ・レガシー基金」に2000万ドルを寄付したと発表された。寄付は新プログラム「ジョーダン・アシスト」の原資となり、医療や生活面で困窮する退役選手への健康診断やメンタルヘルス支援を拡充する。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1335-austin-reaves-no2-role-lakers-doncic.html",
     cat: "NBA",
     title: "オースティン・リーブス、ドンチッチとのコンビでNBA最高の128.3得点/100 —— レブロン退団後のレイカーズを支える「名実ともに2番目の男」",
