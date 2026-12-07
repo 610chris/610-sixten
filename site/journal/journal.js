@@ -11,6 +11,30 @@ const ARTICLES = [
     thumb: "../assets/journal-1326-hero.jpg?v=ea73267d85"
   },
   {
+    href: "1329-jalen-brunson-37points-wizards.html",
+    cat: "NBA",
+    title: "ジェイレン・ブランソン、ウィザーズ戦で37得点 —— ニックスは112-115で敗戦",
+    excerpt: "ニューヨーク・ニックス(New York Knicks)のジェイレン・ブランソン(Jalen Brunson)は現地時間12月6日、本拠地ニューヨークでのワシントン・ウィザーズ(Washington Wizards)戦に38分出場し、フィールドゴール26本中15本・3ポイント7本中3本・フリースロー5本中4本を沈めてリバウンド3・アシスト7・スティール1を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者はブランソンとウィザーズのアンソニー・デイビスの2人だったが、ニックスは112-115でウィザーズに競り負けた。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1328-anthony-davis-37points-knicks.html",
+    cat: "NBA",
+    title: "アンソニー・デイビス、ニックス戦で37得点 —— ウィザーズが115-112で勝利",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)のアンソニー・デイビス(Anthony Davis)は現地時間12月6日、敵地ニューヨークでのニューヨーク・ニックス(New York Knicks)戦に40分出場し、フィールドゴール23本中14本・フリースロー13本中9本を沈めてリバウンド16・アシスト4・スティール1・ブロック1を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者はデイビスとニックスのジェイレン・ブランソンの2人で、ウィザーズは115-112でニックスを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1327-franz-wagner-37points-cavaliers.html",
+    cat: "NBA",
+    title: "フランツ・バグナー、キャバリアーズ戦で37得点 —— マジックが118-105で勝利",
+    excerpt: "オーランド・マジック(Orlando Magic)のフランツ・バグナー(Franz Wagner)は現地時間12月6日、敵地クリーブランドでのクリーブランド・キャバリアーズ(Cleveland Cavaliers)戦に37分出場し、フィールドゴール21本中14本・3ポイント4本中2本・フリースロー8本中7本を沈めてリバウンド7・アシスト7・スティール1・ブロック1を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者となり、マジックは118-105でキャバリアーズを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1325-ace-bailey-23points-bucks.html",
     cat: "NBA",
     title: "エース・ベイリー、バックス戦で23得点 —— ジャズが136-109で勝利",
