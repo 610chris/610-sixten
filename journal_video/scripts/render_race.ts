@@ -10,13 +10,15 @@ import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
 
 const ROOT = path.resolve(__dirname, "..");
+/** 点検用: RACE_LAYER=photo（写真の層だけ）／text（文字・棒だけ）。本番の流れ（race_reel.py）は設定しない */
+const PROPS: Record<string, string> = process.env.RACE_LAYER ? { layer: process.env.RACE_LAYER } : {};
 
 const main = async () => {
   const outPath = path.resolve(process.argv[2] ?? path.join(ROOT, "out", "race-pts.mp4"));
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   const t0 = Date.now();
   const serveUrl = await bundle({ entryPoint: path.join(ROOT, "src", "index.ts"), onProgress: () => undefined });
-  const composition = await selectComposition({ serveUrl, id: "RaceVideo", inputProps: {} });
+  const composition = await selectComposition({ serveUrl, id: "RaceVideo", inputProps: PROPS });
   let last = -1;
   await renderMedia({
     composition,
@@ -25,7 +27,7 @@ const main = async () => {
     crf: 18,
     audioCodec: "aac",
     outputLocation: outPath,
-    inputProps: {},
+    inputProps: PROPS,
     imageFormat: "jpeg",
     concurrency: Number(process.env.RACE_CONCURRENCY || 4),
     overwrite: true,

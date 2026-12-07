@@ -4,8 +4,9 @@
 2026-10-05 クリス指示「リールに関しては権利持ってるから画像権利フリーの画像なんか使ってほしくない」
 （video_input.py の方針）に合わせ、Wikimedia Commons と NBA.com の選手顔写真は使わない。
 並べ替え・除外は video_input.route_library と同じ（顔写真URL・焼き込み文字・文字未確認の写真は除外、
-本人照合 subject_check を通す）。違うのは切り抜き方だけ: 推移型は写真を全面に敷き、頭の中心を
-画面 (925,335) に置く（RaceVideo.tsx FACE_AT）。その時に画面 1080x1920 を全部覆える写真だけ採る。
+本人照合 subject_check を通す）。違うのは置き方: 工程26から写真ごとに、文字と重ならない頭の位置（ANCHORS）と
+大きさを選ぶ（place）。全面を覆うと顔が大きすぎる写真は、小さめに置いて空きを同じ写真の拡大ぼかし（暗め）で埋めた
+1枚（1080x1920）にする。主役以外の顔も文字の下に入らない置き方だけ採る。
 
 出力: journal_video/src/race-photos.json（RaceVideo が import）と public/assets/race/<key>.jpg
 """
@@ -16,21 +17,40 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import video_input as VI  # noqa: E402  （読むだけ・関数を借りる。import に副作用なし）
 from pick_commons_photo import detect_face  # noqa: E402
-from PIL import Image, ImageOps  # noqa: E402
+from PIL import Image, ImageFilter, ImageOps  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 VIDEO = os.path.join(ROOT, "journal_video")
 OUT_JSON = os.path.join(VIDEO, "src", "race-photos.json")
 OUT_DIR = os.path.join(VIDEO, "public", "assets", "race")
-FACE_AT = (925, 335)        # RaceVideo.tsx と同じ
+FACE_AT = (925, 335)        # 頭の既定位置（RaceVideo.tsx と同じ）。工程26から写真ごとに ANCHORS から選ぶ
 SCREEN = (1080, 1920)
 FACE_PX = 179               # デモ（v7A）の顔の高さ（画面px・顔検出の枠）
-FACE_PX_MAX = FACE_PX * 1.35  # 全面を覆うために寄せた結果、顔がこれより大きくなる写真は使わない。1.35倍(242px)で顔の枠は y≈236〜478・x≈825〜1025＝見出し(x≤795)と進行バー(y≈500)にかからない
+FACE_PX_MAX = FACE_PX * 1.35  # 顔がこれより大きくなる置き方は使わない（cover で超える写真は fit＝小さめ＋ぼかしで埋める）
+FACE_PX_MIN = FACE_PX * 0.7   # これより小さく置かない（主役が分からなくなる）
+FACE_TARGETS = (FACE_PX, FACE_PX * 0.85, FACE_PX * 0.7)
+FACE_W = 0.9                # 顔の枠の幅＝高さ×これ（YuNet の枠は幅≒高さ×0.75〜0.85。広めに見る）
+ZOOM_END = 1.06             # RaceVideo の背景の拡大（1→1.06・頭の位置が中心）
+# 文字・棒・ロゴの範囲（画面px・x0,y0,x1,y1）。文字だけの書き出し（RACE_LAYER=text）900フレームの和を実測し14px足した。
+# 主役の顔も主役以外の顔もここに入れない。y1452〜1583 は出典（写真のクレジット行が増える分も含む）
+TEXT_RECTS = (
+    (421, 152, 659, 205),    # RANKING（実測 435-645 × 166-191）
+    (274, 227, 804, 360),    # 見出し2行（実測 288-790 × 241-346）
+    (354, 374, 729, 501),    # 日付（実測 368-715 × 388-487）
+    (46, 482, 1041, 553),    # 期間バーと端の日付（実測 60-1019 × 496-539）
+    (46, 588, 1041, 1468),   # 表・棒・数字・締めの文字・ロゴ（実測 65-1027 × 602-1454。棒は日によって伸びるので右端は広め）
+    (46, 1452, 1034, 1583),  # 出典（実測 211-869 × 1494-1569＋写真の行）
+)
+# 頭を置く候補（画面px）。右上（今まで）→右上の上下→左上。主役の顔は TEXT_RECTS に入らない所だけ使う
+ANCHORS = [(925, 335), (925, 310), (925, 290), (945, 335), (905, 335), (925, 270), (940, 250),
+           (155, 335), (155, 310), (155, 290), (135, 335), (175, 335), (155, 270), (140, 250)]
+MAX_PLANS = 40              # 顔検出まで進める置き方の数（1枚あたり）
+BLUR, BLUR_DIM = 40, 0.55   # fit の空きを埋める拡大ぼかし（video_input と同じ値）
 HEAD_UP = 0.11              # 頭の中心 = 顔枠の中心から顔の高さ×これだけ上（デモ写真の実測）
 MAX_UPSCALE = 2.0           # 元写真をこれ以上拡大しない（video_input の MIN_CROP_H_SOURCE=1000→1920 と同程度）
 MAX_TRY = 15
-OTHER_FACE_SCORE = 0.5   # 主役以外の顔を探す時の顔検出のしきい値
-OTHER_FACE_MIN = 40      # 画面上この高さ(px)以上の他人の顔が入る写真は使わない（遠くの観客の小さい顔は数えない）
+OTHER_FACE_SCORE = 0.3   # 主役以外の顔を探す時の顔検出のしきい値（工程26: 0.5 だと置き方を選ぶ時に 0.41 で見落とし、書き出した動画の暗転込みのコマでは 0.5 超で出た顔があったため下げた）
+OTHER_FACE_MIN = 40      # 画面上この高さ(px)以上の他人の顔は文字の下に入れない（遠くの観客の小さい顔は数えない）
 MAX_AGE_DAYS = 200          # 所属チーム以外の写真はこれより古いものを使わない（移籍前の恐れ・video_input と同じ）
 # ESPN の略称 → 写真ライブラリの略称
 TEAM_LIB = {"NY": "NYK", "GS": "GSW", "SA": "SAS", "NO": "NOP", "UTAH": "UTA", "WSH": "WAS"}
@@ -65,55 +85,123 @@ def candidates(name, team, used):
     return [e for _, e in sorted(out, key=lambda t: t[0])]
 
 
-def screen_faces(im, W, H, s, hx, hy):
-    """写真を動画と同じ位置・倍率に置いた画面（1080x1920）で顔を探す → [(中心x, 中心y, 高さ)] 画面px。
-    写真の端で半分切れた顔も、画面に出る形のまま探せる（元写真で探すと見落とした: 工程25 初回）"""
+def _hit(b, rects):
+    return any(b[0] < r[2] and b[2] > r[0] and b[1] < r[3] and b[3] > r[1] for r in rects)
+
+
+def _zoomed(box, ax, ay):
+    """顔の枠が、動画の拡大（頭の位置を中心に 1→ZOOM_END）で動く範囲全部を囲む枠"""
+    x0, y0, x1, y1 = box
+    z = ZOOM_END
+    return (min(x0, ax + z * (x0 - ax)), min(y0, ay + z * (y0 - ay)),
+            max(x1, ax + z * (x1 - ax)), max(y1, ay + z * (y1 - ay)))
+
+
+def _faces(scr):
+    """画面（1080x1920 の PIL）で顔を探す → [(x0,y0,x1,y1)]。主役以外は見落とす方が困るので低いしきい値 OTHER_FACE_SCORE"""
     import cv2, numpy as np
     from pick_commons_photo import YUNET
-    left, top = FACE_AT[0] - hx * W * s, FACE_AT[1] - hy * H * s
-    scr = im.resize((round(W * s), round(H * s)), Image.LANCZOS).crop(
-        (round(-left), round(-top), round(-left) + SCREEN[0], round(-top) + SCREEN[1]))
     arr = np.ascontiguousarray(np.asarray(scr)[:, :, ::-1])
-    # 主役以外は見落とす方が困る（横顔・半分切れた顔）ので、video_input の 0.8 より低いしきい値で探す
     det = cv2.FaceDetectorYN.create(YUNET, "", (arr.shape[1], arr.shape[0]), OTHER_FACE_SCORE, 0.3, 5000)
     _, rows = det.detect(arr)
-    return [(float(r[0] + r[2] / 2), float(r[1] + r[3] / 2), float(r[3])) for r in (rows if rows is not None else [])]
+    return [(float(r[0]), float(r[1]), float(r[0] + r[2]), float(r[1] + r[3])) for r in (rows if rows is not None else [])]
+
+
+def _screen(im, s, left, top, fit):
+    """写真を倍率 s・左上 (left, top) で置いた画面 1080x1920。fit=True なら空いた所を同じ写真の拡大ぼかし（暗め）で埋める
+    （video_input の kicks_layout / route_hero_blur と同じ作り: GaussianBlur 40・明るさ 0.55）"""
+    W, H = im.size
+    fg = im.resize((max(1, round(W * s)), max(1, round(H * s))), Image.LANCZOS)
+    if fit:
+        bg = ImageOps.fit(im, SCREEN, Image.LANCZOS).filter(ImageFilter.GaussianBlur(BLUR))
+        bg = Image.eval(bg, lambda v: int(v * BLUR_DIM))
+    else:
+        bg = Image.new("RGB", SCREEN)
+    bg.paste(fg, (round(left), round(top)))
+    return bg
+
+
+def _plans(fp, hx, hy, W, H):
+    """置き方の候補（安い順）: (費用, mode, 倍率, 頭の画面位置ax, ay, 顔の画面px)。
+    cover=全面を覆う（今まで通り）・fit=小さめに置いて空きを拡大ぼかしで埋める（cover だと顔が大きすぎる写真用）"""
+    out = []
+    for ax, ay in ANCHORS:
+        cover_s = max(ax / (hx * W), (SCREEN[0] - ax) / ((1 - hx) * W), ay / (hy * H), (SCREEN[1] - ay) / ((1 - hy) * H))
+        for t in FACE_TARGETS:
+            s = max(t / fp, cover_s)
+            dist = ((ax - FACE_AT[0]) ** 2 + (ay - FACE_AT[1]) ** 2) ** 0.5
+            out.append((abs(fp * s / FACE_PX - 1) * 4 + dist / 400, "cover", s, ax, ay, fp * s))
+            s = t / fp
+            if s < cover_s:  # 全面を覆わない大きさ＝fit
+                out.append((10 + abs(t / FACE_PX - 1) * 4 + dist / 400, "fit", s, ax, ay, t))
+    seen, uniq = set(), []
+    for p in sorted(out):
+        k = (p[1], round(p[2], 3), p[3], p[4])
+        if k not in seen:
+            seen.add(k)
+            uniq.append(p)
+    return uniq
 
 
 def place(im, ocr):
-    """頭を FACE_AT に置いて全面を覆える倍率を決める → (dict, 説明) / (None, 理由)"""
+    """頭を置く位置・大きさ・置き方（cover/fit）を写真ごとに選ぶ → (dict, 説明, 画面画像) / (None, 理由, None)
+    条件（全部満たす置き方のうち一番安いもの）:
+      - 主役の顔の枠が、文字（見出し・日付・期間バー・表・棒・数字・締めの文字・ロゴ・出典）の範囲 TEXT_RECTS と重ならない
+      - 主役以外の顔（画面上 OTHER_FACE_MIN px 以上）も TEXT_RECTS と重ならない（動画の拡大 1→1.06 で動く範囲込み）
+      - 顔の大きさ FACE_PX_MIN〜FACE_PX_MAX・元写真の拡大 MAX_UPSCALE 倍まで・見える範囲に焼き込み文字なし"""
     W, H = im.size
     face = detect_face(im, with_size=True)
     if not face:
-        return None, "顔が検出できない"
+        return None, "顔が検出できない", None
     fx, fy, fh = (float(v) for v in face)
     hx, hy = fx, fy - HEAD_UP * fh
     if not (0 < hx < 1 and 0 < hy < 1):
-        return None, "頭の位置が写真の外"
-    face_px = fh * H
-    s = max(FACE_PX / face_px,
-            FACE_AT[0] / (hx * W), (SCREEN[0] - FACE_AT[0]) / ((1 - hx) * W),
-            FACE_AT[1] / (hy * H), (SCREEN[1] - FACE_AT[1]) / ((1 - hy) * H))
-    if face_px * s > FACE_PX_MAX:
-        return None, f"全面を覆うと顔が大きすぎる（{face_px * s:.0f}px>{FACE_PX_MAX:.0f}）"
-    if s > MAX_UPSCALE:
-        return None, f"拡大しすぎ（{s:.2f}倍）"
-    # 主役以外の顔（隣の選手・スタッフ・観客の手前の人）が画面に入る写真は使わない。見出し・表の文字が顔にかかるため
-    # （工程25の初回: メディアデーの3人写真で、中央の人の顔に見出しが重なった）
-    main_y = FACE_AT[1] + HEAD_UP * face_px * s
-    for sx, sy, sh in screen_faces(im, W, H, s, hx, hy):
-        if abs(sx - FACE_AT[0]) < 0.6 * face_px * s and abs(sy - main_y) < 0.6 * face_px * s:
-            continue  # 主役の顔
-        if sh >= OTHER_FACE_MIN:
-            return None, f"主役以外の顔が画面に入る（{sx:.0f},{sy:.0f}・{sh:.0f}px）"
-    # 画面に見える範囲（写真比）に焼き込み文字が無いか
-    x0, y0 = (0 - (FACE_AT[0] - hx * W * s)) / (W * s), (0 - (FACE_AT[1] - hy * H * s)) / (H * s)
-    box = (x0, y0, x0 + SCREEN[0] / (W * s), y0 + SCREEN[1] / (H * s))
-    t = VI.overlay_text(ocr or [], box)
-    if t:
-        return None, f"文字入り「{t}」"
-    return {"w": round(W * s, 1), "ar": H / W, "fx": round(hx, 4), "fy": round(hy, 4)}, \
-        f"元{W}x{H}・{s:.2f}倍・顔{face_px * s:.0f}px"
+        return None, "頭の位置が写真の外", None
+    fp = fh * H
+    why = {}
+    tried = 0
+    for cost, mode, s, ax, ay, fpx in _plans(fp, hx, hy, W, H):
+        if fpx > FACE_PX_MAX + 0.5:
+            why.setdefault("顔が大きすぎる", f"{fpx:.0f}px>{FACE_PX_MAX:.0f}")
+            continue
+        if fpx < FACE_PX_MIN - 0.5:
+            continue
+        if s > MAX_UPSCALE:
+            why.setdefault("拡大しすぎ", f"{s:.2f}倍")
+            continue
+        cx, cy = ax, ay + HEAD_UP * fpx  # 顔の枠の中心（画面）
+        main = _zoomed((cx - FACE_W * fpx / 2, cy - fpx / 2, cx + FACE_W * fpx / 2, cy + fpx / 2), ax, ay)
+        if main[0] < 0 or main[1] < 0 or main[2] > SCREEN[0] or _hit(main, TEXT_RECTS):
+            continue
+        left, top = ax - hx * W * s, ay - hy * H * s
+        # 見える範囲（写真比）に焼き込み文字が無いか
+        box = (max(0, -left) / (W * s), max(0, -top) / (H * s),
+               min(W * s, SCREEN[0] - left) / (W * s), min(H * s, SCREEN[1] - top) / (H * s))
+        t = VI.overlay_text(ocr or [], box)
+        if t:
+            why.setdefault("文字入り", t)
+            continue
+        if tried >= MAX_PLANS:
+            break
+        tried += 1
+        scr = _screen(im, s, left, top, mode == "fit")
+        bad = None
+        for b in _faces(scr):
+            bcx, bcy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+            if abs(bcx - cx) < 0.6 * fpx and abs(bcy - cy) < 0.6 * fpx:
+                continue  # 主役の顔
+            if b[3] - b[1] < OTHER_FACE_MIN:
+                continue
+            if _hit(_zoomed(b, ax, ay), TEXT_RECTS):
+                bad = f"({bcx:.0f},{bcy:.0f}・{b[3] - b[1]:.0f}px)"
+                break
+        if bad:
+            why.setdefault("主役以外の顔が文字の下", bad)
+            continue
+        spec = {"w": round(W * s, 1), "ar": H / W, "fx": round(hx, 4), "fy": round(hy, 4),
+                "ax": round(ax), "ay": round(ay), "mode": mode}
+        return spec, f"元{W}x{H}・{mode}・{s:.2f}倍・頭({ax},{ay})・顔{fpx:.0f}px", scr
+    return None, "置ける位置なし（" + "／".join(f"{k}{v}" for k, v in why.items()) + "）", None
 
 
 def pick(name, team, used):
@@ -127,7 +215,7 @@ def pick(name, team, used):
         except Exception as ex:  # noqa: BLE001
             log(f"    取得失敗 {e['key']}: {ex}")
             continue
-        spec, how = place(im, e.get("ocr"))
+        spec, how, scr = place(im, e.get("ocr"))
         if spec is None:
             log(f"    不採用({how}) {e['key']}")
             continue
@@ -137,7 +225,11 @@ def pick(name, team, used):
             continue
         os.makedirs(OUT_DIR, exist_ok=True)
         fn = f"{e['key']}.jpg"
-        if im.width > spec["w"]:  # 縮小して置く（容量を減らす・見た目は同じ）
+        if spec["mode"] == "fit":  # 合成済みの1枚（画面と同じ 1080x1920）を全面に敷く。頭の位置はそのまま
+            im = scr
+            spec.update(w=SCREEN[0], ar=SCREEN[1] / SCREEN[0], fx=round(spec["ax"] / SCREEN[0], 4),
+                        fy=round(spec["ay"] / SCREEN[1], 4))
+        elif im.width > spec["w"]:  # 縮小して置く（容量を減らす・見た目は同じ）
             im = im.resize((round(spec["w"]), round(spec["w"] * spec["ar"])), Image.LANCZOS)
         im.save(os.path.join(OUT_DIR, fn), quality=90)
         spec.update(src=f"assets/race/{fn}", credit=VI.video_credit(e.get("credit") or ""))

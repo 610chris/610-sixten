@@ -51,10 +51,11 @@ const W = "#FFFFFF";
 const SUB = "rgba(255,255,255,0.7)";
 
 /** 写真ごとの置き方（fx,fy は頭の中心の画像内比率・w は画面上の幅px）。race_photos.py が写真ライブラリから選んで書く */
-type Photo = { src: string; w: number; ar: number; fx: number; fy: number; credit: string };
+type Photo = { src: string; w: number; ar: number; fx: number; fy: number; credit: string; ax?: number; ay?: number; mode?: string };
 const PHOTOS = racePhotos as unknown as Record<string, Photo>;
 /** v4: 写真は既存610リールと同じカラー・画面全面。頭を右上の文字の無い所（実測 x≈845〜1048・y≈215〜440、ズーム込み）に置く。
- *  race_photos.py は、頭をこの位置に置いた時に画面 1080x1920 を全部覆う大きさで w を決める */
+ *  工程26: 頭を置く位置は写真ごと（race_photos.py が文字と重ならない候補から選び ax,ay に書く）。無い時だけこの既定位置。
+ *  顔が大きすぎる写真は race_photos.py が「小さめの写真＋同じ写真の拡大ぼかし（暗め）」を1枚に合成して渡す（mode=fit・w=1080） */
 const FACE_AT = { x: 925, y: 335 };
 const PHOTO_SCALE = 1;
 /** 写真が無い選手の切替は飛ばす（直前の写真を出したまま） */
@@ -134,8 +135,8 @@ const Background: React.FC<{ frame: number }> = ({ frame }) => {
               position: "absolute",
               width: pw,
               height: h,
-              left: FACE_AT.x - p.fx * pw,
-              top: FACE_AT.y - p.fy * h,
+              left: (p.ax ?? FACE_AT.x) - p.fx * pw,
+              top: (p.ay ?? FACE_AT.y) - p.fy * h,
               opacity: op,
               transform: `scale(${zoom.toFixed(5)})`,
               transformOrigin: `${p.fx * 100}% ${p.fy * 100}%`,
@@ -151,7 +152,8 @@ const Background: React.FC<{ frame: number }> = ({ frame }) => {
   );
 };
 
-export const RaceVideo: React.FC = () => {
+/** layer: 点検用の書き出しだけで使う（"photo"=写真の層だけ／"text"=写真なしで文字・棒だけ）。本番は既定の "all" */
+export const RaceVideo: React.FC<{ layer?: string }> = ({ layer = "all" }) => {
   const frame = useCurrentFrame();
   const fr = FRAMES[Math.min(frame, FRAMES.length - 1)];
   const date = DATES[fr.dateIdx];
@@ -184,7 +186,8 @@ export const RaceVideo: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#0b0b0c", fontFamily: FONT_FAMILY.sans, color: W }}>
-      <Background frame={frame} />
+      {layer === "text" ? null : <Background frame={frame} />}
+      {layer === "photo" ? null : <>
       <Label text="RANKING" />
 
       <div style={{ opacity: chartOp, textShadow: "0 2px 10px rgba(0,0,0,0.75)" }}>
@@ -398,6 +401,7 @@ export const RaceVideo: React.FC = () => {
         {PHOTO_CREDITS ? <div>写真: {PHOTO_CREDITS}</div> : null}
       </div>
 
+      </>}
       <Bgm src="audio/bgm_race.mp3" />
       {TICK_FRAMES.map((f) => (
         <Sequence key={`tick-${f}`} from={f} durationInFrames={TICK_FRAMES_LEN} layout="none">
