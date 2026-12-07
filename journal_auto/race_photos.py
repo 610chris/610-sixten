@@ -45,7 +45,10 @@ TEXT_RECTS = (
 ANCHORS = [(925, 335), (925, 310), (925, 290), (945, 335), (905, 335), (925, 270), (940, 250),
            (155, 335), (155, 310), (155, 290), (135, 335), (175, 335), (155, 270), (140, 250)]
 MAX_PLANS = 40              # 顔検出まで進める置き方の数（1枚あたり）
-BLUR, BLUR_DIM = 40, 0.55   # fit の空きを埋める拡大ぼかし（video_input と同じ値）
+BLUR = 50                   # fit の空きを埋める拡大ぼかし（同じ写真を cover で拡大して強くぼかす）
+BLUR_DIM = 1.0              # 空きの明るさ。工程28: 0.55 だと動画側の DIM・スクリムと重なって真っ暗になり、前面だけ明るい長方形に見えたので
+                            # 前面写真と同じ明るさ（明るさの処理は動画側の DIM・スクリムで前面と一緒にかける）
+FEATHER = 72                # 前面写真の縁（画面の内側にある辺だけ）をこの幅(px)でぼかし層へなじませる
 HEAD_UP = 0.11              # 頭の中心 = 顔枠の中心から顔の高さ×これだけ上（デモ写真の実測）
 MAX_UPSCALE = 2.0           # 元写真をこれ以上拡大しない（video_input の MIN_CROP_H_SOURCE=1000→1920 と同程度）
 MAX_TRY = 15
@@ -107,16 +110,38 @@ def _faces(scr):
     return [(float(r[0]), float(r[1]), float(r[0] + r[2]), float(r[1] + r[3])) for r in (rows if rows is not None else [])]
 
 
+def _feather_mask(size, left, top):
+    """前面写真の縁のなじませ用マスク。画面の内側に来る辺だけ FEATHER px で 0→255 に上げる（画面の外に出る辺はそのまま）"""
+    import numpy as np
+    w, h = size
+    xs, ys = np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32)
+    ax, ay = np.ones(w, np.float32), np.ones(h, np.float32)
+    if left > 0:
+        ax = np.minimum(ax, (xs + 0.5) / FEATHER)
+    if left + w < SCREEN[0]:
+        ax = np.minimum(ax, (w - xs - 0.5) / FEATHER)
+    if top > 0:
+        ay = np.minimum(ay, (ys + 0.5) / FEATHER)
+    if top + h < SCREEN[1]:
+        ay = np.minimum(ay, (h - ys - 0.5) / FEATHER)
+    ax, ay = np.clip(ax, 0, 1), np.clip(ay, 0, 1)
+    m = np.outer(ay, ax)
+    m = m * m * (3 - 2 * m)  # なめらかに（smoothstep）
+    return Image.fromarray((m * 255).round().astype(np.uint8), "L")
+
+
 def _screen(im, s, left, top, fit):
-    """写真を倍率 s・左上 (left, top) で置いた画面 1080x1920。fit=True なら空いた所を同じ写真の拡大ぼかし（暗め）で埋める
-    （video_input の kicks_layout / route_hero_blur と同じ作り: GaussianBlur 40・明るさ 0.55）"""
+    """写真を倍率 s・左上 (left, top) で置いた画面 1080x1920。fit=True なら空いた所を同じ写真を cover で拡大した強いぼかしで埋め、
+    前面写真の縁は FEATHER px のグラデーションでぼかし層になじませる（工程28: くっきりした縁・暗い空きをやめた）"""
     W, H = im.size
     fg = im.resize((max(1, round(W * s)), max(1, round(H * s))), Image.LANCZOS)
     if fit:
         bg = ImageOps.fit(im, SCREEN, Image.LANCZOS).filter(ImageFilter.GaussianBlur(BLUR))
-        bg = Image.eval(bg, lambda v: int(v * BLUR_DIM))
-    else:
-        bg = Image.new("RGB", SCREEN)
+        if BLUR_DIM != 1.0:
+            bg = Image.eval(bg, lambda v: int(v * BLUR_DIM))
+        bg.paste(fg, (round(left), round(top)), _feather_mask(fg.size, round(left), round(top)))
+        return bg
+    bg = Image.new("RGB", SCREEN)
     bg.paste(fg, (round(left), round(top)))
     return bg
 
