@@ -3,8 +3,7 @@ import { AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, staticFile, us
 import { Bgm } from "./components/Bgm";
 import { Label } from "./components/Label";
 import { Overlay } from "./components/Overlay";
-import { Scrim } from "./components/Scrim";
-import { DIM, FONT_FAMILY } from "./theme";
+import { FONT_FAMILY } from "./theme";
 import { TEAM_COLORS } from "./team-colors";
 
 /** v5: 暗転を軽く（v4 は DIM.ranking 0.55→0.65） */
@@ -110,7 +109,6 @@ const fmtDate = (iso: string) => {
 
 const easeOutCubic = Easing.out(Easing.cubic);
 const easeInOut = Easing.inOut(Easing.cubic);
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 /** 冒頭の棒の伸び（1位から3フレームずつ遅らせて18フレームで伸びる） */
 const START_SLOT: Record<string, number> = {};
