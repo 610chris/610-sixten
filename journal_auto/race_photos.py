@@ -56,6 +56,7 @@ MAX_TRY = 15
 OTHER_FACE_SCORE = 0.3   # 主役以外の顔を探す時の顔検出のしきい値（工程26: 0.5 だと置き方を選ぶ時に 0.41 で見落とし、書き出した動画の暗転込みのコマでは 0.5 超で出た顔があったため下げた）
 OTHER_FACE_MIN = 40      # 画面上この高さ(px)以上の他人の顔は文字の下に入れない（遠くの観客の小さい顔は数えない）
 MAX_AGE_DAYS = 200          # 所属チーム以外の写真はこれより古いものを使わない（移籍前の恐れ・video_input と同じ）
+ALLOW_OTHER_TEAM = False    # 工程38: 他チームの公式アカウントの写真は使わない（所属違いのユニフォームの恐れ）。True で工程37までの動き
 # ESPN の略称 → 写真ライブラリの略称
 TEAM_LIB = {"NY": "NYK", "GS": "GSW", "SA": "SAS", "NO": "NOP", "UTAH": "UTA", "WSH": "WAS"}
 
@@ -81,6 +82,8 @@ def candidates(name, team, used):
         if want not in ps:
             continue
         same_team = e.get("team") == lib_team
+        if not same_team and not ALLOW_OTHER_TEAM:
+            continue  # 工程38: 投稿したチーム（e.team）が今の所属（ESPN）と違う写真は使わない（移籍前のユニフォームの恐れ・目で見ないと分からないので外す）
         if not same_team and (e.get("date") or "") < cutoff:
             continue
         order = (not same_team, e["key"].startswith("espn-"), used.get(e["key"], 0), len(ps) > 1,
