@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1354-anthony-davis-wizards-trade-market.html",
+    cat: "NBA",
+    title: "アンソニー・デイビス、再びトレード市場に —— ウィザーズと延長交渉なし、ウォリアーズ・ラプターズ・ホークスが関心",
+    excerpt: "Shams Charania記者（ESPN）が報じた。ワシントン・ウィザーズとアンソニー・デイビスの契約延長協議は結局行われておらず今後も予定されていない。デイビスは今季が契約最終保証年で5840万ドル、来夏に6280万ドルのプレーヤーオプションを持つ。ウォリアーズ・ラプターズ・ホークスが有力なトレード候補とされる。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1353-kings-sabonis-lavine-monk-trade.html",
     cat: "NBA",
     title: "キングス、サボニス・ラビーン・モンクの3人でトレードを探る —— サボニスは来季4860万ドル、ラビーンは5年契約最終年",
