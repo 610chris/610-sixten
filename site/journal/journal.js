@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1345-lakers-sale-buss-court-hearing.html",
+    cat: "NBA",
+    title: "レイカーズ売却、決着の日へ —— バス家兄弟姉妹が合意前の最終協議、ジーニー氏の訴訟審理も同日に",
+    excerpt: "Shams CharaniaとRamona Shelburne（ともにESPN）が関係者の話として報じた。ロサンゼルス・レイカーズの残り17.8%株式売却に向け、バス家の兄弟姉妹は米国時間12月8日午前5時30分に最終協議を行う。3時間後には、売却に反対するジーニー・バス氏が起こした訴訟の審理も控えている。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1344-julius-randle-24points-bulls.html",
     cat: "NBA",
     title: "ジュリアス・ランドルが24得点 —— ネッツがブルズに118-91で快勝",
