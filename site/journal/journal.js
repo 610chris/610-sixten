@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1344-julius-randle-24points-bulls.html",
+    cat: "NBA",
+    title: "ジュリアス・ランドルが24得点 —— ネッツがブルズに118-91で快勝",
+    excerpt: "ブルックリン・ネッツのジュリアス・ランドル(Julius Randle)は現地時間12月7日、敵地シカゴでのシカゴ・ブルズ(Chicago Bulls)戦に31分出場し、フィールドゴール18本中6本・3ポイント5本中2本・フリースロー10本中10本を沈めてリバウンド8・アシスト4・スティール3を記録し、24得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ネッツは118-91でブルズを下した。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1343-stephen-curry-47points-pelicans.html",
+    cat: "NBA",
+    title: "ステフィン・カリーが47得点 —— ウォリアーズがペリカンズに120-119の1点差勝利",
+    excerpt: "ゴールデンステート・ウォリアーズのステフィン・カリー(Stephen Curry)は現地時間12月7日、敵地ニューオーリンズでのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に31分出場し、フィールドゴール21本中14本・3ポイント12本中9本・フリースロー11本中10本を沈めてリバウンド2・アシスト3を記録し、47得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ウォリアーズは120-119の1点差でペリカンズを振り切った。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1342-scottie-barnes-54points-hornets.html",
+    cat: "NBA",
+    title: "スコッティ・バーンズが54得点 —— ラプターズがホーネッツに117-111で勝利",
+    excerpt: "トロント・ラプターズのスコッティ・バーンズ(Scottie Barnes)は現地時間12月7日、本拠地トロントでのシャーロット・ホーネッツ(Charlotte Hornets)戦に39分出場し、フィールドゴール38本中23本・3ポイント3本中1本・フリースロー10本中7本を沈めてリバウンド7・アシスト7・スティール1を記録し、54得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ラプターズは117-111でホーネッツを下した。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1341-inthepaint-choten-premium.html",
     cat: "CULTURE",
     title: "IN THE PAINT『CHOTEN PREMIUM』が12月18日発売 —— スポーツデポ・アルペン限定、Tシャツ5,500円・ショーツ6,999円",

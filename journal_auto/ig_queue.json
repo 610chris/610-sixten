@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:59:22+09:00",
+  "updated": "2026-12-08T12:59:00+09:00",
   "items": [
     {
       "id": "134",
@@ -45275,6 +45275,146 @@
       "ig_media_id": null,
       "error": null,
       "caption": "IN THE PAINT「CHOTEN PREMIUM」12月18日発売\n\n・Tシャツ3種、各5,500円(税込)\n・ショーツ4種、各6,999円(税込)\n・Alpen各店舗・公式通販などで販売\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: 株式会社アルペン プレスリリース（PR TIMES）\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #バスケカルチャー #hoops"
+    },
+    {
+      "id": "1342",
+      "slug": "1342-scottie-barnes-54points-hornets",
+      "category": "NBA",
+      "date": "2026-12-08",
+      "headline": "スコッティ・バーンズが54得点",
+      "excerpt": "トロント・ラプターズ(Toronto Raptors)のスコッティ・バーンズ(Scottie Barnes)は現地時間12月7日、本拠地トロントでのシャーロット・ホーネッツ(Charlotte Hornets)戦に39分出場し、フィールドゴール38本中23本・3ポイント3本中1本・フリースロー10本中7本を沈めてリバウンド7・アシスト7・スティール1を記録し、54得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ラプターズは117-111でホーネッツを下した。",
+      "points": [
+        "54得点、FG23/38の高アテンプト数",
+        "ジェイコブ・ポートルも18得点10リバウンド3ブロック",
+        "ラプターズが117-111で勝利、9勝13敗"
+      ],
+      "source": "ESPN ボックススコア(Raptors vs. Hornets・2026年12月7日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1342-scottie-barnes-54points-hornets.html",
+      "hero_path": "",
+      "subject": [
+        "Scottie Barnes"
+      ],
+      "question": "バーンズ、今季このまま得点を伸ばせる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "SCOTTIE BARNES",
+        "opponent": "vs. HORNETS",
+        "points": 54,
+        "stats": [
+          "7 REB",
+          "7 AST",
+          "23/38 FG",
+          "1/3 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1342-1.jpg",
+        "https://sixten.jp/assets/ig/1342-2.jpg",
+        "https://sixten.jp/assets/ig/1342-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-08T12:58:43+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "スコッティ・バーンズが54得点\n\n・54得点、FG23/38の高アテンプト数\n・ジェイコブ・ポートルも18得点10リバウンド3ブロック\n・ラプターズが117-111で勝利、9勝13敗\n\n💬 バーンズ、今季このまま得点を伸ばせる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Raptors vs. Hornets・2026年12月7日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1343",
+      "slug": "1343-stephen-curry-47points-pelicans",
+      "category": "NBA",
+      "date": "2026-12-08",
+      "headline": "ステフィン・カリーが47得点",
+      "excerpt": "ゴールデンステート・ウォリアーズ(Golden State Warriors)のステフィン・カリー(Stephen Curry)は現地時間12月7日、敵地ニューオーリンズでのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に31分出場し、フィールドゴール21本中14本・3ポイント12本中9本・フリースロー11本中10本を沈めてリバウンド2・アシスト3を記録し、47得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ウォリアーズは120-119の1点差でペリカンズを振り切った。",
+      "points": [
+        "47得点、3PT9/12の高確率",
+        "1点差の激戦をウォリアーズが制す",
+        "ザイオン・ウィリアムソンは29得点も惜敗"
+      ],
+      "source": "ESPN ボックススコア(Warriors vs. Pelicans・2026年12月7日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1343-stephen-curry-47points-pelicans.html",
+      "hero_path": "",
+      "subject": [
+        "Stephen Curry"
+      ],
+      "question": "カリー、まだまだ現役バリバリだと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "STEPHEN CURRY",
+        "opponent": "vs. PELICANS",
+        "points": 47,
+        "stats": [
+          "3 AST",
+          "2 REB",
+          "14/21 FG",
+          "9/12 3PT",
+          "10/11 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1343-1.jpg",
+        "https://sixten.jp/assets/ig/1343-2.jpg",
+        "https://sixten.jp/assets/ig/1343-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-08T12:58:49+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ステフィン・カリーが47得点\n\n・47得点、3PT9/12の高確率\n・1点差の激戦をウォリアーズが制す\n・ザイオン・ウィリアムソンは29得点も惜敗\n\n💬 カリー、まだまだ現役バリバリだと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Warriors vs. Pelicans・2026年12月7日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1344",
+      "slug": "1344-julius-randle-24points-bulls",
+      "category": "NBA",
+      "date": "2026-12-08",
+      "headline": "ジュリアス・ランドルが24得点",
+      "excerpt": "ブルックリン・ネッツ(Brooklyn Nets)のジュリアス・ランドル(Julius Randle)は現地時間12月7日、敵地シカゴでのシカゴ・ブルズ(Chicago Bulls)戦に31分出場し、フィールドゴール18本中6本・3ポイント5本中2本・フリースロー10本中10本を沈めてリバウンド8・アシスト4・スティール3を記録し、24得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ネッツは118-91でブルズを下した。",
+      "points": [
+        "24得点、FT10/10のパーフェクト",
+        "ダニー・ウォルフも22得点10リバウンド",
+        "ネッツが118-91で快勝、7勝15敗"
+      ],
+      "source": "ESPN ボックススコア(Nets vs. Bulls・2026年12月7日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1344-julius-randle-24points-bulls.html",
+      "hero_path": "",
+      "subject": [
+        "Julius Randle"
+      ],
+      "question": "ネッツ、このまま浮上できる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JULIUS RANDLE",
+        "opponent": "vs. BULLS",
+        "points": 24,
+        "stats": [
+          "8 REB",
+          "4 AST",
+          "3 STL",
+          "6/18 FG",
+          "2/5 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1344-1.jpg",
+        "https://sixten.jp/assets/ig/1344-2.jpg",
+        "https://sixten.jp/assets/ig/1344-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-08T12:58:55+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジュリアス・ランドルが24得点\n\n・24得点、FT10/10のパーフェクト\n・ダニー・ウォルフも22得点10リバウンド\n・ネッツが118-91で快勝、7勝15敗\n\n💬 ネッツ、このまま浮上できる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Nets vs. Bulls・2026年12月7日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
