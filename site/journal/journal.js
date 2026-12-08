@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1349-nba-expansion-vegas-seattle-bidders.html",
+    cat: "NBA",
+    title: "NBA拡張、ラスベガスはウォルトン一族のローリー夫妻が本命 —— 球団105億ドル+アリーナ20億ドル、シアトルも7億ドル超で選定大詰め",
+    excerpt: "Shams Charania記者（ESPN）が関係者の話として報じた。NBAのラスベガス拡張球団の最有力候補に、ウォルマート創業家出身のナンシー・ウォルトン・ローリー氏夫妻が浮上。評価額は球団105億ドル+新アリーナ20億ドル。NBA理事会は12月16日にラスベガス・シアトル双方の拡張案を協議する。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1348-draymond-green-poole-hug.html",
     cat: "NBA",
     title: "ドレイモンド・グリーン「未熟だったのは自分だ」—— ジョーダン・プールと試合後にハグ、2022年の“パンチ事件”に言及",
