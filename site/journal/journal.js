@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1348-draymond-green-poole-hug.html",
+    cat: "NBA",
+    title: "ドレイモンド・グリーン「未熟だったのは自分だ」—— ジョーダン・プールと試合後にハグ、2022年の“パンチ事件”に言及",
+    excerpt: "ウォリアーズのドレイモンド・グリーン(Draymond Green)とペリカンズのジョーダン・プール(Jordan Poole)は、現地時間12月7日のウォリアーズ対ペリカンズ戦後にコート上でハグを交わした。グリーンは2022年の練習中に自身がプールを殴った一件以来壊れた関係について今も「痛み」を感じているとし、「未熟だったのは自分の方だった」と語った。ESPNのアンソニー・スレイター記者が伝えた。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1347-virgil-abloh-af1-desert-sand.html",
+    cat: "KICKS",
+    title: "Virgil Abloh Archive×ナイキ AF1 Low「Desert Sand」、抽選受付開始 —— 収益は全額、ヴァージル・アブロー財団へ",
+    excerpt: "ナイキとヴァージル・アブロー・アーカイブは、限定スニーカー「Virgil Abloh Archive x Nike Air Force 1 Low『Desert Sand』」のオンライン抽選を12月20日まで受け付けている。応募にはニューヨークの展覧会『Virgil Abloh: The Codes』の入場チケット確認番号が必要で、一般販売の予定はない。収益の100%はヴァージル・アブロー財団に寄付される。Hypebeastが伝えた。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1346-nike-book-2-sanddrift.html",
+    cat: "KICKS",
+    title: "Nike Book 2「Sanddrift」が発売 —— デビン・ブッカーの愛車1962年型シボレーがモチーフに",
+    excerpt: "フィニックス・サンズのデビン・ブッカー(Devin Booker)のシグネチャー「Nike Book 2」に、自動車メーカー・シボレーとのコラボカラー「Sanddrift」(品番IO9841-100)が発売された。ブッカーが個人で所有する1962年型シボレーへのオマージュで、価格・取扱店は現時点で非公開。Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1345-lakers-sale-buss-court-hearing.html",
     cat: "NBA",
     title: "レイカーズ売却、決着の日へ —— バス家兄弟姉妹が合意前の最終協議、ジーニー氏の訴訟審理も同日に",
