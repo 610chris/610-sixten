@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1341-inthepaint-choten-premium.html",
+    cat: "CULTURE",
+    title: "IN THE PAINT『CHOTEN PREMIUM』が12月18日発売 —— スポーツデポ・アルペン限定、Tシャツ5,500円・ショーツ6,999円",
+    excerpt: "株式会社アルペンは12月8日、バスケットボールブランド「IN THE PAINT」のスポーツデポ・アルペン限定「CHOTEN」シリーズから、新ライン「CHOTEN PREMIUM」を2026年12月18日に発売すると発表した。Tシャツ3種(各5,500円・税込)、ショーツ4種(各6,999円・税込)の展開で、Alpen各店舗と公式オンラインストアなどで購入できる。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1340-haliburton-33points-heat.html",
+    cat: "NBA",
+    title: "タイリース・ハリバートン、ヒート戦で33得点 —— ペイサーズが138-110で快勝",
+    excerpt: "インディアナ・ペイサーズのタイリース・ハリバートン(Tyrese Haliburton)は現地時間12月7日、本拠地インディアナポリスでのマイアミ・ヒート(Miami Heat)戦に21分出場し、フィールドゴール15本中11本・3ポイント8本中6本・フリースロー5本中5本を沈めてリバウンド3・アシスト4・スティール1・ブロック1を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ペイサーズは138-110でヒートを下した。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1339-alperen-sengun-player-of-the-week.html",
     cat: "NBA",
     title: "アルペラン・シェングン、西カンファレンス週間MVPに選出 —— ロケッツ3連勝、2.74のアシスト/失点比は自己最高",
