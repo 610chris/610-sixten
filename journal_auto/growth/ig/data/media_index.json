@@ -6809,6 +6809,19 @@
   "template": "news",
   "timestamp": "2026-11-16T23:03:01+0000"
  },
+ "18038353277855063": {
+  "auto": false,
+  "caption_len": 287,
+  "caption_lines": 14,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "【得点ランキング推移】12/7時点の1位はルカ・ドンチッチ（35.9点）",
+  "permalink": "https://www.instagram.com/reel/Dgrg78Fyhjh/",
+  "product": "REELS",
+  "timestamp": "2026-12-08T07:54:56+0000"
+ },
  "18039122726845085": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -10293,6 +10306,33 @@
   "template": "news",
   "timestamp": "2026-11-05T22:00:58+0000"
  },
+ "18109374620631542": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1335",
+  "auto": true,
+  "caption_len": 437,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "リーブス、ドンチッチとのコンビでNBA最高の128.3得点/100",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgpd15Cgy1M/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「What the Lakers need from their now-unquestioned No. 2: Austin Reaves」",
+  "subject": [
+   "Austin Reaves"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-07T12:49:25+0000"
+ },
  "18109383749522748": {
   "article": "284",
   "auto": true,
@@ -11639,6 +11679,33 @@
   ],
   "template": "news",
   "timestamp": "2026-11-06T15:06:32+0000"
+ },
+ "18116513461882087": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1339",
+  "auto": true,
+  "caption_len": 348,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "アルペラン・シェングン、西カンファレンス週間MVPに選出",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgqm47iPKbN/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ヒューストン・ロケッツ公式サイト",
+  "subject": [
+   "Alperen Sengun"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-07T23:27:44+0000"
  },
  "18116540669597187": {
   "arms": {
@@ -18004,6 +18071,31 @@
   ],
   "template": "news",
   "timestamp": "2026-11-30T23:14:03+0000"
+ },
+ "18365780512219150": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1345",
+  "auto": true,
+  "caption_len": 341,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "レイカーズ売却、決着の日へ —— 最終協議と訴訟審理が同日に",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgrM1N0Tpui/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN（Shams Charania, Ramona Shelburne記者）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-08T04:59:10+0000"
  },
  "18375283660241494": {
   "arms": {
