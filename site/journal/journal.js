@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1356-ty-jerome-hamstring-grizzlies-cup-spurs.html",
+    cat: "NBA",
+    title: "タイ・ジェローム、右ハムストリング肉離れでNBAカップ準決勝欠場 —— 平均21.9得点の得点王、復帰時期は未定",
+    excerpt: "メンフィス・グリズリーズは現地時間12月8日(火)、平均21.9得点でチーム得点王のタイ・ジェローム(Ty Jerome)が右ハムストリングの肉離れで、同日のサンアントニオ・スパーズとのNBAカップ準決勝を欠場すると発表した。月曜の負傷者リストに右ハムストリングの張りとして掲載され、火曜に欠場が確定。具体的な復帰時期は示されていない。ESPNが伝えた。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1355-utsunomiya-brex-nation-2026-27.html",
     cat: "JAPAN",
     title: "宇都宮ブレックス公式ムック『BREX NATION 2026-27』2月8日発売 —— 引退発表のエドワーズ選手インタビューも収録、定価2,310円",
