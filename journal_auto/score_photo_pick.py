@@ -19,6 +19,13 @@
      （RIP CITY 等）があれば使わない。試合の写真には相手のユニフォームや会場の文字が写るので、体の外の文字は見ない。
   6. ユニフォーム: 主役の顔の左右下（肩の位置）に肌が出ているか（ユニフォームは袖なし）。
      肩が両方とも布で覆われている（Tシャツ・パーカー・シューティングシャツ・スーツ）なら使わない。
+  7. コート上の試合中か（2026-12-09 追加）: open_clip ViT-L-14（score_detect と同じモデル）で、写真全体を
+     「試合中のコート上でユニフォーム姿」の文（ONCOURT_POS）と、私服で会場入り・スーツケースで移動・練習着・
+     シューティングシャツでの練習/ウォームアップ・会見・ロッカー・ベンチ・撮影スタジオ・グラフィック（ONCOURT_NEG）
+     の文に当て、POS 側の確率の合計が ONCOURT_MIN 未満なら使わない。モデルが入っていない環境では判定できないので使わない。
+     きっかけ: 1321 テイタムで私服・スーツケースでホテルを出る写真（celtics 投稿 "Clocking in"）が通った。
+     本番の写真索引は投稿文（caption）が入っていない写真が多く（18619件中 2464件だけ）3. の投稿文の判定が効かず、
+     6. の肩も片側 12.8%（背景の色）で通っていた。
 
 判定しきれないこと（記録だけ）: 写真が本当に「その試合の中」で撮られたか（会場入り・試合後の写真と区別し切れない）、
 小さな透かし・ロゴ（文字でないマーク）、ユニフォームの色がチームの色か。
@@ -45,6 +52,26 @@ WHITE_MAX = 0.04
 FLAT_STD = 1.5
 FLAT_MAX = 0.20
 SHOULDER_SKIN_MIN = 0.12       # 肩の窓のうち肌色の割合がこれ未満なら「布で覆われている」
+# 7. コート上の試合中か（CLIP）。値は 1301〜1322・1295 の候補写真 99枚で決めた（out/maker_photofilter.md）:
+#    私服・移動・練習・ウォームアップ・会見・ロッカー・ベンチ・撮影は最大 0.717（スタジオ撮影）、
+#    試合中のコート上の写真は 0.80 以上（クリスOK済みの 1304/1317/1321 v8 の写真は 0.98/0.914/0.998）
+ONCOURT_MIN = 0.75
+ONCOURT_POS = [
+    "a basketball player in his team jersey playing in an NBA game on the court",
+    "a basketball player in uniform shooting, dribbling or dunking during a game in a crowded arena",
+    "a basketball player in a sleeveless game jersey reacting on the court during an NBA game"]
+ONCOURT_NEG = [
+    "a man in casual street clothes walking into the arena before the game",
+    "a man walking with a suitcase outside a hotel",
+    "a basketball player in a t-shirt or hoodie at practice in an empty gym",
+    "a basketball player warming up in a shooting shirt in an empty arena",
+    "a man speaking at a press conference podium with microphones",
+    "basketball players in the locker room",
+    "a basketball player sitting on the bench wearing a warm-up jacket",
+    "a posed studio portrait of a man in fashion clothes",
+    "a sports graphic poster with large text and numbers",
+    "a basketball player wearing a t-shirt dunking at a team practice facility"]
+_oc = {}
 
 TEAM_IG = {
     "ATL": "atlhawks", "BOS": "celtics", "BKN": "brooklynnets", "CHA": "hornets", "CHI": "chicagobulls", "CLE": "cavs",
@@ -268,6 +295,27 @@ def body_ocr(ocr_items, face):
     return out
 
 
+def oncourt(im):
+    """→ (POS 側の確率の合計, 一番近い文) 。モデルが無ければ None"""
+    import score_detect as sd
+    if not sd.available():
+        return None
+    import torch, open_clip
+    model, pre, _ = sd._clip()
+    if "tf" not in _oc:
+        tok = open_clip.get_tokenizer(sd.CLIP_ARCH)
+        with torch.no_grad():
+            tf = model.encode_text(tok(ONCOURT_POS + ONCOURT_NEG).to(sd._dev()))
+            _oc["tf"] = tf / tf.norm(dim=-1, keepdim=True)
+    with torch.no_grad():
+        f = model.encode_image(pre(im.convert("RGB")).unsqueeze(0).to(sd._dev()))
+        f = f / f.norm(dim=-1, keepdim=True)
+        p = (100 * f @ _oc["tf"].T).softmax(-1)[0].float().cpu().tolist()
+    labels = ONCOURT_POS + ONCOURT_NEG
+    top = max(range(len(p)), key=lambda j: p[j])
+    return sum(p[:len(ONCOURT_POS)]), labels[top]
+
+
 def image_ng(im, info, ocr_items=None):
     """写真そのものの判定 → (使えない理由 or None, 数値の記録)。ocr_items=None は OCR なし（判定しきれないとして記録）"""
     rec = {}
@@ -292,6 +340,13 @@ def image_ng(im, info, ocr_items=None):
     rec["shoulder_skin"] = [None if v is None else round(v, 3) for v in sk] if sk else None
     if sk and all(v is not None for v in sk) and max(sk) < SHOULDER_SKIN_MIN:
         return f"肩が両方とも布（肌 {sk[0]:.0%}/{sk[1]:.0%}）＝ユニフォーム姿でない恐れ", rec
+    oc = oncourt(im)
+    if oc is None:
+        rec["oncourt"] = None
+        return "コート上の試合中か判定するモデル（open_clip）が無い", rec
+    rec["oncourt"], rec["oncourt_top"] = round(oc[0], 3), oc[1][:60]
+    if oc[0] < ONCOURT_MIN:
+        return f"コート上の試合中でない恐れ（{oc[0]:.2f} < {ONCOURT_MIN}・近い文「{oc[1][:50]}」）", rec
     return None, rec
 
 
