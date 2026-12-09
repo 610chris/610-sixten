@@ -761649,6 +761649,18 @@
    "oc": 0.9969,
    "oc_top": "a basketball player in a sleeveless game jersey reacting on ",
    "gr": 0.002
+  },
+  "https://a.espncdn.com/photo/2026/1209/r1757576.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9988,
+   "oc_top": "a basketball player in a sleeveless game jersey reacting on ",
+   "gr": 0.0128
+  },
+  "https://a.espncdn.com/photo/2026/1209/r1757598.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9852,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0047
   }
  },
  "photo_score": {
@@ -761657,7 +761669,7 @@
   "oncourt_min": 0.75,
   "graphic_max": 0.3,
   "days": 21,
-  "updated": "2026-12-09T08:43:32+00:00",
+  "updated": "2026-12-09T09:54:12+00:00",
   "about": "journal_auto/photo_score.py（Mac 側）が付けた写真の判定点数。本番は読むだけ"
  }
 }
