@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1369-dejounte-murray-suns-debut-thunder.html",
+    cat: "NBA",
+    title: "デジャンテ・マレー、サンズでの初出場は木曜のサンダー戦 —— ブッカーとの新バックコート始動へ",
+    excerpt: "フィニックス・サンズのデジャンテ・マレーは、現地時間12月10日(木)のオクラホマシティ・サンダー戦でサンズ加入後初めてコートに立つと、地元局アリゾナ・スポーツ98.7FMが報じた。先週のトレードでジェイレン・グリーンと入れ替わりで加入し、デビン・ブッカーとの新バックコートがこの試合から始動する。",
+    date: "2026.12.10",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1368-brunson-time-athlete-of-the-year-2026.html",
     cat: "NBA",
     title: "ジェイレン・ブランソン、Time誌「2026年のアスリート」に選出 —— ニックス53年ぶり優勝とファイナルMVPが評価",
