@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1360-wembanyama-35points-grizzlies.html",
+    cat: "NBA",
+    title: "ビクター・ウェンバンヤマ、グリズリーズ戦で35得点14リバウンド3ブロック —— スパーズが109-91で勝利",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のビクター・ウェンバンヤマ(Victor Wembanyama)は現地時間12月8日、敵地メンフィスでのメンフィス・グリズリーズ(Memphis Grizzlies)戦に35分出場し、フィールドゴール24本中11本・3ポイント9本中4本・フリースロー11本中9本を沈めてリバウンド14・ブロック3を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは109-91でグリズリーズを下した。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-1360-hero.jpg?v=c25e0cc06e"
+  },
+  {
     href: "1359-mikawa-seahorses-nagoya-france-collab.html",
     cat: "JAPAN",
     title: "シーホース三河×名古屋ふらんす、コラボスイーツ「三河ふらんすプチ」12月16日発売 —— 選手12名の限定カード付き、1箱1,200円",
