@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1364-nba-trade-season-orlando-gleague-showcase.html",
+    cat: "NBA",
+    title: "NBAのトレード期限シーズンが本格始動 —— Gリーグ・ショーケースに全30球団集結、オーランドで12月19〜22日",
+    excerpt: "NBAの「Gリーグ・ショーケース」が現地時間12月19日〜22日、フロリダ州オーランドで開催される。全30球団の編成担当者が現地入りし、2月11日のトレード期限に向けた交渉が本格化する節目の場になるとみられる。Shams Charania記者（ESPN）が伝えた。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1363-3x3exe-tournament-kyoto-2026-27.html",
     cat: "JAPAN",
     title: "「3x3.EXE TOURNAMENT」京都大会、2027年1月10日に開催 —— 男子12・女子6チーム出場、観戦無料",
