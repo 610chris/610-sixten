@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1357-chiba-jets-randolph-53-points-record.html",
+    cat: "JAPAN",
+    title: "千葉ジェッツ、ブランドン・ランドルフが1試合53得点でBリーグ歴代最多得点記録更新 —— 茨城ロボッツに113-109",
+    excerpt: "千葉ジェッツふなばしは12月8日、12月5日に船橋アリーナで行われたB.LEAGUE PREMIER茨城ロボッツ戦で#8ブランドン・ランドルフ選手(Brandon Randolph)が53得点を記録し、旧B1を含むBリーグトップカテゴリーの1試合個人最多得点記録を更新したと発表した。2P9/12・3P9/16・FT8/9、千葉ジェッツは113-109で勝利した。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-1357-hero.jpg?v=8c69b6b279"
+  },
+  {
     href: "1356-ty-jerome-hamstring-grizzlies-cup-spurs.html",
     cat: "NBA",
     title: "タイ・ジェローム、右ハムストリング肉離れでNBAカップ準決勝欠場 —— 平均21.9得点の得点王、復帰時期は未定",
