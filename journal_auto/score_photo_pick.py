@@ -27,6 +27,15 @@
      本番の写真索引は投稿文（caption）が入っていない写真が多く（18619件中 2464件だけ）3. の投稿文の判定が効かず、
      6. の肩も片側 12.8%（背景の色）で通っていた。
 
+  8. 焼き込みグラフィック（2026-12-09 追加）: 同じモデルで写真全体を「スコアの数字の箱のグラフィック」「チームロゴの透かし」
+     の文（GRAPHIC_POS）と、ふつうの写真・選手・観客・ユニフォームの文字（GRAPHIC_NEG）に当て、POS 側の合計が
+     GRAPHIC_MAX 以上なら使わない。きっかけ: 1295 ハイランドで緑枠の黒い箱「+1 79」と右上のウルブズの丸いバッジが
+     焼き込まれた投稿画像が通り、日付が箱に重なった（out/check_visual_1295_photo_v4.md）。
+
+  7・8 の点数は本番（GitHub Actions・torch が無い）では計算しない。Mac 側の journal_auto/photo_score.py が
+  写真索引（photolib_index.json）の各写真に "ps"、ESPN の写真にトップレベル "espn_scores"[url] として前もって書き、
+  本番はそれを読むだけ（image_ng の ps）。点数が無い・版（SCORE_VER）が違う写真は「判定不可＝使わない」。
+
 判定しきれないこと（記録だけ）: 写真が本当に「その試合の中」で撮られたか（会場入り・試合後の写真と区別し切れない）、
 小さな透かし・ロゴ（文字でないマーク）、ユニフォームの色がチームの色か。
 """
@@ -71,6 +80,16 @@ ONCOURT_NEG = [
     "a posed studio portrait of a man in fashion clothes",
     "a sports graphic poster with large text and numbers",
     "a basketball player wearing a t-shirt dunking at a team practice facility"]
+# 8. 焼き込みグラフィック（CLIP・写真全体）。値は同じ 99枚＋1295 で決めた（out/maker_indexscore2.md）:
+#    クリスOK済みの 1304/1317/1321 v8 の写真は 0.000/0.005/0.008、1295 の DgiwgUYGAzW-2（「+1 79」の箱・ロゴバッジ）は 0.997。
+#    99枚で 0.3 以上は 27枚（うち 21枚は 7. 以前で既に不採用・残り 6枚は索引 OCR でも焼き込み文字/スコア表示の入った投稿画像）
+GRAPHIC_MAX = 0.3
+GRAPHIC_POS = ["a digital graphic overlay with a score number in a box",
+               "a team logo watermark"]
+GRAPHIC_NEG = ["a sports photograph", "a basketball player", "an arena crowd", "a jersey with letters and a number"]
+# 点数の版。上の文・モデルを変えたら必ず上げる（索引の古い点数は「判定不可」になり、Mac 側が付け直す）
+SCORE_MODEL = "open_clip ViT-L-14 laion2b_s32b_b82k"
+SCORE_VER = "oc1-gr1-20261209"
 _oc = {}
 
 TEAM_IG = {
@@ -295,29 +314,46 @@ def body_ocr(ocr_items, face):
     return out
 
 
-def oncourt(im):
-    """→ (POS 側の確率の合計, 一番近い文) 。モデルが無ければ None"""
+def _img_feat(im):
+    import score_detect as sd
+    import torch
+    model, pre, _ = sd._clip()
+    with torch.no_grad():
+        f = model.encode_image(pre(im.convert("RGB")).unsqueeze(0).to(sd._dev()))
+        return f / f.norm(dim=-1, keepdim=True)
+
+
+def _clip_probs(f, key, texts):
+    import score_detect as sd
+    import torch, open_clip
+    model, _, _ = sd._clip()
+    if key not in _oc:
+        tok = open_clip.get_tokenizer(sd.CLIP_ARCH)
+        with torch.no_grad():
+            tf = model.encode_text(tok(texts).to(sd._dev()))
+            _oc[key] = tf / tf.norm(dim=-1, keepdim=True)
+    with torch.no_grad():
+        return (100 * f @ _oc[key].T).softmax(-1)[0].float().cpu().tolist()
+
+
+def clip_scores(im):
+    """Mac 側（photo_score.py）だけが呼ぶ。索引に書く点数 {"v", "oc", "oc_top", "gr"}。モデルが無ければ None
+    oc = 7. コート上の試合中か（ONCOURT_POS の確率の合計）・oc_top = 一番近い文・gr = 8. 焼き込みグラフィック（GRAPHIC_POS の合計）"""
     import score_detect as sd
     if not sd.available():
         return None
-    import torch, open_clip
-    model, pre, _ = sd._clip()
-    if "tf" not in _oc:
-        tok = open_clip.get_tokenizer(sd.CLIP_ARCH)
-        with torch.no_grad():
-            tf = model.encode_text(tok(ONCOURT_POS + ONCOURT_NEG).to(sd._dev()))
-            _oc["tf"] = tf / tf.norm(dim=-1, keepdim=True)
-    with torch.no_grad():
-        f = model.encode_image(pre(im.convert("RGB")).unsqueeze(0).to(sd._dev()))
-        f = f / f.norm(dim=-1, keepdim=True)
-        p = (100 * f @ _oc["tf"].T).softmax(-1)[0].float().cpu().tolist()
+    f = _img_feat(im)
     labels = ONCOURT_POS + ONCOURT_NEG
+    p = _clip_probs(f, "tf", labels)
     top = max(range(len(p)), key=lambda j: p[j])
-    return sum(p[:len(ONCOURT_POS)]), labels[top]
+    g = _clip_probs(f, "gr", GRAPHIC_POS + GRAPHIC_NEG)
+    return {"v": SCORE_VER, "oc": round(sum(p[:len(ONCOURT_POS)]), 4), "oc_top": labels[top][:60],
+            "gr": round(sum(g[:len(GRAPHIC_POS)]), 4)}
 
 
-def image_ng(im, info, ocr_items=None):
-    """写真そのものの判定 → (使えない理由 or None, 数値の記録)。ocr_items=None は OCR なし（判定しきれないとして記録）"""
+def image_ng(im, info, ocr_items=None, ps=None):
+    """写真そのものの判定 → (使えない理由 or None, 数値の記録)。ocr_items=None は OCR なし（判定しきれないとして記録）。
+    ps: Mac 側で前もって付けた点数（索引の "ps" / "espn_scores"[url]）。無い・版違いなら判定不可＝使わない"""
     rec = {}
     wf, ff = white_flat(im)
     rec["white"], rec["flat"] = round(wf, 3), round(ff, 3)
@@ -340,13 +376,14 @@ def image_ng(im, info, ocr_items=None):
     rec["shoulder_skin"] = [None if v is None else round(v, 3) for v in sk] if sk else None
     if sk and all(v is not None for v in sk) and max(sk) < SHOULDER_SKIN_MIN:
         return f"肩が両方とも布（肌 {sk[0]:.0%}/{sk[1]:.0%}）＝ユニフォーム姿でない恐れ", rec
-    oc = oncourt(im)
-    if oc is None:
-        rec["oncourt"] = None
-        return "コート上の試合中か判定するモデル（open_clip）が無い", rec
-    rec["oncourt"], rec["oncourt_top"] = round(oc[0], 3), oc[1][:60]
-    if oc[0] < ONCOURT_MIN:
-        return f"コート上の試合中でない恐れ（{oc[0]:.2f} < {ONCOURT_MIN}・近い文「{oc[1][:50]}」）", rec
+    if not ps or ps.get("v") != SCORE_VER:
+        rec["ps"] = ps.get("v") if ps else None
+        return (f"コート上・グラフィックの判定点数が無い（Mac 側で未判定 or 版 {ps.get('v') if ps else '-'} ≠ {SCORE_VER}）"), rec
+    rec["oncourt"], rec["oncourt_top"], rec["graphic"] = ps["oc"], (ps.get("oc_top") or "")[:60], ps["gr"]
+    if ps["oc"] < ONCOURT_MIN:
+        return f"コート上の試合中でない恐れ（{ps['oc']:.2f} < {ONCOURT_MIN}・近い文「{(ps.get('oc_top') or '')[:50]}」）", rec
+    if ps["gr"] >= GRAPHIC_MAX:
+        return f"焼き込みグラフィック（スコアの箱・ロゴの透かし等）の恐れ（{ps['gr']:.2f} ≥ {GRAPHIC_MAX}）", rec
     return None, rec
 
 

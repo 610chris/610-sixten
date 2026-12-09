@@ -800,7 +800,7 @@ def route_library(names, item, used=None, face_y=FACE_Y, face_max=None):
         try:
             data = read_url(e["url"])
             if SCORE_PICK:
-                why, rec = spk.image_ng(spk.load(data), SCORE_PICK, e.get("ocr"))
+                why, rec = spk.image_ng(spk.load(data), SCORE_PICK, e.get("ocr"), e.get("ps"))
                 if why:
                     log(f"    不採用（その試合の写真の条件: {why}）{e['key']} {rec}")
                     continue
@@ -831,59 +831,82 @@ def espn_athlete_id(name):
                  if it.get("league") == "nba" and norm_name(it.get("displayName")) == norm_name(name)), None)
 
 
+def espn_scores():
+    """Mac 側（photo_score.py）が写真索引に前もって書いた ESPN 写真の点数 {url: ps}。無ければ {}"""
+    try:
+        return json.load(open(LIBRARY, encoding="utf-8")).get("espn_scores") or {}
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def espn_candidates(name, item):
+    """ESPN の選手関連記事（得点型はその試合のページも）の写真のうち、写真説明に姓があり日付が条件に合うもの
+    → (候補 {元サイズの url: (撮影日, credit)} の並べた list, 取れた/取れないのログ用の文字)。
+    Mac 側の photo_score.py が同じ候補に前もって点数を付けるため、route_espn_athlete から切り出した"""
+    art = datetime.fromisoformat((item.get("date") or datetime.now().isoformat())[:10]).replace(tzinfo=timezone.utc)
+    pid = espn_athlete_id(name)
+    if not pid:
+        return None
+    try:
+        news = json.loads(http_get(f"https://now.core.api.espn.com/v1/sports/news?athletes={pid}&limit=50"))
+    except Exception as e:
+        if not SCORE_PICK:
+            raise
+        log(f"  Ⓔ 取得失敗 {name}: {e}")
+        news = {}  # 得点型は選手のニュースが取れなくても、その試合のページの写真は見る
+    last = name.split()[-1].lower()
+    cands = {}
+    heads = list(news.get("headlines") or [])
+    if SCORE_PICK and SCORE_PICK.get("event"):
+        import score_photo_pick as spk
+        try:  # その試合の ESPN ページに載っている写真も候補にする
+            heads.append({"images": spk.game_summary_images(SCORE_PICK["event"])})
+        except Exception as e:
+            log(f"  Ⓔ 試合ページの写真が取れない: {e}")
+    for h in heads:
+        for im in h.get("images") or []:
+            url, cap = im.get("url") or "", (im.get("caption") or "").lower()
+            if SCORE_PICK:  # 写真説明が空で name/alt に選手名だけ入っていることが多い
+                cap = " ".join(str(im.get(k) or "") for k in ("caption", "name", "alt")).lower()
+            dm = ESPN_PHOTO_DATE.search(url)
+            if not dm or last not in cap:
+                continue
+            taken = datetime(int(dm[1]), int(dm[2]), int(dm[3]), tzinfo=timezone.utc)
+            if (art - taken).days >= SOURCE_MAX_AGE:
+                continue
+            if SCORE_PICK:
+                import score_photo_pick as spk
+                # ESPN の写真URLの日付は載せた日（米国）。その試合〜翌々日（無ければ直近の試合）の写真だけ
+                if spk.tier_of(taken.date(), SCORE_PICK) is None:
+                    continue
+            full = re.sub(r"_\d+x\d+(_[\d-]+)?(\.jpg)$", r"\2", url)
+            cands[full] = (taken, im.get("credit") or "ESPN")
+    key = (lambda t: (-__import__("score_photo_pick").tier_of(t[1][0].date(), SCORE_PICK), t[1][0])) if SCORE_PICK \
+        else (lambda t: t[1][0])
+    return sorted(cands.items(), key=key, reverse=True)[:MAX_TRY]
+
+
 def route_espn_athlete(names, item):
     """Ⓔ ESPN の選手関連記事の写真から、写真説明に選手の姓が入っている写真（＝本人が写っている）を新しい順に使う。
     2026-10-05 クリス指示「八村君のゲームだったら…彼の写真…いろんなところで出回ってんのに
     フリーの画像を入れちゃうってことはもうほぼナンセンス」で設置。古い写真（移籍前の恐れ）は使わない"""
-    art = datetime.fromisoformat((item.get("date") or datetime.now().isoformat())[:10]).replace(tzinfo=timezone.utc)
+    eps = espn_scores() if SCORE_PICK else {}
     for name in split_names(names)[:2]:
         try:
-            pid = espn_athlete_id(name)
-            if not pid:
-                log(f"  Ⓔ ESPN に選手が見つからない: {name}")
-                continue
-            news = json.loads(http_get(f"https://now.core.api.espn.com/v1/sports/news?athletes={pid}&limit=50"))
+            cands = espn_candidates(name, item)
         except Exception as e:
             log(f"  Ⓔ 取得失敗 {name}: {e}")
-            if not SCORE_PICK:
-                continue
-            news = {}  # 得点型は選手のニュースが取れなくても、その試合のページの写真は見る
-        last = name.split()[-1].lower()
-        cands = {}
-        heads = list(news.get("headlines") or [])
-        if SCORE_PICK and SCORE_PICK.get("event"):
-            import score_photo_pick as spk
-            try:  # その試合の ESPN ページに載っている写真も候補にする
-                heads.append({"images": spk.game_summary_images(SCORE_PICK["event"])})
-            except Exception as e:
-                log(f"  Ⓔ 試合ページの写真が取れない: {e}")
-        for h in heads:
-            for im in h.get("images") or []:
-                url, cap = im.get("url") or "", (im.get("caption") or "").lower()
-                if SCORE_PICK:  # 写真説明が空で name/alt に選手名だけ入っていることが多い
-                    cap = " ".join(str(im.get(k) or "") for k in ("caption", "name", "alt")).lower()
-                dm = ESPN_PHOTO_DATE.search(url)
-                if not dm or last not in cap:
-                    continue
-                taken = datetime(int(dm[1]), int(dm[2]), int(dm[3]), tzinfo=timezone.utc)
-                if (art - taken).days >= SOURCE_MAX_AGE:
-                    continue
-                if SCORE_PICK:
-                    import score_photo_pick as spk
-                    # ESPN の写真URLの日付は載せた日（米国）。その試合〜翌々日（無ければ直近の試合）の写真だけ
-                    if spk.tier_of(taken.date(), SCORE_PICK) is None:
-                        continue
-                full = re.sub(r"_\d+x\d+(_[\d-]+)?(\.jpg)$", r"\2", url)
-                cands[full] = (taken, im.get("credit") or "ESPN")
+            continue
+        if cands is None:
+            log(f"  Ⓔ ESPN に選手が見つからない: {name}")
+            continue
         log(f"  Ⓔ ESPN「{name}」: 写真説明に名前があり直近{SOURCE_MAX_AGE}日の写真 {len(cands)}枚")
-        key = (lambda t: (-__import__("score_photo_pick").tier_of(t[1][0].date(), SCORE_PICK), t[1][0])) if SCORE_PICK \
-            else (lambda t: t[1][0])
-        for full, (taken, credit) in sorted(cands.items(), key=key, reverse=True)[:MAX_TRY]:
+        for full, (taken, credit) in cands:
             try:
                 data = http_get(full, 60)
                 if SCORE_PICK:
                     import score_photo_pick as spk
-                    why, rec = spk.image_ng(spk.load(data), SCORE_PICK, None)
+                    why, rec = spk.image_ng(spk.load(data), SCORE_PICK, None, eps.get(full))
                     if why:
                         log(f"    不採用（その試合の写真の条件: {why}）{full} {rec}")
                         continue

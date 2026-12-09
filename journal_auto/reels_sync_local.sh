@@ -39,7 +39,23 @@ if [ -x "$SCORE_PY" ] && [ "${SCORE_CLIP_OFF:-0}" != "1" ]; then
     SW=$(mktemp -d -t score_clip_wt)
     # score_clip.py 一式も origin/main の版で動かす（手元の古い版・未コミットの変更を使わない）
     git worktree add -q --detach "$SW" origin/main >> "$SCORE_LOG" 2>&1 && (
-      cd "$SW" && SCORE_CLIP_QUEUE="$SQ" "$SCORE_PY" journal_auto/score_clip.py --pending 26 --publish \
+      cd "$SW" || exit 1
+      # 写真版の写真の判定点数（IS1・2026-12-09 追記）。本番の Actions は torch が無いので、コート上の試合中か・
+      # 焼き込みグラフィックの点数をここで写真索引（photolib_index.json の ps / espn_scores）に書いて main に push する。
+      # score_clip が Release に記録を置くと Actions が写真版を作るので、その前に点数を push しておく。
+      # 変わったのが索引だけの時だけ commit。push がぶつかったら rebase して1回だけやり直す（だめなら次の朝）。
+      if [ "${PHOTO_SCORE_OFF:-0}" != "1" ] && [ -f journal_auto/photo_score.py ]; then
+        PS_OUT=$(SCORE_CLIP_QUEUE="$SQ" "$SCORE_PY" journal_auto/photo_score.py --pending 26 2>&1 | tee -a "$REPO/journal_auto/logs/photo_score.log" | tail -1)
+        echo "$(date '+%Y-%m-%d %H:%M:%S') photo_score: $PS_OUT"
+        if [[ "$PS_OUT" == CHANGED:* ]] && [ -z "$(git status --porcelain | grep -v 'journal_auto/photolib_index.json')" ]; then
+          git add journal_auto/photolib_index.json \
+            && git commit -q -m "photolib: 写真の判定点数（コート上・焼き込みグラフィック）を更新 (photo_score)" \
+            && { git push -q origin HEAD:main \
+                 || { git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main; } \
+                 || { git rebase --abort 2>/dev/null; echo "photo_score: push できなかった（次の朝にやり直す）"; }; }
+        fi
+      fi
+      SCORE_CLIP_QUEUE="$SQ" "$SCORE_PY" journal_auto/score_clip.py --pending 26 --publish \
         --out-dir "$REPO/journal_auto/logs/score_clips" --work "$HOME/Library/Caches/610_score_clip"
     ) >> "$SCORE_LOG" 2>&1
     echo "$(date '+%Y-%m-%d %H:%M:%S') score_clip exit=$?" >> "$SCORE_LOG"
