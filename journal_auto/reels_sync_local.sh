@@ -1,12 +1,18 @@
 #!/bin/zsh
 # 610 VIDEO リール同期のローカル実行ラッパー（launchdから毎朝07:00に起動）
+# 2026-08-31変更: launchd配下プロセスはmacOS TCCでDesktop配下にアクセスできないため、
+# Desktop外の専用クローン ~/.claude/state/610_sixten_sync で pull→同期→push する方式に変更。
+# push すれば GitHub Actions が surge 両ドメインへ公開する。Desktopの作業リポジトリは触らない。
 # CHANGEDのときだけ対象ファイルをcommit→push（=公開）。それ以外は何もしない。
-REPO="/Users/muuetemuneokirisuchan/Desktop/my-ai-agent/610_sixten"
+REPO="$HOME/.claude/state/610_sixten_sync"
 LOG="$REPO/journal_auto/logs/reels_sync.log"
 export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
 
 cd "$REPO" || exit 1
 mkdir -p journal_auto/logs
+
+# 同期前に必ず最新化（クラウド記事パイプライン等が先にpushしていることが多い）
+git pull --rebase >> "$LOG" 2>&1
 
 OUT=$(python3 journal_auto/reels_sync.py 2>>"$LOG")
 CODE=$?

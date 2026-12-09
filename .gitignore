@@ -25,3 +25,6 @@ site/assets/ig/preview-*.jpg
 
 # 得点の型 V2: Mac の score_clip.py の記録（ローカルのパスを含む・届け方は未決＝maker_autopost.md）
 journal_auto/score_clips/
+
+# 得点の型 V2: Mac の判定モデル入り python（~/.claude/state/610_sixten_sync で reels_sync_local.sh が使う）
+journal_auto/.venv_score/
