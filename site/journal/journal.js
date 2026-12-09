@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1358-jayson-tatum-33points-hawks.html",
+    cat: "NBA",
+    title: "ジェイソン・テイタム、ホークス戦で33得点10リバウンド —— セルティックスが111-97で勝利",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のジェイソン・テイタム(Jayson Tatum)は現地時間12月8日、敵地アトランタでのアトランタ・ホークス(Atlanta Hawks)戦に37分出場し、フィールドゴール17本中10本・3ポイント11本中7本・フリースロー7本中6本を沈めてリバウンド10・アシスト3を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは111-97でホークスを下した。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1357-chiba-jets-randolph-53-points-record.html",
     cat: "JAPAN",
     title: "千葉ジェッツ、ブランドン・ランドルフが1試合53得点でBリーグ歴代最多得点記録更新 —— 茨城ロボッツに113-109",

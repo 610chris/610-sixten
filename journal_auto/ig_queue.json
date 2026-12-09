@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:51:27+09:00",
+  "updated": "2026-12-09T11:54:51+09:00",
   "items": [
     {
       "id": "134",
@@ -45863,6 +45863,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "千葉ジェッツ ランドルフが1試合53得点でBリーグ新記録\n\n・2P9/12・3P9/16・FT8/9で53得点を記録\n・旧B1含むBリーグトップカテゴリーの1試合最多得点を更新\n・千葉ジェッツが茨城ロボッツに113-109で勝利\n\n💬 この53得点、今季ベストゲームだと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: 株式会社千葉ジェッツふなばし プレスリリース（PR TIMES）\n写真: プレスリリースより（PR TIMES）\n\n#sixten #バスケ #basketball #Bリーグ #日本バスケ"
+    },
+    {
+      "id": "1358",
+      "slug": "1358-jayson-tatum-33points-hawks",
+      "category": "NBA",
+      "date": "2026-12-09",
+      "headline": "ジェイソン・テイタム、ホークス戦で33得点10リバウンド",
+      "excerpt": "ボストン・セルティックス(Boston Celtics)のジェイソン・テイタム(Jayson Tatum)は現地時間12月8日、敵地アトランタでのアトランタ・ホークス(Atlanta Hawks)戦に37分出場し、フィールドゴール17本中10本・3ポイント11本中7本・フリースロー7本中6本を沈めてリバウンド10・アシスト3を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは111-97でホークスを下した。",
+      "points": [
+        "セルティックスがホークスに111-97で勝利",
+        "テイタムはFG17本中10本・3P11本中7本の高確率で33得点",
+        "ホークスはオコングウが19得点14リバウンド8アシストとトリプルダブルに迫る"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1358-jayson-tatum-33points-hawks.html",
+      "hero_path": "",
+      "subject": [
+        "Jayson Tatum"
+      ],
+      "question": "テイタムとオコングウ、このシーズンどっちが上？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAYSON TATUM",
+        "opponent": "vs. HAWKS",
+        "points": 33,
+        "stats": [
+          "10 REB",
+          "3 AST",
+          "2 STL",
+          "10/17 FG",
+          "7/11 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1358-1.jpg",
+        "https://sixten.jp/assets/ig/1358-2.jpg",
+        "https://sixten.jp/assets/ig/1358-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-09T11:54:47+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジェイソン・テイタム、ホークス戦で33得点10リバウンド\n\n・セルティックスがホークスに111-97で勝利\n・テイタムはFG17本中10本・3P11本中7本の高確率で33得点\n・ホークスはオコングウが19得点14リバウンド8アシストとトリプルダブルに迫る\n\n💬 テイタムとオコングウ、このシーズンどっちが上？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
