@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1363-3x3exe-tournament-kyoto-2026-27.html",
+    cat: "JAPAN",
+    title: "「3x3.EXE TOURNAMENT」京都大会、2027年1月10日に開催 —— 男子12・女子6チーム出場、観戦無料",
+    excerpt: "株式会社じげんは、オーナーを務める3x3プロチーム「ZIGExN UPDATERS.EXE」の拠点・京都で、国内最大級のクラブチームトーナメント「3x3.EXE TOURNAMENT 2026-2027 京都大会」を2027年1月10日(日)に開催すると発表した。会場は右京地域体育館、出場は男子12チーム・女子6チームのプロアマ混合オープントーナメントで観戦無料。優勝チームには賞金とシーズンFINAL出場権が与えられる。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-1363-hero.jpg?v=aa244e1b60"
+  },
+  {
     href: "1362-harper-johnson-injuries-nba-cup.html",
     cat: "NBA",
     title: "スパーズのディラン・ハーパー、右足首負傷でNBAカップ準決勝を途中退場 —— X線は陰性、ケルドン・ジョンソンも欠場",

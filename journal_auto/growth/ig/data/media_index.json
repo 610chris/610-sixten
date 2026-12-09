@@ -3238,6 +3238,33 @@
   "template": "news",
   "timestamp": "2026-11-13T02:05:36+0000"
  },
+ "17943875622399064": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1351",
+  "auto": true,
+  "caption_len": 316,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ヒーロー、延長かトレードか —— バックスが決断へ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgsGtN9xh_J/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Shams Charania記者）",
+  "subject": [
+   "Tyler Herro"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T13:24:54+0000"
+ },
  "17944210653091814": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -4139,6 +4166,33 @@
   ],
   "template": "news",
   "timestamp": "2026-12-04T23:09:10+0000"
+ },
+ "17962058487269784": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1360",
+  "auto": true,
+  "caption_len": 338,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウェンバンヤマ、グリズリーズ戦で35得点14リバウンド3ブロック",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgt4okjhVbq/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-09T06:00:35+0000"
  },
  "17962987059277756": {
   "auto": false,
@@ -8172,6 +8226,33 @@
   "template": "score",
   "timestamp": "2026-10-15T03:00:38+0000"
  },
+ "18083083259387856": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1354",
+  "auto": true,
+  "caption_len": 325,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "デイビス、ウィザーズと延長なし —— 再びトレード市場に",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgsIJCrs7VR/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Shams Charania記者）",
+  "subject": [
+   "Anthony Davis"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T13:37:27+0000"
+ },
  "18083916092735875": {
   "auto": false,
   "caption_len": 101,
@@ -8184,6 +8265,34 @@
   "permalink": "https://www.instagram.com/reel/DgKg8sTB6PO/",
   "product": "REELS",
   "timestamp": "2026-11-25T12:20:26+0000"
+ },
+ "18084340340549463": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1348",
+  "auto": true,
+  "caption_len": 282,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "グリーン「未熟だったのは自分だ」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgsEQ7LAcek/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Anthony Slater記者）",
+  "subject": [
+   "Draymond Green",
+   "Jordan Poole"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T13:03:39+0000"
  },
  "18084365222343488": {
   "article": "1005",
@@ -12201,6 +12310,33 @@
   "template": "news",
   "timestamp": "2026-10-26T13:02:28+0000"
  },
+ "18119226875587634": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1350",
+  "auto": true,
+  "caption_len": 311,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "クリッパーズ、八村塁ら5人にトレード関心",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgsFNgdtxkx/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Shams' NBA buzz」（Shams Charania記者）",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T13:11:55+0000"
+ },
  "18119261191976637": {
   "article": "872",
   "auto": true,
@@ -13913,6 +14049,33 @@
   "template": "news",
   "timestamp": "2026-10-16T22:28:30+0000"
  },
+ "18130119781906869": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1356",
+  "auto": true,
+  "caption_len": 272,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "タイ・ジェローム、右ハムストリング肉離れでNBAカップ準決勝欠場",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DgtKi2cBnif/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN",
+  "subject": [
+   "Ty Jerome"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T23:17:46+0000"
+ },
  "18130147492859711": {
   "article": "993",
   "auto": true,
@@ -14867,6 +15030,19 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-11-23T00:56:46+0000"
+ },
+ "18138048385672842": {
+  "auto": false,
+  "caption_len": 467,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子決勝 佐藤久遠（東山）vs 野々村俐音（神戸ストークスU18） ①",
+  "permalink": "https://www.instagram.com/reel/DguDCXKh5DH/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T07:30:08+0000"
  },
  "18138795754651008": {
   "arms": {
@@ -16578,6 +16754,33 @@
   "template": "score",
   "timestamp": "2026-10-23T02:12:20+0000"
  },
+ "18182520943453168": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1352",
+  "auto": true,
+  "caption_len": 316,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ペリカンズ、マーフィーら4人にトレード関心",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgsG9yiBI8B/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Shams Charania記者）",
+  "subject": [
+   "Zion Williamson"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T13:27:05+0000"
+ },
  "18183299434449172": {
   "article": "1197",
   "auto": true,
@@ -17773,6 +17976,33 @@
   ],
   "template": "news",
   "timestamp": "2026-09-29T21:15:54+0000"
+ },
+ "18343603606275789": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1358",
+  "auto": true,
+  "caption_len": 331,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ジェイソン・テイタム、ホークス戦で33得点10リバウンド",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgtkFzmA7rk/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Jayson Tatum"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-09T03:00:50+0000"
  },
  "18343635601272980": {
   "article": "992",
@@ -19196,6 +19426,33 @@
   "template": "news",
   "timestamp": "2026-12-07T03:56:51+0000"
  },
+ "18509924032098239": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1338",
+  "auto": true,
+  "caption_len": 330,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "フランツ・ワグナー、東カンファレンス週間MVPに選出",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgsD_uDh2Y1/",
+  "product": "REELS",
+  "route": "library",
+  "source": "オーランド・マジック公式サイト",
+  "subject": [
+   "Franz Wagner"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T13:01:18+0000"
+ },
  "18573710785078696": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -19619,6 +19876,33 @@
   ],
   "template": "news",
   "timestamp": "2026-11-12T05:00:05+0000"
+ },
+ "18654553660050594": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1353",
+  "auto": true,
+  "caption_len": 312,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "キングス、サボニス・ラビーン・モンクでトレード探る",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgsHNywz1UX/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Shams Charania記者）",
+  "subject": [
+   "Domantas Sabonis"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-08T13:29:25+0000"
  },
  "18656780827031142": {
   "arms": {
