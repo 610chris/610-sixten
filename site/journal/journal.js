@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1361-air-jordan-18-black-royal-2027.html",
+    cat: "KICKS",
+    title: "Air Jordan 18 OG「Black/Royal」が2027年秋冬に復刻 —— 約10年ぶり3度目、マイケル・ジョーダン現役最後のシグネチャー",
+    excerpt: "ジョーダン ブランド(Jordan Brand)は、マイケル・ジョーダン(Michael Jordan)がNBA選手として最後のシーズンに着用したシグネチャーモデル「Air Jordan 18」の初代カラー「Black/Royal」(2003年発売)を2027年秋~ホリデーシーズンに復刻すると報じられている。復刻は約10年ぶりで、発売から3度目となる。Sneaker Newsが報じ、Sneaker Bar Detroit・Sneaker Filesも同内容を伝えた。価格・正式な発売日は現時点で非公開。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1360-wembanyama-35points-grizzlies.html",
     cat: "NBA",
     title: "ビクター・ウェンバンヤマ、グリズリーズ戦で35得点14リバウンド3ブロック —— スパーズが109-91で勝利",
