@@ -27,6 +27,14 @@ BALL_MIN = 0.15     # OWLv2 のボールの確信度の下限
 END_MIN = 0.40      # 通過から場面の終わりまで最低これだけ続くこと（決まった直後で切れていない）
 END_AFTER = 1.20    # 通過からこれだけ後で切る（見本: p2 0.43秒・p4 約1秒・ウェンバンヤマ 1.4秒）
 END_MAX = 2.50      # 場面を2秒にするために延ばすのはここまで（次のプレーに入らないため）
+# 「最後の通過」をのばす条件（#1295fix・2026-12-09）: 1295 Shorts OUjAy1N8bKk で、決まった後に選手が持つボール
+# （リングの箱の上端から箱の高さの 2.8〜4 倍下）や網の一部の誤検出（横に 0.5 リング幅ずれる）も「通過」と数え、
+# 直前の通過から 1.5秒以内なら同じシュートとしてつないだため、last=True の「最後の通過」が 5.2→8.7秒まで鎖のように
+# のび、クリッパーズのインバウンドの途中まで入った（check_visual_1295_auto）。最初の通過の数え方は変えない（eval_v5・
+# 正解側にも「下」がリングの 3.6〜10 倍下の通過がある: p2 ダンク・1295 s18）。のばすのは次を全部満たす通過だけ:
+LAST_SPAN = 1.5        # そのシュートの最初の通過からこの秒数まで（見本: 1322 tt 1.30秒・1322 s16 1.20・p4 S2 1.10）
+LAST_BELOW_MAX = 1.5   # 「下」のボールがリングの箱の上端から箱の高さのこの倍まで（網の中〜すぐ下。見本 0.61〜0.76）
+LAST_DX = 0.3          # 「上」→「下」のボールの横ずれがリングの横幅のこの割合まで（見本 0.01〜0.03・1295 誤検出 0.56）
 ANGLE_NG = 0.50    # eval_v2（正解20場面）: 引き/真上の正解は 0.514・0.75・0.91、よいアングルは最大 0.456
 ANGLE_OK = 0.47    # 0.47〜0.50 は判定不可（＝使わない）。境目が近いので場面が増えたら測り直す
 # 決まる瞬間のアングル（#36d-1・2026-12-07）: 場面全体の平均だけだと、寄り/背中のコマが多い場面で
@@ -158,9 +166,11 @@ def ring_passes(tr, crop=None, last=False):
     """ボールがリングの上 → リングの中/下（横幅の内側）へ動いた時刻のリスト。
     crop=(x, cw) を渡すと、その縦の枠の中でリングが見えている通過だけを返す（R7「画面に見える」）。
     1.5秒以内に続く通過は同じシュートとして1回に数える。last=True なら各シュートの最後の通過の時刻を返す
-    （スローの中でリングの上で一度沈んでから決まる場面＝1322 TikTok で、最初の時刻だと決まる前で切れたため）"""
+    （スローの中でリングの上で一度沈んでから決まる場面＝1322 TikTok で、最初の時刻だと決まる前で切れたため）。
+    「最後の通過」をのばすのは LAST_SPAN・LAST_BELOW_MAX・LAST_DX を満たす通過だけ（#1295fix）"""
     above = None   # 直前に「リングの上」にいた時刻
     passes, lasts = [], []
+    chain = None   # 同じシュートとしてつなぐ判定に使う直前の通過（元の lasts[-1] と同じ）
     for i, fr in enumerate(tr):
         h = _smooth_hoop(tr, i)
         if h is None or not fr["balls"]:
@@ -175,15 +185,18 @@ def ring_passes(tr, crop=None, last=False):
             if not (0.15 * hw <= bw <= 1.1 * hw):   # リングと同じ奥行きにあるボールだけ
                 continue
             if bcy < y1 + 0.20 * hh and abs(bcx - hcx) < 1.0 * hw:
-                above = fr["t"]
+                above, above_x = fr["t"], bcx
                 break
             if above is not None and bcy > y1 + 0.45 * hh and abs(bcx - hcx) < 0.45 * hw \
                     and fr["t"] - above <= 3.0:
-                if not passes or fr["t"] - lasts[-1] > 1.5:   # 同じシュートの続き（ネットの中→下）は1回
-                    passes.append(fr["t"])
-                    lasts.append(fr["t"])
-                else:
-                    lasts[-1] = fr["t"]
+                t = fr["t"]
+                if not passes or t - chain > 1.5:   # 同じシュートの続き（ネットの中→下）は1回（数え方は元のまま）
+                    passes.append(t)
+                    lasts.append(t)
+                elif t - passes[-1] <= LAST_SPAN and bcy <= y1 + LAST_BELOW_MAX * hh \
+                        and abs(bcx - above_x) <= LAST_DX * hw:
+                    lasts[-1] = t
+                chain = t
                 above = None
                 break
     return lasts if last else passes

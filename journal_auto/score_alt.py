@@ -11,6 +11,7 @@ score_clip.make() が公式の本人ハイライト（YouTube 長尺）より先
      題に両チーム以外の NBA チーム名があるもの・全試合ハイライト・アシスト/ブロックが主役の題は使わない。
   3. 取得 → 焼き込みの題字・箱（白い箱／動かない文字）の位置を測り、その上（と下）を避ける縦の枠で切り出す。
      塗りつぶし（delogo）はしない。枠が小さくなりすぎる（拡大 MAX_UPSCALE 倍超）・リングが枠に入らない → 使わない。
+     決まる瞬間のリングが得点の数字（NUM_ZONE）の下に NUM_COVER_MAX 以上かくれる → 枠を横にずらす。ずらせない → 使わない。
   4. 判定モデル（score_detect）で 枠の中のリング通過（R7）・アングル（R1: 場面全体と決まる瞬間・通過時のリングの大きさ）。
      本人照合（顔）は測って記録するが、題に名前のある単発なので合否には使わない（R8 は題で判断）。
   5. 長さ: 通過を含む1場面だけを使う。決まった END_AFTER 秒後で切る（R2）。7秒未満なら決まる所（ネットを抜ける所の
@@ -29,6 +30,11 @@ MAX_DUR = 60.0           # 単発クリップの長さの上限（秒）。全�
 MAX_UPSCALE = 1.60       # 題字を避けて切り出した枠を 1920 に拡大する倍率の上限（1322 は 1.35）
 SLOW = 0.5               # 1322 と同じ
 SLOW_MAX = 3.10          # 0.5倍にするのは ネットを抜ける所の 3.1秒前まで（1322: 踏み切り n60〜ネット n245 = 3.1秒）
+# 得点の数字（ScoreVideoV2 の「32 PTS」・文字の位置は変えない）が出力 1080x1920 で占める所（x0, y0, x1, y1）。
+# 1295_auto_v2 のコマで実測（「32」x270〜645・y765〜1020／「PTS」〜x810）に余白を足した。2桁まで。
+NUM_ZONE = (250, 740, 830, 1040)
+NUM_COVER_MAX = 0.5   # 決まる瞬間のリングの箱がこの割合以上 数字の所に入る枠は使わない（R7「通る瞬間が画面に見える」。
+                      # 1295 Shorts: リング中心に寄せた枠でリングが数字の真下＝1.0・check_visual_1295_auto ❌／1322 tt 0.138）
 SLOW_MIN_FPS = 50.0      # 0.5倍で元のコマを1枚ずつ使えるのは 50fps 以上（30fps 出力）
 TARGET = 7.5             # 延ばす時の目標の長さ（1322 と同じ）
 ISO_GAP = 5              # スコアバーの OCR で「1コマだけの読み」とみなす間隔（コマ）
@@ -183,6 +189,22 @@ def window_for(sw, sh, y_top, y_bot, hoop_cx, margin=8):
     return x, int(y0), w, int(h)
 
 
+def num_cover(tr, t, win):
+    """時刻 t（決まる瞬間）のリングの箱のうち、出力で得点の数字（NUM_ZONE）の所に入る割合（0〜1）。リングが無ければ None"""
+    k = min(range(len(tr)), key=lambda i: abs(tr[i]["t"] - t))
+    hb = D._smooth_hoop(tr, k)
+    if hb is None:
+        return None
+    x, y, w, h = win
+    X0, X1 = (hb[0] - x) * 1080 / w, (hb[2] - x) * 1080 / w
+    Y0, Y1 = (hb[1] - y) * 1920 / h, (hb[3] - y) * 1920 / h
+    zx0, zy0, zx1, zy1 = NUM_ZONE
+    iw = max(0.0, min(X1, zx1) - max(X0, zx0))
+    ih = max(0.0, min(Y1, zy1) - max(Y0, zy0))
+    area = max(1e-6, (X1 - X0) * (Y1 - Y0))
+    return round(iw * ih / area, 3)
+
+
 # ---------------- 1本を判定して clip にする ----------------
 def flash_merged_shots(SC, path, dur):
     """場面の切れ目（scene>0.12）のうち、カメラのフラッシュ（数コマだけ明るくなって元に戻る）を切れ目から外す"""
@@ -225,6 +247,26 @@ def judge_one(SC, path, sw, sh, sfps, sdur, ref, work):
                 and x + 0.1 * w <= (hb[0] + hb[2]) / 2 <= x + 0.9 * w
         inp = [p for p in D.ring_passes(tr, (x, w)) if hy_in(p)]
         inp_end = [p for p in D.ring_passes(tr, (x, w), last=True) if hy_in(p)]
+        tp = (inp_end or inp or [None])[-1]
+        cover = num_cover(tr, tp, win) if tp is not None else None
+        r["num_cover"] = cover
+        if cover is not None and cover >= NUM_COVER_MAX:
+            # 枠を横にずらして、決まる瞬間のリングを数字の所から外す（重なりが一番小さい位置・同じなら元の枠に近い方。
+            # リングは枠の 10〜90% の内側＝hy_in）
+            x_from = x
+            best_x, best_c = None, None
+            for nx in sorted(range(0, sw - w + 1, 8), key=lambda v: abs(v - x_from)):
+                x = nx
+                c = num_cover(tr, tp, (nx, y, w, h))
+                if hy_in(tp) and c is not None and c < NUM_COVER_MAX and (best_c is None or c < best_c):
+                    best_x, best_c = nx, c
+            x = best_x if best_x is not None else x_from
+            win = (x, y, w, h)
+            r["window"] = win
+            r["window_shift"] = {"from_x": x_from, "to_x": best_x, "num_cover_before": cover,
+                                 "num_cover_after": num_cover(tr, tp, win) if best_x is not None else None}
+            inp = [p for p in D.ring_passes(tr, (x, w)) if hy_in(p)]
+            inp_end = [p for p in D.ring_passes(tr, (x, w), last=True) if hy_in(p)]
         ep = D.end_point(inp_end or inp, a, b)
         ng, vals = D.angle_ng(path, a, ep["end_at"] or b, None, 0.5, win)
         png, pvals = D.angle_at_pass(path, inp, a, b, win=win)
@@ -239,6 +281,8 @@ def judge_one(SC, path, sw, sh, sfps, sdur, ref, work):
         why = []
         if not inp:
             why.append("枠の中でボールがリングを通る所がない（R7）")
+        if r.get("window_shift") and r["window_shift"]["to_x"] is None:
+            why.append(f"得点の数字が決まる瞬間のリングを隠す（R7）: 重なり {cover}・枠を横にずらしても {NUM_COVER_MAX} 未満にならない")
         if ep["ends_after_play"] is not True:
             why.append("決まった後まで場面が続かない（R2）")
         if ang is not True:
