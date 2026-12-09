@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1362-harper-johnson-injuries-nba-cup.html",
+    cat: "NBA",
+    title: "スパーズのディラン・ハーパー、右足首負傷でNBAカップ準決勝を途中退場 —— X線は陰性、ケルドン・ジョンソンも欠場",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のディラン・ハーパー(Dylan Harper)は現地時間12月8日、NBAカップ準決勝のグリズリーズ戦第1クオーターに右足首を負傷して途中退場した。アリーナでのX線検査は陰性。第4クオーターにはケルドン・ジョンソン(Keldon Johnson)も右ハムストリングを負傷し欠場した。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1361-air-jordan-18-black-royal-2027.html",
     cat: "KICKS",
     title: "Air Jordan 18 OG「Black/Royal」が2027年秋冬に復刻 —— 約10年ぶり3度目、マイケル・ジョーダン現役最後のシグネチャー",
