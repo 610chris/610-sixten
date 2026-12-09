@@ -1,0 +1,76 @@
+{
+ "season": "2026-27",
+ "opening": "2026-10-20",
+ "display_start": "2026-10-27",
+ "data_through": "2026-12-05",
+ "days": 38,
+ "players": 34,
+ "games": 329,
+ "names_missing": [],
+ "names_source": {
+  "players_kana": 34
+ },
+ "leaders_final": [
+  {
+   "en": "Luka Doncic",
+   "ja": "ルカ・ドンチッチ",
+   "team": "LAL",
+   "ppg": 36.3
+  },
+  {
+   "en": "Shai Gilgeous-Alexander",
+   "ja": "シェイ・ギルジャス＝アレクサンダー",
+   "team": "OKC",
+   "ppg": 32.0
+  },
+  {
+   "en": "Victor Wembanyama",
+   "ja": "ビクター・ウェンバンヤマ",
+   "team": "SA",
+   "ppg": 31.41
+  },
+  {
+   "en": "Giannis Antetokounmpo",
+   "ja": "ヤニス・アデトクンボ",
+   "team": "MIA",
+   "ppg": 28.45
+  },
+  {
+   "en": "Scottie Barnes",
+   "ja": "スコッティ・バーンズ",
+   "team": "TOR",
+   "ppg": 27.47
+  },
+  {
+   "en": "Jamal Murray",
+   "ja": "ジャマール・マレー",
+   "team": "DEN",
+   "ppg": 26.63
+  },
+  {
+   "en": "Jayson Tatum",
+   "ja": "ジェイソン・テイタム",
+   "team": "BOS",
+   "ppg": 26.0
+  },
+  {
+   "en": "Jalen Brunson",
+   "ja": "ジェイレン・ブランソン",
+   "team": "NY",
+   "ppg": 25.32
+  },
+  {
+   "en": "Cooper Flagg",
+   "ja": "クーパー・フラッグ",
+   "team": "DAL",
+   "ppg": 25.24
+  },
+  {
+   "en": "Darius Acuff Jr.",
+   "ja": "ダリアス・エイカフ・ジュニア",
+   "team": "SAC",
+   "ppg": 25.05
+  }
+ ],
+ "built_at": "2026-12-07T02:25:30+00:00"
+}

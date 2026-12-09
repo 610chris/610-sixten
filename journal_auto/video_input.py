@@ -65,7 +65,7 @@ ROOT = os.path.dirname(HERE)
 VIDEO = os.path.join(ROOT, "journal_video")
 QUEUE = os.path.join(HERE, "ig_queue.json")
 SOURCES = os.path.join(HERE, "hero_sources.json")
-LIBRARY = os.path.join(HERE, "photolib_index.json")
+LIBRARY = os.environ.get("PHOTOLIB_INDEX") or os.path.join(HERE, "photolib_index.json")  # 環境変数は手元の見本作り用
 LIBRARY_MEDIADAY_EVENTS = {"メディアデー", "メディアデー期間"}
 KICKS_LIBRARY_TEAMS = {"SKICKS"}  # 靴写真のアカウント（選手記事では後回し・KICKS 記事は route_kicks_library が引く）
 # NBA.com の選手顔写真（headshot）は背景に使わない（2026-09-29 クリス「あの種類の画像は2度と使うな」）
@@ -107,6 +107,15 @@ SFACE = os.path.join(HERE, "models", "face_recognition_sface_2021dec.onnx")
 SFACE_URL = "https://github.com/opencv/opencv_zoo/raw/main/models/face_recognition_sface/face_recognition_sface_2021dec.onnx"
 FACE_TH = 0.363          # SFace 推奨のコサイン類似度（~/.claude/scripts/nba_photo_library/reclassify.py と同じ）
 SUBJECT = []             # build() が記事の主役の名前を入れる。空なら照合しない（KICKS の靴写真など）
+# 得点型の写真版だけ build() が入れる（score_photo_face.fit を包んだ関数）。写真の切り出しを「スコア・スタッツ・ロゴが
+# 顔にかぶらない位置」に置き直す。置けない写真は不採用＝候補の次の写真へ進む（2026-12-06 クリス「もしそのプレイ映像がない
+# 場合は多分画像、その試合の画像に写真になってくると思うし、…その時に顔に被らないようにするのがルールです。」）
+PHOTO_FIT = None
+# 得点型の写真版だけ build() が入れる（score_photo_pick.windows の結果）。入っている間は、写真を
+# 「その試合（無理なら直近の試合）で、本人が自分のチームのユニフォームでプレーしている写真」に限る（工程37b・2026-12-07）。
+# クリス「選手の画像がやっぱ古いかったりとか関係なかったりとかする。できればその試合の画像とかが出回るから、
+# そういうのから作ってほしい」。条件の中身は score_photo_pick.py の冒頭。
+SCORE_PICK = None
 # チーム公式の写真にも「76 First 1/2 Snaps PRESENTED BY parx」のような焼き込み文字がある（同日 645 マクシー）。
 # Mac 側（publish_photolib.py）が全写真を OCR して索引の "ocr" に [x, y, w, h, 文字]（写真に対する比率）を載せる。
 # 切り抜いた範囲の上下の端にある文字・見出し風のフレーズ（2語以上で大きめ）があれば使わない。
@@ -431,6 +440,25 @@ def subject_check(im, names):
         return False, f"本人確認できない: {e}"
 
 
+def subject_refs():
+    return [(n, ref_feat(n)) for n in split_names(SUBJECT)[:3]]
+
+
+def subject_on_main(fitted, info):
+    """置き直した仕上がりで、よけた主役の顔（info の main_face_out）が本人照合で本人か → (OK?, 説明)"""
+    try:
+        import score_photo_face as spf
+        box, n, sim = spf.identify_main(fitted, subject_refs())
+        if box is None:
+            return False, f"本人確認: {n}"
+        mo = info.get("main_face_out")
+        if mo and not spf.is_same_face(box, spf.main_out_box(mo)):
+            return False, f"本人確認: 本人（{n} {sim:.2f}）がよけた顔と別の所にいる"
+        return True, f"本人確認 {n} {sim:.2f}"
+    except Exception as e:
+        return False, f"本人確認できない: {e}"
+
+
 def overlay_text(ocr, box):
     """ocr: 索引の [[x, y, w, h, 文字], ...]（写真比）・box: 切り抜き範囲（写真比 x0, y0, x1, y1）→ 焼き込み文字 or None"""
     x0, y0, x1, y1 = box
@@ -486,6 +514,20 @@ def portrait_from(data, min_crop_h, focus_x=None, face_y=FACE_Y, face_max=None, 
         ok, why = subject_check(out, SUBJECT)
         if not ok:
             return None, why
+    if PHOTO_FIT:
+        fitted, info = PHOTO_FIT(im, focus_x)
+        if fitted is None:
+            return None, info
+        fx0, fy0, fcw, fch = info["crop"]
+        if ocr:
+            t = overlay_text(ocr, (fx0 / sw, fy0 / sh, (fx0 + fcw) / sw, (fy0 + fch) / sh))
+            if t:
+                return None, f"顔よけの切り出しに文字入り「{t}」"
+        if SUBJECT:
+            ok, why = subject_on_main(fitted, info)  # 置き直した後も、よけた顔が主役本人か
+            if not ok:
+                return None, f"顔よけの切り出しで{why}"
+        return fitted, f"元{sw}x{sh}→顔よけ切り抜き{fcw:.0f}x{fch:.0f}（拡大{info['zoom_vs_widest']}倍）"
     return out, f"元{sw}x{sh}→切り抜き{cw:.0f}x{ch:.0f}（顔 上から{(fy - y) / ch * 100:.0f}%）"
 
 
@@ -568,6 +610,13 @@ def shared_sources(aid, url):
         if m and m.group(1) != aid and source_key(source_url(m.group(1))) == key:
             same.append(m.group(1))
     return same
+
+
+def read_url(url, timeout=60):
+    """索引の url が手元のパス（PHOTOLIB_INDEX で見本を作る時）ならファイルを読む"""
+    if os.path.isabs(url) and os.path.exists(url):
+        return open(url, "rb").read()
+    return http_get(url, timeout)
 
 
 def http_get(url, timeout=30):
@@ -704,9 +753,19 @@ def route_library(names, item, used=None, face_y=FACE_Y, face_max=None):
     mediaday = is_mediaday(item)
     want = [norm_name(n) for n in split_names(names)]
     best = {}  # key → (候補の並び順キー, 写真)
+    skipped = Counter()
     for e in lib:
         if HEADSHOT.search(e.get("url", "")) or HEADSHOT.search(e.get("source_url", "")):
             continue
+        tier = None
+        if SCORE_PICK:
+            import score_photo_pick as spk
+            try:
+                tier = spk.tier_of(datetime.fromisoformat(e.get("date", "")[:10]).date(), SCORE_PICK)
+            except ValueError:
+                tier = None
+            if tier is None:
+                continue
         if e.get("text") or (OVERLAY_ACCOUNTS.search(e.get("credit") or "") and e.get("text") is not False):
             continue
         if "ocr" not in e and e.get("team") not in KICKS_LIBRARY_TEAMS:
@@ -721,15 +780,30 @@ def route_library(names, item, used=None, face_y=FACE_Y, face_max=None):
         # @nba（リーグ公式）の投稿は写真に大きな文字を載せた加工画像が多いので、チーム公式の後に回す
         # ESPN 由来（espn-*）は日付が「記事の日付」で、写真は移籍前のことがある（362 クリッパーズ記事に
         # レイカーズ時代の八村が出た）。使い回しになってもチーム公式IGの写真を先にする。
-        order = (e.get("team") in KICKS_LIBRARY_TEAMS, e["key"].startswith("espn-"), n_used > 0, rank, n_used, len(ps) > 1, (e.get("credit") or "").startswith("nba "),
+        order = (tier or 0, e.get("team") in KICKS_LIBRARY_TEAMS, e["key"].startswith("espn-"), n_used > 0, rank, n_used, len(ps) > 1, (e.get("credit") or "").startswith("nba "),
                  mediaday and e.get("event") not in LIBRARY_MEDIADAY_EVENTS,
                  -int(re.sub(r"\D", "", e.get("date", "")) or 0))
         best[e["key"]] = (order, e)
     cands = [e for _, e in sorted(best.values(), key=lambda t: t[0])]
     log(f"  Ⓛ ライブラリ「{' / '.join(split_names(names))}」: 候補{len(cands)}")
+    if SCORE_PICK:
+        import score_photo_pick as spk
+        ok = []
+        for e in cands:
+            why = spk.meta_ng(e, SCORE_PICK)
+            if why:
+                log(f"    不採用（その試合の写真の条件: {why}）{e['key']}")
+            else:
+                ok.append(e)
+        cands = ok
     for e in cands[:MAX_TRY]:
         try:
-            data = http_get(e["url"], 60)
+            data = read_url(e["url"])
+            if SCORE_PICK:
+                why, rec = spk.image_ng(spk.load(data), SCORE_PICK, e.get("ocr"))
+                if why:
+                    log(f"    不採用（その試合の写真の条件: {why}）{e['key']} {rec}")
+                    continue
             # 複数人の写真は顔の並びの中央で切る（一番大きい顔＝主役とは限らない）
             fx = group_focus_x(data) if len(e.get("players") or []) > 1 else None
             img, how = portrait_from(data, MIN_CROP_H_SOURCE, fx, face_y, face_max, e.get("ocr"))
@@ -739,7 +813,11 @@ def route_library(names, item, used=None, face_y=FACE_Y, face_max=None):
         if img is None:
             log(f"    不採用({how}) {e['key']}")
             continue
-        return img, f"写真: {e['credit']}", f"library {e['key']} {e.get('event', '')} {e.get('date', '')} {how}"
+        tag = ""
+        if SCORE_PICK:
+            t = spk.tier_of(datetime.fromisoformat(e["date"][:10]).date(), SCORE_PICK)
+            tag = f" [{SCORE_PICK['windows'][t][3]}・投稿 {e.get('source_url', '')}]"
+        return img, f"写真: {e['credit']}", f"library {e['key']} {e.get('event', '')} {e.get('date', '')} {how}{tag}"
     return None
 
 
@@ -767,24 +845,49 @@ def route_espn_athlete(names, item):
             news = json.loads(http_get(f"https://now.core.api.espn.com/v1/sports/news?athletes={pid}&limit=50"))
         except Exception as e:
             log(f"  Ⓔ 取得失敗 {name}: {e}")
-            continue
+            if not SCORE_PICK:
+                continue
+            news = {}  # 得点型は選手のニュースが取れなくても、その試合のページの写真は見る
         last = name.split()[-1].lower()
         cands = {}
-        for h in news.get("headlines") or []:
+        heads = list(news.get("headlines") or [])
+        if SCORE_PICK and SCORE_PICK.get("event"):
+            import score_photo_pick as spk
+            try:  # その試合の ESPN ページに載っている写真も候補にする
+                heads.append({"images": spk.game_summary_images(SCORE_PICK["event"])})
+            except Exception as e:
+                log(f"  Ⓔ 試合ページの写真が取れない: {e}")
+        for h in heads:
             for im in h.get("images") or []:
                 url, cap = im.get("url") or "", (im.get("caption") or "").lower()
+                if SCORE_PICK:  # 写真説明が空で name/alt に選手名だけ入っていることが多い
+                    cap = " ".join(str(im.get(k) or "") for k in ("caption", "name", "alt")).lower()
                 dm = ESPN_PHOTO_DATE.search(url)
                 if not dm or last not in cap:
                     continue
                 taken = datetime(int(dm[1]), int(dm[2]), int(dm[3]), tzinfo=timezone.utc)
                 if (art - taken).days >= SOURCE_MAX_AGE:
                     continue
+                if SCORE_PICK:
+                    import score_photo_pick as spk
+                    # ESPN の写真URLの日付は載せた日（米国）。その試合〜翌々日（無ければ直近の試合）の写真だけ
+                    if spk.tier_of(taken.date(), SCORE_PICK) is None:
+                        continue
                 full = re.sub(r"_\d+x\d+(_[\d-]+)?(\.jpg)$", r"\2", url)
                 cands[full] = (taken, im.get("credit") or "ESPN")
         log(f"  Ⓔ ESPN「{name}」: 写真説明に名前があり直近{SOURCE_MAX_AGE}日の写真 {len(cands)}枚")
-        for full, (taken, credit) in sorted(cands.items(), key=lambda t: t[1][0], reverse=True)[:MAX_TRY]:
+        key = (lambda t: (-__import__("score_photo_pick").tier_of(t[1][0].date(), SCORE_PICK), t[1][0])) if SCORE_PICK \
+            else (lambda t: t[1][0])
+        for full, (taken, credit) in sorted(cands.items(), key=key, reverse=True)[:MAX_TRY]:
             try:
-                img, how = portrait_from(http_get(full, 60), MIN_CROP_H_SOURCE)
+                data = http_get(full, 60)
+                if SCORE_PICK:
+                    import score_photo_pick as spk
+                    why, rec = spk.image_ng(spk.load(data), SCORE_PICK, None)
+                    if why:
+                        log(f"    不採用（その試合の写真の条件: {why}）{full} {rec}")
+                        continue
+                img, how = portrait_from(data, MIN_CROP_H_SOURCE)
             except Exception as e:
                 log(f"    取得失敗 {full}: {e}")
                 continue
@@ -1096,6 +1199,38 @@ def route_override(aid):
 # 無い・不合格の記事は従来の写真版（クリス選択「取れない日＝今の写真版で出す」）。
 # 値は正本 journal_video/スコアリール_ルール.md と確定5本の props（BGM・ティック・ロゴ・高さ70）に合わせる。
 SCORE_CLIPS = os.environ.get("SCORE_CLIPS_DIR") or os.path.join(HERE, "score_clips")   # 検証用に置き場所を変えられる
+
+
+def route_photo(aid, item, names, kicks, used):
+    """写真の経路（順番は従来のまま）。"""
+    got = route_override(aid)
+    if SCORE_PICK:
+        # 得点型の写真版: その試合の写真が日付で確かめられる経路だけ（ライブラリ＝投稿日・ESPN＝写真URLの日付）。
+        # ネタ元・ヒーローの写真は撮影日が分からないので使わない
+        return got or (route_library(names, item, used) if names else None) or \
+            (route_espn_athlete(names, item) if names else None)
+    if not got and kicks:
+        got = route_kicks(item, used)
+    if not got and not (kicks and is_shoe_release(item)):
+        if names:
+            got = route_library(names, item, used) or route_espn_athlete(names, item)
+        got = got or route_source(item)
+        if not got and not FREE_PHOTO.search(item.get("photo_credit", "")):
+            got = route_hero_source(item)
+    return got
+
+
+# クレジットの文字は写真が決まるまで分からないので、置き方を決める時は画面の幅いっぱいの仮の文字で測る（広い側＝安全側）。
+# 写真が決まったら本当のクレジットで測り直して確かめる（photo_face_verify）
+FACE_FIT_CREDIT = "写真: " + "W" * 120
+
+
+# ---------------- 写真版も得点の型 V2（ScoreVideoV2）で出す ----------------
+# 2026-12-07 クリス（写真版 v6 を見て）「ただサイズとか音とかはダメだよ」＋メイン追加指示「正本 R1〜R20 全部に合わせる」。
+# 写真版は旧テンプレ ScoreVideo（文字が小さい・BGM bgm_score・ティックなし・ロゴ小）で出ていた。
+# 文字・影・暗転・音・ロゴ・タイミングは確定5本と同じ ScoreVideoV2（テンプレは変えない＝正本 R19）で描き、
+# 背景は「顔よけで置いた写真」を旧 ScoreVideo と同じ Ken Burns（1.00→1.06）で動かした映像にする（写真の選び方・置き方は変えない）。
+# 値は正本 journal_video/スコアリール_ルール.md と確定5本の props（BGM・ティック・ロゴ・高さ70）。wt_v2 の score2 と同じ値。
 SCORE_V2_BGM = "audio/kings_rising.mp3"          # R20（確定5本と同じファイル）
 SCORE_V2_TICK = "audio/count_tick_v13c.wav"      # R17（音色 C・countHit は入れない）
 SCORE_V2_LOGO = "assets/610journal-logo-white.png"  # R13（本番の白ロゴ 2650x600）
@@ -1180,6 +1315,125 @@ def score_v2_props(item, rel, frames, rec):
     }
 
 
+def score_photo_frames(n_stats):
+    """写真版の尺（コマ）。写真にはハイライトの長さが無いので、旧 ScoreVideo と同じ尺
+    （timeline.ts computeScoreDuration＝ロゴが出きってから OUTRO_HOLD 3秒）を durationInFrames に入れる（R19）。"""
+    import subprocess
+    js = ('import {computeScoreDuration, sec} from "./src/timeline"; '
+          f'console.log(sec(computeScoreDuration({int(n_stats)})))')
+    out = subprocess.run(["npx", "tsx", "-e", js], cwd=VIDEO, check=True, capture_output=True, text=True)
+    return int(out.stdout.strip().splitlines()[-1])
+
+
+def score_photo_label(video, pick):
+    """ラベル: ig_queue の label があればそれ、無ければ試合日（確定5本・score2 と同じ形 例 NOV 29, 2026）"""
+    if video.get("label"):
+        return video["label"]
+    d = (pick or {}).get("game")
+    if not d:
+        return None
+    return f"{d:%b}".upper() + f" {d.day}, {d.year}"
+
+
+def score_photo_props(video, pick, video_rel=None):
+    """得点型の写真版の書き出し props（template score2）。video_rel は背景映像（public 相対）。"""
+    stats = video.get("stats", [])
+    props = {
+        "template": "score2",
+        "player": video["player"],
+        "opponent": video.get("opponent"),
+        "points": video["points"],
+        "unit": video.get("unit", "PTS"),
+        "stats": stats,
+        "video": video_rel or "video/auto/_mask_black.mp4",
+        "faces": {"width": 1080, "height": 1920, "frames": []},
+        "durationInFrames": score_photo_frames(len(stats)),
+        "countTick": SCORE_V2_TICK,
+        "brandTag": {"type": "logo", "src": SCORE_V2_LOGO, "heightPx": 70},
+        "logoRatio": SCORE_V2_LOGO_RATIO,
+        "overlayOnly": False,
+        "bgm": SCORE_V2_BGM,
+    }
+    label = score_photo_label(video, pick)
+    if label:
+        props["label"] = label
+    return props
+
+
+def photo_face_setup(video, pick=None):
+    """得点型なら、文字の範囲（全コマ）を測って PHOTO_FIT を入れる。得点型でなければ None。
+    文字は書き出しと同じ ScoreVideoV2（score_photo_props）で測る。"""
+    props, _ = template_props(video)
+    if not props or props.get("template") != "score":
+        return None
+    import score_photo_face as spf
+    v2 = score_photo_props(video, pick)
+    masks = spf.dilate(spf.text_masks(v2))
+    union = masks.any(axis=0)
+    st = {"spf": spf, "union": union, "fits": {}, "v2": v2}
+
+    def _fit(im, focus_x=None):
+        main = None
+        if SUBJECT:
+            # 文字をよけるのは本人照合で本人と判定された主役の顔だけ。特定できない写真は使わない
+            # （2026-12-07 メイン判断: どれが本人か分からないままでは顔をよけたと言えない）
+            main, n, sim = spf.identify_main(im, subject_refs(), spf.detect_faces(im))
+            if main is None:
+                return None, f"本人照合で主役の顔が特定できない（{n}）"
+        out, info = spf.fit(im, union, focus_x=focus_x, main=main)
+        if out is not None and main is not None:
+            info["subject_match"] = f"{n} {sim:.2f}"
+        if out is not None:
+            st["fits"][id(out)] = (out, info)
+        return out, info
+
+    globals()["PHOTO_FIT"] = _fit
+    log(f"  写真版の顔よけ: 文字の範囲を {masks.shape[0]}コマぶん測った")
+    return st
+
+
+def photo_face_finish(got, st):
+    """portrait_from を通らない経路（ネタ元の写真など）の写真は、仕上がり画像そのものを元にして置き直す。"""
+    img, credit, route = got
+    if id(img) in st["fits"]:
+        st["chosen"] = st["fits"][id(img)]
+        return got
+    main = None
+    if SUBJECT:
+        main, n, _ = st["spf"].identify_main(img, subject_refs(), st["spf"].detect_faces(img))
+        if main is None:
+            raise NoPhoto(f"写真版: 本人照合で主役の顔が特定できない（{n}）")
+    out, info = st["spf"].fit(img, st["union"], main=main)
+    if out is None:
+        raise NoPhoto(f"写真版: 顔をよけて置けない（{info}）")
+    if SUBJECT:
+        ok, why = subject_on_main(out, info)
+        if not ok:
+            raise NoPhoto(f"写真版: 顔よけの切り出しで{why}")
+    st["chosen"] = (out, info)
+    return out, credit, route + " ＋顔よけ置き直し"
+
+
+def photo_face_verify(props, st):
+    """本当の props（クレジット込み）で全コマの文字の範囲を測り直し、顔の範囲との重なりを数える。1コマでもあれば作らない。"""
+    spf = st["spf"]
+    out, info = st["chosen"]
+    masks = spf.dilate(spf.text_masks(props))
+    a = spf.overlap_per_frame(masks, info["faces_src"], info["crop"])
+    main_out = spf.main_out_box(info["main_face_out"]) if info.get("protect") == "main_only" else None
+    b, _ = spf.overlap_on_output(masks, out, main_out)
+    bad_a, bad_b = sum(1 for v in a if v), sum(1 for v in b if v)
+    log(f"  顔よけの確認: 全{len(a)}コマ 重なりコマ 元写真の顔={bad_a} 仕上がりで検出し直した顔={bad_b}")
+    if bad_a or bad_b:
+        raise NoPhoto(f"写真版: 顔と文字が重なるコマがある（{bad_a}/{bad_b}コマ）")
+    return {"frames": len(a), "overlap_frames": 0, "crop": info["crop"],
+            "zoom_vs_widest": info["zoom_vs_widest"], "faces": len(info["faces_src"]),
+            "protect": info.get("protect"), "main_face_out": info.get("main_face_out"),
+            "subject_match": info.get("subject_match"), "layout": info.get("layout", "crop"),
+            "upscale": info.get("upscale"), "photo_rect_px": info.get("photo_rect_px"),
+            "margins_px": info.get("margins_px"), "main_face_out_w_px": info.get("main_face_out_w_px")}
+
+
 def build(aid, used=None, photo_only=False):
     """used: ライブラリ写真の key → 使用回数（video_build.py が library_used() で渡す）
     photo_only: 得点の型 V2 を使わず写真版で作る（V2 の書き出しが機械チェックで落ちた時の作り直し）"""
@@ -1213,15 +1467,30 @@ def build(aid, used=None, photo_only=False):
         log(f"  型: score2（試合映像）\n  背景: {rel}（{frames}コマ）\n  映像: {rec['source']['channel']} {rec['source']['url']}")
         return {"json": json_path, "route": props["_route"], "credit": "", "slug": item["slug"],
                 "template": "score2"}
-    got = route_override(aid)
-    if not got and kicks:
-        got = route_kicks(item, used)
-    if not got and not (kicks and is_shoe_release(item)):
-        if names:
-            got = route_library(names, item, used) or route_espn_athlete(names, item)
-        got = got or route_source(item)
-        if not got and not FREE_PHOTO.search(item.get("photo_credit", "")):
-            got = route_hero_source(item)
+    is_score = (template_props(item.get("video"))[0] or {}).get("template") == "score"
+    pick = None
+    if is_score and names and not kicks:
+        import score_photo_pick as spk
+        try:
+            pick = spk.windows(split_names(names)[0], datetime.fromisoformat(item["date"][:10]).date())
+        except Exception as e:
+            pick = None
+            log(f"  試合の日が取れない: {e}")
+        if not pick:
+            globals()["PHOTO_FIT"] = None
+            raise NoPhoto("写真版: その試合の日が分からない（ESPN の所属・日程が取れない）ので写真を選べない")
+        globals()["SCORE_PICK"] = pick
+        log(f"  写真版の写真の条件: 本人のチーム {pick['team']}・" + " / ".join(
+            f"{w[3]}（投稿 {w[1]}〜{w[2]}）" for w in pick["windows"]))
+    # 文字の範囲はラベル（試合日）込みで測るので、試合が決まってから測る（以前は試合を決める前に測っていた）
+    face_fit = photo_face_setup(item.get("video"), pick)
+    try:
+        got = route_photo(aid, item, names, kicks, used)
+    finally:
+        globals()["PHOTO_FIT"] = None
+        globals()["SCORE_PICK"] = None
+    if got and face_fit:
+        got = photo_face_finish(got, face_fit)
     if not got:
         raise NoPhoto("権利フリー以外の、記事に合う写真が見つからない（フリー画像では作らない）")
     img, credit, route = got
@@ -1233,7 +1502,13 @@ def build(aid, used=None, photo_only=False):
     img.save(bg_path, "JPEG", quality=90, optimize=True)
 
     props, why = template_props(item.get("video"))
-    if props:
+    if props and face_fit:
+        # 得点型の写真版は ScoreVideoV2（score2）で出す。背景は置いた写真を Ken Burns で動かした映像
+        vid_rel = f"video/auto/{aid}-photo.mp4"
+        props = dict(face_fit["v2"], video=vid_rel, credit=credit)
+        face_fit["spf"].photo_video(bg_path, os.path.join(VIDEO, "public", vid_rel), props["durationInFrames"])
+        props["_photo_bg"] = bg_rel
+    elif props:
         props.update({"background": {"type": "image", "src": bg_rel}, "credit": credit})
     else:
         if item.get("video"):
@@ -1253,10 +1528,12 @@ def build(aid, used=None, photo_only=False):
             "credit": credit,
         }
         props.update(TEXT_OVERRIDES.get(aid, {}))
-    bgm = BGM_SERIOUS if heavy else BGM.get(props.get("template", "news"), BGM["news"])
+    bgm = BGM_SERIOUS if heavy else props.get("bgm") or BGM.get(props.get("template", "news"), BGM["news"])
     if not os.path.exists(os.path.join(VIDEO, "public", bgm)):
         raise RuntimeError(f"BGM が無い（BGMなしでは書き出さない）: journal_video/public/{bgm}")
     props.update({"bgm": bgm, "_article": item["url"], "_route": route})
+    if face_fit:
+        props["_face_check"] = photo_face_verify(props, face_fit)
     json_path = os.path.join(VIDEO, "input", "auto", f"{item['slug']}.json")
     os.makedirs(os.path.dirname(json_path), exist_ok=True)
     with open(json_path, "w", encoding="utf-8") as f:

@@ -3,6 +3,318 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1362-harper-johnson-injuries-nba-cup.html",
+    cat: "NBA",
+    title: "スパーズのディラン・ハーパー、右足首負傷でNBAカップ準決勝を途中退場 —— X線は陰性、ケルドン・ジョンソンも欠場",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のディラン・ハーパー(Dylan Harper)は現地時間12月8日、NBAカップ準決勝のグリズリーズ戦第1クオーターに右足首を負傷して途中退場した。アリーナでのX線検査は陰性。第4クオーターにはケルドン・ジョンソン(Keldon Johnson)も右ハムストリングを負傷し欠場した。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1361-air-jordan-18-black-royal-2027.html",
+    cat: "KICKS",
+    title: "Air Jordan 18 OG「Black/Royal」が2027年秋冬に復刻 —— 約10年ぶり3度目、マイケル・ジョーダン現役最後のシグネチャー",
+    excerpt: "ジョーダン ブランド(Jordan Brand)は、マイケル・ジョーダン(Michael Jordan)がNBA選手として最後のシーズンに着用したシグネチャーモデル「Air Jordan 18」の初代カラー「Black/Royal」(2003年発売)を2027年秋~ホリデーシーズンに復刻すると報じられている。復刻は約10年ぶりで、発売から3度目となる。Sneaker Newsが報じ、Sneaker Bar Detroit・Sneaker Filesも同内容を伝えた。価格・正式な発売日は現時点で非公開。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1360-wembanyama-35points-grizzlies.html",
+    cat: "NBA",
+    title: "ビクター・ウェンバンヤマ、グリズリーズ戦で35得点14リバウンド3ブロック —— スパーズが109-91で勝利",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のビクター・ウェンバンヤマ(Victor Wembanyama)は現地時間12月8日、敵地メンフィスでのメンフィス・グリズリーズ(Memphis Grizzlies)戦に35分出場し、フィールドゴール24本中11本・3ポイント9本中4本・フリースロー11本中9本を沈めてリバウンド14・ブロック3を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは109-91でグリズリーズを下した。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-1360-hero.jpg?v=c25e0cc06e"
+  },
+  {
+    href: "1359-mikawa-seahorses-nagoya-france-collab.html",
+    cat: "JAPAN",
+    title: "シーホース三河×名古屋ふらんす、コラボスイーツ「三河ふらんすプチ」12月16日発売 —— 選手12名の限定カード付き、1箱1,200円",
+    excerpt: "名古屋フランスcorp株式会社は12月9日、男子プロバスケットボールチーム「シーホース三河」とのコラボレーション商品「三河ふらんすプチ5個入」を12月16日(水)に発売すると発表した。シーホース三河の選手12名を起用した限定カードが1枚ランダムで封入され、価格は1箱1,200円(税込)。販売場所はシーホース三河の試合会場内グッズ販売コーナー。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-1359-hero.jpg?v=0960e4b325"
+  },
+  {
+    href: "1358-jayson-tatum-33points-hawks.html",
+    cat: "NBA",
+    title: "ジェイソン・テイタム、ホークス戦で33得点10リバウンド —— セルティックスが111-97で勝利",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のジェイソン・テイタム(Jayson Tatum)は現地時間12月8日、敵地アトランタでのアトランタ・ホークス(Atlanta Hawks)戦に37分出場し、フィールドゴール17本中10本・3ポイント11本中7本・フリースロー7本中6本を沈めてリバウンド10・アシスト3を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは111-97でホークスを下した。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1357-chiba-jets-randolph-53-points-record.html",
+    cat: "JAPAN",
+    title: "千葉ジェッツ、ブランドン・ランドルフが1試合53得点でBリーグ歴代最多得点記録更新 —— 茨城ロボッツに113-109",
+    excerpt: "千葉ジェッツふなばしは12月8日、12月5日に船橋アリーナで行われたB.LEAGUE PREMIER茨城ロボッツ戦で#8ブランドン・ランドルフ選手(Brandon Randolph)が53得点を記録し、旧B1を含むBリーグトップカテゴリーの1試合個人最多得点記録を更新したと発表した。2P9/12・3P9/16・FT8/9、千葉ジェッツは113-109で勝利した。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-1357-hero.jpg?v=8c69b6b279"
+  },
+  {
+    href: "1356-ty-jerome-hamstring-grizzlies-cup-spurs.html",
+    cat: "NBA",
+    title: "タイ・ジェローム、右ハムストリング肉離れでNBAカップ準決勝欠場 —— 平均21.9得点の得点王、復帰時期は未定",
+    excerpt: "メンフィス・グリズリーズは現地時間12月8日(火)、平均21.9得点でチーム得点王のタイ・ジェローム(Ty Jerome)が右ハムストリングの肉離れで、同日のサンアントニオ・スパーズとのNBAカップ準決勝を欠場すると発表した。月曜の負傷者リストに右ハムストリングの張りとして掲載され、火曜に欠場が確定。具体的な復帰時期は示されていない。ESPNが伝えた。",
+    date: "2026.12.09",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1355-utsunomiya-brex-nation-2026-27.html",
+    cat: "JAPAN",
+    title: "宇都宮ブレックス公式ムック『BREX NATION 2026-27』2月8日発売 —— 引退発表のエドワーズ選手インタビューも収録、定価2,310円",
+    excerpt: "株式会社扶桑社は12月8日、宇都宮ブレックスの選手の素顔をまとめた公式ムック本「宇都宮ブレックスwith BREX NATION 2026-27」第2弾を2027年2月8日に発売すると発表した。定価2,310円・A4判オールカラー96ページで、今季限りで引退を発表している#33エドワーズ選手の単独インタビューなどを収録する。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-1355-hero.jpg?v=758d4eff33"
+  },
+  {
+    href: "1354-anthony-davis-wizards-trade-market.html",
+    cat: "NBA",
+    title: "アンソニー・デイビス、再びトレード市場に —— ウィザーズと延長交渉なし、ウォリアーズ・ラプターズ・ホークスが関心",
+    excerpt: "Shams Charania記者（ESPN）が報じた。ワシントン・ウィザーズとアンソニー・デイビスの契約延長協議は結局行われておらず今後も予定されていない。デイビスは今季が契約最終保証年で5840万ドル、来夏に6280万ドルのプレーヤーオプションを持つ。ウォリアーズ・ラプターズ・ホークスが有力なトレード候補とされる。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1353-kings-sabonis-lavine-monk-trade.html",
+    cat: "NBA",
+    title: "キングス、サボニス・ラビーン・モンクの3人でトレードを探る —— サボニスは来季4860万ドル、ラビーンは5年契約最終年",
+    excerpt: "Shams Charania記者（ESPN）が報じた。サクラメント・キングスはドマンタス・サボニス、ザック・ラビーン、マリーク・モンクの3人について他球団とのトレードを探っている。サボニスは今季終了後も契約を1年残し2027-28シーズンに4860万ドル、ラビーンは2022年の5年2億1500万ドル契約の最終年、モンクは来季2150万ドルのプレーヤーオプションを持つ。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1352-pelicans-trade-shop-zion-stays.html",
+    cat: "NBA",
+    title: "ペリカンズ、マーフィーら4人にトレード市場の関心 —— ザイオンは対象外、22.8得点の好調で引き留め",
+    excerpt: "Shams Charania記者（ESPN）が報じた。ニューオーリンズ・ペリカンズはトレイ・マーフィー3世、ハーバート・ジョーンズ、ジョーダン・プール、ベネディクト・マサリンの4人について他球団のトレード提案を検討している。一方でザイオン・ウィリアムソンは今季24試合中21試合に出場し22.8得点・FG60.4%の好調で、球団はトレード交渉に応じていない。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1351-herro-bucks-extend-or-trade.html",
+    cat: "NBA",
+    title: "タイラー・ヒーロー、延長か放出か —— バックスがFA前に決断、ピストンズら6月ドラフト時点でも獲得検討",
+    excerpt: "Shams Charania記者（ESPN）が報じた。バックスのタイラー・ヒーローは2022年に結んだ4年1億3000万ドル契約の最終年で、今季3300万ドルを得て21.8得点4.6アシスト4.3リバウンド・FG46%の成績。球団はFA入り前に延長で引き留めるかトレードに出すかの判断を迫られており、デトロイト・ピストンズなど複数球団が6月のNBAドラフト時点でも獲得を検討していた。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1350-clippers-hachimura-trade-interest.html",
+    cat: "NBA",
+    title: "クリッパーズ、八村塁ら主力脇役にトレード市場の関心 —— 指名権剥奪の穴埋め、2月11日の期限までに去就判断",
+    excerpt: "Shams Charania記者（ESPN）が報じた。クリッパーズの八村塁・ブルック・ロペス・デリック・ジョーンズ・ジュニア・クリス・ダン・マックス・ストゥルースの5人に他球団から強いトレード関心が集まっている。NBAはカワイ・レナード関連のサラリーキャップ規定違反への制裁で将来の1巡指名権5本を剥奪しており、球団は2月11日のトレード期限までに複数人を指名権と引き換えに放出するか保持するかの判断を迫られている。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1349-nba-expansion-vegas-seattle-bidders.html",
+    cat: "NBA",
+    title: "NBA拡張、ラスベガスはウォルトン一族のローリー夫妻が本命 —— 球団105億ドル+アリーナ20億ドル、シアトルも7億ドル超で選定大詰め",
+    excerpt: "Shams Charania記者（ESPN）が関係者の話として報じた。NBAのラスベガス拡張球団の最有力候補に、ウォルマート創業家出身のナンシー・ウォルトン・ローリー氏夫妻が浮上。評価額は球団105億ドル+新アリーナ20億ドル。NBA理事会は12月16日にラスベガス・シアトル双方の拡張案を協議する。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1348-draymond-green-poole-hug.html",
+    cat: "NBA",
+    title: "ドレイモンド・グリーン「未熟だったのは自分だ」—— ジョーダン・プールと試合後にハグ、2022年の“パンチ事件”に言及",
+    excerpt: "ウォリアーズのドレイモンド・グリーン(Draymond Green)とペリカンズのジョーダン・プール(Jordan Poole)は、現地時間12月7日のウォリアーズ対ペリカンズ戦後にコート上でハグを交わした。グリーンは2022年の練習中に自身がプールを殴った一件以来壊れた関係について今も「痛み」を感じているとし、「未熟だったのは自分の方だった」と語った。ESPNのアンソニー・スレイター記者が伝えた。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1347-virgil-abloh-af1-desert-sand.html",
+    cat: "KICKS",
+    title: "Virgil Abloh Archive×ナイキ AF1 Low「Desert Sand」、抽選受付開始 —— 収益は全額、ヴァージル・アブロー財団へ",
+    excerpt: "ナイキとヴァージル・アブロー・アーカイブは、限定スニーカー「Virgil Abloh Archive x Nike Air Force 1 Low『Desert Sand』」のオンライン抽選を12月20日まで受け付けている。応募にはニューヨークの展覧会『Virgil Abloh: The Codes』の入場チケット確認番号が必要で、一般販売の予定はない。収益の100%はヴァージル・アブロー財団に寄付される。Hypebeastが伝えた。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1346-nike-book-2-sanddrift.html",
+    cat: "KICKS",
+    title: "Nike Book 2「Sanddrift」が発売 —— デビン・ブッカーの愛車1962年型シボレーがモチーフに",
+    excerpt: "フィニックス・サンズのデビン・ブッカー(Devin Booker)のシグネチャー「Nike Book 2」に、自動車メーカー・シボレーとのコラボカラー「Sanddrift」(品番IO9841-100)が発売された。ブッカーが個人で所有する1962年型シボレーへのオマージュで、価格・取扱店は現時点で非公開。Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1345-lakers-sale-buss-court-hearing.html",
+    cat: "NBA",
+    title: "レイカーズ売却、決着の日へ —— バス家兄弟姉妹が合意前の最終協議、ジーニー氏の訴訟審理も同日に",
+    excerpt: "Shams CharaniaとRamona Shelburne（ともにESPN）が関係者の話として報じた。ロサンゼルス・レイカーズの残り17.8%株式売却に向け、バス家の兄弟姉妹は米国時間12月8日午前5時30分に最終協議を行う。3時間後には、売却に反対するジーニー・バス氏が起こした訴訟の審理も控えている。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1344-julius-randle-24points-bulls.html",
+    cat: "NBA",
+    title: "ジュリアス・ランドルが24得点 —— ネッツがブルズに118-91で快勝",
+    excerpt: "ブルックリン・ネッツのジュリアス・ランドル(Julius Randle)は現地時間12月7日、敵地シカゴでのシカゴ・ブルズ(Chicago Bulls)戦に31分出場し、フィールドゴール18本中6本・3ポイント5本中2本・フリースロー10本中10本を沈めてリバウンド8・アシスト4・スティール3を記録し、24得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ネッツは118-91でブルズを下した。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1343-stephen-curry-47points-pelicans.html",
+    cat: "NBA",
+    title: "ステフィン・カリーが47得点 —— ウォリアーズがペリカンズに120-119の1点差勝利",
+    excerpt: "ゴールデンステート・ウォリアーズのステフィン・カリー(Stephen Curry)は現地時間12月7日、敵地ニューオーリンズでのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に31分出場し、フィールドゴール21本中14本・3ポイント12本中9本・フリースロー11本中10本を沈めてリバウンド2・アシスト3を記録し、47得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ウォリアーズは120-119の1点差でペリカンズを振り切った。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1342-scottie-barnes-54points-hornets.html",
+    cat: "NBA",
+    title: "スコッティ・バーンズが54得点 —— ラプターズがホーネッツに117-111で勝利",
+    excerpt: "トロント・ラプターズのスコッティ・バーンズ(Scottie Barnes)は現地時間12月7日、本拠地トロントでのシャーロット・ホーネッツ(Charlotte Hornets)戦に39分出場し、フィールドゴール38本中23本・3ポイント3本中1本・フリースロー10本中7本を沈めてリバウンド7・アシスト7・スティール1を記録し、54得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ラプターズは117-111でホーネッツを下した。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1341-inthepaint-choten-premium.html",
+    cat: "CULTURE",
+    title: "IN THE PAINT『CHOTEN PREMIUM』が12月18日発売 —— スポーツデポ・アルペン限定、Tシャツ5,500円・ショーツ6,999円",
+    excerpt: "株式会社アルペンは12月8日、バスケットボールブランド「IN THE PAINT」のスポーツデポ・アルペン限定「CHOTEN」シリーズから、新ライン「CHOTEN PREMIUM」を2026年12月18日に発売すると発表した。Tシャツ3種(各5,500円・税込)、ショーツ4種(各6,999円・税込)の展開で、Alpen各店舗と公式オンラインストアなどで購入できる。",
+    date: "2026.12.08",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1340-haliburton-33points-heat.html",
+    cat: "NBA",
+    title: "タイリース・ハリバートン、ヒート戦で33得点 —— ペイサーズが138-110で快勝",
+    excerpt: "インディアナ・ペイサーズのタイリース・ハリバートン(Tyrese Haliburton)は現地時間12月7日、本拠地インディアナポリスでのマイアミ・ヒート(Miami Heat)戦に21分出場し、フィールドゴール15本中11本・3ポイント8本中6本・フリースロー5本中5本を沈めてリバウンド3・アシスト4・スティール1・ブロック1を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ペイサーズは138-110でヒートを下した。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1339-alperen-sengun-player-of-the-week.html",
+    cat: "NBA",
+    title: "アルペラン・シェングン、西カンファレンス週間MVPに選出 —— ロケッツ3連勝、2.74のアシスト/失点比は自己最高",
+    excerpt: "NBAは12月7日、ヒューストン・ロケッツのアルペラン・シェングンを西カンファレンス週間MVP(Player of the Week)に選出したと発表した。11月30日〜12月6日の週にロケッツは3連勝し、シェングンは平均27.0得点・8.3リバウンド・8.0アシスト、FG59.3%を記録。自身3度目の受賞で、今季はNBA史上8人目となる22+9+7の平均値を記録中。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1338-franz-wagner-player-of-the-week.html",
+    cat: "NBA",
+    title: "フランツ・ワグナー、東カンファレンス週間MVPに選出 —— 敵地2連勝で2試合平均31.5得点、マジックは9戦11勝",
+    excerpt: "NBAは12月7日、オーランド・マジックのフランツ・ワグナーを東カンファレンス週間MVP(Player of the Week)に選出したと発表した。マーベリックス・キャバリアーズ戦の敵地2連勝で2試合平均31.5得点・9.5リバウンド・6.5アシストを記録。自身2度目の受賞で、マジック所属選手としてパオロ・バンケロ以来の受賞となる。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1337-jordan-tatum-5-metallic-silver-rio-teal.html",
+    cat: "KICKS",
+    title: "Jordan Tatum 5「Metallic Silver/Rio Teal」が12月10日発売 —— ジェイソン・テイタムの最新シグネチャーに新色",
+    excerpt: "ジェイソン・テイタムの5代目シグネチャー「Jordan Tatum 5」に、新色「Metallic Silver/Rio Teal」(品番IO1746-004)が2026年12月10日に発売される。Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1336-michael-jordan-20million-legacy-fund.html",
+    cat: "NBA",
+    title: "マイケル・ジョーダン、NBA退役選手支援基金に2000万ドル寄付 —— 新プログラム「ジョーダン・アシスト」始動",
+    excerpt: "マイケル・ジョーダン(Michael Jordan)は現地時間12月7日、NBAとNBA選手会(NBPA)が運営する「NBAプレーヤーズ・レガシー基金」に2000万ドルを寄付したと発表された。寄付は新プログラム「ジョーダン・アシスト」の原資となり、医療や生活面で困窮する退役選手への健康診断やメンタルヘルス支援を拡充する。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1335-austin-reaves-no2-role-lakers-doncic.html",
+    cat: "NBA",
+    title: "オースティン・リーブス、ドンチッチとのコンビでNBA最高の128.3得点/100 —— レブロン退団後のレイカーズを支える「名実ともに2番目の男」",
+    excerpt: "ロサンゼルス・レイカーズのオースティン・リーブス(Austin Reaves)とルカ・ドンチッチ(Luka Doncic)がともにコートに立つ時間、レイカーズは100ポゼンス当たり128.3得点を記録している。250分以上出場した2人組としてNBA最高の数字で、ESPN Researchの集計による。レブロン・ジェームズが退団したレイカーズで、リーブスが「名実ともに2番目の男」としての役割を担っている。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1333-bambitious-nara-oyodo-basketball-donation.html",
+    cat: "JAPAN",
+    title: "バンビシャス奈良、大淀町の小学校3校へバスケットボール12球を寄贈 —— パートナー企業・三木ホームとの初の相互交流事業",
+    excerpt: "B.LEAGUE所属の株式会社バンビシャス奈良は、オフィシャルパートナーである株式会社三木ホームの協力により、奈良県大淀町立の小学校3校へバスケットボール5号球を各校4球ずつ、計12球寄贈した。11月20日には大淀桜ヶ丘小学校でマスコットの「シカッチェ」が児童会に直接ボールを手渡した。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-1333-hero.jpg?v=a92a019320"
+  },
+  {
+    href: "1334-nikola-jokic-30points-kings.html",
+    cat: "NBA",
+    title: "ニコラ・ヨキッチ、キングス戦でトリプルダブル30得点 —— ナゲッツが115-102で勝利",
+    excerpt: "デンバー・ナゲッツ(Denver Nuggets)のニコラ・ヨキッチ(Nikola Jokic)は現地時間12月6日、本拠地でのサクラメント・キングス(Sacramento Kings)戦に35分出場し、フィールドゴール23本中12本・3ポイント7本中2本・フリースロー4本中4本を沈めてリバウンド13・アシスト10を記録し、トリプルダブルとなる30得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ナゲッツは115-102でキングスを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1332-luka-doncic-27points-thunder.html",
+    cat: "NBA",
+    title: "ルカ・ドンチッチ、サンダー戦で27得点 —— レイカーズが117-113で勝利",
+    excerpt: "ロサンゼルス・レイカーズ(Los Angeles Lakers)のルカ・ドンチッチ(Luka Doncic)は現地時間12月6日、敵地オクラホマシティでのオクラホマシティ・サンダー(Oklahoma City Thunder)戦に37分出場し、フィールドゴール22本中8本・3ポイント10本中3本・フリースロー10本中8本を沈めてリバウンド10・アシスト8・スティール1を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、レイカーズは117-113でサンダーを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1331-brandon-ingram-35points-timberwolves.html",
+    cat: "NBA",
+    title: "ブランドン・イングラム、ティンバーウルブズ戦で35得点 —— クリッパーズは104-105で惜敗",
+    excerpt: "LAクリッパーズ(LA Clippers)のブランドン・イングラム(Brandon Ingram)は現地時間12月6日、敵地ミネアポリスでのミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に37分出場し、フィールドゴール21本中12本・3ポイント4本中2本・フリースロー10本中9本を沈めてリバウンド4・アシスト4・ブロック2を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、クリッパーズはミネソタに104-105の1点差で惜敗した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1330-rui-hachimura-7points-timberwolves.html",
+    cat: "NBA",
+    title: "八村塁、ティンバーウルブズ戦で7得点 —— クリッパーズは104-105で惜敗",
+    excerpt: "LAクリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月6日、敵地ミネアポリスでのミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に24分出場し、フィールドゴール8本中3本(3ポイント5本中1本)を沈めて7得点・リバウンド2・スティール2を記録した。クリッパーズはブランドン・イングラム(Brandon Ingram)の35得点にもかかわらず、ミネソタに104-105の1点差で惜敗した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1326-yokohama-excellence-sweep-fukui.html",
+    cat: "JAPAN",
+    title: "横浜エクセレンス、福井に連勝 —— B.LEAGUE ONE第13節、主力2人欠くも河合HC「自分達の本来のバスケットのスタイルで戦えた」",
+    excerpt: "横浜エクセレンスは12月5日・6日、アウェーの福井ブローウィンズ戦(B.LEAGUE ONE 2026-27シーズン第13節)でGame1を76-90、Game2を70-79で連勝した。主力のエライジャ・ウィリアムスと長谷川比源を欠く中での白星。",
+    date: "2026.12.07",
+    thumb: "../assets/journal-1326-hero.jpg?v=ea73267d85"
+  },
+  {
+    href: "1329-jalen-brunson-37points-wizards.html",
+    cat: "NBA",
+    title: "ジェイレン・ブランソン、ウィザーズ戦で37得点 —— ニックスは112-115で敗戦",
+    excerpt: "ニューヨーク・ニックス(New York Knicks)のジェイレン・ブランソン(Jalen Brunson)は現地時間12月6日、本拠地ニューヨークでのワシントン・ウィザーズ(Washington Wizards)戦に38分出場し、フィールドゴール26本中15本・3ポイント7本中3本・フリースロー5本中4本を沈めてリバウンド3・アシスト7・スティール1を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者はブランソンとウィザーズのアンソニー・デイビスの2人だったが、ニックスは112-115でウィザーズに競り負けた。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1328-anthony-davis-37points-knicks.html",
+    cat: "NBA",
+    title: "アンソニー・デイビス、ニックス戦で37得点 —— ウィザーズが115-112で勝利",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)のアンソニー・デイビス(Anthony Davis)は現地時間12月6日、敵地ニューヨークでのニューヨーク・ニックス(New York Knicks)戦に40分出場し、フィールドゴール23本中14本・フリースロー13本中9本を沈めてリバウンド16・アシスト4・スティール1・ブロック1を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者はデイビスとニックスのジェイレン・ブランソンの2人で、ウィザーズは115-112でニックスを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1327-franz-wagner-37points-cavaliers.html",
+    cat: "NBA",
+    title: "フランツ・バグナー、キャバリアーズ戦で37得点 —— マジックが118-105で勝利",
+    excerpt: "オーランド・マジック(Orlando Magic)のフランツ・バグナー(Franz Wagner)は現地時間12月6日、敵地クリーブランドでのクリーブランド・キャバリアーズ(Cleveland Cavaliers)戦に37分出場し、フィールドゴール21本中14本・3ポイント4本中2本・フリースロー8本中7本を沈めてリバウンド7・アシスト7・スティール1・ブロック1を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者となり、マジックは118-105でキャバリアーズを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1325-ace-bailey-23points-bucks.html",
+    cat: "NBA",
+    title: "エース・ベイリー、バックス戦で23得点 —— ジャズが136-109で勝利",
+    excerpt: "ユタ・ジャズ(Utah Jazz)のエース・ベイリー(Ace Bailey)は現地時間12月6日、本拠地ソルトレイクシティでのミルウォーキー・バックス(Milwaukee Bucks)戦に32分出場し、フィールドゴール17本中10本・3ポイント4本中2本・フリースロー1本中1本を沈めてリバウンド5・アシスト2・スティール1・ブロック2を記録し、23得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ジャズは136-109でバックスを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1324-alperen-sengun-35points-suns.html",
+    cat: "NBA",
+    title: "アルペラン・シェングン、サンズ戦で35得点 —— ロケッツは121-110で勝利",
+    excerpt: "ヒューストン・ロケッツ(Houston Rockets)のアルペラン・シェングン(Alperen Sengun)は現地時間12月6日、本拠地ヒューストンでのフェニックス・サンズ(Phoenix Suns)戦に37分出場し、フィールドゴール25本中15本・3ポイント5本中1本・フリースロー4本中4本を沈めてリバウンド13・アシスト8・スティール1を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ロケッツは121-110でサンズを下した。",
+    date: "2026.12.06",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1323-lu-dort-shoulder-contusion-hawks.html",
     cat: "NBA",
     title: "ルゲンツ・ドート、NBAカップ準々決勝の76ers戦で左肩打撲 —— ホークスは107-98で準決勝進出、近日中に再評価",

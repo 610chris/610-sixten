@@ -10,6 +10,7 @@ import {
   parseScoreVideoInput,
 } from "./props";
 import { QuoteVideo } from "./QuoteVideo";
+import { RACE, RaceVideo } from "./RaceVideo";
 import { RankingVideo } from "./RankingVideo";
 import { ScoreVideo } from "./ScoreVideo";
 import { ScoreVideoV2, scoreV2Duration, scoreV2Sample } from "./ScoreVideoV2";
@@ -133,6 +134,15 @@ export const RemotionRoot: React.FC = () => (
         // 尺は背景映像に合わせる（props.durationInFrames）
         durationInFrames: scoreV2Duration(props),
       })}
+    />
+    {/* 推移型（得点ランキングのバーチャートレース）。データは journal_auto/race_data.py が src/race-*.json に毎朝書く */}
+    <Composition
+      id="RaceVideo"
+      component={RaceVideo}
+      fps={VIDEO.fps}
+      width={VIDEO.width}
+      height={VIDEO.height}
+      durationInFrames={RACE.durationSec * VIDEO.fps}
     />
   </>
 );

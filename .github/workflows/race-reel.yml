@@ -1,0 +1,51 @@
+# 推移リール（ランキングのバーチャートレース）。設計: journal_auto/race_reel.py の docstring
+# - 毎朝 JST 7:40 に起動し、前に作った日から3日たった日だけ（race_config.json の interval_days）、テーマを順番に替えて
+#   データ更新→書き出し→Release「race-reels」に置く（commit しない・push で起動しない）。作らない日は何もせず終わる
+# - 投稿はリポジトリ変数 RACE_POST が on の時だけ（未設定=off）。頻度・グリッドは journal_auto/race_config.json
+# - 時刻を変える時は下の cron と race_config.json の build_time_jst を両方直す（食い違うと race_reel.py が止まる）
+name: Race reel
+
+on:
+  schedule:
+    - cron: '40 22 * * *'   # JST 7:40（video-build の 7:00 と重ならないよう40分ずらす）
+  workflow_dispatch:
+    inputs:
+      post:
+        description: 'true でスイッチ（RACE_POST）に関係なく、この実行で投稿する'
+        default: 'false'
+      force:
+        description: 'true で作る日でなくても作る（テーマは順番どおり）'
+        default: 'false'
+      theme:
+        description: '空なら順番どおり。ppg / 3pm など race_config.json の themes の名前で、そのテーマを作る（順番の状態は変えない）'
+        default: ''
+
+permissions:
+  contents: write   # Release へ upload するため（commit はしない）
+
+concurrency:
+  group: race-reel
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: journal_video/package-lock.json
+      - name: Install
+        run: |
+          pip install --quiet pillow numpy opencv-python-headless
+          ffmpeg -version >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          cd journal_video && npm ci
+      - name: Build race reel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_TOKEN }}
+          RACE_POST: ${{ vars.RACE_POST }}
+        run: python3 journal_auto/race_reel.py --post "${{ github.event.inputs.post || 'false' }}" --force "${{ github.event.inputs.force || 'false' }}" --theme "${{ github.event.inputs.theme || '' }}"

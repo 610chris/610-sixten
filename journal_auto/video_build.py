@@ -134,7 +134,8 @@ def main():
             subprocess.run(["npx", "tsx", "scripts/render.ts", rel], cwd=video_input.VIDEO, check=True)
             mp4 = os.path.join(video_input.VIDEO, "out", f"{res['slug']}.mp4")
             v2check = None
-            if res["template"] == "score2":
+            if res["template"] == "score2" and res["route"].startswith("clip "):
+                # 写真版も template score2（main の ScoreVideoV2 写真版）なので、試合映像（route "clip ..."）の時だけ測る。
                 # 得点の型 V2: チェック表の機械の行を全部測る。1行でも ❌ なら写真版で作り直す（クリス選択「取れない日＝写真版」）
                 chk = score_v2_check.check(res["json"], mp4)
                 v2check = {k: v for k, v in chk["rows"].items()}

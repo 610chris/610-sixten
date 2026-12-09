@@ -1932,6 +1932,33 @@
   "template": "news",
   "timestamp": "2026-11-10T03:57:07+0000"
  },
+ "17918473326282344": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1332",
+  "auto": true,
+  "caption_len": 320,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ルカ・ドンチッチ、サンダー戦で27得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgoa93MhkS8/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-07T03:05:03+0000"
+ },
  "17918559354532842": {
   "article": "932",
   "auto": true,
@@ -6190,6 +6217,29 @@
   "template": "score",
   "timestamp": "2026-12-01T02:59:59+0000"
  },
+ "18020457101975159": {
+  "article": "1323",
+  "auto": true,
+  "caption_len": 326,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ルゲンツ・ドート、NBAカップ準々決勝で左肩打撲",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DgmjwxjIKsf/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Hawks' Lu Dort exits NBA Cup game vs. 76ers with left shoulder contusion」",
+  "subject": [
+   "Luguentz Dort"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-06T09:43:24+0000"
+ },
  "18021473849940081": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -6758,6 +6808,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-16T23:03:01+0000"
+ },
+ "18038353277855063": {
+  "auto": false,
+  "caption_len": 287,
+  "caption_lines": 14,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "【得点ランキング推移】12/7時点の1位はルカ・ドンチッチ（35.9点）",
+  "permalink": "https://www.instagram.com/reel/Dgrg78Fyhjh/",
+  "product": "REELS",
+  "timestamp": "2026-12-08T07:54:56+0000"
  },
  "18039122726845085": {
   "arms": {
@@ -8805,6 +8868,33 @@
   "template": "score",
   "timestamp": "2026-11-03T06:12:00+0000"
  },
+ "18096409139222422": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "A"
+  },
+  "article": "1329",
+  "auto": true,
+  "caption_len": 343,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ブランソン、ウィザーズ戦で37得点も3点差惜敗",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgoUOJtiuOj/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Wizards vs. Knicks)",
+  "subject": [
+   "Jalen Brunson"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-07T02:06:03+0000"
+ },
  "18097125089452713": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -10216,6 +10306,33 @@
   "template": "news",
   "timestamp": "2026-11-05T22:00:58+0000"
  },
+ "18109374620631542": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1335",
+  "auto": true,
+  "caption_len": 437,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "リーブス、ドンチッチとのコンビでNBA最高の128.3得点/100",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgpd15Cgy1M/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「What the Lakers need from their now-unquestioned No. 2: Austin Reaves」",
+  "subject": [
+   "Austin Reaves"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-07T12:49:25+0000"
+ },
  "18109383749522748": {
   "article": "284",
   "auto": true,
@@ -11563,6 +11680,33 @@
   "template": "news",
   "timestamp": "2026-11-06T15:06:32+0000"
  },
+ "18116513461882087": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1339",
+  "auto": true,
+  "caption_len": 348,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "アルペラン・シェングン、西カンファレンス週間MVPに選出",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgqm47iPKbN/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ヒューストン・ロケッツ公式サイト",
+  "subject": [
+   "Alperen Sengun"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-07T23:27:44+0000"
+ },
  "18116540669597187": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -12772,6 +12916,33 @@
   ],
   "template": "score",
   "timestamp": "2026-10-10T12:16:34+0000"
+ },
+ "18122281622073761": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "A"
+  },
+  "article": "1325",
+  "auto": true,
+  "caption_len": 312,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "エース・ベイリー、バックス戦で23得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgoLroHBd4l/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN ボックススコア(Jazz vs. Bucks)",
+  "subject": [
+   "Ace Bailey"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-07T00:51:20+0000"
  },
  "18122413489937447": {
   "arms": {
@@ -17901,6 +18072,31 @@
   "template": "news",
   "timestamp": "2026-11-30T23:14:03+0000"
  },
+ "18365780512219150": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1345",
+  "auto": true,
+  "caption_len": 341,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "レイカーズ売却、決着の日へ —— 最終協議と訴訟審理が同日に",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgrM1N0Tpui/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN（Shams Charania, Ramona Shelburne記者）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-08T04:59:10+0000"
+ },
  "18375283660241494": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -18212,6 +18408,29 @@
   ],
   "template": "news",
   "timestamp": "2026-10-25T16:00:31+0000"
+ },
+ "18392199931233213": {
+  "article": "1322",
+  "auto": true,
+  "caption_len": 367,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 8,
+  "headline": "ジャ・モラント、グリズリーズ戦で26得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgmKGHlBtUG/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Trail Blazers vs. Grizzlies・2026年12月5日)",
+  "subject": [
+   "Ja Morant"
+  ],
+  "template": "score",
+  "timestamp": "2026-12-06T05:59:11+0000"
  },
  "18392580940162734": {
   "arms": {
@@ -18951,6 +19170,31 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-11-10T01:03:11+0000"
+ },
+ "18503455072110741": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1333",
+  "auto": true,
+  "caption_len": 304,
+  "caption_lines": 16,
+  "category": "JAPAN",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "バンビシャス奈良、大淀町の小学校へバスケ12球を寄贈",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgog5H5hRmv/",
+  "product": "REELS",
+  "route": "source",
+  "source": "株式会社バンビシャス奈良プレスリリース（PR TIMES）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-07T03:56:51+0000"
  },
  "18573710785078696": {
   "arms": {
