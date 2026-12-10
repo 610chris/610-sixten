@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1376-streetsouk-nike-af1-low-collab.html",
+    cat: "KICKS",
+    title: "StreetSouk×ナイキ エア フォース 1 Lowが12月21日発売 —— 130ドル、ラゴス発ストリートウェアと初コラボ",
+    excerpt: "アフリカ最大級のストリートウェア・コンベンション「StreetSouk」とナイキは、初のコラボレーション「エア フォース 1 Low」を12月21日に130ドルで発売する(ラゴスでは12月19日に先行発売)。パテントクロコ素材の「Slime Greens」とイリデセント素材の「Gammas」の2色。米Hypebeastが伝えた。",
+    date: "2026.12.10",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1375-adidas-harden-vol-11-royalty-launch.html",
     cat: "KICKS",
     title: "adidas Harden Vol. 11「Royalty」が12月11日に世界発売 —— 160ドル、ジェームズ・ハーデンの11代目シグネチャー正式始動",
