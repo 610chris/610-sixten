@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1379-keldon-johnson-hamstring-weeks.html",
+    cat: "NBA",
+    title: "スパーズのケルドン・ジョンソン、右ハムストリング肉離れで数週間の離脱 —— 昨季最優秀シックスマン、NBAカップ準決勝で負傷",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のケルドン・ジョンソン(Keldon Johnson)は右ハムストリングの肉離れと診断され、少なくとも数週間の離脱が見込まれると、ESPNのシャムズ・シャラニア記者が関係者の話として伝えた。8日のNBAカップ準決勝、グリズリーズ戦で負傷していた。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1378-nba-expansion-vegas-committee-recommend.html",
     cat: "NBA",
     title: "NBA拡張、ラスベガス球団はウォルトン・ローリー夫妻案を委員会が理事会へ推薦 —— 総額130億ドル、12月16日に正式協議",
