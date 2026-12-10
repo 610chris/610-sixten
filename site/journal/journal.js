@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1375-adidas-harden-vol-11-royalty-launch.html",
+    cat: "KICKS",
+    title: "adidas Harden Vol. 11「Royalty」が12月11日に世界発売 —— 160ドル、ジェームズ・ハーデンの11代目シグネチャー正式始動",
+    excerpt: "adidasとジェームズ・ハーデン(クリーブランド・キャバリアーズ)は、11代目シグネチャーシューズ「adidas Harden Vol. 11」を正式発表した。新色「Royalty」が12月11日、adidasおよび一部グローバル取扱店で160ドルで発売される。次世代Hyperboostクッション・Lightstrike EVAキャリア・関節構造のTPUトーションプレート・デュアルゾーントラクションを搭載。Hypebeastが伝えた。",
+    date: "2026.12.10",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1374-jordan-brand-alpen-clinic-hachimura-triangle.html",
+    cat: "KICKS",
+    title: "ジョーダン ブランド×アルペンのバスケクリニック、愛知・桜丘高校で開催 —— 八村塁「JORDAN TRIANGLE」着用、3x3代表・桂葵が恩師コーリー・ゲインズと再会",
+    excerpt: "ジョーダン ブランドとアルペンは、大阪に続き愛知県の桜丘高校でバスケットボールクリニックを開催した。参加した高校生は八村塁(ロサンゼルス・クリッパーズ)のシグネチャーモデル「JORDAN TRIANGLE」のプレイヤーエディションを着用。3x3女子日本代表の桂葵は、高校時代の恩師で現女子日本代表ヘッドコーチのコーリー・ゲインズと再会した。FLY BASKETBALL CULTURE MAGAZINEが伝えた。",
+    date: "2026.12.10",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1373-mikawa-seahorses-kubota-orphanage-visit.html",
     cat: "JAPAN",
     title: "シーホース三河の久保田義章、児童養護施設でシュートチャレンジ —— 11月28日、碧南市の「オリーブ」を訪問",
