@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1380-ty-jerome-hamstring-diagnosis-3-weeks.html",
+    cat: "NBA",
+    title: "タイ・ジェローム、右ハムストリングは「中度の肉離れ」と判明 —— 3週間後に再評価、得点王のグリズリーズは5勝1敗",
+    excerpt: "メンフィス・グリズリーズ(Memphis Grizzlies)は現地時間12月10日(木)、右ハムストリングを負傷していたタイ・ジェローム(Ty Jerome)を「中度の右ハムストリング肉離れ」と診断し、3週間後に再評価すると発表した。復帰時期が未定だった前回発表から一歩進み、診断名と期間が初めて示された。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1379-keldon-johnson-hamstring-weeks.html",
     cat: "NBA",
     title: "スパーズのケルドン・ジョンソン、右ハムストリング肉離れで数週間の離脱 —— 昨季最優秀シックスマン、NBAカップ準決勝で負傷",
