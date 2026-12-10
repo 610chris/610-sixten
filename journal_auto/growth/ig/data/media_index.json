@@ -1668,6 +1668,33 @@
   "product": "REELS",
   "timestamp": "2022-10-20T06:02:55+0000"
  },
+ "17914922847570493": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1362",
+  "auto": true,
+  "caption_len": 267,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ハーパーが右足首負傷でNBAカップ準決勝を途中退場",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DgumnddobuI/",
+  "product": "REELS",
+  "route": "library",
+  "source": "Michael C. Wright記者（ESPN）",
+  "subject": [
+   "Dylan Harper|Keldon Johnson"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-09T12:42:15+0000"
+ },
  "17914926531482666": {
   "article": "1059",
   "auto": true,
@@ -1753,6 +1780,31 @@
   "permalink": "https://www.instagram.com/reel/Ca2PKnrA1zx/",
   "product": "REELS",
   "timestamp": "2022-03-08T15:14:10+0000"
+ },
+ "17915335839309600": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1363",
+  "auto": true,
+  "caption_len": 256,
+  "caption_lines": 14,
+  "category": "JAPAN",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "3x3.EXE TOURNAMENT 京都大会、1月10日開催",
+  "n_points": 1,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DguNbiGNQPM/",
+  "product": "REELS",
+  "route": "source",
+  "source": "株式会社じげん プレスリリース（PR TIMES）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-09T09:02:03+0000"
  },
  "17916249338302283": {
   "auto": false,
@@ -1931,6 +1983,33 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-11-10T03:57:07+0000"
+ },
+ "17918340399472331": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1365",
+  "auto": true,
+  "caption_len": 292,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "開幕早々の故障ドミノ、原因は「プレシーズン短縮」と「ペースアップ」",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/Dgum4c5FYqc/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Anthony Edwards|Jalen Duren|Kawhi Leonard"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-09T12:44:36+0000"
  },
  "17918473326282344": {
   "arms": {
@@ -4646,6 +4725,19 @@
   "template": "score",
   "timestamp": "2026-10-29T02:43:27+0000"
  },
+ "17972897952209982": {
+  "auto": false,
+  "caption_len": 464,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子決勝 佐藤久遠（東山）vs 野々村俐音（神戸ストークスU18） ③",
+  "permalink": "https://www.instagram.com/reel/DguJ2DIBNda/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T08:30:07+0000"
+ },
  "17972979922866909": {
   "auto": false,
   "caption_len": 85,
@@ -5284,6 +5376,19 @@
   "template": "score",
   "timestamp": "2026-11-07T04:16:22+0000"
  },
+ "17992369721881034": {
+  "auto": false,
+  "caption_len": 468,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子決勝 佐藤久遠（東山）vs 野々村俐音（神戸ストークスU18） ⑥（決着）",
+  "permalink": "https://www.instagram.com/reel/DguXoPYh7w1/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T10:30:07+0000"
+ },
  "17992547385095941": {
   "article": "867",
   "auto": true,
@@ -5741,6 +5846,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-28T03:42:37+0000"
+ },
+ "18008181072034313": {
+  "auto": false,
+  "caption_len": 461,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子決勝 佐藤久遠（東山）vs 野々村俐音（神戸ストークスU18） ②",
+  "permalink": "https://www.instagram.com/reel/DguGYuLBybH/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T08:00:06+0000"
  },
  "18008794401003820": {
   "arms": {
@@ -6348,6 +6466,33 @@
   ],
   "template": "news",
   "timestamp": "2026-10-31T15:45:19+0000"
+ },
+ "18023045243785954": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1366",
+  "auto": true,
+  "caption_len": 313,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "スパーズが首位守る、フォックスが大会中にトリプルダブル",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgunJeghct_/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "De'Aaron Fox|Victor Wembanyama"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-09T12:46:57+0000"
  },
  "18023100572734327": {
   "article": "1263",
@@ -8253,6 +8398,32 @@
   "template": "news",
   "timestamp": "2026-12-08T13:37:27+0000"
  },
+ "18083275322743017": {
+  "auto": false,
+  "caption_len": 460,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子決勝 佐藤久遠（東山）vs 野々村俐音（神戸ストークスU18） ④",
+  "permalink": "https://www.instagram.com/reel/DguQvLShOyi/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T09:30:06+0000"
+ },
+ "18083697299473130": {
+  "auto": false,
+  "caption_len": 459,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "KOBE CAMP MVP 1on1を子供たちにやってもらう意味",
+  "permalink": "https://www.instagram.com/reel/Dguh6yUB3Mb/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T12:00:06+0000"
+ },
  "18083916092735875": {
   "auto": false,
   "caption_len": 101,
@@ -10047,6 +10218,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-16T03:58:31+0000"
+ },
+ "18106470149648628": {
+  "auto": false,
+  "caption_len": 452,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "優勝で名古屋へ、佐藤久遠「挑んでいくのが大事」",
+  "permalink": "https://www.instagram.com/reel/DguvqbdhEEW/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T14:00:06+0000"
  },
  "18106597109350933": {
   "arms": {
@@ -13273,6 +13457,33 @@
   "template": "score",
   "timestamp": "2026-11-14T04:13:25+0000"
  },
+ "18123374422953890": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1367",
+  "auto": true,
+  "caption_len": 325,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウェンバンヤマが3年連続1位 —— ESPN「25歳以下」最新版",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dgun1RAO86G/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「NBA 25 under 25」",
+  "subject": [
+   "Victor Wembanyama|Cooper Flagg"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-09T12:52:56+0000"
+ },
  "18123521362926693": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -14910,6 +15121,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-16T22:58:31+0000"
+ },
+ "18137205730749129": {
+  "auto": false,
+  "caption_len": 460,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子決勝を終えて、佐藤久遠「兄である凪を倒したい」",
+  "permalink": "https://www.instagram.com/reel/DguebZyBmT3/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T11:30:07+0000"
  },
  "18137249137731951": {
   "arms": {
@@ -18252,6 +18476,19 @@
   "template": "score",
   "timestamp": "2026-11-10T03:12:59+0000"
  },
+ "18358638820265218": {
+  "auto": false,
+  "caption_len": 460,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子決勝 佐藤久遠（東山）vs 野々村俐音（神戸ストークスU18） ⑤",
+  "permalink": "https://www.instagram.com/reel/DguULzxhtxL/",
+  "product": "REELS",
+  "timestamp": "2026-12-09T10:00:08+0000"
+ },
  "18358936951221671": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -18301,6 +18538,33 @@
   ],
   "template": "news",
   "timestamp": "2026-11-30T23:14:03+0000"
+ },
+ "18364746277220061": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1369",
+  "auto": true,
+  "caption_len": 332,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "デジャンテ・マレー、サンズ初出場は木曜のサンダー戦",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DgvtbVks_qU/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Murray to make Suns debut Thursday vs. Thunder」",
+  "subject": [
+   "Dejounte Murray|Devin Booker"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-09T23:01:00+0000"
  },
  "18365780512219150": {
   "arms": {
