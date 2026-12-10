@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1372-mikawa-seahorses-aeon-higashiura-pv.html",
+    cat: "JAPAN",
+    title: "シーホース三河、12月12日にイオンモール東浦でパブリックビューイング＆バスケ教室 —— 参加費無料",
+    excerpt: "シーホース三河株式会社は、12月12日(土)にイオンモール東浦(愛知県知多郡東浦町)でアウェーの広島戦のパブリックビューイングを開催する。同日はアカデミーコーチによるバスケットボール教室(対象:小学生以下、各回15名・先着順、参加費無料)も実施し、試合前にはチアダンスチーム「Super Girls」のステージパフォーマンスもある。",
+    date: "2026.12.10",
+    thumb: "../assets/journal-1372-hero.jpg?v=15c4383426"
+  },
+  {
+    href: "1371-bleague-license-ball-alpen.html",
+    cat: "JAPAN",
+    title: "「B.LEAGUE LICENSEクラブバスケットボール」全8クラブデザインが12月11日発売 —— アルペン限定、2,420円",
+    excerpt: "株式会社アルペンは、株式会社モルテン製の「B.LEAGUE LICENSEクラブバスケットボール3号球」(全8種)を12月11日(金)からスポーツデポ・アルペンの対象店舗と公式オンラインストアで限定発売する。デザインはりそなグループB.LEAGUE CHAMPIONSHIP 2025-26出場8クラブ、価格はメーカー希望小売価格で各2,420円(税込)。",
+    date: "2026.12.10",
+    thumb: "../assets/journal-1371-hero.jpg?v=d9c6f561ab"
+  },
+  {
     href: "1370-doncic-calf-contusion-jazz.html",
     cat: "NBA",
     title: "ドンチッチ、右ふくらはぎの打撲でジャズ戦を欠場 —— サンダー戦で負傷も27得点、14日のペリカンズ戦まで休養",
