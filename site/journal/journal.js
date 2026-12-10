@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1373-mikawa-seahorses-kubota-orphanage-visit.html",
+    cat: "JAPAN",
+    title: "シーホース三河の久保田義章、児童養護施設でシュートチャレンジ —— 11月28日、碧南市の「オリーブ」を訪問",
+    excerpt: "シーホース三河は、社会貢献活動「B.Hope」の一環として11月28日(土)に#11久保田義章選手が碧南市の児童養護施設「オリーブ」を訪問したと発表した。久保田選手のトレーディングカードを懸けたミニゴールでのシュートチャレンジを子どもたちと行った。",
+    date: "2026.12.10",
+    thumb: "../assets/journal-1373-hero.jpg?v=18f556b549"
+  },
+  {
     href: "1372-mikawa-seahorses-aeon-higashiura-pv.html",
     cat: "JAPAN",
     title: "シーホース三河、12月12日にイオンモール東浦でパブリックビューイング＆バスケ教室 —— 参加費無料",
