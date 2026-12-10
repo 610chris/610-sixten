@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1382-brad-stevens-hinkle-homecoming-nba-cup.html",
+    cat: "NBA",
+    title: "セルティックス首脳スティーブンス、母校バトラーのヒンクルでNBAカップ決勝へ —— 「幸運だった」",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のブラッド・スティーブンス(Brad Stevens)球団社長は、12月11日(金)のNBAカップ決勝が母校バトラー大学(Butler University)のヒンクル・フィールドハウスで開催されることについて、現地時間12月10日(木)の記者会見で「幸運だった」と心境を語った。スティーブンスは1997年からバトラーのアシスタントを6年務めた後、2007〜2013年に同大学のヘッドコーチとして2度のNCAA決勝進出を果たしている。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1381-cade-cunningham-knee-two-more-weeks.html",
+    cat: "NBA",
+    title: "ケイド・カニングハム、右膝の腱症でさらに2週間 —— 11月22日から欠場中、最大8試合の離脱に",
+    excerpt: "デトロイト・ピストンズ(Detroit Pistons)のケイド・カニングハム(Cade Cunningham)は、右膝の腱症(tendinopathy)でさらに2週間の欠場が見込まれると、ESPNのシャムズ・シャラニア記者が関係者の話として現地時間12月10日(木)に伝えた。11月22日から右膝を痛めて既に6試合を欠場しており、再評価までに最大8試合を追加で欠く可能性がある。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1380-ty-jerome-hamstring-diagnosis-3-weeks.html",
     cat: "NBA",
     title: "タイ・ジェローム、右ハムストリングは「中度の肉離れ」と判明 —— 3週間後に再評価、得点王のグリズリーズは5勝1敗",
