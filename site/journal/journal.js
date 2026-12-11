@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1407-nba-dunk-contest-million-dollar-card.html",
+    cat: "NBA",
+    title: "NBAダンクコンテスト優勝者に100万ドルの1点物トップスカード —— ファナティクス・スタジオが2月20日のオールスターウィークエンドで授与",
+    excerpt: "NBAの新しいイベント制作会社ファナティクス・スタジオ(Fanatics Studios)は、2月20日(現地時間)にアリゾナ州フェニックスで行われるオールスターウィークエンドのスラムダンクコンテスト優勝者に、推定100万ドル相当の1点物(ワン・オブ・ワン)トップス製トレーディングカードを贈ると、複数の関係者がESPNに明らかにした。現行の優勝賞金10万5000ドルから大幅増額となる。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1406-harden-reeds-brand-ambassador-investor.html",
     cat: "CULTURE",
     title: "REED'S、ジェームズ・ハーデンを出資者兼初のグローバルブランドアンバサダーに起用 —— 炭酸飲料ブランドとの提携は本人初",
