@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1404-ravena-concussion-golden-kings.html",
+    cat: "JAPAN",
+    title: "琉球ゴールデンキングス、#11キーファー・ラベナが脳振盪と診断 —— 12月9日の試合中に負傷、復帰は段階的プロトコルに従い判断",
+    excerpt: "沖縄を本拠とする琉球ゴールデンキングスは12月11日、所属の#11キーファー・ラベナ選手が12月9日(水)のアブラ・ウィーバーズ戦の試合中に負傷し、医療機関での精密検査の結果、脳振盪と診断されたと発表した。全治は未定で、今後の出場はBリーグが定める段階的復帰プロトコルに従って判断されるという。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1403-nba-docomo-viewing-party-tissot-dec26.html",
     cat: "NBA",
     title: "「NBA docomo VIEWING PARTY supported by TISSOT」12月26日に渋谷スクランブルスクエアで開催 —— ナゲッツ vs ウォリアーズ観戦、河村勇輝への応援メッセージ募集キャンペーンも",
