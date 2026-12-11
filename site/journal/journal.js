@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1402-kevin-durant-33points-clippers.html",
+    cat: "NBA",
+    title: "ケビン・デュラント、クリッパーズ戦で33得点 —— ロケッツが127-113で快勝",
+    excerpt: "ヒューストン・ロケッツ(Houston Rockets)のケビン・デュラント(Kevin Durant)は現地時間12月10日、敵地ロサンゼルスでのLAクリッパーズ(LA Clippers)戦に34分出場し、フィールドゴール20本中11本・3ポイント10本中5本・フリースロー6本中6本を沈めてアシスト8を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ロケッツはクリッパーズに127-113で快勝した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1401-rui-hachimura-16points-rockets.html",
+    cat: "NBA",
+    title: "八村塁、ロケッツ戦で16得点 —— クリッパーズは113-127で敗れる",
+    excerpt: "LAクリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月10日、本拠地ロサンゼルスでのヒューストン・ロケッツ(Houston Rockets)戦に30分出場し、フィールドゴール11本中5本(3ポイント5本中3本)・フリースロー4本中3本を沈めてリバウンド11・スティール1を記録し、16得点を挙げた。クリッパーズはケビン・デュラント(Kevin Durant)の33得点などに苦しみ、ホームでロケッツに113-127で敗れた。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1400-yaxel-lendeborg-25points-nuggets.html",
     cat: "NBA",
     title: "ヤクセル・レンデボーグ、ナゲッツ戦で25得点 —— ウォリアーズが142-117で快勝",

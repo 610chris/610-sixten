@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:10:54+09:00",
+  "updated": "2026-12-11T15:21:34+09:00",
   "items": [
     {
       "id": "134",
@@ -47499,6 +47499,97 @@
       "ig_media_id": null,
       "error": null,
       "caption": "レブロン「中3日は長すぎる」—— 76ersは地元でブーイング\n\n・76ersはピストンズに93-110で敗戦、今季最少得点タイでブーイング\n・ナース監督『良かった部分が何もない』と総括\n・レブロンは12得点、連続20得点記録が止まる\n\n💬 スケジュール、言い訳になる？ならない？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN（Kris Rhim）\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1401",
+      "slug": "1401-rui-hachimura-16points-rockets",
+      "category": "NBA",
+      "date": "2026-12-10",
+      "headline": "八村塁、ロケッツ戦で16得点",
+      "excerpt": "LAクリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月10日、本拠地ロサンゼルスでのヒューストン・ロケッツ(Houston Rockets)戦に30分出場し、フィールドゴール11本中5本(3ポイント5本中3本)・フリースロー4本中3本を沈めてリバウンド11・スティール1を記録し、16得点を挙げた。クリッパーズはケビン・デュラント(Kevin Durant)の33得点などに苦しみ、ホームでロケッツに113-127で敗れた。",
+      "points": [
+        "八村塁が30分出場、16得点・リバウンド11",
+        "フィールドゴール11本中5本・3ポイント5本中3本",
+        "クリッパーズはデュラントの33得点等で113-127で敗戦"
+      ],
+      "source": "ESPN ボックススコア(Clippers vs. Rockets・2026年12月10日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1401-rui-hachimura-16points-rockets.html",
+      "hero_path": "",
+      "subject": [
+        "Rui Hachimura"
+      ],
+      "question": "八村のリバウンド11、今季ベストだと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RUI HACHIMURA",
+        "opponent": "vs. ROCKETS",
+        "points": 16,
+        "stats": [
+          "11 REB",
+          "5/11 FG",
+          "3/5 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1401-1.jpg",
+        "https://sixten.jp/assets/ig/1401-2.jpg",
+        "https://sixten.jp/assets/ig/1401-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-11T15:21:28+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "八村塁、ロケッツ戦で16得点\n\n・八村塁が30分出場、16得点・リバウンド11\n・フィールドゴール11本中5本・3ポイント5本中3本\n・クリッパーズはデュラントの33得点等で113-127で敗戦\n\n💬 八村のリバウンド11、今季ベストだと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Clippers vs. Rockets・2026年12月10日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1402",
+      "slug": "1402-kevin-durant-33points-clippers",
+      "category": "NBA",
+      "date": "2026-12-10",
+      "headline": "ケビン・デュラント、クリッパーズ戦で33得点",
+      "excerpt": "ヒューストン・ロケッツ(Houston Rockets)のケビン・デュラント(Kevin Durant)は現地時間12月10日、敵地ロサンゼルスでのLAクリッパーズ(LA Clippers)戦に34分出場し、フィールドゴール20本中11本・3ポイント10本中5本・フリースロー6本中6本を沈めてアシスト8を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ロケッツはクリッパーズに127-113で快勝した。",
+      "points": [
+        "デュラントが34分出場、33得点・アシスト8",
+        "フィールドゴール20本中11本・3ポイント10本中5本",
+        "ロケッツがクリッパーズに127-113で快勝"
+      ],
+      "source": "ESPN ボックススコア(Clippers vs. Rockets・2026年12月10日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1402-kevin-durant-33points-clippers.html",
+      "hero_path": "",
+      "subject": [
+        "Kevin Durant"
+      ],
+      "question": "デュラントとシェングン、どっちがMVP級だった？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "KEVIN DURANT",
+        "opponent": "vs. CLIPPERS",
+        "points": 33,
+        "stats": [
+          "8 AST",
+          "11/20 FG",
+          "5/10 3PT",
+          "6/6 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1402-1.jpg",
+        "https://sixten.jp/assets/ig/1402-2.jpg",
+        "https://sixten.jp/assets/ig/1402-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-11T15:21:29+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ケビン・デュラント、クリッパーズ戦で33得点\n\n・デュラントが34分出場、33得点・アシスト8\n・フィールドゴール20本中11本・3ポイント10本中5本\n・ロケッツがクリッパーズに127-113で快勝\n\n💬 デュラントとシェングン、どっちがMVP級だった？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Clippers vs. Rockets・2026年12月10日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
