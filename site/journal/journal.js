@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1406-harden-reeds-brand-ambassador-investor.html",
+    cat: "CULTURE",
+    title: "REED'S、ジェームズ・ハーデンを出資者兼初のグローバルブランドアンバサダーに起用 —— 炭酸飲料ブランドとの提携は本人初",
+    excerpt: "米国のクラフトジンジャードリンクブランドREED'S(リーズ)を展開するReed's, Inc.は現地時間12月9日、NBAキャバリアーズのジェームズ・ハーデン(James Harden)が同社に出資するとともに、ブランド初のグローバルブランドアンバサダーに就任したと発表した。炭酸ソフトドリンクブランドとの提携は本人にとって初めて。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-1406-hero.jpg?v=9f5b25698c"
+  },
+  {
     href: "1405-wembanyama-revenge-nba-cup-final.html",
     cat: "NBA",
     title: "ウェンバンヤマ「それもリベンジだ」—— スパーズ、史上初の2年連続NBAカップ決勝進出、優勝賞金は60万ドル超に増額",
