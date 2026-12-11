@@ -761667,6 +761667,24 @@
    "oc": 0.9924,
    "oc_top": "a basketball player in his team jersey playing in an NBA gam",
    "gr": 0.0303
+  },
+  "https://a.espncdn.com/photo/2026/1211/r1758499.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9959,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0132
+  },
+  "https://a.espncdn.com/photo/2026/1210/r1758136.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9964,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0059
+  },
+  "https://a.espncdn.com/photo/2026/1208/r1757121.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9929,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0007
   }
  },
  "photo_score": {
@@ -761675,7 +761693,7 @@
   "oncourt_min": 0.75,
   "graphic_max": 0.3,
   "days": 21,
-  "updated": "2026-12-09T22:01:17+00:00",
+  "updated": "2026-12-11T22:02:10+00:00",
   "about": "journal_auto/photo_score.py（Mac 側）が付けた写真の判定点数。本番は読むだけ"
  }
 }
