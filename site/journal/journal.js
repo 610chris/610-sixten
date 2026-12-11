@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1391-scottie-barnes-27points-bucks.html",
+    cat: "NBA",
+    title: "スコッティ・バーンズ、バックス戦で27得点11アシスト —— ラプターズが130-119で快勝",
+    excerpt: "トロント・ラプターズ(Toronto Raptors)のスコッティ・バーンズ(Scottie Barnes)は現地時間12月10日、本拠地トロントでのミルウォーキー・バックス(Milwaukee Bucks)戦に38分出場し、フィールドゴール25本中12本・フリースロー5本中3本を沈めてリバウンド6・アシスト11・スティール2・ブロック3を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ラプターズは130-119でバックスを下した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1390-julius-randle-32points-pelicans.html",
     cat: "NBA",
     title: "ジュリアス・ランドル、ペリカンズ戦で32得点 —— ネッツがOTで121-116を制す",
