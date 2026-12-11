@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1392-deni-avdija-27points-mavericks.html",
+    cat: "NBA",
+    title: "デニ・アヴディア、マベリックス戦で27得点 —— トレイルブレイザーズは95-129で大敗",
+    excerpt: "ポートランド・トレイルブレイザーズ(Portland Trail Blazers)のデニ・アヴディア(Deni Avdija)は現地時間12月10日、敵地ダラスでのダラス・マベリックス(Dallas Mavericks)戦に33分出場し、フィールドゴール20本中9本・3ポイント10本中3本・フリースロー8本中6本を沈めてリバウンド9・アシスト4を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、トレイルブレイザーズは95-129でマベリックスに大敗した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1391-scottie-barnes-27points-bucks.html",
     cat: "NBA",
     title: "スコッティ・バーンズ、バックス戦で27得点11アシスト —— ラプターズが130-119で快勝",
