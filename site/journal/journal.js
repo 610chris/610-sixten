@@ -3,6 +3,62 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1400-yaxel-lendeborg-25points-nuggets.html",
+    cat: "NBA",
+    title: "ヤクセル・レンデボーグ、ナゲッツ戦で25得点 —— ウォリアーズが142-117で快勝",
+    excerpt: "ゴールデンステート・ウォリアーズ(Golden State Warriors)のヤクセル・レンデボーグ(Yaxel Lendeborg)は現地時間12月10日、デンバー・ナゲッツ(Denver Nuggets)戦に33分出場し、フィールドゴール13本中11本を沈めてリバウンド9・アシスト8を記録し、25得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ウォリアーズは142-117でナゲッツを下した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1399-darius-acuff-jr-29points-timberwolves.html",
+    cat: "NBA",
+    title: "ダリアス・エイカフ・ジュニア、ティンバーウルブズ戦で29得点 —— キングスが109-106で勝利",
+    excerpt: "サクラメント・キングス(Sacramento Kings)のダリアス・エイカフ・ジュニア(Darius Acuff Jr.)は現地時間12月10日、ミネソタ・ティンバーウルブズ(Minnesota Timberwolves)戦に41分出場し、フィールドゴール27本中9本・3ポイント10本中4本・フリースロー7本中7本を沈めてリバウンド8・アシスト7を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となり、キングスは109-106で勝利した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1398-austin-reaves-34points-jazz.html",
+    cat: "NBA",
+    title: "オースティン・リーブス、ジャズ戦で34得点 —— レイカーズは119-120の1点差負け",
+    excerpt: "ロサンゼルス・レイカーズ(Los Angeles Lakers)のオースティン・リーブス(Austin Reaves)は現地時間12月10日、ユタ・ジャズ(Utah Jazz)戦に35分出場し、フィールドゴール27本中14本・フリースロー8本中6本を沈めてアシスト7・スティール4を記録し、34得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、レイカーズは119-120の1点差でジャズに敗れた。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1397-76ers-nurse-lebron-pistons-loss.html",
+    cat: "NBA",
+    title: "レブロン「中3日は長すぎる」—— 76ersは地元でブーイング、ナース「良かった部分が何もない」",
+    excerpt: "76ersは12月10日、主力2人を欠く下位球団ピストンズに93-110で敗れ、地元でブーイングを浴びた。ニック・ナース監督は「今季最悪の出来」と振り返り、レブロン・ジェームズは12得点に終わった不振の理由をNBAカップ後の長い中断日程に求めた。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1396-harden-cavaliers-team-meeting-heat-loss.html",
+    cat: "NBA",
+    title: "ハーデン「もう話すだけじゃなく、やるしかない」—— キャバリアーズ50点差大敗で即ミーティング",
+    excerpt: "キャバリアーズは12月10日、敵地マイアミでヒートに89-139で大敗。試合直後に緊急ミーティングが行われ、コーチの会見開始が30分以上遅れた。ジェームズ・ハーデンは「もう話すんじゃなく、やるだけのところまで来ている」と語った。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1395-nets-pelicans-trade-murphy-poole-porter.html",
+    cat: "NBA",
+    title: "ネッツがマーフィー・プールを獲得、ペリカンズにポーターJr.とマン＋指名権4つ —— 対戦直後の電撃トレード",
+    excerpt: "ブルックリン・ネッツは12月10日深夜、マイケル・ポーターJr.とテランス・マン、1巡指名権2つ・2巡指名権2つをニューオーリンズ・ペリカンズへ放出し、トレイ・マーフィー3世とジョーダン・プールを獲得した。ESPNのシャムズ・シャラニア記者が一報。両チームはこの日対戦したばかりだった。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1394-kuzlab-nba-trade-simulator.html",
+    cat: "NBA",
+    title: "NBAトレードを日本語でシミュレーション —— 情報サイト「KuzLAB」公開、月額440円の会員サービスも",
+    excerpt: "株式会社プラスワンデザイン（仙台市）は12月11日、年俸やルールを踏まえて移籍案を組み立てられる「トレードシミュレーター」を備えたNBA情報サイト「KuzLAB（クーズラボ）」を公開した。バスケットボール系YouTuber「クーズ男」との共同プロジェクトで、基本機能は無料、月額440円の「プレミアム会員」も用意する。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1393-dillon-brooks-33points-thunder.html",
     cat: "NBA",
     title: "ディロン・ブルックス、サンダー戦で33得点 —— サンズは104-123で大敗",
