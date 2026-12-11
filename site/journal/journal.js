@@ -3,6 +3,62 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1389-magic-johnson-met-gala-2027-cochair.html",
+    cat: "CULTURE",
+    title: "マジック・ジョンソン、2027年メット・ガラの共同議長に —— タウンズからの祝福に感謝",
+    excerpt: "米ファッション誌VOGUEは現地時間12月10日、ロサンゼルス・レイカーズ(Los Angeles Lakers)のレジェンド、マジック・ジョンソン(Magic Johnson)を2027年メット・ガラ(5月3日・ニューヨークのメトロポリタン美術館)の共同議長に起用すると発表した。ジェイコブ・エロディ、オードラ・マクドナルド、マーゴット・ロビー、アナ・ウィンターと共同で主催を務め、ジョンソン本人にとって初めてのメット・ガラ出席になる。ジョンソンはニックスのカール＝アンソニー・タウンズ(Karl-Anthony Towns)からの祝福にXで感謝のコメントを寄せた。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1388-warriors-butler-moody-rehab-update.html",
+    cat: "NBA",
+    title: "ウォリアーズのバトラーとムーディー、リハビリが最終段階へ —— ムーディーは実戦形式の練習も開始",
+    excerpt: "ゴールデンステイト・ウォリアーズ(Golden State Warriors)は現地時間12月10日、右ACL(前十字靱帯)断裂のジミー・バトラー(Jimmy Butler)と左膝蓋腱断裂のモーゼス・ムーディー(Moses Moody)がともにリハビリの最終段階に入ったと発表した。ムーディーはコンタクトを含む練習に全面復帰し、アシスタントコーチ相手のハーフコートの実戦形式ドリルも開始。バトラーはまだコンタクト許可は出ていないが個人ワークアウトの強度を上げており、数週間内にチーム練習の一部に合流する見込み。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1387-daniss-jenkins-20points-sixers.html",
+    cat: "NBA",
+    title: "デイニス・ジェンキンズ、76ers戦で20得点6アシスト —— ピストンズが110-93で勝利",
+    excerpt: "デトロイト・ピストンズ(Detroit Pistons)のデイニス・ジェンキンズ(Daniss Jenkins)は現地時間12月10日、敵地フィラデルフィアでのフィラデルフィア・セブンティシクサーズ(Philadelphia 76ers)戦に28分出場し、フィールドゴール17本中8本・3ポイント9本中4本を沈めてアシスト6を記録し、20得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ピストンズは110-93で76ersを下した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1386-giannis-21points-cavaliers.html",
+    cat: "NBA",
+    title: "ヤニス・アデトクンボ、キャバリアーズ戦で21得点7アシスト —— ヒートが139-89の50点差大勝",
+    excerpt: "マイアミ・ヒート(Miami Heat)のヤニス・アデトクンボ(Giannis Antetokounmpo)は現地時間12月10日、本拠地でのクリーブランド・キャバリアーズ(Cleveland Cavaliers)戦に27分出場し、フィールドゴール13本中8本を沈めてアシスト7・スティール2・ブロック2を記録し、21得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ヒートは139-89と50点差の大差でキャバリアーズを下した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1385-kevin-porter-jr-24points-magic.html",
+    cat: "NBA",
+    title: "ケビン・ポーター・ジュニア、ベンチから24得点 —— マジックはブルズに101-106の黒星",
+    excerpt: "オーランド・マジック(Orlando Magic)のケビン・ポーター・ジュニア(Kevin Porter Jr.)は現地時間12月10日のシカゴ・ブルズ(Chicago Bulls)戦にベンチから22分出場し、フィールドゴール14本中8本・3ポイント5本中3本を沈めて24得点を記録した。両チーム通じてこの日の試合最多得点者となったが、マジックは101-106でブルズに敗れた。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1384-trae-young-26points-pacers.html",
+    cat: "NBA",
+    title: "トレイ・ヤング、ペイサーズ戦で26得点12アシスト —— ウィザーズが106-105の1点差勝利",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)のトレイ・ヤング(Trae Young)は現地時間12月10日、本拠地でのインディアナ・ペイサーズ(Indiana Pacers)戦に33分出場し、フィールドゴール15本中8本・3ポイント11本中5本・フリースロー6本中5本を沈めてリバウンド5・アシスト12を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ウィザーズは106-105の1点差でペイサーズを下した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1383-karl-towns-33points-hornets.html",
+    cat: "NBA",
+    title: "カール＝アンソニー・タウンズ、ホーネッツ戦で33得点10リバウンド —— ニックスが114-103で勝利",
+    excerpt: "ニューヨーク・ニックス(New York Knicks)のカール＝アンソニー・タウンズ(Karl-Anthony Towns)は現地時間12月10日、敵地シャーロットでのシャーロット・ホーネッツ(Charlotte Hornets)戦に38分出場し、フィールドゴール16本中8本・3ポイント5本中3本・フリースロー15本中14本を沈めてリバウンド10・アシスト6・スティール3・ブロック2を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ニックスは114-103でホーネッツを下した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1382-brad-stevens-hinkle-homecoming-nba-cup.html",
     cat: "NBA",
     title: "セルティックス首脳スティーブンス、母校バトラーのヒンクルでNBAカップ決勝へ —— 「幸運だった」",
