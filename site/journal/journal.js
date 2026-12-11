@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1390-julius-randle-32points-pelicans.html",
+    cat: "NBA",
+    title: "ジュリアス・ランドル、ペリカンズ戦で32得点 —— ネッツがOTで121-116を制す",
+    excerpt: "ブルックリン・ネッツ(Brooklyn Nets)のジュリアス・ランドル(Julius Randle)は現地時間12月10日、本拠地ブルックリンでのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に42分出場し、フィールドゴール24本中13本・3ポイント8本中1本・フリースロー5本中5本を沈めてリバウンド6・アシスト4・スティール3を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ネッツはオーバータイムにもつれる激戦を121-116で制した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1389-magic-johnson-met-gala-2027-cochair.html",
     cat: "CULTURE",
     title: "マジック・ジョンソン、2027年メット・ガラの共同議長に —— タウンズからの祝福に感謝",
