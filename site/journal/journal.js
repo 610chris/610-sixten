@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1411-nba-admits-missed-call-lakers-jazz.html",
+    cat: "NBA",
+    title: "NBA、レイカーズ-ジャズ戦終盤のスティールを「本来反則」と認定 —— ヌルキッチにディレイ・オブ・ゲーム指摘、ジャズが120-119の逆転勝利",
+    excerpt: "NBAは現地時間12月11日公開のラスト・ツー・ミニッツ・レポートで、レイカーズ対ジャズ戦の終盤、ジャズのユスフ・ヌルキッチによるスティールは本来反則で止まっているはずだったと認定した。レイカーズが118-115とリードした残り6.8秒の場面で、サイブルがボールを離す前にヌルキッチが触れており、規定上はディレイ・オブ・ゲームの反則。このプレーを足がかりにジャズが逆転し、120-119で勝利した。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1410-nike-air-foamposite-one-floral.html",
     cat: "KICKS",
     title: "Nike Air Foamposite One「Floral」が発売開始 —— 米Shiekhで240ドル、冬のカムバックカラー",
