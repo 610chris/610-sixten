@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1405-wembanyama-revenge-nba-cup-final.html",
+    cat: "NBA",
+    title: "ウェンバンヤマ「それもリベンジだ」—— スパーズ、史上初の2年連続NBAカップ決勝進出、優勝賞金は60万ドル超に増額",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)は現地時間12月11日(金)、ボストン・セルティックス(Boston Celtics)とのNBAカップ決勝に進出する。複数回の決勝進出はNBAカップ史上初。優勝賞金は昨季準優勝時の1人21万3373ドルから60万ドル超に増額され、ビクター・ウェンバンヤマ(Victor Wembanyama)は「もちろん優勝したい。それに、私たちにとってはリベンジでもある」と語った。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1404-ravena-concussion-golden-kings.html",
     cat: "JAPAN",
     title: "琉球ゴールデンキングス、#11キーファー・ラベナが脳振盪と診断 —— 12月9日の試合中に負傷、復帰は段階的プロトコルに従い判断",
