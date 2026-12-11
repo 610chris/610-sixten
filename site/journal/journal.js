@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1403-nba-docomo-viewing-party-tissot-dec26.html",
+    cat: "NBA",
+    title: "「NBA docomo VIEWING PARTY supported by TISSOT」12月26日に渋谷スクランブルスクエアで開催 —— ナゲッツ vs ウォリアーズ観戦、河村勇輝への応援メッセージ募集キャンペーンも",
+    excerpt: "渋谷スクランブルスクエア12階Scene12で12月26日(土)11時から19時、NBAクリスマスゲーム「デンバー・ナゲッツ vs ゴールデンステイト・ウォリアーズ」(日本時間12:30 TIP OFF)を無料のパブリックビューイングで観戦できるイベントが開催される。主催はNTTドコモ「NBA docomo」、協賛はTISSOT(ティソ)。TISSOT公式LINEとイベント会場では、ジャパンアンバサダーの河村勇輝選手への応援メッセージを募集し、参加者に「NBA docomo」の無料視聴バウチャーを配布する。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-1403-hero.jpg?v=1715d64303"
+  },
+  {
     href: "1402-kevin-durant-33points-clippers.html",
     cat: "NBA",
     title: "ケビン・デュラント、クリッパーズ戦で33得点 —— ロケッツが127-113で快勝",
