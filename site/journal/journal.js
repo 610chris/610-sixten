@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1410-nike-air-foamposite-one-floral.html",
+    cat: "KICKS",
+    title: "Nike Air Foamposite One「Floral」が発売開始 —— 米Shiekhで240ドル、冬のカムバックカラー",
+    excerpt: "ナイキ(Nike)のバスケットシューズ「Air Foamposite One」の新色「Floral」が、米スニーカーショップShiekhで240ドルで発売された。2026年冬のFoamposite復活ラインアップの一環として予告されていたモデルで、Sneaker Bar Detroitが報じた。品番は現時点で非公表。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1409-air-jordan-1-mid-neo-pink.html",
+    cat: "KICKS",
+    title: "Air Jordan 1 Mid「Neo Pink」が2027年1月発売 —— 品番BQ6472-604、ウィメンズ向け新色",
+    excerpt: "ジョーダン ブランド(Jordan Brand)は、ウィメンズ向け「Air Jordan 1 Mid」の新色「Neo Pink」(品番BQ6472-604)を2027年1月に発売する。白を基調に、マイケル・ジョーダンの初代シグネチャー「Air Jordan 1」の別モデルにも使われたピンクを組み合わせた配色。Sneaker Bar Detroitが報じた。価格は現時点で非公表。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1408-nba-vegas-foley-withdraws-bid.html",
     cat: "NBA",
     title: "NBA拡張、ラスベガス入札のビル・フォーリー氏が撤退 —— ウォルトン・ローリー陣営の推薦が決定打、理事会は来週協議",
