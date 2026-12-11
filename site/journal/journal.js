@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1393-dillon-brooks-33points-thunder.html",
+    cat: "NBA",
+    title: "ディロン・ブルックス、サンダー戦で33得点 —— サンズは104-123で大敗",
+    excerpt: "フィニックス・サンズ(Phoenix Suns)のディロン・ブルックス(Dillon Brooks)は現地時間12月10日、本拠地フィニックスでのオクラホマシティ・サンダー(Oklahoma City Thunder)戦に36分出場し、フィールドゴール17本中11本・3ポイント6本中5本・フリースロー6本中6本を沈めてリバウンド3・アシスト2を記録し、33得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、サンズは104-123でサンダーに大敗した。",
+    date: "2026.12.11",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1392-deni-avdija-27points-mavericks.html",
     cat: "NBA",
     title: "デニ・アヴディア、マベリックス戦で27得点 —— トレイルブレイザーズは95-129で大敗",
