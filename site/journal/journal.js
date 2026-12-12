@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1414-fox-hamstring-injury-nba-cup-final.html",
+    cat: "NBA",
+    title: "スパーズ、ディアロン・フォックスが右ハムストリング負傷でNBAカップ決勝を途中退場 —— 今季2人目、厳しい日程を前に故障者続出",
+    excerpt: "サンアントニオ・スパーズのディアロン・フォックス(De'Aaron Fox)は現地時間12月11日、NBAカップ決勝のセルティックス(Boston Celtics)戦で第3クオーター残り9分07秒、ドライブからのレイアップを落とした直後に右ハムストリングを負傷し途中退場した。ミッチ・ジョンソン(Mitch Johnson)ヘッドコーチは重症度について「まだ何も分かっていない」と述べ、離脱期間は未発表。スパーズは今週2人目のハムストリング負傷者で、過密日程を前に故障者が重なっている。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1413-wembanyama-30points-nba-cup-final.html",
     cat: "NBA",
     title: "ウェンバンヤマ、NBAカップ決勝のセルティックス戦で30得点 —— スパーズは84-94で敗れ2年連続準優勝",
