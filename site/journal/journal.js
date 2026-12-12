@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1415-tatum-no-cup-banner-celtics.html",
+    cat: "NBA",
+    title: "テイタム「掲げるのはNBA王座のバナーだけ」—— セルティックス、カップ初優勝もTDガーデンの“バナー問題”再燃",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のジェイソン・テイタム(Jayson Tatum)は現地時間12月11日、NBAカップ決勝でサンアントニオ・スパーズ(San Antonio Spurs)を94-84で下してチーム初のカップ制覇とトーナメントMVPを手にした直後、「TDガーデンに掲げているのは永久欠番とNBA王座のバナーだけ」と述べ、今回のカップ優勝バナーをTDガーデンに掲げることに難色を示した。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-1415-hero.jpg?v=250e5e40de"
+  },
+  {
     href: "1414-fox-hamstring-injury-nba-cup-final.html",
     cat: "NBA",
     title: "スパーズ、ディアロン・フォックスが右ハムストリング負傷でNBAカップ決勝を途中退場 —— 今季2人目、厳しい日程を前に故障者続出",
