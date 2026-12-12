@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1419-air-jordan-15-hyper-blue-tweed.html",
+    cat: "KICKS",
+    title: "Air Jordan 15「Hyper Blue」に高級ツイード素材 —— 品番IV7643-400のサンプルが登場",
+    excerpt: "ジョーダン ブランドの「Air Jordan 15」に、ブークレ素材のツイードを使った新色「Hyper Blue」(品番IV7643-400)のサンプルが確認された。シャネルのバッグなどに使われる高級素材をスニーカーに落とし込んだ仕立てで、Sneaker Newsが報じた。発売日・価格は現時点で非公表。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1418-timberwolves-jaylen-clark-return.html",
+    cat: "NBA",
+    title: "ティンバーウルブズのクラーク、右ハムストリング肉離れから12試合ぶりにフルコンタクト解禁 —— サンズ戦の出場は「疑問視」",
+    excerpt: "ミネソタ・ティンバーウルブズは現地時間12月11日、右ハムストリングの肉離れで直近12試合を欠場しているジェイレン・クラークについて、5対5のフルコンタクト練習への参加を解禁したと発表した。12日のフィニックス・サンズ戦では出場可否「疑問視」としてリストに載る。",
+    date: "2026.12.12",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1417-cavaliers-roster-trade-deadline.html",
     cat: "NBA",
     title: "シャムズ「キャバリアーズはロスターで大型の動きも」—— ミッチェル・モーブリー・ハーデンは対象外、10勝14敗で動く",
