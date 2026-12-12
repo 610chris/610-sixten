@@ -761685,6 +761685,12 @@
    "oc": 0.9929,
    "oc_top": "a basketball player in his team jersey playing in an NBA gam",
    "gr": 0.0007
+  },
+  "https://a.espncdn.com/photo/2026/1212/r1758903.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9985,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0255
   }
  },
  "photo_score": {
@@ -761693,7 +761699,7 @@
   "oncourt_min": 0.75,
   "graphic_max": 0.3,
   "days": 21,
-  "updated": "2026-12-11T22:02:10+00:00",
+  "updated": "2026-12-12T22:01:13+00:00",
   "about": "journal_auto/photo_score.py（Mac 側）が付けた写真の判定点数。本番は読むだけ"
  }
 }
