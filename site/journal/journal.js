@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1423-irving-thumb-fracture.html",
+    cat: "NBA",
+    title: "マーベリックス、カイリー・アービングが左手の親指を骨折 —— 木曜のブレイザーズ戦で負傷、手術不要も次戦出場は未定",
+    excerpt: "ダラス・マーベリックス(Dallas Mavericks)のカイリー・アービング(Kyrie Irving)は、現地時間12月10日のポートランド・トレイルブレイザーズ(Portland Trail Blazers)戦で左手の親指を骨折していたことが、ダスティ・メイ(Dusty May)ヘッドコーチの12日の発表でわかった。手術は不要とされ、スプリント(副木)を着けてプレーする方針のday-to-day扱い。次戦・12月14日(月)のミルウォーキー・バックス(Milwaukee Bucks)戦に出場できるかは未定。",
+    date: "2026.12.13",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1422-2027-nba-draft-questions.html",
     cat: "NBA",
     title: "2027年NBAドラフト、現時点の1位候補はストークスとコールマン —— 新方式「3-2-1抽選」が最下位組に重いペナルティ",
