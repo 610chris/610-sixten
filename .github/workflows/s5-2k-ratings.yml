@@ -1,0 +1,53 @@
+name: S5 2K ratings
+# STARTING 5IVE「2Kドラフト」(site/media/starting5ive/2k-draft/)の選手レーティングを1日1回取り直す。
+# 取得: scripts/s5_2k_fetch_ratings.py（nba2kapi.com のチームページ。データ元は 2kratings.com）
+# 出力: site/assets/s5/2k/ratings.json
+# 2026-12-13 設置（クリス指示「2K のレーティング現在のやつ調べてちゃんと更新されるようにして」）。
+#
+# 安全装置:
+#   - 取得失敗・30チーム未満・選手350人未満ならスクリプトが exit 1 → JSON は書かれない（古い値が残る）→ commit しない
+#   - 選手・OVR・チームが前回と同じなら JSON を書き換えない → 差分なし → commit しない
+# 本番反映:
+#   GITHUB_TOKEN の push は他の workflow（deploy.yml の push トリガー）を起動しない（GitHub の再帰防止）。
+#   そこで video-build.yml と同じく、push した後に deploy.yml を workflow_dispatch で起動する（actions: write）。
+#   workflow_dispatch は GITHUB_TOKEN からでも起動できる例外。
+on:
+  schedule:
+    - cron: '40 21 * * *'   # 毎日 06:40 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: s5-2k-ratings
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            site/assets/s5/2k
+      - name: Fetch ratings
+        run: python3 -I scripts/s5_2k_fetch_ratings.py site/assets/s5/2k/ratings.json
+      - name: Commit if changed and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add site/assets/s5/2k/ratings.json
+          if git diff --cached --quiet; then
+            echo "レーティングに変化なし — commit もデプロイもしない"
+            exit 0
+          fi
+          git config user.name "s5-2k-ratings"
+          git config user.email "actions@github.com"
+          git commit -m "s5-2k-ratings: 2Kレーティング更新"
+          git push origin HEAD:main || { git pull --rebase origin main && git push origin HEAD:main; }
+          gh workflow run deploy.yml --ref main
+          echo "deploy.yml を起動した"

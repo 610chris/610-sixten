@@ -691,8 +691,10 @@ def media_body_hash(p: Path) -> str:
 
 
 def media_pages() -> list[Path]:
-    """media/*.html と、STARTING 5IVE メンバー個人ページ media/starting5ive/*.html(2026-11-04 追加)"""
-    return sorted((SITE / "media").glob("*.html")) + sorted((SITE / "media" / "starting5ive").glob("*.html"))
+    """media/*.html と、STARTING 5IVE メンバー個人ページ media/starting5ive/*.html(2026-11-04 追加)
+    ＋ STARTING 5IVE 2Kドラフト media/starting5ive/2k-draft/index.html(2026-12-13 追加)"""
+    extra = [p for p in [SITE / "media" / "starting5ive" / "2k-draft" / "index.html"] if p.exists()]
+    return sorted((SITE / "media").glob("*.html")) + sorted((SITE / "media" / "starting5ive").glob("*.html")) + extra
 
 
 def media_key(m: Path) -> str:
@@ -738,7 +740,8 @@ def build_sitemap(arts: list[dict]) -> None:
     media_mod = media_lastmods()
     for m in media_pages():
         k = media_key(m)
-        lines.append(f"  <url><loc>{BASE}/media/{k}</loc><lastmod>{media_mod[k]}</lastmod><priority>0.5</priority></url>")
+        loc = k[: -len("index.html")] if k.endswith("/index.html") else k  # フォルダのページは / で終わるURLにする
+        lines.append(f"  <url><loc>{BASE}/media/{loc}</loc><lastmod>{media_mod[k]}</lastmod><priority>0.5</priority></url>")
     if (SITE / "privacy.html").exists():
         lines.append(f"  <url><loc>{BASE}/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>")
     lines.append("</urlset>\n")

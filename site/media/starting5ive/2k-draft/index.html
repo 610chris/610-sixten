@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2Kドラフト｜STARTING 5IVE の動画と同じルールで NBA 2K ドラフト | 610 — sixten</title>
+<meta name="description" content="STARTING 5IVE の NBA 2K コラボ動画と同じルール（持ち点26・1人7人・スネーク）で、友達と2〜4人で NBA 2K のレーティングを使ったドラフトができるページ。レーティングは毎日自動で更新。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://sixten.jp/media/starting5ive/2k-draft/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="610 — sixten">
+<meta property="og:title" content="2Kドラフト｜STARTING 5IVE の動画と同じルールで NBA 2K ドラフト">
+<meta property="og:description" content="持ち点26・1人7人・スネーク。友達と2〜4人で、NBA 2K のレーティングを使ってドラフト。">
+<meta property="og:url" content="https://sixten.jp/media/starting5ive/2k-draft/">
+<meta property="og:image" content="https://sixten.jp/assets/og-starting5ive.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sixten.jp/assets/og-starting5ive.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "610 — sixten", "item": "https://sixten.jp/"}, {"@type": "ListItem", "position": 2, "name": "STARTING 5IVE", "item": "https://sixten.jp/media/starting5ive.html"}, {"@type": "ListItem", "position": 3, "name": "2Kドラフト", "item": "https://sixten.jp/media/starting5ive/2k-draft/"}]}</script>
+<link rel="icon" type="image/png" href="../../../assets/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../css/s5-nav.css">
+<link rel="stylesheet" href="../../../css/s5-draft.css">
+</head>
+<body class="s5d">
+<!-- STARTING 5IVE 2Kドラフト（2026-12-13 作成・案件 S5_2Kドラフト）。
+     画面は1ページ内で「参加人数 → ドラフト → 結果」を切り替える（js/s5-draft.js）。途中経過は localStorage に保存。
+     データ: assets/s5/2k/ratings.json（scripts/s5_2k_fetch_ratings.py が GitHub Actions s5-2k-ratings.yml で毎日更新） -->
+<header class="nav x5-nav">
+  <div class="wrap x5-nav-in">
+    <a href="../../starting5ive.html" class="x5-nav-logo"><img src="../../../assets/starting5ive-icon.jpg" alt="" width="400" height="400"><span>STARTING <em>5IVE</em></span></a>
+    <nav class="x5-nav-links" aria-label="STARTING 5IVE の目次">
+      <a href="../../starting5ive.html#videos"><b>01</b>動画</a>
+      <a href="../../starting5ive.html#members"><b>02</b>メンバー</a>
+      <a href="../../starting5ive.html#camp"><b>03</b>キャンプ</a>
+      <a href="../../starting5ive.html#meetup"><b>04</b>オフ会</a>
+      <a href="../../starting5ive.html#collab"><b>05</b>コラボ</a>
+      <a href="../../starting5ive.html#contact"><b>06</b>ご相談</a>
+      <a href="../goods/" class="shop"><b>07</b>SHOP →</a>
+    </nav>
+    <button class="x5-burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="x5-menu"><i></i><i></i><i></i></button>
+  </div>
+  <div class="x5-menu" id="x5-menu" hidden>
+    <div class="wrap x5-menu-in">
+      <nav class="grp" aria-label="STARTING 5IVE">
+        <span class="cap">STARTING 5IVE</span>
+        <a href="../../starting5ive.html#videos"><b>01</b>動画</a>
+        <a href="../../starting5ive.html#members"><b>02</b>メンバー</a>
+        <a href="../../starting5ive.html#camp"><b>03</b>キャンプ</a>
+        <a href="../../starting5ive.html#meetup"><b>04</b>オフ会</a>
+        <a href="../../starting5ive.html#collab"><b>05</b>コラボ</a>
+        <a href="../../starting5ive.html#contact"><b>06</b>ご相談</a>
+        <a href="../goods/" class="shop"><b>07</b>SHOP →</a>
+      </nav>
+      <nav class="grp six" aria-label="610 — sixten">
+        <a href="../../../index.html" class="six-logo"><img src="../../../assets/s5/610-solid.png" alt="610" width="1396" height="377"><span>— sixten TOP</span></a>
+        <a href="../../../index.html#about">ABOUT</a>
+        <a href="../../../index.html#media">MEDIA</a>
+        <a href="../../../index.html#services">SERVICES</a>
+        <a href="../../../index.html#work">WORK</a>
+        <a href="../../../index.html#journal">JOURNAL</a>
+        <a href="../../../index.html#contact" class="cta">START A PROJECT</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="s5d-main">
+
+  <!-- ① 参加人数 -->
+  <section class="s5d-screen" id="s5d-setup" aria-labelledby="s5d-setup-h">
+    <div class="wrap s5d-narrow">
+      <p class="s5d-eyebrow">STARTING 5IVE × NBA 2K</p>
+      <h1 id="s5d-setup-h" class="s5d-title">2K<em>ドラフト</em></h1>
+      <p class="s5d-lead">STARTING 5IVE の 2K コラボ動画と同じルールで、友達とドラフト。1台のスマホを順番に回して使います。</p>
+
+      <h2 class="s5d-h2"><span>STEP 1</span>参加人数</h2>
+      <div class="s5d-count" role="radiogroup" aria-label="参加人数">
+        <button type="button" role="radio" data-n="2" aria-checked="false"><b>2</b>人</button>
+        <button type="button" role="radio" data-n="3" aria-checked="false"><b>3</b>人</button>
+        <button type="button" role="radio" data-n="4" aria-checked="false"><b>4</b>人</button>
+      </div>
+
+      <h2 class="s5d-h2"><span>STEP 2</span>名前</h2>
+      <div class="s5d-names" id="s5d-names"></div>
+
+      <h2 class="s5d-h2"><span>STEP 3</span>指名順（抽選）</h2>
+      <p class="s5d-small">動画ではじゃんけんで決めた指名順を、ここではランダム抽選で決めます。</p>
+      <ol class="s5d-order" id="s5d-order"></ol>
+      <button type="button" class="s5d-btn ghost" id="s5d-reshuffle">抽選し直す</button>
+
+      <div class="s5d-start">
+        <button type="button" class="s5d-btn primary big" id="s5d-start">ドラフト開始</button>
+        <p class="s5d-small" id="s5d-loadmsg" role="status">選手データを読み込み中…</p>
+        <button type="button" class="s5d-btn ghost" id="s5d-resume" hidden>途中のドラフトに戻る</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ② ドラフト -->
+  <section class="s5d-screen" id="s5d-draft" hidden aria-label="ドラフト">
+    <div class="s5d-now" id="s5d-now">
+      <div class="wrap s5d-now-in">
+        <p class="s5d-pickno" id="s5d-pickno"></p>
+        <p class="s5d-who"><span id="s5d-who"></span><small>の指名</small></p>
+        <div class="s5d-meters">
+          <div><span>残り点</span><b id="s5d-pts"></b><i>/26</i></div>
+          <div><span>残り枠</span><b id="s5d-slots"></b><i>/7</i></div>
+        </div>
+        <p class="s5d-next" id="s5d-next"></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="s5d-teams" id="s5d-teams"></div>
+
+      <div class="s5d-tools">
+        <input type="search" id="s5d-q" placeholder="選手名で検索（英語）" aria-label="選手名で検索" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <div class="s5d-selects">
+          <select id="s5d-team" aria-label="チームで絞り込み"><option value="">全チーム</option></select>
+          <select id="s5d-band" aria-label="点数帯で絞り込み">
+            <option value="">全点数帯</option>
+            <option value="6">6点（95以上）</option>
+            <option value="5">5点（90-94）</option>
+            <option value="4">4点（85-89）</option>
+            <option value="3">3点（80-84）</option>
+            <option value="2">2点（70-79）</option>
+            <option value="1">1点（60-69）</option>
+          </select>
+        </div>
+        <label class="s5d-check"><input type="checkbox" id="s5d-avail"> 今指名できる選手だけ表示</label>
+        <p class="s5d-small">OVR順。<span class="s5d-guard">サイトの安全装置: 残りの枠を1点の選手で埋められなくなる指名は押せません（動画のルールには無い、このサイト独自の仕組みです）。</span></p>
+      </div>
+
+      <ul class="s5d-list" id="s5d-list" aria-label="選手リスト"></ul>
+      <p class="s5d-small s5d-count-msg" id="s5d-listmsg"></p>
+
+      <div class="s5d-actions">
+        <button type="button" class="s5d-btn ghost" id="s5d-undo">1つ戻す</button>
+        <button type="button" class="s5d-btn ghost danger" id="s5d-quit">最初の画面へ</button>
+      </div>
+
+      <details class="s5d-log">
+        <summary>指名の履歴</summary>
+        <ol id="s5d-log"></ol>
+      </details>
+    </div>
+  </section>
+
+  <!-- ③ 結果 -->
+  <section class="s5d-screen" id="s5d-result" hidden aria-labelledby="s5d-result-h">
+    <div class="wrap">
+      <p class="s5d-eyebrow">STARTING 5IVE × NBA 2K</p>
+      <h1 id="s5d-result-h" class="s5d-title is-result">2K<em>ドラフト結果</em></h1>
+      <p class="s5d-small" id="s5d-result-date"></p>
+      <p class="s5d-shot-hint">この画面をスクショしてシェアしよう</p>
+      <table class="s5d-rank" id="s5d-rank" aria-label="順位（平均OVR順）"></table>
+      <div class="s5d-results" id="s5d-results"></div>
+      <div class="s5d-actions">
+        <button type="button" class="s5d-btn primary" id="s5d-again">もう一度ドラフトする</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ルール（全画面共通） -->
+  <section class="s5d-rules" id="s5d-rules" aria-labelledby="s5d-rules-h">
+    <div class="wrap s5d-narrow">
+      <h2 id="s5d-rules-h" class="s5d-h2"><span>RULES</span>ルール</h2>
+      <p>STARTING 5IVE の動画「<a href="https://www.youtube.com/watch?v=hCmE5kDbHHM" target="_blank" rel="noopener">最強のNBA選手たちをドラフト！それぞれの夢のチームを作って勝負だ！！【2K26②】</a>」と同じルールです。</p>
+      <ul class="s5d-rulelist">
+        <li>1人<b>7人</b>の選手を指名して、自分のチームを作る</li>
+        <li>持ち点は1人<b>26点</b>。選手の点数は 2K のオーバーオール（OVR）で決まる</li>
+        <li>指名は<b>スネーク方式</b>（1巡目が 1→2→3→4 なら、2巡目は 4→3→2→1）</li>
+        <li>先に指名された選手は取れない</li>
+        <li>点は使い切らなくてOK（余ってもいい）</li>
+      </ul>
+      <table class="s5d-table">
+        <caption>OVR と点数</caption>
+        <thead><tr><th>OVR</th><th>点</th></tr></thead>
+        <tbody>
+          <tr><td>95以上</td><td>6点</td></tr>
+          <tr><td>90〜94</td><td>5点</td></tr>
+          <tr><td>85〜89</td><td>4点</td></tr>
+          <tr><td>80〜84</td><td>3点</td></tr>
+          <tr><td>70〜79</td><td>2点</td></tr>
+          <tr><td>60〜69</td><td>1点</td></tr>
+        </tbody>
+      </table>
+      <p class="s5d-small">OVR60未満の選手は動画の点数表に無いため、リストに入れていません。指名順は動画ではじゃんけん、このサイトではランダム抽選です。残りの枠を埋められなくなる指名を押せなくしているのは、このサイト独自の安全装置です。</p>
+      <p class="s5d-small s5d-src">レーティングの出典: <a href="https://www.nba2kapi.com/" target="_blank" rel="noopener">nba2kapi.com</a>（元データ: <a href="https://www.2kratings.com/" target="_blank" rel="noopener">2kratings.com</a>）・NBA 2K27 の現役選手。<br>データ更新日時: <span id="s5d-updated">—</span>（毎日自動で確認し、変化があった時だけ更新）</p>
+      <p class="s5d-small">このページは NBA・2K とは関係のないファンサイトの企画です。</p>
+    </div>
+  </section>
+</main>
+
+<div class="s5d-sheet" id="s5d-sheet" hidden>
+  <div class="s5d-sheet-in" role="dialog" aria-modal="true" aria-labelledby="s5d-sheet-h">
+    <p class="s5d-sheet-who" id="s5d-sheet-who"></p>
+    <p class="s5d-sheet-h" id="s5d-sheet-h"></p>
+    <p class="s5d-sheet-sub" id="s5d-sheet-sub"></p>
+    <div class="s5d-sheet-btns">
+      <button type="button" class="s5d-btn ghost" id="s5d-cancel">やめる</button>
+      <button type="button" class="s5d-btn primary" id="s5d-ok">指名する</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap footer-inner">
+    <small>© 2026 610 — sixten. ALL RIGHTS RESERVED.</small>
+  </div>
+</footer>
+
+<script src="../../../js/s5-nav.js" defer></script>
+<script src="../../../js/s5-draft.js" defer></script>
+</body>
+</html>

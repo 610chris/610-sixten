@@ -410,3 +410,6 @@
   .x5-sub { font-size: 14px; letter-spacing: 0; gap: 8px; }
   .x5-sub::before { width: 14px; }
 }
+
+/* 2Kドラフト（media/starting5ive/2k-draft/）への入口（2026-12-13） */
+.x5-2kdraft { margin-top: 32px; text-align: center; }

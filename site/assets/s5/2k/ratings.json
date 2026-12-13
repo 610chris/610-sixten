@@ -1,0 +1,4214 @@
+{
+ "updated": "2026-12-13T11:00:57+00:00",
+ "source": "https://www.nba2kapi.com/teams (data from 2kratings.com)",
+ "players": [
+  {
+   "name": "Victor Wembanyama",
+   "pos": "C",
+   "ovr": 98,
+   "img": "https://www.2kratings.com/wp-content/uploads/Victor-Wembanyama-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Giannis Antetokounmpo",
+   "pos": "PF",
+   "ovr": 97,
+   "img": "https://www.2kratings.com/wp-content/uploads/Giannis-Antetokounmpo-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Luka Doncic",
+   "pos": "PG",
+   "ovr": 97,
+   "img": "https://www.2kratings.com/wp-content/uploads/Luka-Doncic-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Shai Gilgeous-Alexander",
+   "pos": "PG",
+   "ovr": 97,
+   "img": "https://www.2kratings.com/wp-content/uploads/Shai-Gilgeous-Alexander-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Anthony Edwards",
+   "pos": "SG",
+   "ovr": 95,
+   "img": "https://www.2kratings.com/wp-content/uploads/Anthony-Edwards-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Cade Cunningham",
+   "pos": "PG",
+   "ovr": 95,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cade-Cunningham-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Jalen Brunson",
+   "pos": "PG",
+   "ovr": 95,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Brunson-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Nikola Jokic",
+   "pos": "C",
+   "ovr": 95,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nikola-Jokic-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Stephen Curry",
+   "pos": "PG",
+   "ovr": 95,
+   "img": "https://www.2kratings.com/wp-content/uploads/Stephen-Curry-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Jayson Tatum",
+   "pos": "PF",
+   "ovr": 94,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jayson-Tatum-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "pos": "C",
+   "ovr": 93,
+   "img": "https://www.2kratings.com/wp-content/uploads/Karl-Anthony-Towns-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Kawhi Leonard",
+   "pos": "SF",
+   "ovr": 93,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kawhi-Leonard-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Tyrese Maxey",
+   "pos": "PG",
+   "ovr": 93,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyrese-Maxey-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Anthony Davis",
+   "pos": "PF",
+   "ovr": 92,
+   "img": "https://www.2kratings.com/wp-content/uploads/Anthony-Davis-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Devin Booker",
+   "pos": "SG",
+   "ovr": 92,
+   "img": "https://www.2kratings.com/wp-content/uploads/Devin-Booker-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Donovan Mitchell",
+   "pos": "SG",
+   "ovr": 92,
+   "img": "https://www.2kratings.com/wp-content/uploads/Donovan-Mitchell-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Kevin Durant",
+   "pos": "SF",
+   "ovr": 92,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kevin-Durant-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Alperen Sengun",
+   "pos": "C",
+   "ovr": 91,
+   "img": "https://www.2kratings.com/wp-content/uploads/Alperen-Sengun-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Cooper Flagg",
+   "pos": "SF",
+   "ovr": 91,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cooper-Flagg-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Jamal Murray",
+   "pos": "PG",
+   "ovr": 91,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jamal-Murray-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Jaylen Brown",
+   "pos": "SF",
+   "ovr": 91,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaylen-Brown-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Scottie Barnes",
+   "pos": "PF",
+   "ovr": 91,
+   "img": "https://www.2kratings.com/wp-content/uploads/Scottie-Barnes-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Joel Embiid",
+   "pos": "C",
+   "ovr": 90,
+   "img": "https://www.2kratings.com/wp-content/uploads/Joel-Embiid-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "LeBron James",
+   "pos": "PF",
+   "ovr": 90,
+   "img": "https://www.2kratings.com/wp-content/uploads/LeBron-James-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "pos": "PG",
+   "ovr": 90,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyrese-Haliburton-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Austin Reaves",
+   "pos": "SG",
+   "ovr": 89,
+   "img": "https://www.2kratings.com/wp-content/uploads/Austin-Reaves-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Deni Avdija",
+   "pos": "SF",
+   "ovr": 89,
+   "img": "https://www.2kratings.com/wp-content/uploads/Deni-Avdija-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Franz Wagner",
+   "pos": "SF",
+   "ovr": 89,
+   "img": "https://www.2kratings.com/wp-content/uploads/Franz-Wagner-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Bam Adebayo",
+   "pos": "C",
+   "ovr": 88,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bam-Adebayo-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Pascal Siakam",
+   "pos": "PF",
+   "ovr": 88,
+   "img": "https://www.2kratings.com/wp-content/uploads/Pascal-Siakam-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Stephon Castle",
+   "pos": "SG",
+   "ovr": 88,
+   "img": "https://www.2kratings.com/wp-content/uploads/Stephon-Castle-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Amen Thompson",
+   "pos": "SG",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/Amen-Thompson-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Damian Lillard",
+   "pos": "SG",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/Damian-Lillard-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Evan Mobley",
+   "pos": "PF",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/Evan-Mobley-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Jalen Johnson",
+   "pos": "PF",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Johnson-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Kyrie Irving",
+   "pos": "PG",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kyrie-Irving-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "OG Anunoby",
+   "pos": "SF",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/OG-Anunoby-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Paolo Banchero",
+   "pos": "PF",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/Paolo-Banchero-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Zion Williamson",
+   "pos": "PF",
+   "ovr": 87,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zion-Williamson-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Ausar Thompson",
+   "pos": "SF",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ausar-Thompson-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Chet Holmgren",
+   "pos": "PF",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/Chet-Holmgren-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Domantas Sabonis",
+   "pos": "C",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/Domantas-Sabonis-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Dylan Harper",
+   "pos": "PG",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dylan-Harper-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Jaden McDaniels",
+   "pos": "SF",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaden-McDaniels-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "pos": "PF",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaren-Jackson-Jr.-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "LaMelo Ball",
+   "pos": "PG",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/LaMelo-Ball-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Ty Jerome",
+   "pos": "PG",
+   "ovr": 86,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ty-Jerome-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Ayo Dosunmu",
+   "pos": "SG/PG",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ayo-Dosunmu-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Cedric Coward",
+   "pos": "SG",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cedric-Coward-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Darius Acuff Jr.",
+   "pos": "PG",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Darius-Acuff-Jr-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Donovan Clingan",
+   "pos": "C",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Donovan-Clingan-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Jalen Duren",
+   "pos": "C",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Duren-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Jalen Williams",
+   "pos": "SF",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Williams-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "James Harden",
+   "pos": "PG",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/James-Harden-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Jimmy Butler",
+   "pos": "SF",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jimmy-Butler-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Keyonte George",
+   "pos": "PG",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Keyonte-George-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Trae Young",
+   "pos": "PG",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Trae-Young-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Tyler Herro",
+   "pos": "SG",
+   "ovr": 85,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyler-Herro-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Cameron Boozer",
+   "pos": "PF",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cameron-Boozer-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Darius Garland",
+   "pos": "PG",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Darius-Garland-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Dyson Daniels",
+   "pos": "SF",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dyson-Daniels-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Ivica Zubac",
+   "pos": "C",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ivica-Zubac-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Ja Morant",
+   "pos": "PG",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ja-Morant-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Jarrett Allen",
+   "pos": "C",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jarrett-Allen-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Julius Randle",
+   "pos": "PF",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Julius-Randle-2K-Photo-1-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Kon Knueppel",
+   "pos": "SG",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kon-Knueppel-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Lauri Markkanen",
+   "pos": "SF",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Lauri-Markkanen-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "pos": "SF",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Michael-Porter-Jr.-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Nickeil Alexander-Walker",
+   "pos": "SG",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nickeil-Alexander-Walker-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Paul George",
+   "pos": "SF",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Paul-George-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Rudy Gobert",
+   "pos": "C",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Rudy-Gobert-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Walker Kessler",
+   "pos": "C",
+   "ovr": 84,
+   "img": "https://www.2kratings.com/wp-content/uploads/Walker-Kessler-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Ajay Mitchell",
+   "pos": "SF/SG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ajay-Mitchell-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Brandon Ingram",
+   "pos": "SG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brandon-Ingram-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Brandon Miller",
+   "pos": "SF",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brandon-Miller-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Davion Mitchell",
+   "pos": "PG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Davion-Mitchell-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Desmond Bane",
+   "pos": "SG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Desmond-Bane-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Immanuel Quickley",
+   "pos": "PG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Immanuel-Quickley-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Josh Giddey",
+   "pos": "PG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Josh-Giddey-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Norman Powell",
+   "pos": "SG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Norman-Powell-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "R.J. Barrett",
+   "pos": "SG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/RJ-Barrett-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "V.J. Edgecombe",
+   "pos": "SG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/VJ-Edgecombe-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Yaxel Lendeborg",
+   "pos": "SF/PF",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Yaxel-Lendeborg-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Zach LaVine",
+   "pos": "SG",
+   "ovr": 83,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zach-LaVine-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "C.J. McCollum",
+   "pos": "PG",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/CJ-McCollum-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Caleb Wilson",
+   "pos": "PF",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Caleb-Wilson-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Derrick White",
+   "pos": "PG",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Derrick-White-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "pos": "C",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaiah-Hartenstein-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Jabari Smith Jr.",
+   "pos": "PF",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jabari-Smith-Jr-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Jrue Holiday",
+   "pos": "SG/SF",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jrue-Holiday-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Matas Buzelis",
+   "pos": "SF",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Matas-Buzelis-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Naz Reid",
+   "pos": "PF",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Naz-Reid-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Trey Murphy III",
+   "pos": "SF",
+   "ovr": 82,
+   "img": "https://www.2kratings.com/wp-content/uploads/Trey-Murphy-III-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "pos": "SF",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/AJ-Dybantsa-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Alex Caruso",
+   "pos": "SF/PF",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Alex-Caruso-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Brandin Podziemski",
+   "pos": "SG",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brandin-Podziemski-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Cason Wallace",
+   "pos": "SG",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cason-Wallace-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Dejounte Murray",
+   "pos": "PG",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dejounte-Murray-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Devin Vassell",
+   "pos": "SF",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Devin-Vassell-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Dillon Brooks",
+   "pos": "SF",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dillon-Brooks-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Duncan Robinson",
+   "pos": "SG",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Duncan-Robinson-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Fred VanVleet",
+   "pos": "PG",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Fred-VanVleet-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Kristaps Porzingis",
+   "pos": "C",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kristaps-Porzingis-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Kyshawn George",
+   "pos": "SG",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/KyShawn-George-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Miles Bridges",
+   "pos": "PF",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Miles-Bridges-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Onyeka Okongwu",
+   "pos": "C",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Onyeka-Okongwu-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Shaedon Sharpe",
+   "pos": "SG/PG",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Shaedon-Sharpe-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Tobias Harris",
+   "pos": "PF",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tobias-Harris-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "pos": "C",
+   "ovr": 81,
+   "img": "https://www.2kratings.com/wp-content/uploads/Wendell-Carter-Jr-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Aaron Gordon",
+   "pos": "PF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Aaron-Gordon-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Alexandre Sarr",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Alexandre-Sarr-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Andrew Nembhard",
+   "pos": "SG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Andrew-Nembhard-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Anthony Black",
+   "pos": "SG/PG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Anthony-Black-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Cam Spencer",
+   "pos": "PG/SG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cam-Spencer-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Coby White",
+   "pos": "PG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Coby-White-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Collin Murray-Boyles",
+   "pos": "C/PF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Collin-Murray-Boyles-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Daniss Jenkins",
+   "pos": "PG/SG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Daniss-Jenkins-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Darryn Peterson",
+   "pos": "SG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Darryn-Peterson-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Derik Queen",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Derik-Queen-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "De’Aaron Fox",
+   "pos": "PG/SG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/DeAaron-Fox-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Jaime Jaquez Jr.",
+   "pos": "SF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaime-Jaquez-Jr-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Jakob Poeltl",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jakob-Poeltl-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Jalen Smith",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Smith-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Jeremiah Fears",
+   "pos": "PG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jeremiah-Fears-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "John Collins",
+   "pos": "PF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/John-Collins-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Josh Hart",
+   "pos": "PF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Josh-Hart-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Julian Champagnie",
+   "pos": "PF/SF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Julian-Champagnie-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Jusuf Nurkic",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jusuf-Nurkic-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Klay Thompson",
+   "pos": "SG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Klay-Thompson-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Moussa Diabate",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Moussa-Diabate-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Neemias Queta",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Neemias-Queta-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "P.J. Washington",
+   "pos": "PF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/PJ-Washington-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Payton Pritchard",
+   "pos": "PG",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Payton-Pritchard-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Saddiq Bey",
+   "pos": "PF/SF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Saddiq-Bey-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Toumani Camara",
+   "pos": "PF",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Toumani-Camara-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Zach Edey",
+   "pos": "C",
+   "ovr": 80,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zach-Edey-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Ace Bailey",
+   "pos": "PF/SF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ace-Bailey-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Aday Mara",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Aday-Mara-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Anfernee Simons",
+   "pos": "SG/PG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Anfernee-Simons-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Bones Hyland",
+   "pos": "PG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/NahShon-Hyland-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Brayden Burries",
+   "pos": "PG/SG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brayden-Burries-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Brice Sensabaugh",
+   "pos": "SF/PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brice-Sensabaugh-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Brook Lopez",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brook-Lopez-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Cameron Johnson",
+   "pos": "SF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cameron-Johnson-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Christian Braun",
+   "pos": "SG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Christian-Braun-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Daniel Gafford",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Daniel-Gafford-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Day’Ron Sharpe",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/DayRon-Sharpe-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Dereck Lively II",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dereck-Lively-II-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Draymond Green",
+   "pos": "PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Draymond-Green-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Grayson Allen",
+   "pos": "SG/SF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Grayson-Allen-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Isaiah Joe",
+   "pos": "SG/SF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaiah-Joe-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Isaiah Stewart",
+   "pos": "C/PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaiah-Stewart-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Jalen Green",
+   "pos": "SG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Green-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Jalen Suggs",
+   "pos": "PG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Suggs-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Jaylen Wells",
+   "pos": "SF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaylen-Wells-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Joan Beringer",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Joan-Beringer-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Jonathan Kuminga",
+   "pos": "PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jonathan-Kuminga-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Kel’el Ware",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kelel-Ware-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Kevin Porter Jr.",
+   "pos": "PG/SG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kevin-Porter-Jr-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Kyle Kuzma",
+   "pos": "PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kyle-Kuzma-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Landry Shamet",
+   "pos": "SF/SG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Landry-Shamet-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Maxime Raynaud",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Maxime-Raynaud-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Mitchell Robinson",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mitchell-Robinson-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Naji Marshall",
+   "pos": "SF/PG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Naji-Marshall-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Nicolas Claxton",
+   "pos": "C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nic-Claxton-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Obi Toppin",
+   "pos": "PF/C",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Obi-Toppin-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Paul Reed",
+   "pos": "C/PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Paul-Reed-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Robert Williams III",
+   "pos": "C/PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Robert-Williams-III-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Rui Hachimura",
+   "pos": "PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Rui-Hachimura-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Ryan Rollins",
+   "pos": "PG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ryan-Rollins-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "T.J. McConnell",
+   "pos": "PG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/TJ-McConnell-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Tari Eason",
+   "pos": "PF/SF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tari-Eason-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Terrence Shannon Jr.",
+   "pos": "SF/PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Terrence-Shannon-Jr-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Tre Jones",
+   "pos": "PG",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tre-Jones-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Tristan da Silva",
+   "pos": "SF/PF",
+   "ovr": 79,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tristan-da-Silva-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Aaron Wiggins",
+   "pos": "SG/SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Aaron-Wiggins-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Andrew Wiggins",
+   "pos": "SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Andrew-Wiggins-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Bobby Portis Jr.",
+   "pos": "C/PF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bobby-Portis-Jr-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Brandon Williams",
+   "pos": "PG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brandon-Williams-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Collin Gillespie",
+   "pos": "PG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Collin-Gillespie-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Derrick Jones Jr.",
+   "pos": "SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Derrick-Jones-Jr-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Donte DiVincenzo",
+   "pos": "PG/SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Donte-DiVincenzo-2K-Photo-1-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Isaiah Collier",
+   "pos": "PG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaiah-Collier-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Jared McCain",
+   "pos": "SG/PG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jared-McCain-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Jaxson Hayes",
+   "pos": "C",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaxson-Hayes-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Ja’Kobe Walter",
+   "pos": "SG/SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/JaKobe-Walter-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Jerami Grant",
+   "pos": "PF/SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jerami-Grant-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Keaton Wagler",
+   "pos": "PG/SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Keaton-Wagler-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Kelly Oubre Jr.",
+   "pos": "SG/SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kelly-Oubre-Jr-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Kevin Huerter",
+   "pos": "SF/SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kevin-Huerter-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Malik Monk",
+   "pos": "SG/PG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Malik-Monk-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Mark Williams",
+   "pos": "C",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mark-Williams-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Meleek Thomas",
+   "pos": "SF/SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Meleek-Thomas-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Mikal Bridges",
+   "pos": "SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mikal-Bridges-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Mikel Brown Jr.",
+   "pos": "PG/SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mikel-Brown-Jr-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Nolan Traore",
+   "pos": "PG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nolan-Traore-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Pelle Larsson",
+   "pos": "SF/PG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Pelle-Larsson-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Peyton Watson",
+   "pos": "SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Peyton-Watson-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Precious Achiuwa",
+   "pos": "PF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Precious-Achiuwa-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Quentin Grimes",
+   "pos": "SG/SF",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Quentin-Grimes-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Reed Sheppard",
+   "pos": "PG/SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Reed-Sheppard-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Ryan Kalkbrenner",
+   "pos": "C",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ryan-Kalkbrenner-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Santi Aldama",
+   "pos": "PF/C",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Santi-Aldama-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Zaccharie Risacher",
+   "pos": "SG",
+   "ovr": 78,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zaccharie-Risacher-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Aaron Nesmith",
+   "pos": "SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Aaron-Nesmith-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Allen Graves",
+   "pos": "PF/C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Allen-Graves-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Andre Drummond",
+   "pos": "C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Andre-Drummond-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Buddy Hield",
+   "pos": "SG/SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Buddy-Hield-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Collin Sexton",
+   "pos": "PG/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Collin-Sexton-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "DeMar DeRozan",
+   "pos": "SG/SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/DeMar-DeRozan-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Dean Wade",
+   "pos": "PF/C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dean-Wade-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "De’Andre Hunter",
+   "pos": "SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/DeAndre-Hunter-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "De’Anthony Melton",
+   "pos": "SG/PG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/DeAnthony-Melton-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Egor Demin",
+   "pos": "PG/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Egor-Demin-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "G.G. Jackson",
+   "pos": "SF/PF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/GG-Jackson-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Isaiah Jackson",
+   "pos": "C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaiah-Jackson-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Jake LaRavia",
+   "pos": "PF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jake-LaRavia-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Jamal Shead",
+   "pos": "PG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jamal-Shead-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Jarace Walker",
+   "pos": "SF/PF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jarace-Walker-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Jordan Goodwin",
+   "pos": "SF/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jordan-Goodwin-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Jordan Walsh",
+   "pos": "SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jordan-Walsh-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Jose Alvarado",
+   "pos": "PG/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jose-Alvarado-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Keegan Murray",
+   "pos": "PF/SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Keegan-Murray-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Keldon Johnson",
+   "pos": "SG/SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Keldon-Johnson-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Kentavious Caldwell-Pope",
+   "pos": "SF/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kentavious-Caldwell-Pope-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Kris Dunn",
+   "pos": "SG/PG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kris-Dunn-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Luguentz Dort",
+   "pos": "SF/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Luguentz-Dort-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Marcus Smart",
+   "pos": "SG/PG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Marcus-Smart-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Mario Hezonja",
+   "pos": "PF/SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mario-Hezonja-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Matisse Thybulle",
+   "pos": "SF/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Matisse-Thybulle-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Max Strus",
+   "pos": "SF/SG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Max-Strus-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Miles McBride",
+   "pos": "SG/PG",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Miles-McBride-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Myles Turner",
+   "pos": "C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Myles-Turner-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Nikola Vucevic",
+   "pos": "C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nikola-Vucevic-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Oso Ighodaro",
+   "pos": "C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Oso-Ighodaro-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Sandro Mamukelashvili",
+   "pos": "PF/C",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Sandro-Mamukelashvili-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Ziaire Williams",
+   "pos": "SF",
+   "ovr": 77,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ziaire-Williams-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Adem Bona",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Adem-Bona-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Al Horford",
+   "pos": "C/PF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Al-Horford-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Baylor Scheierman",
+   "pos": "SG/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Baylor-Scheierman-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Bennett Stirtz",
+   "pos": "PG/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bennett-Stirtz-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Bilal Coulibaly",
+   "pos": "SF/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bilal-Coulibaly-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Bogdan Bogdanovic",
+   "pos": "SF/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bogdan-Bogdanovic-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Bradley Beal",
+   "pos": "SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bradley-Beal-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Caris LeVert",
+   "pos": "SG/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Caris-LeVert-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Charles Bassey",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Charles-Bassey-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Deandre Ayton",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Deandre-Ayton-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Dennis Schroder",
+   "pos": "PG/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dennis-Schroder-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Dominick Barlow",
+   "pos": "PF/C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dominick-Barlow-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Harrison Barnes",
+   "pos": "PF/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Harrison-Barnes-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Herbert Jones",
+   "pos": "SG/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Herbert-Jones-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Jabari Walker",
+   "pos": "PF/C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jabari-Walker-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Javon Small",
+   "pos": "PG/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Javon-Small-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Javonte Green",
+   "pos": "PF/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Javonte-Green-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Jay Huff",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jay-Huff-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Jock Landale",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jock-Landale-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Jordan Clarkson",
+   "pos": "SG/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jordan-Clarkson-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Justin Champagnie",
+   "pos": "PF/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Justin-Champagnie-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Kasparas Jakucionis",
+   "pos": "PG/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kasparas-Jakucionis-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Kenrich Williams",
+   "pos": "PF/C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kenrich-Williams-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Khaman Maluach",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Khaman-Maluach-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Luka Garza",
+   "pos": "C/PF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Luka-Garza-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Luke Kornet",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Luke-Kornet-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Marvin Bagley III",
+   "pos": "C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Marvin-Bagley-III-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Mike Conley",
+   "pos": "PG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mike-Conley-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Morez Johnson Jr.",
+   "pos": "C/PF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Morez-Johnson-Jr-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Moritz Wagner",
+   "pos": "C/PF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Moritz-Wagner-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Moses Moody",
+   "pos": "SF/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Moses-Moody-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Sam Hauser",
+   "pos": "PF/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Sam-Hauser-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Sam Merrill",
+   "pos": "SG/SF",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Sam-Merrill-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Scotty Pippen Jr.",
+   "pos": "SG/PG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Scotty-Pippen-Jr-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Tre Johnson",
+   "pos": "SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tre-Johnson-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Trevon Brazile",
+   "pos": "PF/C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Trevon-Brazile-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Trey Lyles",
+   "pos": "PF/C",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Trey-Lyles-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Tyler Kolek",
+   "pos": "PG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyler-Kolek-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Tyrese Proctor",
+   "pos": "PG/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyrese-Proctor-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Walter Clayton Jr.",
+   "pos": "PG/SG",
+   "ovr": 76,
+   "img": "https://www.2kratings.com/wp-content/uploads/Walter-Clayton-Jr-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Caleb Martin",
+   "pos": "SG/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Caleb-Martin-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Carter Bryant",
+   "pos": "SF/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Carter-Bryant-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Christian Anderson",
+   "pos": "PG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Christian-Anderson-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Corey Kispert",
+   "pos": "SG/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Corey-Kispert-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Danny Wolf",
+   "pos": "PF/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Danny-Wolf-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Devin Carter",
+   "pos": "PG/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Devin-Carter-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Dylan Cardwell",
+   "pos": "C/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dylan-Cardwell-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Goga Bitadze",
+   "pos": "C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Goga-Bitadze-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Gradey Dick",
+   "pos": "SF/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Gradey-Dick-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Grant Williams",
+   "pos": "PF/C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Grant-Williams-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Gui Santos",
+   "pos": "SF/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Gui-Santos-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Hugo Gonzalez",
+   "pos": "SG/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Hugo-Gonzalez-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Isaac Okoro",
+   "pos": "SF/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaac-Okoro-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Jamison Battle",
+   "pos": "SF/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jamison-Battle-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Jarred Vanderbilt",
+   "pos": "C/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jarred-Vanderbilt-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Jaylin Williams",
+   "pos": "PF/C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaylin-Williams-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Jaylon Tyson",
+   "pos": "SF/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaylon-Tyson-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Julian Strawther",
+   "pos": "SF/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Julian-Strawther-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Kingston Flemings",
+   "pos": "PG/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kingston-Flemings-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Kobe Sanders",
+   "pos": "PF/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kobe-Sanders-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Kris Murray",
+   "pos": "PF/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kris-Murray-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Kyle Filipowski",
+   "pos": "PF/C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kyle-Filipowski-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Luke Kennard",
+   "pos": "SG/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Luke-Kennard-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Max Christie",
+   "pos": "SG/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Max-Christie-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Mohamed Bamba",
+   "pos": "C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mo-Bamba-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Nate Ament",
+   "pos": "SF/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nate-Ament-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Noah Clowney",
+   "pos": "PF/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Noah-Clowney-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Olivier-Maxence Prosper",
+   "pos": "SF/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Olivier-Maxence-Prosper-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Pat Spencer",
+   "pos": "PG/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Pat-Spencer-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Patrick Williams",
+   "pos": "PF/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Patrick-Williams-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Quenton Jackson",
+   "pos": "PG/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Quenton-Jackson-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Quinten Post",
+   "pos": "C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Quinten-Post-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Ron Holland",
+   "pos": "PF/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ronald-Holland-II-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Ryan Dunn",
+   "pos": "PF/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ryan-Dunn-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Scoot Henderson",
+   "pos": "PG/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Scoot-Henderson-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Sidy Cissoko",
+   "pos": "SF/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Sidy-Cissoko-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Taylor Hendricks",
+   "pos": "PF/C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Taylor-Hendricks-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Terance Mann",
+   "pos": "SF/SG",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Terance-Mann-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Thomas Bryant",
+   "pos": "C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Thomas-Bryant-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Tim Hardaway Jr.",
+   "pos": "SG/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tim-Hardaway-Jr-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Will Richard",
+   "pos": "SG/SF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Will-Richard-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Yves Missi",
+   "pos": "C/PF",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Yves-Missi-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Zach Collins",
+   "pos": "C",
+   "ovr": 75,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zach-Collins-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "A.J. Green",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/AJ-Green-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Ben Simmons",
+   "pos": "PG/PF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ben-Simmons-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Bennedict Mathurin",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bennedict-Mathurin-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Bryce McGowens",
+   "pos": "SG/SF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bryce-McGowens-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Cam Thomas",
+   "pos": "SG/PG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cam-Thomas-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Carlton Carrington",
+   "pos": "PG/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bub-Carrington-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Clint Capela",
+   "pos": "C",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Clint-Capela-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Dalton Knecht",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dalton-Knecht-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "DeAndre Jordan",
+   "pos": "C",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/DeAndre-Jordan-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Gary Payton II",
+   "pos": "SF/PF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Gary-Payton-II-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Gary Trent Jr.",
+   "pos": "SG/SF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Gary-Trent-Jr-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Jaylen Clark",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaylen-Clark-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Jevon Carter",
+   "pos": "PG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jevon-Carter-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Jordan Miller",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jordan-Miller-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Jordan Poole",
+   "pos": "PG/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jordan-Poole-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Josh Minott",
+   "pos": "PF/SF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Josh-Minott-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Josh Okogie",
+   "pos": "SG/SF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Josh-Okogie-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Justin Edwards",
+   "pos": "SF/PF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Justin-Edwards-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Karlo Matkovic",
+   "pos": "C/PF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Karlo-Matkovic-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Keon Ellis",
+   "pos": "SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Keon-Ellis-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Khris Middleton",
+   "pos": "PF/SF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Khris-Middleton-2K-Photo-1-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Leonard Miller",
+   "pos": "PF/C",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Leonard-Miller-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Nique Clifford",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nique-Clifford-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Noa Essengue",
+   "pos": "SF/PF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Noa-Essengue-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Ryan Conwell",
+   "pos": "PG/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ryan-Conwell-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Steven Adams",
+   "pos": "C",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Steven-Adams-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Taurean Prince",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Taurean-Prince-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Tidjane Salaun",
+   "pos": "PF/SF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tidjane-Salaun-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Trendon Watford",
+   "pos": "PF/C",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Trendon-Watford-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Will Riley",
+   "pos": "SF/SG",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Will-Riley-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Zuby Ejiofor",
+   "pos": "C/PF",
+   "ovr": 74,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zuby-Ejiofor-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Alijah Martin",
+   "pos": "SG/PG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Alijah-Martin-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Asa Newell",
+   "pos": "PF/C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Asa-Newell-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Baba Miller",
+   "pos": "PF/C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Baba-Miller-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Ben Saraf",
+   "pos": "PG/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ben-Saraf-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Ben Sheppard",
+   "pos": "SG/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ben-Sheppard-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Caleb Love",
+   "pos": "PG/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Caleb-Love-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Cam Whitmore",
+   "pos": "SF/PF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cam-Whitmore-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Cody Williams",
+   "pos": "PF/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cody-Williams-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Dorian Finney-Smith",
+   "pos": "PF/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dorian-Finney-Smith-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Dru Smith",
+   "pos": "PG/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dru-Smith-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Hannes Steinbach",
+   "pos": "C/PF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Hannes-Steinbach-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Jaden Hardy",
+   "pos": "SG/PG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaden-Hardy-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Jalen Pickett",
+   "pos": "PG/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Pickett-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Jamir Watkins",
+   "pos": "SF/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jamir-Watkins-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Jase Richardson",
+   "pos": "PG/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jase-Richardson-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Jordan Hawkins",
+   "pos": "SG/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jordan-Hawkins-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Josh Green",
+   "pos": "SF/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Josh-Green-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Julian Reese",
+   "pos": "C/PF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Julian-Reese-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Kobe Brown",
+   "pos": "PF/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kobe-Brown-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Kyle Anderson",
+   "pos": "PF/C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kyle-Anderson-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Marcus Sasser",
+   "pos": "PG/PG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Marcus-Sasser-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Myron Gardner",
+   "pos": "SG/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Myron-Gardner-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Nick Richards",
+   "pos": "C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nick-Richards-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Nikola Jovic",
+   "pos": "PF/C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nikola-Jovic-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Noah Penda",
+   "pos": "PF/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Noah-Penda-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Ousmane Dieng",
+   "pos": "PF/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ousmane-Dieng-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Rasheer Fleming",
+   "pos": "PF/C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Rasheer-Fleming-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Rayan Rupert",
+   "pos": "SF/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Rayan-Rupert-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Royce O’Neale",
+   "pos": "SF/PF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Royce-ONeale-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Simone Fontecchio",
+   "pos": "SF/PF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Simone-Fontecchio-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Sion James",
+   "pos": "SG/SF",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Sion-James-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Trayce Jackson-Davis",
+   "pos": "C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Trayce-Jackson-Davis-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Tre Mann",
+   "pos": "PG/SG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tre-Mann-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Tyus Jones",
+   "pos": "PG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyus-Jones-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Vit Krejci",
+   "pos": "SF/PG",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Vit-Krejci-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Yanic Konan Niederhauser",
+   "pos": "C",
+   "ovr": 73,
+   "img": "https://www.2kratings.com/wp-content/uploads/Yanic-Konan-Niederhauser-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Anthony Gill",
+   "pos": "PF/C",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Anthony-Gill-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Ariel Hukporti",
+   "pos": "C",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ariel-Hukporti-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Braden Smith",
+   "pos": "PG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Braden-Smith-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Cameron Carr",
+   "pos": "SF/SG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cameron-Carr-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Chaney Johnson",
+   "pos": "PF/SG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Chaney-Johnson-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Craig Porter Jr.",
+   "pos": "PG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Craig-Porter-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Drake Powell",
+   "pos": "SG/SF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Drake-Powell-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Emanuel Sharp",
+   "pos": "SG/PG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Emanuel-Sharp-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Gabe Vincent",
+   "pos": "PG/SG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Gabe-Vincent-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Jae’Sean Tate",
+   "pos": "SF/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/JaeSean-Tate-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Jahmai Mashack",
+   "pos": "SG/SF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jahmai-Mashack-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Jalen Slawson",
+   "pos": "SF/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Slawson-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Jamal Cain",
+   "pos": "SF/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jamal-Cain-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Jericho Sims",
+   "pos": "C/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jericho-Sims-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Johnny Furphy",
+   "pos": "SF/SG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Johnny-Furphy-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Jonathan Isaac",
+   "pos": "PF/C",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jonathan-Isaac-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Kam Jones",
+   "pos": "PG/SG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kam-Jones-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Karim Lopez",
+   "pos": "SF/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Karim-Lopez-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "L.J. Cryer",
+   "pos": "PG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/LJ-Cryer-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Larry Nance Jr.",
+   "pos": "C/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Larry-Nance-Jr-2K-Photo-1280x720.jpg",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
+   "name": "Leaky Black",
+   "pos": "SF/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Leaky-Black-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Micah Peavy",
+   "pos": "SF/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Micah-Peavy-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Micah Potter",
+   "pos": "PF/C",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Micah-Potter-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Mohamed Diawara",
+   "pos": "PF/SF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mohamed-Diawara-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Mouhamed Gueye",
+   "pos": "PF/C",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Mouhamed-Gueye-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Nikola Topic",
+   "pos": "PG/SG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nikola-Topic-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Ryan Nembhard",
+   "pos": "PG",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ryan-Nembhard-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Spencer Jones",
+   "pos": "SF/PF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Spencer-Jones-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Sviatoslav Mykhailiuk",
+   "pos": "SG/SF",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Svi-Mykhailiuk-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Tristan Vukcevic",
+   "pos": "C",
+   "ovr": 72,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tristan-Vukcevic-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Alex Karaban",
+   "pos": "PF/SF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Alex-Karaban-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Alpha Diallo",
+   "pos": "SG/SF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Alpha-Diallo-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Branden Carlson",
+   "pos": "C/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Branden-Carlson-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Chris Cenac Jr.",
+   "pos": "PF/C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Chris-Cenac-Jr-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "DaRon Holmes II",
+   "pos": "C/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/DaRon-Holmes-II-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Daeqwon Plowden",
+   "pos": "SF/SG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Daeqwon-Plowden-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Dailyn Swain",
+   "pos": "SF/PG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dailyn-Swain-2K-Photo-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Duop Reath",
+   "pos": "C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Duop-Reath-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Ebuka Okorie",
+   "pos": "PG/SG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ebuka-Okorie-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Georges Niang",
+   "pos": "PF/SF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Georges-Niang-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Graham Ike",
+   "pos": "C/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Graham-Ike-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Grant Nelson",
+   "pos": "C/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Grant-Nelson-2K-Photo-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Jalen Wilson",
+   "pos": "SF/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jalen-Wilson-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Jamaree Bouyea",
+   "pos": "PG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jamaree-Bouyea-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "James Wiseman",
+   "pos": "C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/James-Wiseman-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Jett Howard",
+   "pos": "SG/SF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jett-Howard-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Jonathan Mogbo",
+   "pos": "PF/C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jonathan-Mogbo-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Jordan McLaughlin",
+   "pos": "PG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jordan-McLaughlin-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Julian Phillips",
+   "pos": "SF/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Julian-Phillips-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Kevon Looney",
+   "pos": "C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kevon-Looney-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Koa Peat",
+   "pos": "PF/SF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Koa-Peat-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Labaron Philon Jr.",
+   "pos": "PG/SG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Labaron-Philon-Jr-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Liam McNeeley",
+   "pos": "SF/SG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Liam-McNeeley-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Moussa Cisse",
+   "pos": "C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Moussa-Cisse-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Nae’Qwan Tomlin",
+   "pos": "PF/C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/NaeQwan-Tomlin-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Norchad Omier",
+   "pos": "PF/C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Norchad-Omier-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Oscar Tshiebwe",
+   "pos": "C/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Oscar-Tshiebwe-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Pete Nance",
+   "pos": "C/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Pete-Nance-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Ron Harper Jr.",
+   "pos": "SF/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ron-Harper-Jr-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Tacko Fall",
+   "pos": "C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tacko-Fall-2K-Photo-1280x720.jpg",
+   "team": "Philadelphia 76ers",
+   "team_abbr": "PHI"
+  },
+  {
+   "name": "Tarik Biberovic",
+   "pos": "SF/SG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tarik-Biberovic-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Tarris Reed Jr.",
+   "pos": "C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tarris-Reed-Jr-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Thomas Sorber",
+   "pos": "C",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Thomas-Sorber-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Zeke Nnaji",
+   "pos": "C/PF",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zeke-Nnaji-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "A.J. Johnson",
+   "pos": "PG/SG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/AJ-Johnson-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Adou Thiero",
+   "pos": "PF/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Adou-Thiero-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Bronny James Jr.",
+   "pos": "PG/SG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bronny-James-Jr-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Bruce Thornton",
+   "pos": "PG/SG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bruce-Thornton-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Bryce Hopkins",
+   "pos": "SF/PF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bryce-Hopkins-2K-Photo-1280x720.jpg",
+   "team": "Denver Nuggets",
+   "team_abbr": "DEN"
+  },
+  {
+   "name": "Cam Christie",
+   "pos": "SG/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cam-Christie-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Chris Youngblood",
+   "pos": "SG/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Chris-Youngblood-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Colin Castleton",
+   "pos": "PF/C",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Colin-Castleton-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Cormac Ryan",
+   "pos": "SG/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Cormac-Ryan-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "David Jones-Garcia",
+   "pos": "SG/PG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/David-Jones-Garcia-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Drew Timme",
+   "pos": "C/PF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Drew-Timme-2K-Photo-1280x720.jpg",
+   "team": "Phoenix Suns",
+   "team_abbr": "PHX"
+  },
+  {
+   "name": "Elijah Harkless",
+   "pos": "PG/SG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Elijah-Harkless-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Henri Veesaar",
+   "pos": "C/PF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Henri-Veesaar-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Isaac Jones",
+   "pos": "PF/C",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaac-Jones-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Isaiah Evans",
+   "pos": "SG/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaiah-Evans-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Jayden Quaintance",
+   "pos": "C/PF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jayden-Quaintance-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "Johni Broome",
+   "pos": "PF/C",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Johni-Broome-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Joshua Jefferson",
+   "pos": "PF/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Joshua-Jefferson-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Keshad Johnson",
+   "pos": "PF/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Keshad-Johnson-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Kevin McCullar Jr.",
+   "pos": "SF/SG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kevin-McCullar-Jr.-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Kobe Bufkin",
+   "pos": "SG/PG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kobe-Bufkin-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Malachi Smith",
+   "pos": "SG/PG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Malachi-Smith-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "P.J. Hall",
+   "pos": "C/PF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/PJ-Hall-2K-Photo-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Pacome Dadiet",
+   "pos": "SF/PF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Pacome-Dadiet-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Richie Saunders",
+   "pos": "SG/SF",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Richie-Saunders-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Sergio De Larrea",
+   "pos": "PG/SG",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Sergio-De-Larrea-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Yang Hansen",
+   "pos": "C",
+   "ovr": 70,
+   "img": "https://www.2kratings.com/wp-content/uploads/Yang-Hansen-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Amari Williams",
+   "pos": "C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Amari-Williams-2K-Photo-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Bogoljub Markovic",
+   "pos": "PF/C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Bogoljub-Markovic-2K-Photo-1280x720.jpg",
+   "team": "Milwaukee Bucks",
+   "team_abbr": "MIL"
+  },
+  {
+   "name": "Brooks Barnhizer",
+   "pos": "SF/PF",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Brooks-Barnhizer-2K-Photo-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Felix Okpara",
+   "pos": "C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Felix-Okpara-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Harrison Ingram",
+   "pos": "SF/SG",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Harrison-Ingram-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Izaiyah Nelson",
+   "pos": "C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Izaiyah-Nelson-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Jaden Bradley",
+   "pos": "PG/SG",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaden-Bradley-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Jaylin Sellers",
+   "pos": "PG/SG",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaylin-Sellers-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Ja’Kobi Gillespie",
+   "pos": "PG/SG",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/JaKobi-Gillespie-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "John Tonje",
+   "pos": "SF/SG",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/John-Tonje-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "Malevy Leons",
+   "pos": "PF/C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Malevy-Leons-2K-Photo-1280x720.jpg",
+   "team": "Golden State Warriors",
+   "team_abbr": "GSW"
+  },
+  {
+   "name": "Maliq Brown",
+   "pos": "PF/C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Maliq-Brown-2K-Photo-1280x720.jpg",
+   "team": "San Antonio Spurs",
+   "team_abbr": "SAS"
+  },
+  {
+   "name": "RayJ Dennis",
+   "pos": "PG",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/RayJ-Dennis-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Tobi Lawal",
+   "pos": "PF/SF",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tobi-Lawal-2K-Photo-1280x720.jpg",
+   "team": "Dallas Mavericks",
+   "team_abbr": "DAL"
+  },
+  {
+   "name": "Tolu Smith",
+   "pos": "C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tolu-Smith-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Tyler Bilodeau",
+   "pos": "PF",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyler-Bilodeau-1280x720.jpg",
+   "team": "Brooklyn Nets",
+   "team_abbr": "BKN"
+  },
+  {
+   "name": "Ugonna Onyenso",
+   "pos": "C",
+   "ovr": 69,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ugonna-Onyenso-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Alex Morales",
+   "pos": "SF/PF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Alex-Morales-2K-Photo-1280x720.jpg",
+   "team": "Orlando Magic",
+   "team_abbr": "ORL"
+  },
+  {
+   "name": "Arthur Kaluma",
+   "pos": "PF/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Arthur-Kaluma-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Carson Cooper",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Carson-Cooper-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Chaz Lanier",
+   "pos": "SG/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Chaz-Lanier-2K-Photo-1280x720.jpg",
+   "team": "Detroit Pistons",
+   "team_abbr": "DET"
+  },
+  {
+   "name": "Chris Manon",
+   "pos": "SG/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Chris-Manon-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Lakers",
+   "team_abbr": "LAL"
+  },
+  {
+   "name": "Dillon Mitchell",
+   "pos": "SF/PF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Dillon-Mitchell-1280x720.jpg",
+   "team": "Boston Celtics",
+   "team_abbr": "BOS"
+  },
+  {
+   "name": "Ernest Udeh Jr.",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Ernest-Udeh-Jr-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Isaiah Crawford",
+   "pos": "PF/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Isaiah-Crawford-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Jaden Akins",
+   "pos": "PG/SG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaden-Akins-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Jaron Pierre Jr.",
+   "pos": "SG/SG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jaron-Pierre-Jr-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Jayson Kent",
+   "pos": "SF/PF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jayson-Kent-2K-Photo-1280x720.jpg",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
+  },
+  {
+   "name": "John Ukomadu",
+   "pos": "SF/SG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/John-Ukomadu-2K-Photo-1280x720.jpg",
+   "team": "Washington Wizards",
+   "team_abbr": "WAS"
+  },
+  {
+   "name": "Jonas Aidoo",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Jonas-Aidoo-2K-Photo-1280x720.jpg",
+   "team": "Utah Jazz",
+   "team_abbr": "UTA"
+  },
+  {
+   "name": "Josh Dix",
+   "pos": "SG/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Josh-Dix-2K-Photo-1-1280x720.jpg",
+   "team": "Oklahoma City Thunder",
+   "team_abbr": "OKC"
+  },
+  {
+   "name": "Khalifa Diop",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Khalifa-Diop-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Kylan Boswell",
+   "pos": "PG/SG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Kylan-Boswell-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Lawson Lovering",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Lawson-Lovering-2K-Photo-1280x720.jpg",
+   "team": "Memphis Grizzlies",
+   "team_abbr": "MEM"
+  },
+  {
+   "name": "Malik Dia",
+   "pos": "PF/C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Malik-Dia-2K-Photo-1280x720.jpg",
+   "team": "New Orleans Pelicans",
+   "team_abbr": "NOP"
+  },
+  {
+   "name": "Michael Ajayi",
+   "pos": "PF/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Michael-Ajayi-1280x720.jpg",
+   "team": "Charlotte Hornets",
+   "team_abbr": "CHA"
+  },
+  {
+   "name": "Nate Bittle",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nate-Bittle-2K-Photo-1280x720.jpg",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
+  },
+  {
+   "name": "Nick Martinelli",
+   "pos": "PF/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Nick-Martinelli-2K-Photo-1280x720.jpg",
+   "team": "Los Angeles Clippers",
+   "team_abbr": "LAC"
+  },
+  {
+   "name": "Quadir Copeland",
+   "pos": "SG/SF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Quadir-Copeland-2K-Photo-1280x720.jpg",
+   "team": "Houston Rockets",
+   "team_abbr": "HOU"
+  },
+  {
+   "name": "Rafael Castro",
+   "pos": "C/PF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Rafael-Castro-2K-Photo-1280x720.jpg",
+   "team": "Atlanta Hawks",
+   "team_abbr": "ATL"
+  },
+  {
+   "name": "Rocco Zikarsky",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Rocco-Zikarsky-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  },
+  {
+   "name": "Sean Pedulla",
+   "pos": "PG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Sean-Pedulla-2K-Photo-1280x720.jpg",
+   "team": "Sacramento Kings",
+   "team_abbr": "SAC"
+  },
+  {
+   "name": "Tobe Awaka",
+   "pos": "C/PF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tobe-Awaka-1280x720.jpg",
+   "team": "Chicago Bulls",
+   "team_abbr": "CHI"
+  },
+  {
+   "name": "Tre Donaldson",
+   "pos": "PG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tre-Donaldson-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Tyler Nickel",
+   "pos": "SF/SG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyler-Nickel-2K-Photo-1280x720.jpg",
+   "team": "New York Knicks",
+   "team_abbr": "NYK"
+  },
+  {
+   "name": "Vladislav Goldin",
+   "pos": "C",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Vladislav-Goldin-Vice-City-2K-Photo-1280x720.jpg",
+   "team": "Miami Heat",
+   "team_abbr": "MIA"
+  },
+  {
+   "name": "Zack Austin",
+   "pos": "SF/PF",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zack-Austin-2K-Photo-1280x720.jpg",
+   "team": "Cleveland Cavaliers",
+   "team_abbr": "CLE"
+  },
+  {
+   "name": "Zyon Pullin",
+   "pos": "PG/SG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Zyon-Pullin-2K-Photo-1280x720.jpg",
+   "team": "Minnesota Timberwolves",
+   "team_abbr": "MIN"
+  }
+ ]
+}

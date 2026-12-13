@@ -1,0 +1,221 @@
+/* STARTING 5IVE 2Kドラフト（media/starting5ive/2k-draft/ 専用・2026-12-13）
+   色・書体は S5 メインページ（css/s5-main.css）と同じ: ティール #2bb3ad／ゴールド #ffc426／黒 #0b0b0c・Anton＋Noto Sans JP
+   ヘッダーは css/s5-nav.css（共通）。body.s5d の中だけに効かせる */
+
+.s5d {
+  --t: #2bb3ad;
+  --t-ink: #061614;
+  --g: #ffc426;
+  --bg0: #0b0b0c;
+  --bg1: #111214;
+  --bg2: #17181b;
+  --ln: rgba(255, 255, 255, 0.09);
+  --mut: #a2a29c;
+  background: var(--bg0);
+}
+.s5d-main { padding-top: 64px; min-height: 70vh; }
+/* v2: style.css の section { padding: 110px 0 } を打ち消して上の空白を詰める */
+.s5d-main section.s5d-screen { padding: 0; }
+.s5d-narrow { max-width: 720px; }
+.s5d [hidden] { display: none !important; }
+
+/* ---------- 共通部品 ---------- */
+.s5d-eyebrow { margin-top: 24px; font-size: 12px; font-weight: 700; letter-spacing: 0.22em; color: var(--t); }
+.s5d-title { margin-top: 6px; font-family: "Anton", "Noto Sans JP", sans-serif; font-size: clamp(44px, 9vw, 84px); font-weight: 400; line-height: 1.05; letter-spacing: 0.01em; }
+.s5d-title em { font-style: normal; font-family: "Noto Sans JP", sans-serif; font-weight: 900; font-size: 0.62em; color: var(--t); margin-left: 6px; }
+.s5d-lead { margin-top: 14px; font-size: 15px; line-height: 1.9; color: #d8d8d2; }
+.s5d-h2 { display: flex; align-items: baseline; gap: 12px; margin: 40px 0 14px; font-size: 20px; font-weight: 900; line-height: 1.4; }
+.s5d-h2 span { font-family: "Anton", sans-serif; font-weight: 400; font-size: 14px; letter-spacing: 0.08em; color: var(--t); }
+.s5d-small { margin-top: 10px; font-size: 12px; line-height: 1.8; color: var(--mut); }
+.s5d-small a, .s5d-rules a { color: var(--t); text-decoration: underline; text-underline-offset: 3px; }
+
+.s5d-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px;
+  border: 1px solid rgba(255, 255, 255, 0.26); border-radius: 999px; background: transparent; color: #fff;
+  font: inherit; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.4; cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.s5d-btn:hover { border-color: #fff; }
+.s5d-btn.primary { background: var(--t); border-color: var(--t); color: var(--t-ink); }
+.s5d-btn.primary:hover { background: #fff; border-color: #fff; }
+.s5d-btn.big { width: 100%; min-height: 60px; font-size: 18px; }
+.s5d-btn.danger { color: #ff8d7d; border-color: rgba(255, 141, 125, 0.4); }
+.s5d-btn:disabled { opacity: 0.35; cursor: default; }
+.s5d-btn:focus-visible, .s5d button:focus-visible, .s5d input:focus-visible, .s5d select:focus-visible { outline: 2px solid var(--g); outline-offset: 2px; }
+
+/* ---------- ① 参加人数 ---------- */
+.s5d-count { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.s5d-count button {
+  min-height: 84px; border: 2px solid rgba(255, 255, 255, 0.12); border-radius: 14px; background: var(--bg2); color: var(--mut);
+  font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+.s5d-count button b { font-family: "Anton", sans-serif; font-weight: 400; font-size: 40px; line-height: 1; margin-right: 2px; color: #fff; }
+.s5d-count button:not(.on):hover { background: #1d1f22; }
+/* v2: 選択中は塗り（ティール地＋黒文字）。未選択は全部同じ薄い枠 */
+.s5d-count button.on { border-color: var(--t); background: var(--t); color: var(--t-ink); }
+.s5d-count button.on b { color: var(--t-ink); }
+
+.s5d-names { display: grid; gap: 10px; }
+.s5d-name { display: flex; align-items: center; gap: 12px; }
+.s5d-name span { flex: none; width: 28px; font-family: "Anton", sans-serif; font-size: 22px; color: var(--t); text-align: center; }
+.s5d-name input, .s5d-tools input[type="search"], .s5d-tools select {
+  width: 100%; min-width: 0; min-height: 48px; padding: 0 14px; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 10px;
+  background: var(--bg1); color: #fff; font: inherit; font-size: 16px;
+}
+.s5d-tools select { appearance: none; -webkit-appearance: none; padding-right: 34px; font-size: 15px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--mut) 50%), linear-gradient(135deg, var(--mut) 50%, transparent 50%);
+  background-position: calc(100% - 18px) 21px, calc(100% - 13px) 21px; background-size: 5px 5px; background-repeat: no-repeat; }
+
+.s5d-order { display: grid; gap: 8px; margin: 12px 0 14px; padding: 0; list-style: none; }
+.s5d-order li { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border: 1px solid var(--ln); border-radius: 12px; background: var(--bg1); }
+.s5d-order li b { flex: none; font-family: "Anton", sans-serif; font-weight: 400; font-size: 20px; color: var(--g); letter-spacing: 0.02em; }
+.s5d-order li span { min-width: 0; overflow-wrap: anywhere; font-weight: 700; }
+.s5d-start { margin-top: 36px; display: grid; gap: 10px; }
+
+/* ---------- ② ドラフト ---------- */
+.s5d-now { position: sticky; top: 64px; z-index: 20; background: rgba(11, 11, 12, 0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--ln); scroll-margin-top: 64px; }
+.s5d-now-in { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "no no" "who meters" "next meters"; column-gap: 12px; padding: 12px 0 12px; }
+.s5d-pickno { grid-area: no; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: var(--t); }
+.s5d-who { grid-area: who; min-width: 0; font-size: 26px; font-weight: 900; line-height: 1.25; overflow-wrap: anywhere; }
+.s5d-who small { margin-left: 4px; font-size: 13px; font-weight: 700; color: var(--mut); }
+.s5d-next { grid-area: next; font-size: 12px; color: var(--mut); }
+.s5d-meters { grid-area: meters; display: flex; gap: 14px; align-self: center; }
+.s5d-meters div { display: grid; justify-items: center; line-height: 1; }
+.s5d-meters span { font-size: 11px; font-weight: 700; color: var(--mut); margin-bottom: 4px; }
+.s5d-meters b { font-family: "Anton", sans-serif; font-weight: 400; font-size: 44px; color: var(--g); }
+.s5d-meters div + div b { color: #fff; }
+.s5d-meters i { font-style: normal; font-size: 11px; color: var(--mut); margin-top: 2px; }
+
+.s5d-teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 16px; }
+.s5d-tm { padding: 8px 12px; border: 1px solid var(--ln); border-radius: 10px; background: var(--bg1); line-height: 1.5; min-width: 0; }
+.s5d-tm b { display: block; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.s5d-tm span { font-size: 12px; color: var(--mut); }
+.s5d-tm.on { border-color: var(--t); background: rgba(43, 179, 173, 0.12); }
+
+.s5d-tools { display: grid; gap: 10px; margin-top: 18px; }
+.s5d-selects { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.s5d-check { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; cursor: pointer; }
+.s5d-check input { flex: none; appearance: none; -webkit-appearance: none; width: 22px; height: 22px; margin: 0; border: 2px solid rgba(255, 255, 255, 0.3); border-radius: 6px; background: var(--bg1); cursor: pointer; display: grid; place-items: center; }
+.s5d-check input:checked { border-color: var(--t); background: var(--t); }
+.s5d-check input:checked::after { content: ''; width: 6px; height: 11px; margin-top: -3px; border: solid var(--t-ink); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.s5d-guard { color: #c9c9c2; }
+
+.s5d-list { margin-top: 14px; padding: 0; list-style: none; border-top: 1px solid var(--ln); }
+.s5d-pl { display: grid; grid-template-columns: 46px 1fr auto auto; align-items: center; gap: 10px; padding: 10px 2px; border-bottom: 1px solid var(--ln); }
+.s5d-pl .ovr { font-family: "Anton", sans-serif; font-size: 26px; line-height: 1; text-align: center; color: #fff; }
+.s5d-pl .nm { min-width: 0; line-height: 1.35; }
+.s5d-pl .nm b { display: block; font-size: 15px; overflow-wrap: anywhere; }
+.s5d-pl .nm small { font-size: 11px; color: var(--mut); }
+.s5d-pl .pt { font-family: "Anton", sans-serif; font-size: 22px; line-height: 1; color: var(--g); white-space: nowrap; }
+.s5d-pl .pt small { font-family: "Noto Sans JP", sans-serif; font-size: 10px; font-weight: 700; margin-left: 1px; }
+.s5d-pl .pt.c1, .s5d-pl .pt.c2 { color: #d8d8d2; }
+.s5d-pick {
+  min-width: 64px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: var(--t); color: var(--t-ink);
+  font: inherit; font-size: 14px; font-weight: 900; cursor: pointer;
+}
+.s5d-pick:hover { background: #fff; }
+.s5d-st { min-width: 64px; font-size: 11px; font-weight: 700; line-height: 1.3; text-align: center; color: var(--mut); }
+.s5d-pl.is-taken { opacity: 0.38; }
+.s5d-pl.is-taken .nm b { text-decoration: line-through; }
+.s5d-pl.is-short .ovr, .s5d-pl.is-short .nm, .s5d-pl.is-short .pt { opacity: 0.45; }
+.s5d-st.short { color: #ff8d7d; }
+.s5d-count-msg { text-align: center; }
+
+.s5d-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 26px 0 8px; }
+.s5d-log { margin: 18px 0 48px; padding: 12px 16px; border: 1px solid var(--ln); border-radius: 12px; background: var(--bg1); }
+.s5d-log summary { font-size: 14px; font-weight: 700; cursor: pointer; }
+.s5d-log ol { margin-top: 10px; padding: 0; list-style: none; font-size: 13px; line-height: 1.9; }
+.s5d-log li { overflow-wrap: anywhere; }
+.s5d-log li span { display: inline-block; min-width: 3.4em; color: var(--t); font-weight: 700; }
+
+/* 指名の確認 */
+.s5d-sheet { position: fixed; inset: 0; z-index: 200; display: flex; align-items: flex-end; justify-content: center; background: rgba(0, 0, 0, 0.6); }
+.s5d-sheet-in { width: min(560px, 100%); padding: 22px 20px calc(22px + env(safe-area-inset-bottom)); border-radius: 20px 20px 0 0; background: var(--bg2); border-top: 2px solid var(--t); }
+.s5d-sheet-who { font-size: 12px; font-weight: 700; color: var(--t); letter-spacing: 0.06em; }
+.s5d-sheet-h { margin-top: 6px; font-size: 20px; font-weight: 900; line-height: 1.4; overflow-wrap: anywhere; }
+.s5d-sheet-sub { margin-top: 6px; font-size: 13px; color: #d8d8d2; }
+.s5d-sheet-btns { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; margin-top: 18px; }
+
+/* ---------- ③ 結果（v2: スクショ1枚で全員が入る並び） ---------- */
+#s5d-result { padding-bottom: 20px; }
+.s5d-title.is-result { font-size: clamp(44px, 9vw, 84px); }
+.s5d-shot-hint { margin-top: 4px; font-size: 12px; font-weight: 700; color: var(--t); }
+/* 順位表（平均OVR順） */
+.s5d-rank { width: 100%; margin-top: 14px; border-collapse: collapse; background: var(--bg1); border: 1px solid var(--ln); border-radius: 14px; overflow: hidden; font-size: 14px; }
+.s5d-rank th { padding: 6px 10px; font-size: 11px; font-weight: 700; color: var(--mut); text-align: left; border-bottom: 1px solid var(--ln); white-space: nowrap; }
+.s5d-rank th.num, .s5d-rank td.num { text-align: right; }
+.s5d-rank td { padding: 7px 10px; border-bottom: 1px solid var(--ln); vertical-align: middle; }
+.s5d-rank tr:last-child td { border-bottom: 0; }
+.s5d-rank td.rk { width: 2.6em; font-family: "Anton", sans-serif; font-size: 20px; color: var(--mut); white-space: nowrap; }
+.s5d-rank td.nm { font-weight: 900; overflow-wrap: anywhere; }
+.s5d-rank td.num { font-family: "Anton", sans-serif; font-size: 22px; line-height: 1; white-space: nowrap; }
+.s5d-rank td.num i { font-style: normal; font-family: "Noto Sans JP", sans-serif; font-size: 10px; color: var(--mut); margin-left: 1px; }
+.s5d-rank td.top { color: var(--g); }
+.s5d-rank tr.win td { background: rgba(255, 196, 38, 0.08); }
+.s5d-rank tr.win td.rk { color: var(--g); }
+.s5d-badge { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--g); color: #111; font-size: 10px; font-weight: 900; letter-spacing: 0.04em; vertical-align: 2px; white-space: nowrap; }
+/* チームごとのコンパクトな表 */
+.s5d-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.s5d-results.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.s5d-results.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.s5d-card { padding: 10px 12px 6px; border: 1px solid var(--ln); border-top: 3px solid var(--t); border-radius: 12px; background: var(--bg1); min-width: 0; }
+.s5d-card.win { border-top-color: var(--g); }
+.s5d-card header { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+.s5d-card .no { flex: none; font-family: "Anton", sans-serif; font-size: 15px; color: var(--mut); }
+.s5d-card.win .no { color: var(--g); }
+.s5d-card h2 { min-width: 0; flex: 1; font-size: 16px; font-weight: 900; line-height: 1.3; white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+.s5d-card .avg { flex: none; font-family: "Anton", sans-serif; font-size: 18px; color: var(--g); }
+.s5d-card .avg small { font-family: "Noto Sans JP", sans-serif; font-size: 10px; font-weight: 700; color: var(--mut); margin-right: 3px; }
+.s5d-card table { width: 100%; margin-top: 6px; border-collapse: collapse; table-layout: fixed; font-size: 14px; }
+.s5d-card td { padding: 4px 3px; border-top: 1px solid var(--ln); line-height: 1.3; vertical-align: middle; }
+.s5d-card td.o { width: 34px; font-family: "Anton", sans-serif; font-size: 17px; }
+.s5d-card td.n { font-weight: 700; white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+.s5d-card td.n small { margin-left: 6px; font-size: 11px; font-weight: 500; color: var(--mut); }
+.s5d-card td.c { width: 24px; text-align: right; font-family: "Anton", sans-serif; font-size: 15px; color: var(--g); }
+.s5d-card .sn { display: none; }
+
+/* ---------- ルール ---------- */
+.s5d-rules { margin-top: 40px; padding: 8px 0 64px; border-top: 1px solid var(--ln); background: var(--bg1); }
+.s5d-rules p { font-size: 14px; line-height: 1.9; }
+.s5d-rulelist { margin: 14px 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 14px; line-height: 1.7; }
+.s5d-rulelist li { position: relative; padding-left: 18px; }
+.s5d-rulelist li::before { content: ''; position: absolute; left: 0; top: 0.75em; width: 8px; height: 3px; background: var(--t); }
+.s5d-rulelist b { color: var(--g); }
+.s5d-table { width: 100%; max-width: 360px; margin: 10px 0 6px; border-collapse: collapse; font-size: 14px; }
+.s5d-table caption { text-align: left; font-size: 12px; font-weight: 700; color: var(--mut); padding-bottom: 6px; }
+.s5d-table th, .s5d-table td { padding: 6px 12px; border: 1px solid var(--ln); text-align: left; }
+.s5d-table th { font-size: 12px; color: var(--mut); }
+.s5d-table td + td { font-family: "Anton", sans-serif; color: var(--g); }
+.s5d-src { margin-top: 18px; }
+
+@media (max-width: 767px) {
+  .s5d-eyebrow { margin-top: 16px; }
+  .s5d-h2 { margin-top: 32px; font-size: 18px; }
+  .s5d-who { font-size: 22px; }
+  .s5d-meters b { font-size: 38px; }
+  .s5d-teams { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .s5d-pl { grid-template-columns: 38px minmax(0, 1fr) auto auto; gap: 8px; }
+  .s5d-pl .ovr { font-size: 22px; }
+  .s5d-results, .s5d-results.n3, .s5d-results.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .s5d-results.n3 .s5d-card:last-child { grid-column: 1 / -1; }
+  .s5d-rank { font-size: 13px; }
+  .s5d-rank th, .s5d-rank td { padding: 5px 8px; }
+  .s5d-rank td.num { font-size: 18px; }
+  .s5d-rank td.rk { font-size: 17px; }
+  .s5d-rank td.nm { line-height: 1.3; }
+  .s5d-badge { display: table; margin: 2px 0 0; padding: 1px 6px; font-size: 9px; vertical-align: 0; }
+  .s5d-card { padding: 8px 8px 4px; }
+  .s5d-card header { gap: 5px; }
+  .s5d-card h2 { font-size: 12px; line-height: 1.25; }
+  .s5d-card td.n { font-size: 11.5px; line-height: 1.2; }
+  .s5d-card .avg { font-size: 16px; }
+  .s5d-card table { font-size: 12px; }
+  .s5d-card td { padding: 2px 2px; line-height: 1.25; }
+  #s5d-result .s5d-small { margin-top: 4px; }
+  .s5d-card td.o { width: 26px; font-size: 15px; }
+  .s5d-card td.c { width: 16px; font-size: 13px; }
+  .s5d-card td.o, .s5d-card td.c { line-height: 1.05; }
+  .s5d-card td.n small { display: none; }
+  .s5d-card .fn { display: none; }
+  .s5d-card .sn { display: inline; }
+}
