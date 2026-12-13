@@ -1,8 +1,290 @@
 {
- "updated_utc": "2026-12-12 11:27 UTC",
+ "updated_utc": "2026-12-13 03:15 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "injury",
+   "key": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-12-13-2026",
+   "url": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-12-13-2026",
+   "canonical_url": "https://pelicans.com/news/pelicans-vs-kings-injury-report-game-preview-12-13-2026",
+   "title": "Pelicans vs. Kings: Injury Report, Game Preview 12/13/2026",
+   "author": "Pelicans.com",
+   "published_utc": "2026-12-13T00:12:27Z",
+   "tags": [],
+   "summary": "The Pelicans visit the Sacramento Kings at the Golden 1 Center on Sunday at 8:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+   "facts": [
+    "The Pelicans visit the Sacramento Kings at the Golden 1 Center on Sunday at 8:00 pm CT.",
+    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+    "Get the latest Pelicans-Kings injury report, team news, tune in details, and gameday information: PELICANS VS KINGS INJURY UPDATE PELICANS INJURY REPORT Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assign…",
+    "OUT (G League two-way) Julian Reese OUT (G League two-way) Bennedict Mathurin QUESTIONABLE (left plantar fasciitis) Karlo Matkovic QUESTIONABLE (left Achilles tendinitis) KINGS INJURY REPORT Ben Simmons OUT (right Achill…",
+    "NEW ORLEANS PELICANS (7-18) Previous Game Lineup: December 10 loss at Brooklyn Nets Trey Murphy III, Zion Williamson, Yves Missi, Herb Jones, Jeremiah Fears PELICANS VS KINGS HOW TO WATCH & LISTEN Where to Watch Kings vs…",
+    "Pelicans | Game Time, TV Channel, Radio & Location 📅 Game Time: Sunday, Dec. 13 at 8:00 pm CT🏟️ Location: Golden 1 Center in Sacramento, CA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Kings TV: NBCSCA/PCK-SAC📻 K…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "injury",
+   "key": "https://www.nba.com/mavs/news/dusty-may-irving-intends-to-play-through-thumb-fracture",
+   "url": "https://www.nba.com/mavs/news/dusty-may-irving-intends-to-play-through-thumb-fracture",
+   "canonical_url": "https://mavs.com/mavs/news/dusty-may-irving-intends-to-play-through-thumb-fracture",
+   "title": "Dusty May: Irving intends to play through thumb fracture",
+   "author": "Eddie Sefko",
+   "published_utc": "2026-12-12T21:56:47Z",
+   "tags": [],
+   "summary": "For any fearless NBA finisher around the rim, there often is a price to be paid.",
+   "facts": [
+    "The Mavericks’ point guard who is widely considered one of the best finishers in basketball history suffered a fracture to his left thumb against Portland on Thursday and is being listed as day-to-day heading into Monday…",
+    "The game plan is to allow Irving to play through the injury, which is on his non-shooting hand, although he is adept at utilizing both hands for shots around the rim.",
+    "The injury will not require surgery.",
+    "He has been fitted for a splint to wear until the injury heals.",
+    "He’s averaging 20.2 points and 5 assists per game, although his shooting (42.5 percent, 32.7 from three-point land) has lagged behind his career norm (47.3 and 39.2).",
+    "The Mavericks are 12-7 in games Irving has played and 1-3 without him.",
+    "Irving is no stranger to playing through injuries.",
+    "One of his teammates, Caleb Martin, went through a similar injury earlier this season, although his was on his shooting hand."
+   ],
+   "quotes": [
+    "I don’t think he would play if he didn’t feel like he could perform well and do what he does,",
+    "(We’re) very confident that he’ll continue to play the way he’s played all season.",
+    "You just have to be a little bit more mindful of how it (the ball) is in your hands,",
+    "But sometimes it helps not focusing as much on making or missing or overthinking shooting. You don’t have as much expectations shooting the ball. You’re just looking for good attempts and letting it c…"
+   ]
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-philadelphia-76ers-game-preview-injury-report-20261212",
+   "url": "https://www.nba.com/magic/news/orlando-magic-philadelphia-76ers-game-preview-injury-report-20261212",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-philadelphia-76ers-game-preview-injury-report-20261212",
+   "title": "Orlando Magic at Philadelphia 76ers: Game Preview",
+   "author": "Dan Savage",
+   "published_utc": "2026-12-12T21:20:04Z",
+   "tags": [
+    "Game Day",
+    "Game Preview",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "PHILADELPHIA – The Orlando Magic have won four straight outings on the road, but are still struggling to find wins on their home floor.",
+   "facts": [
+    "The Magic (11-11) will attempt to notch their fifth straight road triumph when they visit the owners of the best record in the Eastern Conference, the Philadelphia 76ers (18-7), on Saturday at 7:30 p.m.",
+    "In the Magic’s wins this season, they’ve averaged 14.9 turnovers, while they’re giving it up 17.2 times in defeats.",
+    "Their 12.2 turnovers per outing are the fewest in the NBA.",
+    "Maxey leads the 76ers in scoring, putting up 24.5 points per game.",
+    "His 587 total points rank third in the East.",
+    "For Philadelphia, Brown (left hamstring injury management), Ariel Hukporti (right Achilles tendon rupture / tear) and Dean Wade (left hamstring injury) are out.",
+    "Fourteen of the 76ers' first 25 games have been considered clutch contests.",
+    "Philadelphia is 13-1 in those matchups."
+   ],
+   "quotes": [
+    "Everybody is extremely locked in with what we’re trying to do,",
+    "Not only tonight, but what we’re building towards. We’re coming off a loss in a close game (against the Chicago Bulls) that we had a chance to win. Everybody is motivated to turn the page and get it r…",
+    "(The possession battle) is important every night,",
+    "I think that’s been the new trend of the NBA over the last couple of years. Turning teams over (and) offensive rebounding. Our double-big lineup is giving us a chance to earn possessions and keep othe…"
+   ]
+  },
+  {
+   "source": "MIA 公式（nba.com）",
+   "team": "MIA",
+   "team_ja": "ヒート",
+   "team_id": 1610612748,
+   "kind": "feature",
+   "key": "https://www.nba.com/heat/news/giannis-antetokounmpo-named-to-nba-cup-all-tournament-team",
+   "url": "https://www.nba.com/heat/news/giannis-antetokounmpo-named-to-nba-cup-all-tournament-team",
+   "canonical_url": "https://heat.com/news/giannis-antetokounmpo-named-to-nba-cup-all-tournament-team",
+   "title": "GIANNIS ANTETOKOUNMPO NAMED TO NBA CUP ALL-TOURNAMENT TEAM",
+   "author": "Miami HEAT",
+   "published_utc": "2026-12-12T20:15:48Z",
+   "tags": [
+    "Trending"
+   ],
+   "summary": "The NBA announced today that Miami HEAT forward Giannis Antetokounmpo was named to the 2026 NBA Cup All-Tournament Team. He now becomes the only player to be selected three times, having previously earned the honor in 2023 and 2024, while also being named the 2024 NBA Cup Tournament MVP after capturing the title.",
+   "facts": [
+    "The NBA announced today that Miami HEAT forward Giannis Antetokounmpo was named to the 2026 NBA Cup All-Tournament Team.",
+    "He now becomes the only player to be selected three times, having previously earned the honor in 2023 and 2024, while also being named the 2024 NBA Cup Tournament MVP after capturing the title.",
+    "Antetokounmpo helped lead Miami to a 3-1 Cup record after averaging 30.5 points, 16.0 rebounds, 4.8 assists and a total +40 plus/minus while shooting 64.5 percent from the field.",
+    "In the first Cup game against Indiana on October 30, Antetokounmpo posted a 31-point, 18-rebound, 10-assist triple double, marking his second of the season and the 58th of his career.",
+    "On November 13 against Cleveland, he paired with Bam Adebayo to each score 37 points, becoming just the second pair of HEAT teammates in franchise history to each record at least 37 points in the same game.",
+    "He then posted a 32-point, 14-rebound double-double at Philadelphia on November 25 while also recording four assists, two steals and a block.",
+    "In his final Cup game on November 27 at New York, he scored 22 points and grabbed a career-high 23 rebounds, becoming just the fourth player in HEAT history to record at least each of those totals in game."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/press-release-20261212-jayson-tatum-named-to-emirates-nba-cup-2026-all-tournament-team",
+   "url": "https://www.nba.com/celtics/news/press-release-20261212-jayson-tatum-named-to-emirates-nba-cup-2026-all-tournament-team",
+   "canonical_url": "https://celtics.com/news/press-release-20261212-jayson-tatum-named-to-emirates-nba-cup-2026-all-tournament-team",
+   "title": "Jayson Tatum Named to Emirates NBA Cup 2026 All-Tournament Team",
+   "author": "Boston Celtics",
+   "published_utc": "2026-12-12T20:05:17Z",
+   "tags": [
+    "nba cup",
+    "Press Release",
+    "Regular Season"
+   ],
+   "summary": "BOSTON – The NBA announced today that Boston Celtics forward Jayson Tatum has been named to the Emirates NBA Cup 2026 All-Tournament Team for his performances in Group Play and the Knockout Rounds.",
+   "facts": [
+    "BOSTON – The NBA announced today that Boston Celtics forward Jayson Tatum has been named to the Emirates NBA Cup 2026 All-Tournament Team for his performances in Group Play and the Knockout Rounds.",
+    "In seven NBA Cup games, he averaged 27.9 points (45.4 FG%, 41.7 3FG%, 79.2 FT%), 9.1 rebounds, 6.4 assists, and 1.1 steals in 36.1 minutes per game as the Celtics went 6-1.",
+    "The 28-year-old scored at least 20 points in six of his seven NBA Cup games, topped 30 points three times, and recorded two double-doubles.",
+    "Tatum joined LeBron James (2023), Giannis Antetokounmpo (2024), and Jalen Brunson (2025) as tournament MVPs.",
+    "In Boston’s Group Play victory at Charlotte on Nov. 6, Tatum recorded a game-high 34 points (9-16 FG, 5-8 3FG, 11-11 FT) to go with eight rebounds, nine assists, one steal, and one block in 29 minutes.",
+    "He scored 18 points in the opening quarter, tying his career high for a first quarter.",
+    "Tatum’s highest-scoring game of the season came in Group Play at Washington on Nov. 24 when he recorded a game-high 41 points (13-25 FG, 6-15 3FG, 9-14 FT), six rebounds, eight assists, one steal, and two blocks in 37 mi…",
+    "Tatum scored 28 of his 41 points in the first half, including 17 in the second quarter, marking his highest-scoring road performance since Dec. 21, 2024."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "POR 公式（nba.com）",
+   "team": "POR",
+   "team_ja": "トレイルブレイザーズ",
+   "team_id": 1610612757,
+   "kind": "feature",
+   "key": "https://www.nba.com/blazers/news/deni-avdija-named-to-emirates-nba-cup-2026-all-tournament-team",
+   "url": "https://www.nba.com/blazers/news/deni-avdija-named-to-emirates-nba-cup-2026-all-tournament-team",
+   "canonical_url": "https://blazers.com/news/deni-avdija-named-to-emirates-nba-cup-2026-all-tournament-team",
+   "title": "Deni Avdija Named To Emirates NBA Cup 2026 All-Tournament Team",
+   "author": "Portland Trail Blazers",
+   "published_utc": "2026-12-12T19:59:35Z",
+   "tags": [
+    "Deni Avdija",
+    "StartingFive"
+   ],
+   "summary": "PORTLAND, Ore. (Dec. 12, 2026) – Portland Trail Blazers forward Deni Avdija has been named to the Emirates NBA Cup 2026 All-Tournament Team, the NBA announced today.",
+   "facts": [
+    "PORTLAND, Ore. (Dec. 12, 2026) – Portland Trail Blazers forward Deni Avdija has been named to the Emirates NBA Cup 2026 All-Tournament Team, the NBA announced today.",
+    "Helping lead Portland to its first appearance in the Knockout Rounds in the event’s history, Avdija averaged 27.6 points (52.9 FG%, 43.3 3PT%), 8.6 rebounds, 6.8 assists and 1.2 steals across five NBA Cup games.",
+    "An All-Star candidate this season coming off last season’s first-time selection, Avdija is averaging team highs in points (24.0) and assists (6.0) for Portland, while also on pace for a career-high average in rebounds (7…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/cooper-flagg-named-to-nba-cup-all-tournament-team",
+   "url": "https://www.nba.com/mavs/news/cooper-flagg-named-to-nba-cup-all-tournament-team",
+   "canonical_url": "https://mavs.com/mavs/news/cooper-flagg-named-to-nba-cup-all-tournament-team",
+   "title": "Cooper Flagg Named to NBA Cup All-Tournament Team",
+   "author": "Dallas Mavericks",
+   "published_utc": "2026-12-12T19:51:27Z",
+   "tags": [
+    "Cooper Flagg"
+   ],
+   "summary": "DALLAS (Dec. 12, 2026) – The NBA announced today that Mavericks forward/guard Cooper Flagg has been named to the NBA Cup 2026 All-Tournament Team. He becomes the first player in franchise history to receive the honor.",
+   "facts": [
+    "DALLAS (Dec. 12, 2026) – The NBA announced today that Mavericks forward/guard Cooper Flagg has been named to the NBA Cup 2026 All-Tournament Team.",
+    "Flagg led Dallas to a 4-0 record in NBA Cup Group Play before losing to the eventual NBA Cup runner-up San Antonio Spurs in the Knockout Rounds.",
+    "In five NBA Cup games, he averaged 30.0 points (.519 FG%, .860 FT%), 7.8 rebounds, 8.2 assists, 2.0 steals and 1.4 blocks per game.",
+    "He was the only player to average at least 30.0 points and 2.0 steals per game in NBA Cup play.",
+    "For the season, Flagg is averaging 25.2 points (.476 FG%, .869 FT%), 6.5 rebounds, 7.0 assists, 2.1 steals and 0.9 blocks in 22 games (all starts).",
+    "He is the only player across the entire NBA to post those averages in 2026-27.",
+    "Flagg would join Michael Jordan, LeBron James, Larry Bird, Rick Barry, James Harden and Russell Westbrook as the only players in NBA history to average at least 25.0 points, 6.0 rebounds, 6.0 assists and 2.0 steals per g…",
+    "If he were to finish the year averaging at least 1.0 block, Flagg would become the first player in league history to average at least 25-6-6-2-1 for a season."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-face-jazz-on-saturday",
+   "url": "https://www.nba.com/nuggets/news/nuggets-face-jazz-on-saturday",
+   "canonical_url": "https://nuggets.com/news/nuggets-face-jazz-on-saturday",
+   "title": "Nuggets face Jazz on Saturday",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-12T17:31:00Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets face the Utah Jazz for the second time this season.",
+   "facts": [
+    "INJURY REPORT Denver: DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Assignment) Spencer Jones — OUT (Left Thumb Sprain) Cam Whitmore — OUT (G League Two-Way Assignment) Utah: Jonas Aidoo — OUT…",
+    "They're coming off a 142-117 loss to the Golden State Warriors.",
+    "Utah is 7-18 to start the year; however, they've won four of their last five games behind exceptional play from Keyonte George, who is averaging 23.4 points on 50.7 percent shooting from the field, 44.1 percent from thre…",
+    "One-time All-Star Lauri Markkanen also recently returned from injury and dropped 24 points on 7-of-14 overall shooting and 3-of-7 from distance versus the Los Angeles Lakers.",
+    "Denver, meanwhile, is 12-10 this season and has lost four of its last five games.",
+    "TUNE-IN: Saturday, December 12, 7:30 p.m.",
+    "MT; Altitude TV; Altitude+; Altitude Sports Radio 92.5 FM"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/preview-pacers-pistons-261213",
+   "url": "https://www.nba.com/pacers/news/preview-pacers-pistons-261213",
+   "canonical_url": "https://pacers.com/news/preview-pacers-pistons-261213",
+   "title": "Game Preview: Pacers vs Pistons",
+   "author": "Madie Chandler-Donahue",
+   "published_utc": "2026-12-12T16:12:15Z",
+   "tags": [
+    "2026-27 Game Preview"
+   ],
+   "summary": "Sunday, Dec. 13 at 5:00 PM ET at Gainbridge Fieldhouse",
+   "facts": [
+    "Sunday, Dec. 13 at 5:00 PM ET at Gainbridge Fieldhouse Game Preview The Indiana Pacers (9-15) will clash with the Detroit Pistons (15-8) for the first time this season as the two teams match up in Gainbridge Fieldhouse o…",
+    "A shorthanded Detroit team defeated the Philadelphia 76ers on Wednesday, 110-93, and seeks to build a winning streak on Sunday.",
+    "Two starters remain sidelined with injuries, but Detroit hasn’t slowed down.",
+    "The Pistons are 5-2 in that time.",
+    "He sustained a hamstring injury then, and sprained an ankle during his rehab that set him back further.",
+    "Duren has missed 21 games, but has moved into day-to-day territory for Detroit.",
+    "He is set to return as soon as Sunday against the Pacers.",
+    "Robinson averages nearly 16 points per game while shooting the deep ball at a 39 percent clip, and is Detroit’s second-leading scorer behind Cunningham."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "injury",
+   "key": "https://www.nba.com/sixers/news/sixers-vs-magic-specter-edition-game-preview-injury-report-and-how-to-watch-12-12-2026",
+   "url": "https://www.nba.com/sixers/news/sixers-vs-magic-specter-edition-game-preview-injury-report-and-how-to-watch-12-12-2026",
+   "canonical_url": "https://sixers.com/news/sixers-vs-magic-specter-edition-game-preview-injury-report-and-how-to-watch-12-12-2026",
+   "title": "Sixers vs. Magic: Specter Edition Game Preview, Injury Report and How to Watch 12/12/2026",
+   "author": "Matt Murphy",
+   "published_utc": "2026-12-12T11:30:00Z",
+   "tags": [],
+   "summary": "Saturday night at Xfinity Mobile Arena will be a Specter Edition Night, powered by Bloom Energy, as the Philadelphia 76ers (18-7) welcome the Orlando Magic (11-11) at 7:30 p.m. ET. The two teams are also scheduled to meet Monday in Orlando.",
+   "facts": [
+    "Saturday night at Xfinity Mobile Arena will be a Specter Edition Night, powered by Bloom Energy, as the Philadelphia 76ers (18-7) welcome the Orlando Magic (11-11) at 7:30 p.m.",
+    "On Nov. 18 in Orlando, the Sixers rallied from a 17-point deficit for a 121-116 victory over the Magic without Tyrese Maxey, Jaylen Brown, Dean Wade or Dominick Barlow.",
+    "Philadelphia trailed by as many as 17 points in the first quarter, which Orlando won 40-27.",
+    "Orlando made a season-high 19 3-pointers in the loss, with five apiece from Jalen Suggs (18 points) and Desmond Bane (15 points).",
+    "Franz Wagner led the Magic with a game-high 27 points and 11 assists.",
+    "Joel Embiid (26 points), VJ Edgecombe (24 points) and LeBron James (22 points) each scored at least 20 points for Philadelphia.",
+    "Both teams are coming off home losses Thursday, with the Sixers falling 110-93 to Detroit and the Magic losing 106-101 to Chicago.",
+    "Following Saturday, the Sixers’ final Specter Edition game will be Thursday, Dec. 17, against Dallas at Xfinity Mobile Arena."
+   ],
+   "quotes": []
+  },
   {
    "source": "BOS 公式（nba.com）",
    "team": "BOS",
@@ -226,7 +508,7 @@
    "key": "https://www.nba.com/knicks/news/knicks-vs-hear-game-notes-december-12-2026",
    "url": "https://www.nba.com/knicks/news/knicks-vs-hear-game-notes-december-12-2026",
    "canonical_url": "https://knicks.com/news/knicks-vs-hear-game-notes-december-12-2026",
-   "title": "Knicks vs Hear Game Notes | December 12, 2026",
+   "title": "Knicks vs Heat Game Notes | December 12, 2026",
    "author": "nykcmulqueen",
    "published_utc": "2026-12-11T21:26:22Z",
    "tags": [
@@ -400,6 +682,30 @@
    "quotes": []
   },
   {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "feature",
+   "key": "https://www.nba.com/cavaliers/news/preview-gswcle-261212",
+   "url": "https://www.nba.com/cavaliers/news/preview-gswcle-261212",
+   "canonical_url": "https://cavs.com/news/preview-gswcle-261212",
+   "title": "Cavs vs Warriors | Rocket Game Preview",
+   "author": "Cavaliers",
+   "published_utc": "2026-12-11T17:02:40Z",
+   "tags": [
+    "2026-27 Season"
+   ],
+   "summary": "Cleveland comes home to host the Golden State Warriors in the first of two games between the two this season (Mar. 16 @ GSW). Tonight is the final celebration of the 2016 NBA Championship.",
+   "facts": [
+    "10th ANNIVERSARY CELEBRATION Cleveland comes home to host the Golden State Warriors in the first of two games between the two this season (Mar. 16 @ GSW).",
+    "Tonight is the final celebration of the 2016 NBA Championship.",
+    "Donovan Mitchell and James Harden each scored 20 while Evan Mobley returned to the lineup.",
+    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Meleek Thomas - Illness - QUESTIONABLE -Craig Porter Jr. - Illness - QUESTIONABLE -Nae'Qwan Tomlin - Back - OUT -Ernest Udeh Jr. - G-League (two-way) - OUT -Kh…"
+   ],
+   "quotes": []
+  },
+  {
    "source": "SAS 公式（nba.com）",
    "team": "SAS",
    "team_ja": "スパーズ",
@@ -513,6 +819,35 @@
     "To hear Nick Nurse’s postgame press conference and game highlights as called by Tom McGinnis, check out the 76ers Insiders podcast: SPOTIFY LINK | APPLE PODCASTS LINK LABARON PHILON JR. tied his season-high 10 points on …",
     "NEXT UP: The Philadelphia 76ers will host the Orlando Magic at Xfinity Mobile Arena on Saturday, Dec. 12.",
     "Tip-off is set for 7:30 p.m."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-lose-to-warriors-on-thursday",
+   "url": "https://www.nba.com/nuggets/news/nuggets-lose-to-warriors-on-thursday",
+   "canonical_url": "https://nuggets.com/news/nuggets-lose-to-warriors-on-thursday",
+   "title": "Nuggets lose to Warriors on Thursday",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-11T06:00:00Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets lost to the Golden State Warriors, 142-117, on Thursday. This was the most points the Nuggets have allowed in regulation this season. Denver is now 12-10, tenth-best in the Western Conference. They've lost four of their last five games.",
+   "facts": [
+    "The Denver Nuggets lost to the Golden State Warriors, 142-117, on Thursday.",
+    "Denver is now 12-10, tenth-best in the Western Conference.",
+    "In fact, three of the Warriors' five starters finished with 20 or more points (Yaxel Lendeborg, Brandin Podziemski, and Stephen Curry).",
+    "Golden State also shot 59.1 percent from the field and 50.0 percent from behind the arc.",
+    "Denver, meanwhile, made just 31.6 percent of their three-pointers.",
+    "The Nuggets also got out-rebounded, 46-28.",
+    "Julian Strawther had the strongest game of any Nugget, finishing with 17 points on 7-of-11 shooting and 3-of-6 from distance.",
+    "He helped Denver's reserves outscore Golden State's, 57-41."
    ],
    "quotes": []
   },
@@ -1230,180 +1565,6 @@
     "His 14 free throw makes in the last game mark a season-high."
    ],
    "quotes": []
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-trail-blazers-preview-dusty-may-extremely-impressed-with-portland",
-   "url": "https://www.nba.com/mavs/news/mavericks-trail-blazers-preview-dusty-may-extremely-impressed-with-portland",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-trail-blazers-preview-dusty-may-extremely-impressed-with-portland",
-   "title": "Mavericks-Blazers preview: Dusty May extremely impressed with Portland",
-   "author": "Dwain Price",
-   "published_utc": "2026-12-10T00:03:47Z",
-   "tags": [
-    "dallas mavericks",
-    "Daniel Gafford",
-    "nba",
-    "Zaccharie Risacher"
-   ],
-   "summary": "To say that Dallas Mavericks coach Dusty May is a fan of the Portland Trail Blazers and the way they play is a huge understatement.",
-   "facts": [
-    "Also for Portland, Camara is averaging 12.3 points, Henderson averages 11.7 points, and Clingan averages11.6 points and is second in the NBA in blocks (2.2), fourth in offensive rebounds (3.8) and tied for fifth in rebou…",
-    "Roll it all together, and the Blazers pose a major challenge for the Mavs when they face off on Thursday at 7 p.m. at American Airlines Center.",
-    "Lillard has a right calf injury and Holiday is suffering from left shoulder soreness.",
-    "The Blazers have been one of the surprise teams in the NBA this season and are fifth in the Western Conference with a 15-8 record.",
-    "They also own an 8-4 road record and have won five of their last seven games.",
-    "In addition, during a three-day span last month Portland emerged victorious in Philadelphia (128-111), then went home and defeated the San Antonio Spurs, 116-111, behind 33 points, 12 rebounds and seven assists from Avdi…",
-    "That game was tied at 108 until the Spurs used a game-ending 21-14 run to claim the victory which gave them a 3-0 series lead over the Mavs this season.",
-    "Overall, the Mavs have a 7-5 record at home and last played at AAC, when they lost to the Spurs."
-   ],
-   "quotes": [
-    "They play with good pace, they’re athletic, they’re on the glass (and) they’re relentless,",
-    "And their wings and guards, they go with purpose and conviction almost every shot, so they generate second looks. And then Deni is having an All-Star type of season.",
-    "Dame, when he’s healthy, is back to being the Dame of old,",
-    "Jrue Holiday looks like he’s in the prime of his career again. And then they have just those guys that are the point of attack defenders with Camara and Cissoko."
-   ]
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-hit-the-road-to-face-lakers",
-   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-hit-the-road-to-face-lakers",
-   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-hit-the-road-to-face-lakers",
-   "title": "Preview: Utah Jazz Hit the Road to Face Lakers",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-09T22:07:33Z",
-   "tags": [
-    "Ace Bailey",
-    "Josh Okogie",
-    "Jusuf Nurkić",
-    "Utah Jazz"
-   ],
-   "summary": "The Utah Jazz have gotten familiar with several of their opponents to begin the 2026-27 season.",
-   "facts": [
-    "The Utah Jazz have gotten familiar with several of their opponents to begin the 2026-27 season.",
-    "Utah is coming off an impressive 136-109 home win over the Milwaukee Bucks on Sunday, a game that represented the team’s best offensive outing of the season and more strong play on the defensive end.",
-    "Los Angeles (18-5) has continued to hang around the top of the Western Conference, fueled by a dominant offense (third in the league) and growth on the defensive end (10th in defensive rating).",
-    "After an extended absence, Austin Reaves (23.9 points, 4.5 assists per game) is back to help Luka Dončić (35.9 points, 7.9 assists per game), providing the Lakers with a dynamic one-two punch on offense.",
-    "The Lakers won two of the first three meetings between the teams this season, including a 109-94 home win back on Nov. 23.",
-    "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Kobe Bufkin (G League - Two-Way), Josh Green (Right Ankle; Sprain), Harrison Ingram (G League - Two-Way), Jaren Jackson (Right Knee; MCL Tear), Svi Mykhailiuk (…",
-    "After the Slovenian star poured in 52 points in the first matchup back in October, he has been relatively held in check against the Jazz, shooting 18-of-52 across the last two games in the season series.",
-    "Dončić also committed 13 turnovers across those two matchups as the Jazz routinely provided different looks defensively."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "injury",
-   "key": "https://www.nba.com/pelicans/news/pelicans-vs-nets-injury-report-game-preview-12-10-2026",
-   "url": "https://www.nba.com/pelicans/news/pelicans-vs-nets-injury-report-game-preview-12-10-2026",
-   "canonical_url": "https://pelicans.com/news/pelicans-vs-nets-injury-report-game-preview-12-10-2026",
-   "title": "Pelicans vs. Nets: Injury Report, Game Preview 12/10/2026",
-   "author": "Pelicans.com",
-   "published_utc": "2026-12-09T22:02:10Z",
-   "tags": [],
-   "summary": "The Pelicans visit the Brooklyn Nets at the Barclays Center on Thursday at 6:30 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-   "facts": [
-    "The Pelicans visit the Brooklyn Nets at the Barclays Center on Thursday at 6:30 pm CT.",
-    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-    "Get the latest Pelicans-Nets injury report, team news, tune in details, and gameday information: PELICANS VS NETS INJURY UPDATE PELICANS INJURY REPORT Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assignme…",
-    "OUT (G League two-way) Julian Reese OUT (G League two-way) Bennedict Mathurin QUESTIONABLE (left plantar fasciitis) DeAndre Jordan QUESTIONABLE (Illness) Karlo Matkovic QUESTIONABLE (left Achilles soreness) NETS INJURY R…",
-    "NEW ORLEANS PELICANS (7-17) Previous Game Lineup: December 7 loss vs.",
-    "Nets Game Time, TV Channel, Radio & Location 📅 Game Time: Thursday, Dec. 10 at 6:30 pm CT🏟️ Location: Barclays Center in Brooklyn, NY🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Nets TV: YES / DAZN📻 Nets Radio: …"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CLE 公式（nba.com）",
-   "team": "CLE",
-   "team_ja": "キャバリアーズ",
-   "team_id": 1610612739,
-   "kind": "feature",
-   "key": "https://www.nba.com/cavaliers/news/preview-clemia-261210",
-   "url": "https://www.nba.com/cavaliers/news/preview-clemia-261210",
-   "canonical_url": "https://cavs.com/news/preview-clemia-261210",
-   "title": "Cavs at Heat | Rocket Game Preview",
-   "author": "Cavaliers",
-   "published_utc": "2026-12-09T21:13:14Z",
-   "tags": [
-    "2026-27 Season"
-   ],
-   "summary": "The Cavs are back in Florida to take on the Miami Heat tonight after playing there in mid-November. Miami fell by 28 to the Pacers on Monday night.",
-   "facts": [
-    "Miami fell by 28 to the Pacers on Monday night.",
-    "Donovan Mitchell scored 31 and Peyton Watson scored 18 in the loss.",
-    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Evan Mobley - Toe - PROBABLE -Meleek Thomas - Illness - QUESTIONABLE -Nae'Qwan Tomlin - Back - OUT -Craig Porter Jr. - Illness - OUT -Khalifa Diop - G-League (…",
-    "UP NEXT Cleveland comes home on Saturday night to take on the Warriors in the final 10th Anniversary Championship Celebration game."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261210",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261210",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261210",
-   "title": "Game Preview: Warriors vs. Denver Nuggets - 12/10/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-09T19:55:00Z",
-   "tags": [],
-   "summary": "WARRIORS HOST NUGGETS ON THURSDAY Stephen Curry is slated to play his first home game since his return from injury when the Warriors host the Denver Nuggets at Chase Center on Thursday. The Warriors earned their first win of the season against the Nuggets and will face them again at Chase Center on Christmas Day. Denver is led by 3-time MVP Nikola Jokic, who is closing in on the league’s all-time …",
-   "facts": [
-    "WARRIORS HOST NUGGETS ON THURSDAY Stephen Curry is slated to play his first home game since his return from injury when the Warriors host the Denver Nuggets at Chase Center on Thursday.",
-    "Denver is led by 3-time MVP Nikola Jokic, who is closing in on the league’s all-time triple-double record.",
-    "The first 10,000 fans in attendance for Thursday's game will receive a Stephen Curry 3-point record bobblehead.",
-    "LAST TIME OUT Stephen Curry made a statement in his return to the court, leading the Golden State Warriors to break their six-game road losing streak and defeat the New Orleans Pelicans 120-119 on Monday night at Smoothi…",
-    "The 18-year veteran ignited for 47 points and made nine of the team's 14 triples.",
-    "This marks Curry’s NBA-record 50th time recording nine or more 3-pointers in his career, becoming the first in league history to do so, while the second closest person is Damian Lillard with 14.",
-    "Golden State out-rebounded New Orleans 63-39, led by Draymond Green recording 10 and Brandin Podziemski with a season-high nine boards. »Full Story INJURY & ROSTER NOTES GSW: TBD.",
-    "Team Notes CURRY'S STATEMENT RETURN: 47 POINTS, NINE THREES IN NEW ORLEANS Gary Payton II calls him Superman."
-   ],
-   "quotes": [
-    "How does it feel when Superman comes back and saves the city?"
-   ]
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/preview-pacers-wizards-261209",
-   "url": "https://www.nba.com/pacers/news/preview-pacers-wizards-261209",
-   "canonical_url": "https://pacers.com/news/preview-pacers-wizards-261209",
-   "title": "Game Preview: Pacers at Wizards",
-   "author": "Madie Chandler-Donahue",
-   "published_utc": "2026-12-09T18:01:00Z",
-   "tags": [
-    "2026-27 Game Preview"
-   ],
-   "summary": "Thursday, Dec. 10 at 7:00 PM ET at Capital One Arena",
-   "facts": [
-    "Thursday, Dec. 10 at 7:00 PM ET at Capital One Arena Game Preview The Indiana Pacers (9-14) are on a three-game winning streak and travel to Washington D.C. on Thursday for a rematch with the Wizards (8-15).",
-    "The Blue and Gold beat the Miami Heat at home on Monday, 138-110, behind 33 points from Tyrese Haliburton.",
-    "Monday’s matchup was Haliburton’s second contest back in the Indiana lineup after a hamstring strain, and marked just his first win at Gainbridge Fieldhouse since Game 6 of the 2025 NBA Finals.",
-    "His season-high 33 points came on just 15 shots, and he played only 21 minutes in the win as the Pacers continue to reintegrate him into the lineup.",
-    "Indiana’s offense has been the best in the league over these last three games, and its defense is top-15.",
-    "Expanded to the last five games, the Pacers’ offense is top-6 and their defense remains in the top-15.",
-    "After a 3-7 start to the season, the Blue and Gold is finding its groove.",
-    "Anthony Davis has been the Wizards go-to scorer this season at nearly 26 points per game, and leads the team in rebounding with just shy of 11 rebounds per game."
-   ],
-   "quotes": [
-    "The gravity that he has, like that's something that we missed [not] having him out there,",
-    "And then when he's also feeling good, I think for me, I'm just happy to see him out there having fun, enjoying himself."
-   ]
   }
  ]
 }
