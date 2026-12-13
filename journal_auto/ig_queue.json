@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:57:42+09:00",
+  "updated": "2026-12-13T09:32:40+09:00",
   "items": [
     {
       "id": "134",
@@ -48322,6 +48322,134 @@
       "ig_media_id": null,
       "error": null,
       "caption": "マーベリックス、アービングが左手の親指を骨折\n\n・①左手の親指を骨折(手術は不要)\n・②現地10日(木)のブレイザーズ戦で負傷\n・③day-to-dayで次戦14日のバックス戦は出場未定\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Mavs' Kyrie Irving has thumb fracture but won't need surgery」\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1424",
+      "slug": "1424-cedric-coward-25points-bucks",
+      "category": "NBA",
+      "date": "2026-12-13",
+      "headline": "セドリック・コワード、バックス戦で25得点",
+      "excerpt": "メンフィス・グリズリーズ(Memphis Grizzlies)のセドリック・コワード(Cedric Coward)は現地時間12月12日、ミルウォーキー・バックス(Milwaukee Bucks)戦に30分出場し、フィールドゴール17本中8本・3ポイント11本中6本・フリースロー3本中3本を沈めてリバウンド11・アシスト7を記録し、25得点を挙げた。同僚のキャム・スペンサー(Cam Spencer)と並んで両チーム通じてこの日の試合最多得点者となり、グリズリーズは136-103でバックスを下した。",
+      "points": [
+        "フィールドゴール17本中8本・3ポイント11本中6本",
+        "リバウンド11・アシスト7",
+        "グリズリーズが136-103で快勝"
+      ],
+      "source": "ESPN ボックススコア(Grizzlies vs. Bucks)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1424-cedric-coward-25points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Cedric Coward"
+      ],
+      "question": "コワードとスペンサー、この試合のMVPはどっち？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "CEDRIC COWARD",
+        "opponent": "vs. BUCKS",
+        "points": 25,
+        "stats": [
+          "11 REB",
+          "7 AST",
+          "8/17 FG",
+          "6/11 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1424-1.jpg",
+        "https://sixten.jp/assets/ig/1424-2.jpg",
+        "https://sixten.jp/assets/ig/1424-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-13T09:29:15+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "セドリック・コワード、バックス戦で25得点\n\n・フィールドゴール17本中8本・3ポイント11本中6本\n・リバウンド11・アシスト7\n・グリズリーズが136-103で快勝\n\n💬 コワードとスペンサー、この試合のMVPはどっち？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Grizzlies vs. Bucks)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1425",
+      "slug": "1425-cam-spencer-25points-bucks",
+      "category": "NBA",
+      "date": "2026-12-13",
+      "headline": "キャム・スペンサー、バックス戦で25得点8アシスト",
+      "excerpt": "メンフィス・グリズリーズ(Memphis Grizzlies)のキャム・スペンサー(Cam Spencer)は現地時間12月12日、ミルウォーキー・バックス(Milwaukee Bucks)戦に29分出場し、フィールドゴール16本中10本・3ポイント7本中5本を沈めてアシスト8・スティール2を記録し、25得点を挙げた。同僚のセドリック・コワード(Cedric Coward)と並んで両チーム通じてこの日の試合最多得点者となり、グリズリーズは136-103でバックスを下した。",
+      "points": [
+        "フィールドゴール16本中10本・3ポイント7本中5本",
+        "アシスト8・スティール2",
+        "グリズリーズが136-103で快勝"
+      ],
+      "source": "ESPN ボックススコア(Grizzlies vs. Bucks)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1425-cam-spencer-25points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Cam Spencer"
+      ],
+      "question": "コワードとスペンサー、この試合のMVPはどっち？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "CAM SPENCER",
+        "opponent": "vs. BUCKS",
+        "points": 25,
+        "stats": [
+          "8 AST",
+          "3 REB",
+          "2 STL",
+          "10/16 FG",
+          "5/7 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1425-1.jpg",
+        "https://sixten.jp/assets/ig/1425-2.jpg",
+        "https://sixten.jp/assets/ig/1425-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-13T09:29:21+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "キャム・スペンサー、バックス戦で25得点8アシスト\n\n・フィールドゴール16本中10本・3ポイント7本中5本\n・アシスト8・スティール2\n・グリズリーズが136-103で快勝\n\n💬 コワードとスペンサー、この試合のMVPはどっち？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Grizzlies vs. Bucks)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1426",
+      "slug": "1426-tobias-harris-spurs-season-debut",
+      "category": "NBA",
+      "date": "2026-12-13",
+      "headline": "トビアス・ハリス、クリッパーズ戦でスパーズ加入後初出場へ",
+      "excerpt": "サンアントニオ・スパーズ(San Antonio Spurs)のトビアス・ハリス(Tobias Harris)は、現地時間12月13日のロサンゼルス・クリッパーズ(LA Clippers)戦でスパーズ加入後初めてコートに立つ見通しだと、ESPNが関係者の話として12日(現地時間)に伝えた。ハリスはトレーニングキャンプ中に左ふくらはぎを負傷し、開幕から約2カ月間欠場していた。スパーズは直近1週間でデアーロン・フォックス(ハムストリング)とケルドン・ジョンソン(ハムストリング)を負傷で欠き、ディラン・ハーパーもNBAカップ決勝を右足首の捻挫を抱えてプレーしており、ハリスの復帰はチームにとって厳しいタイミングでの戦力追加となる。",
+      "points": [
+        "左ふくらはぎ負傷で開幕から約2カ月欠場",
+        "フォックス・ジョンソンがハムストリングで離脱中",
+        "7月に2年3100万ドルでピストンズから加入"
+      ],
+      "source": "ESPN「Sources: Veteran F Harris set to make season debut Sunday for depleted Spurs」",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1426-tobias-harris-spurs-season-debut.html",
+      "hero_path": "",
+      "subject": [
+        "Tobias Harris"
+      ],
+      "question": "ハリスの復帰、スパーズの浮沈を左右する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": null,
+      "images": [
+        "https://sixten.jp/assets/ig/1426-1.jpg",
+        "https://sixten.jp/assets/ig/1426-2.jpg",
+        "https://sixten.jp/assets/ig/1426-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-13T09:32:36+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "トビアス・ハリス、クリッパーズ戦でスパーズ加入後初出場へ\n\n・左ふくらはぎ負傷で開幕から約2カ月欠場\n・フォックス・ジョンソンがハムストリングで離脱中\n・7月に2年3100万ドルでピストンズから加入\n\n💬 ハリスの復帰、スパーズの浮沈を左右する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Sources: Veteran F Harris set to make season debut Sunday for depleted Spurs」\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
