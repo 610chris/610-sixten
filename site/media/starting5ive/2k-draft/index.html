@@ -78,6 +78,35 @@
       <h1 id="s5d-setup-h" class="s5d-title">2K<em>ドラフト</em></h1>
       <p class="s5d-lead">STARTING 5IVE の 2K コラボ動画と同じルールで、友達とドラフト。1台のスマホを順番に回して使います。</p>
 
+      <!-- ルール（最初の画面で見えるよう参加人数の上に置く 2026-12-13） -->
+      <div class="s5d-rules s5d-rules-top" id="s5d-rules" aria-labelledby="s5d-rules-h">
+        <h2 id="s5d-rules-h" class="s5d-h2"><span>RULES</span>ルール</h2>
+        <p>STARTING 5IVE の動画「<a href="https://www.youtube.com/watch?v=hCmE5kDbHHM" target="_blank" rel="noopener">最強のNBA選手たちをドラフト！それぞれの夢のチームを作って勝負だ！！【2K26②】</a>」と同じルールです。</p>
+        <ul class="s5d-rulelist">
+          <li>1人<b>7人</b>の選手を指名して、自分のチームを作る</li>
+          <li>持ち点は1人<b>26点</b>。選手の点数は 2K のオーバーオール（OVR）で決まる</li>
+          <li>指名は<b>スネーク方式</b>（1巡目が 1→2→3→4 なら、2巡目は 4→3→2→1）</li>
+          <li>先に指名された選手は取れない</li>
+          <li>点は使い切らなくてOK（余ってもいい）</li>
+        </ul>
+        <table class="s5d-table">
+          <caption>OVR と点数</caption>
+          <thead><tr><th>OVR</th><th>点</th></tr></thead>
+          <tbody>
+            <tr><td>95以上</td><td>6点</td></tr>
+            <tr><td>90〜94</td><td>5点</td></tr>
+            <tr><td>85〜89</td><td>4点</td></tr>
+            <tr><td>80〜84</td><td>3点</td></tr>
+            <tr><td>70〜79</td><td>2点</td></tr>
+            <tr><td>60〜69</td><td>1点</td></tr>
+          </tbody>
+        </table>
+        <p class="s5d-small">OVR60未満の選手は動画の点数表に無いため、リストに入れていません。指名順は動画ではじゃんけん、このサイトではランダム抽選です。残りの枠を埋められなくなる指名を押せなくしているのは、このサイト独自の安全装置です。</p>
+        <p class="s5d-small s5d-src">レーティングの出典: <a href="https://www.nba2kapi.com/" target="_blank" rel="noopener">nba2kapi.com</a>（元データ: <a href="https://www.2kratings.com/" target="_blank" rel="noopener">2kratings.com</a>）・NBA 2K27 の現役選手。<br>データ更新日時: <span id="s5d-updated">—</span>（毎日自動で確認し、変化があった時だけ更新）</p>
+        <p class="s5d-small">このページは NBA・2K とは関係のないファンサイトの企画です。</p>
+      </div>
+
+
       <h2 class="s5d-h2"><span>STEP 1</span>参加人数</h2>
       <div class="s5d-count" role="radiogroup" aria-label="参加人数">
         <button type="button" role="radio" data-n="2" aria-checked="false"><b>2</b>人</button>
@@ -165,35 +194,6 @@
     </div>
   </section>
 
-  <!-- ルール（全画面共通） -->
-  <section class="s5d-rules" id="s5d-rules" aria-labelledby="s5d-rules-h">
-    <div class="wrap s5d-narrow">
-      <h2 id="s5d-rules-h" class="s5d-h2"><span>RULES</span>ルール</h2>
-      <p>STARTING 5IVE の動画「<a href="https://www.youtube.com/watch?v=hCmE5kDbHHM" target="_blank" rel="noopener">最強のNBA選手たちをドラフト！それぞれの夢のチームを作って勝負だ！！【2K26②】</a>」と同じルールです。</p>
-      <ul class="s5d-rulelist">
-        <li>1人<b>7人</b>の選手を指名して、自分のチームを作る</li>
-        <li>持ち点は1人<b>26点</b>。選手の点数は 2K のオーバーオール（OVR）で決まる</li>
-        <li>指名は<b>スネーク方式</b>（1巡目が 1→2→3→4 なら、2巡目は 4→3→2→1）</li>
-        <li>先に指名された選手は取れない</li>
-        <li>点は使い切らなくてOK（余ってもいい）</li>
-      </ul>
-      <table class="s5d-table">
-        <caption>OVR と点数</caption>
-        <thead><tr><th>OVR</th><th>点</th></tr></thead>
-        <tbody>
-          <tr><td>95以上</td><td>6点</td></tr>
-          <tr><td>90〜94</td><td>5点</td></tr>
-          <tr><td>85〜89</td><td>4点</td></tr>
-          <tr><td>80〜84</td><td>3点</td></tr>
-          <tr><td>70〜79</td><td>2点</td></tr>
-          <tr><td>60〜69</td><td>1点</td></tr>
-        </tbody>
-      </table>
-      <p class="s5d-small">OVR60未満の選手は動画の点数表に無いため、リストに入れていません。指名順は動画ではじゃんけん、このサイトではランダム抽選です。残りの枠を埋められなくなる指名を押せなくしているのは、このサイト独自の安全装置です。</p>
-      <p class="s5d-small s5d-src">レーティングの出典: <a href="https://www.nba2kapi.com/" target="_blank" rel="noopener">nba2kapi.com</a>（元データ: <a href="https://www.2kratings.com/" target="_blank" rel="noopener">2kratings.com</a>）・NBA 2K27 の現役選手。<br>データ更新日時: <span id="s5d-updated">—</span>（毎日自動で確認し、変化があった時だけ更新）</p>
-      <p class="s5d-small">このページは NBA・2K とは関係のないファンサイトの企画です。</p>
-    </div>
-  </section>
 </main>
 
 <div class="s5d-sheet" id="s5d-sheet" hidden>
