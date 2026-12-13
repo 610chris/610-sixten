@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1430-donovan-mitchell-38points-warriors.html",
+    cat: "NBA",
+    title: "ドノバン・ミッチェル、ウォリアーズ戦で38得点 —— キャバリアーズは106-116で敗戦",
+    excerpt: "クリーブランド・キャバリアーズ(Cleveland Cavaliers)のドノバン・ミッチェル(Donovan Mitchell)は現地時間12月12日、本拠地でのゴールデンステート・ウォリアーズ(Golden State Warriors)戦に37分出場し、フィールドゴール25本中15本・3ポイント10本中6本を沈めて38得点を記録した。両チーム通じてこの日の試合最多得点者となったが、キャバリアーズは106-116でウォリアーズに敗れた。",
+    date: "2026.12.13",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1429-tyrese-maxey-29points-magic.html",
     cat: "NBA",
     title: "タイリース・マクシー、マジック戦で29得点 —— 76ersは100-118で完敗",
