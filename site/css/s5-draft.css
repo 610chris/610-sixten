@@ -221,7 +221,7 @@
 }
 
 /* 2026-12-13 ルールを参加人数の上（最初の画面）に移動 */
-.s5d-rules.s5d-rules-top { margin: 24px 0 8px; padding: 4px 16px 12px; border: 1px solid var(--ln); border-radius: 0; background: var(--bg1); }
+.s5d-rules.s5d-rules-top { margin: 24px 0 8px; padding: 8px 16px; border: 1px solid var(--ln); border-radius: 0; background: var(--bg1); }
 .s5d-rules.s5d-rules-top .s5d-h2 { margin-top: 12px; }
 
 /* v4（2026-12-13）参加人数 2〜8人 */
@@ -302,4 +302,137 @@
 @media (max-width: 767px) {
   .s5d-hype { font-size: 17px; }
   .s5d-sub > li { padding-left: 46px; }
+}
+
+/* ルールをタップで開閉（2026-12-13） */
+.s5d-rules-top > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; cursor: pointer; padding: 4px 0; -webkit-tap-highlight-color: transparent; }
+.s5d-rules-top > summary::-webkit-details-marker { display: none; }
+.s5d-rules.s5d-rules-top > summary .s5d-h2 { margin: 8px 0; }
+.s5d-rules-tap { flex: none; font-size: 13px; font-weight: 700; color: var(--t); white-space: nowrap; }
+.s5d-rules-tap::before { content: "タップで開く"; }
+.s5d-rules-tap::after { content: "▼"; display: inline-block; margin-left: 6px; font-size: 11px; transition: transform .2s; }
+.s5d-rules-top[open] .s5d-rules-tap::before { content: "閉じる"; }
+.s5d-rules-top[open] .s5d-rules-tap::after { transform: rotate(180deg); }
+.s5d-rules-top > summary:focus-visible { outline: 2px solid var(--t); outline-offset: 2px; }
+.s5d-rules-body { padding-bottom: 8px; }
+
+/* ---------- ④ 遊び方: タップで開閉＋図解（工程8・2026-12-13・#s5d-howto の中だけ） ---------- */
+.s5d-howto-d > summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; list-style: none; cursor: pointer; padding: 6px 0 4px; -webkit-tap-highlight-color: transparent; }
+.s5d-howto-d > summary::-webkit-details-marker { display: none; }
+.s5d-howto-d > summary:focus-visible { outline: 2px solid var(--t); outline-offset: 2px; }
+.s5d-howto-sumtx { display: block; flex: 1 1 240px; min-width: 0; }
+.s5d-howto-sumtx .s5d-eyebrow { display: block; margin-top: 16px; }
+.s5d-howto-name { margin-top: 6px; font-size: clamp(22px, 4.4vw, 32px); font-weight: 900; line-height: 1.4; }
+.s5d-howto-name em { font-style: normal; color: var(--g); }
+.s5d-howto-sub { display: block; margin-top: 6px; font-size: 13px; line-height: 1.7; color: var(--mut); }
+.s5d-howto-d[open] .s5d-rules-tap::before { content: "閉じる"; }
+.s5d-howto-d[open] .s5d-rules-tap::after { transform: rotate(180deg); }
+.s5d-howto-body { padding-top: 8px; }
+.s5d-howto-body > .s5d-howto-title { margin-top: 16px; font-size: clamp(24px, 5vw, 36px); }
+
+/* 図の共通 */
+.s5d-fig { display: block; width: 100%; height: auto; }
+.s5d-fig .ln, .s5d-ico .ln { fill: none; stroke: #d8d8d2; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.s5d-fig .hi, .s5d-ico .hi { fill: rgba(43, 179, 173, 0.25); stroke: var(--t); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.s5d-ico .bk { fill: none; stroke: var(--t); stroke-width: 1.6; stroke-linecap: round; }
+.s5d-fig .scr { fill: rgba(43, 179, 173, 0.12); stroke: none; }
+.s5d-fig .dash { fill: none; stroke: var(--t); stroke-width: 2.5; stroke-dasharray: 4 4; stroke-linecap: round; }
+.s5d-fig .sep { fill: none; stroke: rgba(255, 255, 255, 0.15); stroke-width: 1.5; stroke-dasharray: 3 4; }
+
+/* オフライン / オンライン */
+.s5d-mode { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.s5d-mode-c { margin: 0; padding: 12px 10px 12px; border: 1px solid var(--ln); border-radius: 14px; background: var(--bg2); min-width: 0; }
+.s5d-mode-c .s5d-fig { max-width: 220px; margin: 0 auto; }
+.s5d-mode-c figcaption { margin-top: 8px; font-size: 13px; line-height: 1.6; text-align: center; color: var(--mut); }
+.s5d-mode-c figcaption b { display: block; font-size: 16px; color: #fff; }
+.s5d-mode-c figcaption span { display: block; margin-top: 2px; color: #d8d8d2; }
+
+/* 準備するもの */
+.s5d-items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; padding: 0; list-style: none; }
+.s5d-items-on { grid-template-columns: repeat(3, 1fr); margin-top: 8px; }
+.s5d-items li { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 6px; border: 1px solid var(--ln); border-radius: 12px; background: var(--bg1); text-align: center; min-width: 0; }
+.s5d-items-on li { border-style: dashed; }
+.s5d-ico { width: 56px; height: 56px; margin-bottom: 4px; }
+.s5d-items b { font-size: 14px; line-height: 1.4; overflow-wrap: anywhere; }
+.s5d-items span { font-size: 12px; line-height: 1.5; color: var(--mut); }
+.s5d-items-h { margin-top: 16px; font-size: 13px; font-weight: 700; color: var(--g); }
+
+/* コントローラーのボタン位置 */
+.s5d-fig-h { margin-top: 24px; font-size: 17px; font-weight: 900; line-height: 1.5; }
+.s5d-pad { margin: 10px 0 0; }
+.s5d-pad > .s5d-fig { max-width: 480px; margin: 0 auto; }
+.s5d-pad .body { fill: #1d1f24; stroke: #d8d8d2; stroke-width: 2.5; stroke-linejoin: round; }
+.s5d-pad .on { fill: rgba(255, 196, 38, 0.3); stroke: var(--g); stroke-width: 2.5; }
+.s5d-pad .off { fill: #2a2c32; stroke: #5d5f66; stroke-width: 1.5; }
+.s5d-pad .offl { fill: none; stroke: #5d5f66; stroke-width: 3; stroke-linecap: round; }
+.s5d-pad .sym { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.s5d-pad .lead { fill: none; stroke: var(--g); stroke-width: 1.5; }
+.s5d-pad .lb { fill: #fff; font-family: "Noto Sans JP", sans-serif; font-size: 17px; font-weight: 900; }
+.s5d-pad .sm { fill: #d8d8d2; font-family: "Noto Sans JP", sans-serif; font-size: 15.5px; font-weight: 700; }
+.s5d-padkey { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: center; margin-top: 12px; font-size: 14px; }
+.s5d-padkey dt { font-family: "Anton", sans-serif; font-size: 14px; letter-spacing: 0.06em; color: var(--t); }
+.s5d-padkey dd { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; line-height: 1.5; }
+.s5d-padkey .s5d-key { margin: 0; }
+
+/* 画面の進み方（画面の箱を矢印でつなぐ） */
+.s5d-scr { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 0; margin: 10px 0 4px; padding: 0; list-style: none; line-height: 1.4; }
+.s5d-scr > li { display: flex; align-items: center; min-width: 0; max-width: 100%; }
+.s5d-scr > li + li::before { content: ""; flex: none; width: 22px; height: 12px; margin: 0 4px; background: var(--t); clip-path: polygon(0 35%, 60% 35%, 60% 0, 100% 50%, 60% 100%, 60% 65%, 0 65%); }
+.s5d-scr-b { display: inline-flex; flex-direction: column; justify-content: center; min-height: 40px; padding: 6px 10px; border: 2px solid rgba(255, 255, 255, 0.35); border-bottom-width: 6px; border-radius: 8px; background: #0e1f1e; color: #fff; font-size: 14px; font-weight: 700; overflow-wrap: anywhere; min-width: 0; }
+.s5d-scr-b b { color: var(--g); }
+.s5d-scr-b small { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-top: 2px; font-size: 12px; font-weight: 500; color: var(--mut); }
+.s5d-scr-b small .s5d-key { min-width: 30px; height: 26px; font-size: 13px; border-width: 1px; border-bottom-width: 3px; margin: 0; }
+.s5d-scr-go { border-color: var(--g); background: rgba(255, 196, 38, 0.12); }
+.s5d-scr > li.k { gap: 0; }
+.s5d-scr > li.k small { margin-left: 4px; font-size: 12px; font-weight: 700; color: var(--g); }
+.s5d-scr > li.k .s5d-key { margin: 0; }
+.s5d-scr-main { margin-top: 14px; }
+
+@media (max-width: 767px) {
+  .s5d-items { grid-template-columns: repeat(2, 1fr); }
+  .s5d-items-on { grid-template-columns: repeat(3, 1fr); }
+  .s5d-items-on li { padding: 10px 4px; }
+  .s5d-items-on b { font-size: 13px; }
+  .s5d-mode { gap: 8px; }
+  .s5d-mode-c { padding: 10px 6px; }
+  .s5d-mode-c figcaption { font-size: 12px; }
+  .s5d-mode-c figcaption b { font-size: 15px; }
+}
+
+/* ---------- ④ 遊び方 v2（工程8 差し戻し 9_image_v6・2026-12-13） ---------- */
+/* 閉じ枠: ルール欄と同じ線の四角・上下の余白をそろえる */
+.s5d-main section.s5d-howto { padding: 28px 0 28px; }
+.s5d-howto-d { border: 1px solid var(--ln); background: var(--bg1); padding: 0 16px; }
+.s5d-howto-d > summary { padding: 16px 0; }
+.s5d-howto-sumtx .s5d-eyebrow { margin-top: 0; }
+.s5d-howto-d[open] > .s5d-howto-body { padding-bottom: 28px; }
+/* PS5 の絵 */
+.s5d-fig .cov, .s5d-ico .cov { fill: #ecece6; stroke: #ecece6; stroke-width: 1.5; stroke-linejoin: round; }
+.s5d-fig .core, .s5d-ico .core { fill: #0b0b0c; stroke: #8a8a84; stroke-width: 1.2; }
+.s5d-nowrap { white-space: nowrap; }
+/* STEP の大きな数字の上の余白を詰める */
+.s5d-hstep { padding-top: 16px; }
+/* ボタン表: STEP ごとに区切る */
+.s5d-padkey dt:not(:empty):not(:first-child), .s5d-padkey dt:not(:empty):not(:first-child) + dd { margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--ln); }
+/* 流れ図: 矢印は箱の後ろに付ける（折り返した行の頭に矢印が来ないように） */
+.s5d-scr > li + li::before { content: none; }
+.s5d-scr > li:not(:last-child)::after { content: ""; flex: none; width: 22px; height: 12px; margin: 0 4px; background: var(--t); clip-path: polygon(0 35%, 60% 35%, 60% 0, 100% 50%, 60% 100%, 60% 65%, 0 65%); }
+/* 参考リンク（閉じておく） */
+.s5d-hsrc-d > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; cursor: pointer; padding: 10px 0; font-size: 13px; font-weight: 700; color: #d8d8d2; border-top: 1px solid var(--ln); border-bottom: 1px solid var(--ln); }
+.s5d-hsrc-d > summary::-webkit-details-marker { display: none; }
+.s5d-hsrc-d[open] .s5d-rules-tap::before { content: "閉じる"; }
+.s5d-hsrc-d[open] .s5d-rules-tap::after { transform: rotate(180deg); }
+.s5d-hsrc-d > ul { margin: 8px 0 4px; }
+.s5d-hsrc > p { margin-top: 10px; }
+@media (min-width: 768px) {
+  .s5d-padkey { font-size: 15px; }
+  .s5d-scr-b small, .s5d-scr > li.k small { font-size: 13px; }
+  .s5d-mode-c figcaption { font-size: 14px; }
+  .s5d-items span { font-size: 13px; }
+}
+@media (max-width: 767px) {
+  .s5d-main section.s5d-howto { margin-top: 32px; padding: 24px 0; }
+  .s5d-howto-d { padding: 0 14px; }
+  .s5d-howto-d > summary { padding: 14px 0; }
+  .s5d-hstep { padding-top: 14px; }
 }

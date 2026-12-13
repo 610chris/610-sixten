@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="../../../css/style.css">
 <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../css/s5-nav.css">
-<link rel="stylesheet" href="../../../css/s5-draft.css">
+<link rel="stylesheet" href="../../../css/s5-draft.css?v=20261213u">
 </head>
 <body class="s5d">
 <!-- STARTING 5IVE 2Kドラフト（2026-12-13 作成・案件 S5_2Kドラフト）。
@@ -77,11 +77,12 @@
       <p class="s5d-eyebrow">STARTING 5IVE × NBA 2K</p>
       <h1 id="s5d-setup-h" class="s5d-title">2K<em>ドラフト</em></h1>
       <p class="s5d-lead">STARTING 5IVE の 2K コラボ動画と同じルールで、友達とドラフト。1台のスマホを順番に回して使います。</p>
-      <p class="s5d-small s5d-howto-link"><a href="#s5d-howto">ドラフトしたチームで 2K27 で対戦するやり方は、ページの一番下へ ↓</a></p>
+      <p class="s5d-small s5d-howto-link"><a href="#s5d-howto">「ドラフトしたチームで 2K27 で遊ぶ方法」は、ページの一番下へ ↓</a></p>
 
       <!-- ルール（最初の画面で見えるよう参加人数の上に置く 2026-12-13） -->
-      <div class="s5d-rules s5d-rules-top" id="s5d-rules" aria-labelledby="s5d-rules-h">
-        <h2 id="s5d-rules-h" class="s5d-h2"><span>RULES</span>ルール</h2>
+      <details class="s5d-rules s5d-rules-top" id="s5d-rules">
+        <summary><h2 id="s5d-rules-h" class="s5d-h2"><span>RULES</span>ルール</h2><span class="s5d-rules-tap" aria-hidden="true"></span></summary>
+        <div class="s5d-rules-body">
         <p>STARTING 5IVE の動画「<a href="https://www.youtube.com/watch?v=hCmE5kDbHHM" target="_blank" rel="noopener">最強のNBA選手たちをドラフト！それぞれの夢のチームを作って勝負だ！！【2K26②】</a>」と同じルールです。</p>
         <ul class="s5d-rulelist">
           <li>1人<b>7人</b>の選手を指名して、自分のチームを作る</li>
@@ -105,7 +106,8 @@
         <p class="s5d-small">OVR60未満の選手は動画の点数表に無いため、リストに入れていません。指名順は動画ではじゃんけん、このサイトではランダム抽選です。残りの枠を埋められなくなる指名を押せなくしているのは、このサイト独自の安全装置です。</p>
         <p class="s5d-small s5d-src">レーティングの出典: <a href="https://www.nba2kapi.com/" target="_blank" rel="noopener">nba2kapi.com</a>（元データ: <a href="https://www.2kratings.com/" target="_blank" rel="noopener">2kratings.com</a>）・NBA 2K27 の現役選手。<br>データ更新日時: <span id="s5d-updated">—</span>（毎日自動で確認し、変化があった時だけ更新）</p>
         <p class="s5d-small">このページは NBA・2K とは関係のないファンサイトの企画です。</p>
-      </div>
+        </div>
+      </details>
 
 
       <h2 class="s5d-h2"><span>STEP 1</span>参加人数</h2>
@@ -195,17 +197,27 @@
       <div class="s5d-results" id="s5d-results"></div>
       <div class="s5d-actions">
         <button type="button" class="s5d-btn primary" id="s5d-again">もう一度ドラフトする</button>
-        <a class="s5d-btn ghost" href="#s5d-howto">2K27で対戦するやり方 ↓</a>
+        <a class="s5d-btn ghost" href="#s5d-howto">2K27で遊ぶ方法 ↓</a>
       </div>
     </div>
   </section>
 
-  <!-- ④ 2K27での遊び方（どの画面でも一番下に出す・2026-12-13 追加。出典はセクション末尾。出典で確かめた操作だけを書く） -->
-  <section class="s5d-howto" id="s5d-howto" aria-labelledby="s5d-howto-h">
+  <!-- ④ 2K27での遊び方（どの画面でも一番下に出す・2026-12-13 追加。出典はセクション末尾。出典で確かめた操作だけを書く）
+       工程8: タップで開く details にして図解を追加。#s5d-howto へのリンクを押すと開いた状態で飛ぶ（ページ末尾の小さいスクリプト） -->
+  <section class="s5d-howto" id="s5d-howto">
     <div class="wrap s5d-narrow">
-      <p class="s5d-eyebrow">HOW TO PLAY</p>
-      <h2 id="s5d-howto-h" class="s5d-howto-title">ドラフトしたら、<br>2K27で<em>ガチ対戦だ！</em></h2>
-      <p class="s5d-lead">チームができたら終わりじゃない！ここからが本番！<br>取った選手を <b>NBA 2K27</b> に入れて、本当に戦おう。<br>ボタンは <b>PS5</b> で説明するよ。</p>
+      <details class="s5d-howto-d" id="s5d-howto-d">
+        <summary class="s5d-howto-sum">
+          <span class="s5d-howto-sumtx">
+            <span class="s5d-eyebrow">HOW TO PLAY</span>
+            <h2 id="s5d-howto-h" class="s5d-howto-name">ドラフトしたチームで <em>2K27</em> で遊ぶ方法</h2>
+            <span class="s5d-howto-sub">準備するもの・ロスターの作り方・オフライン / オンライン対戦</span>
+          </span>
+          <span class="s5d-rules-tap" aria-hidden="true"></span>
+        </summary>
+        <div class="s5d-howto-body">
+      <p class="s5d-howto-title">ドラフトしたら、2K27で<em>ガチ対戦だ！</em></p>
+      <p class="s5d-lead">取った選手を <b>NBA 2K27</b> に入れて、本当に戦おう。ボタンは <b>PS5</b> で説明するよ。</p>
 
       <ol class="s5d-flow" aria-label="全体の流れ">
         <li><span>0</span>準備</li>
@@ -215,17 +227,128 @@
       </ol>
       <p class="s5d-small">STEP 2 と STEP 3 は、どっちか好きな方でOK。</p>
 
+      <!-- 図: オフライン / オンラインの違い -->
+      <div class="s5d-mode" aria-label="オフラインとオンラインの違い">
+        <figure class="s5d-mode-c">
+          <svg class="s5d-fig" viewBox="0 0 160 120" role="img" aria-label="オフライン: 1台のテレビとPS5の前に集まって、それぞれコントローラーを持って遊ぶ絵">
+            <rect x="24" y="8" width="96" height="58" rx="5" class="ln"/>
+            <rect x="30" y="14" width="84" height="46" rx="2" class="scr"/>
+            <path d="M72 66 v8 M58 75 h28" class="ln"/>
+            <path d="M134 32 L129 28 C128 27.5 127.5 28 127.5 29 L129.5 52 L128.5 74 C128.5 75 129 75.5 130 75.5 L134 74 Z M140 32 L145 28 C146 27.5 146.5 28 146.5 29 L144.5 52 L145.5 74 C145.5 75 145 75.5 144 75.5 L140 74 Z" class="cov"/>
+            <rect x="134" y="30" width="6" height="45" rx="1.5" class="core"/>
+            <path d="M131 79 h12" class="ln"/>
+            <circle cx="52" cy="90" r="8" class="ln"/>
+            <path d="M38 116 c0-12 6-17 14-17 s14 5 14 17" class="ln"/>
+            <circle cx="98" cy="90" r="8" class="ln"/>
+            <path d="M84 116 c0-12 6-17 14-17 s14 5 14 17" class="ln"/>
+            <rect x="44" y="104" width="16" height="7" rx="3" class="hi"/>
+            <rect x="90" y="104" width="16" height="7" rx="3" class="hi"/>
+          </svg>
+          <figcaption><b>オフライン</b>（STEP 2）<span>1台のPS5に集まる・1〜4人</span></figcaption>
+        </figure>
+        <figure class="s5d-mode-c">
+          <svg class="s5d-fig" viewBox="0 0 160 120" role="img" aria-label="オンライン: 離れたそれぞれの家のPS5を、インターネットでつないで遊ぶ絵">
+            <path d="M58 34 a14 14 0 0 1 26-8 a11 11 0 0 1 20 6 a9 9 0 0 1-2 18 h-42 a9 9 0 0 1-2-16 z" class="hi"/>
+            <path d="M40 56 L60 44 M120 56 L100 44" class="dash"/>
+            <rect x="6" y="56" width="50" height="32" rx="4" class="ln"/>
+            <path d="M31 88 v5 M22 94 h18" class="ln"/>
+            <circle cx="31" cy="104" r="6" class="ln"/>
+            <rect x="104" y="56" width="50" height="32" rx="4" class="ln"/>
+            <path d="M129 88 v5 M120 94 h18" class="ln"/>
+            <circle cx="129" cy="104" r="6" class="ln"/>
+            <path d="M80 70 v44" class="sep"/>
+          </svg>
+          <figcaption><b>オンライン</b>（STEP 3）<span>離れた家からネットで・有料の加入が必要</span></figcaption>
+        </figure>
+      </div>
+
       <!-- STEP 0 -->
       <div class="s5d-hstep">
         <p class="s5d-hstep-no"><span>STEP</span>0</p>
         <h3 class="s5d-hstep-h">準備するもの</h3>
-        <p class="s5d-hype">まずはこれだけそろえよう！</p>
-        <ul class="s5d-hlist">
-          <li><b>NBA 2K27</b>（PS5版）</li>
-          <li><b>コントローラー</b>（1人1台。同じPS5で一度に遊べるのは<b>1〜4人</b>）</li>
-          <li>このページの<b>ドラフト結果</b>（スクショしておこう！）</li>
-          <li>オンラインで遊ぶなら、<b>別途有料の加入</b>（PS Plus等）・<b>インターネット</b>・<b>NBA 2K アカウント</b>も必要</li>
+        <ul class="s5d-items" aria-label="準備するもの">
+          <li>
+            <svg class="s5d-ico" viewBox="0 0 64 64" role="img" aria-label="縦置きのPS5本体の絵（中央が黒く、左右に白いカバー）"><path d="M27 9 L17 3.5 C15 2.5 13.5 3.5 13.8 5.5 L18 30 L16 55 C15.8 57.5 17 58.5 19 58 L27 55.5 Z M37 9 L47 3.5 C49 2.5 50.5 3.5 50.2 5.5 L46 30 L48 55 C48.2 57.5 47 58.5 45 58 L37 55.5 Z" class="cov"/><rect x="27" y="6" width="10" height="51" rx="2.5" class="core"/><path d="M32 11 v9" class="hi"/><path d="M22 61.5 h20" class="ln"/></svg>
+            <b>PS5 本体</b>
+          </li>
+          <li>
+            <svg class="s5d-ico" viewBox="0 0 64 64" role="img" aria-label="コントローラーの絵"><path d="M19 22 H45 C53 22 57 28 59 37 L61 46 C62 53 56 56 52 51 L47 45 H17 L12 51 C8 56 2 53 3 46 L5 37 C7 28 11 22 19 22 Z" class="ln"/><circle cx="24" cy="38" r="3.5" class="ln"/><circle cx="40" cy="38" r="3.5" class="ln"/><path d="M14 30 v6 M11 33 h6" class="ln"/><circle cx="50" cy="31" r="1.8" class="hi"/></svg>
+            <b>コントローラー</b><span>1人1台</span>
+          </li>
+          <li>
+            <svg class="s5d-ico" viewBox="0 0 64 64" role="img" aria-label="ゲームソフトの絵"><rect x="14" y="5" width="36" height="54" rx="4" class="ln"/><circle cx="32" cy="31" r="11" class="hi"/><path d="M21 31 h22 M32 20 v22 M24 23 c5 4 5 12 0 16 M40 23 c-5 4-5 12 0 16" class="bk"/></svg>
+            <b>NBA 2K27</b><span>PS5版</span>
+          </li>
+          <li>
+            <svg class="s5d-ico" viewBox="0 0 64 64" role="img" aria-label="ドラフト結果をスクショしたスマホの絵"><rect x="18" y="4" width="28" height="56" rx="5" class="ln"/><path d="M23 16 h18 M23 24 h18 M23 32 h18 M23 40 h12" class="hi"/><path d="M28 54 h8" class="ln"/></svg>
+            <b>ドラフト結果</b><span>スクショしておく</span>
+          </li>
         </ul>
+        <p class="s5d-items-h">オンラインで遊ぶ時だけ</p>
+        <ul class="s5d-items s5d-items-on" aria-label="オンラインで遊ぶ時だけ必要なもの">
+          <li>
+            <svg class="s5d-ico" viewBox="0 0 64 64" role="img" aria-label="インターネット回線の絵"><path d="M8 26 a34 34 0 0 1 48 0 M16 35 a22 22 0 0 1 32 0 M24 44 a10 10 0 0 1 16 0" class="ln"/><circle cx="32" cy="51" r="3.5" class="hi"/></svg>
+            <b class="s5d-nowrap">ネット回線</b>
+          </li>
+          <li>
+            <svg class="s5d-ico" viewBox="0 0 64 64" role="img" aria-label="有料の加入を表すカードの絵"><rect x="7" y="15" width="50" height="34" rx="5" class="ln"/><path d="M7 25 h50" class="hi"/><path d="M14 40 h14" class="ln"/></svg>
+            <b>有料の加入</b><span>PS Plus 等</span>
+          </li>
+          <li>
+            <svg class="s5d-ico" viewBox="0 0 64 64" role="img" aria-label="アカウントを表す人の絵"><circle cx="32" cy="22" r="10" class="ln"/><path d="M13 56 c0-14 8-21 19-21 s19 7 19 21" class="ln"/></svg>
+            <b>NBA 2K アカウント</b>
+          </li>
+        </ul>
+        <p class="s5d-small">同じPS5で一度に遊べるのは<b>1〜4人</b>（PS Store表記）。</p>
+
+        <!-- 図: このページで押すボタンの場所 -->
+        <h4 class="s5d-fig-h">このページで押すボタンの場所</h4>
+        <figure class="s5d-pad">
+          <svg class="s5d-fig" viewBox="0 0 360 290" role="img" aria-label="PS5のコントローラーの図。上の奥にL2とR2、R2の手前にR1、タッチパッドの右にオプションボタン、右側の上に三角ボタン、下にバツボタン、左右のスティックを押し込むとL3とR3">
+            <rect x="78" y="80" width="50" height="14" rx="6" class="on"/>
+            <rect x="82" y="97" width="46" height="10" rx="4" class="off"/>
+            <rect x="232" y="80" width="50" height="14" rx="6" class="on"/>
+            <rect x="232" y="97" width="46" height="10" rx="4" class="on"/>
+            <path d="M115 110 H245 C282 110 302 126 312 158 L332 226 C340 256 316 272 296 258 L262 228 H98 L64 258 C44 272 20 256 28 226 L48 158 C58 126 78 110 115 110 Z" class="body"/>
+            <rect x="140" y="118" width="80" height="44" rx="8" class="off"/>
+            <rect x="122" y="122" width="8" height="14" rx="3" class="off"/>
+            <rect x="230" y="122" width="8" height="14" rx="3" class="on"/>
+            <path d="M80 160 h16 M88 152 v16" class="offl"/>
+            <circle cx="88" cy="160" r="15" class="off"/>
+            <circle cx="294" cy="160" r="11" class="off"/>
+            <rect x="240" y="150" width="20" height="20" rx="10" class="off"/>
+            <circle cx="272" cy="137" r="13" class="on"/>
+            <path d="M272 130 L279 143 H265 Z" class="sym"/>
+            <circle cx="272" cy="183" r="13" class="on"/>
+            <path d="M266 177 L278 189 M278 177 L266 189" class="sym"/>
+            <circle cx="180" cy="192" r="6" class="off"/>
+            <circle cx="138" cy="200" r="18" class="on"/>
+            <circle cx="138" cy="200" r="9" class="off"/>
+            <circle cx="222" cy="200" r="18" class="on"/>
+            <circle cx="222" cy="200" r="9" class="off"/>
+            <path d="M63 87 H78 M282 87 H297 M278 102 L297 110 M205 66 L233 121 M138 218 V233 M222 218 V233" class="lead"/>
+            <text x="60" y="92" text-anchor="end" class="lb">L2</text>
+            <text x="300" y="90" class="lb">R2</text>
+            <text x="300" y="117" class="lb">R1</text>
+            <text x="180" y="60" text-anchor="middle" class="lb">オプション</text>
+            <text x="138" y="252" text-anchor="middle" class="lb">L3</text>
+            <text x="138" y="280" text-anchor="middle" class="sm">押し込む</text>
+            <text x="222" y="252" text-anchor="middle" class="lb">R3</text>
+            <text x="222" y="280" text-anchor="middle" class="sm">押し込む</text>
+          </svg>
+          <figcaption>
+            <dl class="s5d-padkey">
+              <dt>STEP 1</dt><dd><kbd class="s5d-key">L2</kbd><kbd class="s5d-key">R2</kbd> チームの切り替え</dd>
+              <dt></dt><dd><kbd class="s5d-key sym">✕</kbd> 選手を選ぶ</dd>
+              <dt></dt><dd><kbd class="s5d-key">オプション</kbd> 保存</dd>
+              <dt>STEP 2</dt><dd><kbd class="s5d-key">L3</kbd> ロスターの種類を選ぶ</dd>
+              <dt></dt><dd><kbd class="s5d-key">R1</kbd> My Files へ</dd>
+              <dt>STEP 3</dt><dd><kbd class="s5d-key sym">△</kbd> Quick Play の上で押す</dd>
+              <dt></dt><dd><kbd class="s5d-key">R3</kbd> ソーシャルメニュー</dd>
+            </dl>
+            <p class="s5d-small">黄色＝使うボタン。PS5に「Start」は無く、<b>オプションボタン</b>がある（<a href="https://www.playstation.com/ja-jp/support/hardware/ps5-button-functions/" target="_blank" rel="noopener">PlayStation公式</a>）。</p>
+          </figcaption>
+        </figure>
       </div>
 
       <!-- STEP 1 -->
@@ -233,27 +356,35 @@
         <p class="s5d-hstep-no"><span>STEP</span>1</p>
         <h3 class="s5d-hstep-h">ロスターを作る<small>（全員共通）</small></h3>
         <p class="s5d-hype">ここが山場！ここを越えたら、試合はすぐそこ！</p>
-        <p class="s5d-hstep-lead">ドラフトで取った選手を、ゲームの中の「自分のチーム」に<b>引っ越し</b>させる作業だ！</p>
-        <p class="s5d-tip"><b>おすすめ</b>全員のチームを、<b>1つのロスターファイル</b>にまとめて作ろう！対戦の時は、そのファイル1つを読み込むからね。</p>
+        <p class="s5d-hstep-lead">取った選手をゲームの中のチームに<b>引っ越し</b>させる。全員分を<b>1つのロスターファイル</b>にまとめよう（対戦ではこれを読み込む）。</p>
         <ol class="s5d-hsteps">
-          <li>メインメニュー → <b class="s5d-menu">Features</b> → <b class="s5d-menu">Create roster</b></li>
-          <li>時代を選ぶ → <b class="s5d-menu">official 2K roster</b>（公式2Kロスター）を選ぶ</li>
-          <li><span class="s5d-rec">おすすめ</span>1人1チーム、<b>「ベースのチーム」</b>を決める。誰ともかぶらないNBAチームにしよう！</li>
           <li>
-            <b>選手を引っ越し！</b>取った選手1人ずつ、これをやる↓
-            <ol class="s5d-sub">
-              <li>ドラフトで取った選手を、その選手が<b>今いるチーム</b>の画面で選ぶ（チームの切り替えは <kbd class="s5d-key">L2</kbd> <kbd class="s5d-key">R2</kbd>）</li>
-              <li><kbd class="s5d-key sym">✕</kbd> を押す</li>
-              <li><b class="s5d-menu">Trade with another team</b> → 自分の<b>ベースのチーム</b>を選ぶ</li>
-              <li>代わりに出す選手（<b>ドラフトしてない選手</b>）を1人選ぶ</li>
-              <li><b class="s5d-menu">Yes</b></li>
+            ロスター作りの画面へ
+            <ol class="s5d-scr" aria-label="ロスター作りの画面の進み方">
+              <li><span class="s5d-scr-b">メインメニュー</span></li>
+              <li><span class="s5d-scr-b">Features</span></li>
+              <li><span class="s5d-scr-b">Create roster</span></li>
+              <li><span class="s5d-scr-b">時代を選ぶ</span></li>
+              <li><span class="s5d-scr-b">official 2K roster<small>公式2Kロスター</small></span></li>
+            </ol>
+          </li>
+          <li><span class="s5d-rec">おすすめ</span>1人1つ、かぶらない<b>「ベースのチーム」</b>を決める</li>
+          <li>
+            <b>選手を引っ越し！</b>取った選手1人ずつ↓
+            <ol class="s5d-scr" aria-label="選手を引っ越しさせる画面の進み方">
+              <li><span class="s5d-scr-b">選手が<b>今いるチーム</b>で選ぶ</span></li>
+              <li class="k"><kbd class="s5d-key sym">✕</kbd></li>
+              <li><span class="s5d-scr-b">Trade with another team</span></li>
+              <li><span class="s5d-scr-b">自分の<b>ベースのチーム</b></span></li>
+              <li><span class="s5d-scr-b">代わりに出す選手<small>ドラフトしてない選手を1人</small></span></li>
+              <li><span class="s5d-scr-b">Yes</span></li>
             </ol>
             <p class="s5d-hnote">取った選手の数だけくり返す！<br><b>ちなみに</b>元からベースのチームにいる選手は、そのままでOK。</p>
           </li>
           <li><b class="s5d-menu">Rotations</b> タブで、ドラフトした選手を<b>先発</b>と<b>ベンチの上の方</b>に並べる
-            <p class="s5d-loop"><b>3〜5 を全員分くり返す！</b>全員のチームができてから、6 で<b>1回だけ</b>保存しよう。</p>
+            <p class="s5d-loop"><b>2〜4 を全員分くり返す！</b>全員のチームができてから、5 で<b>1回だけ</b>保存しよう。</p>
           </li>
-          <li>全員分できたら <kbd class="s5d-key">Start</kbd> で保存 → ファイル名をつける（例: <code>S5DRAFT_1213</code>）。警告が出たら <b class="s5d-menu">Yes</b> でOK</li>
+          <li><kbd class="s5d-key">オプション</kbd>（動画では「Start」）で保存 → 名前をつける（例: <code>S5DRAFT_1213</code>）→ 警告は <b class="s5d-menu">Yes</b></li>
         </ol>
         <p class="s5d-done">できた！これでロスター完成！</p>
       </div>
@@ -263,14 +394,19 @@
         <p class="s5d-hstep-no"><span>STEP</span>2</p>
         <h3 class="s5d-hstep-h">オフラインで対戦<small>（友達が家に集まる）</small></h3>
         <p class="s5d-hype">いよいよ試合だ！ドラフトの答え合わせ！</p>
-        <ol class="s5d-hsteps">
-          <li><b class="s5d-menu">Play Now</b> → <b class="s5d-menu">Quick Play</b></li>
-          <li><kbd class="s5d-key">L3</kbd>（左スティック押し込み）→ <b class="s5d-menu">User created roster</b></li>
-          <li><kbd class="s5d-key">R1</kbd> を<b>2回</b>押して <b class="s5d-menu">My Files</b> → STEP 1 で保存したロスターを選ぶ</li>
-          <li>対戦する2人のチームを選ぶ → <b>試合開始！</b></li>
+        <ol class="s5d-scr s5d-scr-main" aria-label="オフライン対戦の画面の進み方">
+          <li><span class="s5d-scr-b">Play Now</span></li>
+          <li><span class="s5d-scr-b">Quick Play</span></li>
+          <li class="k"><kbd class="s5d-key">L3</kbd></li>
+          <li><span class="s5d-scr-b">User created roster</span></li>
+          <li class="k"><kbd class="s5d-key">R1</kbd><small>2回</small></li>
+          <li><span class="s5d-scr-b">My Files<small>STEP 1 のロスターを選ぶ</small></span></li>
+          <li><span class="s5d-scr-b">対戦する2人のチーム</span></li>
+          <li><span class="s5d-scr-b s5d-scr-go">試合開始！</span></li>
         </ol>
-        <p class="s5d-tip"><b>回し方</b>S5の動画と同じで<b>「1人1チーム・トーナメント式」</b>なら、1試合は2人の対戦。同じPS5で一度に遊べるのは<b>1〜4人</b>（PS Store表記）、コントローラーは1人1台。5〜8人なら、対戦表を作って順番に交代しよう。</p>
-        <p class="s5d-warn"><b>注意</b>どのコントローラーがどのチームになるかの操作は、調べても出典が見つからなかった。試合が始まる前に、画面で<b>「どっちが自分のチームか」</b>を必ず確認しよう！</p>
+        <p class="s5d-small"><kbd class="s5d-key">L3</kbd> は左スティックを押し込む。</p>
+        <p class="s5d-tip"><b>回し方</b>S5の動画と同じトーナメント式なら1試合は2人。一度に遊べるのは<b>1〜4人</b>（PS Store表記）なので、5〜8人は交代で。</p>
+        <p class="s5d-warn"><b>注意</b>コントローラーとチームの割り当て方は出典が見つからなかった。試合前に<b>「どっちが自分のチームか」</b>を画面で確認！</p>
       </div>
 
       <!-- STEP 3 -->
@@ -278,30 +414,40 @@
         <p class="s5d-hstep-no"><span>STEP</span>3</p>
         <h3 class="s5d-hstep-h">オンラインで対戦<small>（離れた友達と）</small></h3>
         <p class="s5d-hype">離れた友達とも勝負だ！</p>
-        <ol class="s5d-hsteps">
-          <li><b class="s5d-menu">Play Now</b> → <b class="s5d-menu">Quick Play</b> に合わせて、<b>入らずに</b> <kbd class="s5d-key sym">△</kbd></li>
-          <li>チーム選択画面で <kbd class="s5d-key">R3</kbd>（右スティック押し込み）→ ソーシャルメニュー</li>
-          <li>友達を選んで <b class="s5d-menu">invite</b>（招待）</li>
+        <ol class="s5d-scr s5d-scr-main" aria-label="オンライン対戦の画面の進み方">
+          <li><span class="s5d-scr-b">Play Now</span></li>
+          <li><span class="s5d-scr-b">Quick Play<small>入らずに合わせるだけ</small></span></li>
+          <li class="k"><kbd class="s5d-key sym">△</kbd></li>
+          <li><span class="s5d-scr-b">チーム選択画面</span></li>
+          <li class="k"><kbd class="s5d-key">R3</kbd></li>
+          <li><span class="s5d-scr-b">ソーシャルメニュー</span></li>
+          <li><span class="s5d-scr-b s5d-scr-go">友達を invite<small>招待</small></span></li>
         </ol>
-        <p class="s5d-warn"><b>注意</b>オンライン対戦で、自分で作ったロスター（STEP 1 のファイル）が使えるかどうかは、<b>2Kの公式には書いてなかった</b>（2026年12月に調べた時点）。本番の前に、まず1回試してみて！</p>
+        <p class="s5d-small"><kbd class="s5d-key">R3</kbd> は右スティックを押し込む。</p>
+        <p class="s5d-warn"><b>注意</b>オンラインで自作ロスター（STEP 1）が使えるかは<b>2K公式に書いてなかった</b>（2026年12月時点）。本番前に1回試そう！</p>
         <p class="s5d-tip"><b>使えなかったら</b>集まれる時に、<b>STEP 2 のオフライン</b>で！</p>
       </div>
 
       <div class="s5d-hsrc">
-        <p>参考にした動画・ページ（英語）</p>
+        <details class="s5d-hsrc-d">
+        <summary>参考にした動画・ページ（英語・10件）<span class="s5d-rules-tap" aria-hidden="true"></span></summary>
         <ul>
           <li><a href="https://www.youtube.com/watch?v=IBptUjF7RQs&amp;t=7s" target="_blank" rel="noopener">ロスターの作り方（Features → Create roster）</a></li>
           <li><a href="https://www.youtube.com/watch?v=IBptUjF7RQs&amp;t=70s" target="_blank" rel="noopener">選手の移し方（Trade with another team）</a></li>
           <li><a href="https://www.youtube.com/watch?v=IBptUjF7RQs&amp;t=116s" target="_blank" rel="noopener">Rotations と保存</a></li>
-          <li><a href="https://www.youtube.com/watch?v=BTGOEyYdpwc&amp;t=27s" target="_blank" rel="noopener">ロスターの保存（Start → ファイル名）</a></li>
+          <li><a href="https://www.youtube.com/watch?v=BTGOEyYdpwc&amp;t=27s" target="_blank" rel="noopener">ロスターの保存（動画では Start → ファイル名）</a></li>
           <li><a href="https://www.youtube.com/watch?v=BTGOEyYdpwc&amp;t=99s" target="_blank" rel="noopener">Play Now で保存したロスターを読み込む</a></li>
           <li><a href="https://www.youtube.com/watch?v=fYm3mtJxGfE&amp;t=94s" target="_blank" rel="noopener">Quick Play で L3 からロスターを読み込む</a></li>
           <li><a href="https://www.youtube.com/watch?v=rMydD1-3QxM&amp;t=77s" target="_blank" rel="noopener">友達とオンラインで遊ぶ（△ → R3 → invite）</a></li>
           <li><a href="https://store.playstation.com/concept/10018502" target="_blank" rel="noopener">PlayStation Store: NBA 2K27（1〜4人）</a></li>
           <li><a href="https://nba.2k.com/2k27/features/mynba/" target="_blank" rel="noopener">NBA 2K27 公式（オンラインは別途有料の加入が必要）</a></li>
+          <li><a href="https://www.playstation.com/ja-jp/support/hardware/ps5-button-functions/" target="_blank" rel="noopener">PlayStation公式: PS5のボタンの機能（オプションボタン）※日本語</a></li>
         </ul>
-        <p>ゲームの画面やボタンは、アップデートで変わることがあります。</p>
+        </details>
+        <p>ゲームの画面やボタンは、アップデートで変わることがあります。図は説明用の簡単な絵です。</p>
       </div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -327,5 +473,19 @@
 
 <script src="../../../js/s5-nav.js" defer></script>
 <script src="../../../js/s5-draft.js" defer></script>
+<script>
+/* 遊び方（#s5d-howto）へのリンクを押したら、開いた状態で飛ぶ（工程8・s5-draft.js は触らない） */
+(function () {
+  var d = document.getElementById('s5d-howto-d');
+  if (!d) return;
+  function openIfHash() { if (location.hash === '#s5d-howto') d.open = true; }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href="#s5d-howto"]') : null;
+    if (a) d.open = true;
+  });
+  window.addEventListener('hashchange', openIfHash);
+  openIfHash();
+})();
+</script>
 </body>
 </html>
