@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1427-brandon-miller-25points-wizards.html",
+    cat: "NBA",
+    title: "ブランドン・ミラー、ウィザーズ戦で25得点 —— ホーネッツが96-90で勝利",
+    excerpt: "シャーロット・ホーネッツ(Charlotte Hornets)のブランドン・ミラー(Brandon Miller)は現地時間12月12日、敵地でのワシントン・ウィザーズ(Washington Wizards)戦に36分出場し、フィールドゴール17本中9本(52.9%)・3ポイント10本中4本(40.0%)を沈めて25得点を記録した。リバウンド9・ブロック2も記録し、両チーム通じてこの日の試合最多得点者となり、ホーネッツは96-90でウィザーズを下した。",
+    date: "2026.12.13",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1426-tobias-harris-spurs-season-debut.html",
     cat: "NBA",
     title: "トビアス・ハリス、クリッパーズ戦でスパーズ加入後初出場へ —— 左ふくらはぎ負傷で開幕から約2カ月欠場、フォックスら離脱のタイミングで復帰",
