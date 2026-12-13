@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sixten.jp/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://sixten.jp/journal/</loc><lastmod>2026-12-13</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sixten.jp/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sixten.jp/journal/</loc><lastmod>2026-12-14</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://sixten.jp/journal/japan/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://sixten.jp/journal/kicks/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://sixten.jp/journal/projects/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sixten.jp/journal/1440-nba-trade-intel-ad-zion-herro.html</loc><lastmod>2026-12-14T07:05:00+09:00</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sixten.jp/journal/1439-franz-wagner-ankle-update.html</loc><lastmod>2026-12-14T06:57:00+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1438-deni-avdija-25points-hawks.html</loc><lastmod>2026-12-13T00:00:00+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1437-brice-sensabaugh-35points-nuggets.html</loc><lastmod>2026-12-13T14:13:12+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1436-nba-25-under-25-rankings.html</loc><lastmod>2026-12-13T00:00:00+09:00</lastmod><priority>0.8</priority></url>
@@ -1435,11 +1437,11 @@
   <url><loc>https://sixten.jp/journal/007-osakabe-donation.html</loc><lastmod>2024-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/media/chris-basketball-diary.html</loc><lastmod>2026-09-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://sixten.jp/media/postup.html</loc><lastmod>2026-11-05</lastmod><priority>0.5</priority></url>
-  <url><loc>https://sixten.jp/media/starting5ive.html</loc><lastmod>2026-11-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sixten.jp/media/starting5ive.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://sixten.jp/media/starting5ive/bamba.html</loc><lastmod>2026-11-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://sixten.jp/media/starting5ive/hallelujah.html</loc><lastmod>2026-11-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://sixten.jp/media/starting5ive/nicholas.html</loc><lastmod>2026-11-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://sixten.jp/media/starting5ive/rikuto.html</loc><lastmod>2026-11-06</lastmod><priority>0.5</priority></url>
-  <url><loc>https://sixten.jp/media/starting5ive/2k-draft/</loc><lastmod>2026-12-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://sixten.jp/media/starting5ive/2k-draft/</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://sixten.jp/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
