@@ -287,3 +287,19 @@
   .s5d-hsteps > li { padding-left: 46px; }
   .s5d-hsteps > li::before { width: 34px; height: 34px; font-size: 20px; line-height: 34px; }
 }
+
+/* v6（2026-12-13 差し戻し）: ボタンチップを大きく・黄で目立たせる／小ステップ／煽りの一言／くり返し・完成の帯 */
+.s5d-key { min-width: 40px; height: 36px; padding: 0 10px; border: 2px solid var(--g); border-bottom-width: 5px; border-radius: 10px; background: #1a1708; color: var(--g); font-size: 18px; vertical-align: 0; margin: 2px 0; }
+.s5d-key.sym { min-width: 46px; height: 42px; font-size: 26px; }
+.s5d-hype { margin-top: 10px; font-size: 18px; font-weight: 900; line-height: 1.6; color: var(--g); }
+.s5d-rec { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 4px; background: rgba(43, 179, 173, 0.2); color: var(--t); font-size: 12px; font-weight: 700; line-height: 1.8; vertical-align: 1px; }
+.s5d-sub { margin-top: 10px; padding: 0; list-style: none; counter-reset: sub; display: grid; gap: 8px; }
+.s5d-sub > li { counter-increment: sub; position: relative; padding: 8px 10px 8px 52px; border-radius: 10px; background: rgba(255, 255, 255, 0.04); line-height: 1.9; }
+.s5d-sub > li::before { content: "4-" counter(sub); position: absolute; left: 10px; top: 10px; font-family: "Anton", sans-serif; font-size: 17px; line-height: 1.4; color: var(--t); }
+.s5d-loop { margin-top: 10px; padding: 8px 12px; border: 2px dashed var(--g); border-radius: 10px; font-size: 14px; line-height: 1.8; }
+.s5d-loop b { color: var(--g); }
+.s5d-done { margin-top: 18px; padding: 10px 14px; border-radius: 12px; background: var(--g); color: #1a1400; font-size: 17px; font-weight: 900; text-align: center; }
+@media (max-width: 767px) {
+  .s5d-hype { font-size: 17px; }
+  .s5d-sub > li { padding-left: 46px; }
+}
