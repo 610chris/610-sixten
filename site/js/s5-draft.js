@@ -40,7 +40,7 @@
   function load() {
     try {
       const s = JSON.parse(localStorage.getItem(KEY));
-      if (!s || ![2, 3, 4].includes(s.n) || !Array.isArray(s.picks) || !Array.isArray(s.order) || s.order.length !== s.n) return null;
+      if (!s || ![2, 3, 4, 5, 6, 7, 8].includes(s.n) || !Array.isArray(s.picks) || !Array.isArray(s.order) || s.order.length !== s.n) return null;
       return s;
     } catch (e) { return null; }
   }
@@ -61,6 +61,30 @@
   const takenSet = () => new Set(st.picks.map(x => x.name));
   // サイトの安全装置: この指名の後も「1点×残り枠」を払えること
   const affordable = (c, ts) => ts.slots > 0 && ts.left - c >= ts.slots - 1;
+  // v4（7〜8人用）: 1点の選手（OVR60-69）は数が限られるため、この指名の後も全員が残り枠を埋められるかを確かめる。
+  // 各チームは「1点×x人＋2点以上×(残り枠−x)人」で埋めるので、最低 x = 2×残り枠 − 残り点 人の1点選手が要る。
+  // 全員の必要数の合計が残っている1点選手以下（2点選手も足りる）なら最後まで埋められる。今のデータ（1点選手48人）なら2〜6人では必ず満たされ、今までと同じ動き。
+  function makeGuard(p) {
+    const taken = takenSet();
+    let c1 = 0, c2 = 0;
+    for (const pl of pool) if (!taken.has(pl.name)) { if (pl.cost === 1) c1++; else if (pl.cost === 2) c2++; }
+    const teams = st.order.map(q => ({ q, ...teamState(q) }));
+    return c => {
+      let need1 = 0, rest = 0;
+      for (const t of teams) {
+        const me = t.q === p;
+        if (me && t.slots <= 0) return false;
+        const s = me ? t.slots - 1 : t.slots, L = me ? t.left - c : t.left;
+        if (L < s) return false;
+        if (s === 0) continue;
+        const x = Math.max(0, 2 * s - L);
+        need1 += x; rest += s - x;
+      }
+      const a1 = c1 - (c === 1 ? 1 : 0), a2 = c2 - (c === 2 ? 1 : 0);
+      return need1 <= a1 && rest <= a1 - need1 + a2;
+    };
+  }
+  const canPick = (c, p) => makeGuard(p)(c);
 
   // ---------- 画面切り替え ----------
   function show(screen) {
@@ -135,6 +159,7 @@
     $('s5d-next').textContent = nk ? `次は ${nk}` : '最後の指名';
     $('s5d-undo').disabled = k === 0;
 
+    $('s5d-teams').className = 's5d-teams n' + st.n;
     $('s5d-teams').innerHTML = st.order.map(q => {
       const t = teamState(q);
       return `<div class="s5d-tm${q === p ? ' on' : ''}"><b>${esc(nameOf(q))}</b><span>${t.mine.length}/7人 ・ 残り${t.left}点</span></div>`;
@@ -147,7 +172,7 @@
   function renderList() {
     const k = st.picks.length;
     if (k >= totalPicks()) return;
-    const ts = teamState(drafterAt(k));
+    const ts = teamState(drafterAt(k)), guard = makeGuard(drafterAt(k));
     const taken = new Map(st.picks.map(x => [x.name, x.by]));
     const q = $('s5d-q').value.trim().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
     const team = $('s5d-team').value, band = Number($('s5d-band').value), onlyOk = $('s5d-avail').checked;
@@ -158,12 +183,12 @@
       if (band && pl.cost !== band) continue;
       if (q && !pl.key.includes(q)) continue;
       const by = taken.get(pl.name);
-      const ok = by === undefined && affordable(pl.cost, ts);
+      const ok = by === undefined && guard(pl.cost);
       if (onlyOk && !ok) continue;
       shown++;
       let state = '';
       if (by !== undefined) state = `<span class="s5d-st taken">${esc(nameOf(by))}が指名</span>`;
-      else if (!ok) state = '<span class="s5d-st short">点が足りない</span>';
+      else if (!ok) state = affordable(pl.cost, ts) ? '<span class="s5d-st short">1点選手が足りなくなる</span>' : '<span class="s5d-st short">点が足りない</span>';
       rows.push(`<li class="s5d-pl${by !== undefined ? ' is-taken' : ''}${by === undefined && !ok ? ' is-short' : ''}">
         <span class="ovr">${pl.ovr}</span>
         <span class="nm"><b>${esc(pl.name)}</b><small>${esc(pl.team_abbr)} ${esc(TEAM_JA[pl.team_abbr] || '')} ・ ${esc(pl.pos)}</small></span>
@@ -182,7 +207,7 @@
     if (!b) return;
     const pl = pool[Number(b.dataset.i)];
     const k = st.picks.length, p = drafterAt(k), ts = teamState(p);
-    if (!pl || takenSet().has(pl.name) || !affordable(pl.cost, ts)) return;
+    if (!pl || takenSet().has(pl.name) || !canPick(pl.cost, p)) return;
     pending = pl;
     $('s5d-sheet-who').textContent = `全体${k + 1}位 ・ ${nameOf(p)}`;
     $('s5d-sheet-h').textContent = `${pl.name} を指名する？`;
@@ -199,7 +224,7 @@
     closeSheet();
     if (!pl) return;
     const k = st.picks.length, p = drafterAt(k), ts = teamState(p);
-    if (takenSet().has(pl.name) || !affordable(pl.cost, ts)) return;
+    if (takenSet().has(pl.name) || !canPick(pl.cost, p)) return;
     st.picks.push({ by: p, name: pl.name, team: pl.team, team_abbr: pl.team_abbr, pos: pl.pos, ovr: pl.ovr, cost: pl.cost });
     if (st.picks.length >= totalPicks()) { st.finishedAt = new Date().toISOString(); show('result'); window.scrollTo(0, 0); return; }
     save();
