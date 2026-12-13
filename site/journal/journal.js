@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1437-brice-sensabaugh-35points-nuggets.html",
+    cat: "NBA",
+    title: "ブライス・センサボー、ナゲッツ戦で35得点 —— ジャズは123-137で敗戦",
+    excerpt: "ユタ・ジャズ(Utah Jazz)のブライス・センサボー(Brice Sensabaugh)は現地時間12月12日、本拠地でのデンバー・ナゲッツ(Denver Nuggets)戦に30分出場し、フィールドゴール17本中12本・3ポイント10本中6本を沈めてリバウンド9を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ジャズは123-137でナゲッツに敗れた。",
+    date: "2026.12.13",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1436-nba-25-under-25-rankings.html",
     cat: "NBA",
     title: "ウェンバンヤマが3年連続1位、フラッグは昨年8位から2位へ急上昇 —— ESPN「25歳以下トップ25」最新版",
