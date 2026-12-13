@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1429-tyrese-maxey-29points-magic.html",
+    cat: "NBA",
+    title: "タイリース・マクシー、マジック戦で29得点 —— 76ersは100-118で完敗",
+    excerpt: "フィラデルフィア・セブンティシクサーズ(Philadelphia 76ers)のタイリース・マクシー(Tyrese Maxey)は現地時間12月12日、敵地でのオーランド・マジック(Orlando Magic)戦に34分出場し、フィールドゴール15本中7本・フリースロー18本中15本を沈めて29得点を記録した。スティール3も記録し両チーム通じてこの日の試合最多得点者となったが、76ersは100-118でマジックに敗れた。",
+    date: "2026.12.13",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1428-franz-wagner-ankle-injury.html",
     cat: "NBA",
     title: "マジック、フランツ・ワグナーが左足首を負傷 —— 敵地76ers戦の第3Qで途中退場、オーランド帰還後に再検査",
