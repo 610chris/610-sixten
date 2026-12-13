@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:00:20+09:00",
+  "updated": "2026-12-14T08:03:31+09:00",
   "items": [
     {
       "id": "134",
@@ -49005,6 +49005,88 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ヘロ・AD・ザイオンら元オールスター8人の去就\n\n・AD(ウィザーズ)は来夏FA権取得の意向\n・ランドル⇔サボニス交換構想も浮上\n・ポルジンギスは出場せず契約が『資産』化\n\n💬 この中で一番トレードされそうなのは誰だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1441",
+      "slug": "1441-de-aaron-fox-hamstring-injury",
+      "category": "NBA",
+      "date": "2026-12-14",
+      "headline": "フォックス、右ハムストリング肉離れで数週間離脱",
+      "excerpt": "サンアントニオ・スパーズは現地時間12月13日、11日のNBAカップ決勝セルティックス戦で途中退場したディアロン・フォックス(De'Aaron Fox)の負傷がMRI検査で右ハムストリングの肉離れと判明したと発表した。関係者によるとフォックスは数週間の離脱が見込まれており、具体的な復帰時期は球団からまだ示されていない。前シックスマン賞のケルドン・ジョンソン(Keldon Johnson)も同じ右ハムストリングの負傷で既に離脱中で、スパーズはバックコートに故障者が重なっている。",
+      "points": [
+        "①右ハムストリングの肉離れ（MRIで判明）",
+        "②NBAカップ決勝のセルティックス戦で負傷",
+        "③数週間の離脱見込み、復帰時期は未定"
+      ],
+      "source": "ESPN（Shams Charania記者）",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1441-de-aaron-fox-hamstring-injury.html",
+      "hero_path": "",
+      "subject": [
+        "De'Aaron Fox"
+      ],
+      "question": "",
+      "no_question": true,
+      "caption_manual": false,
+      "video": null,
+      "images": [
+        "https://sixten.jp/assets/ig/1441-1.jpg",
+        "https://sixten.jp/assets/ig/1441-2.jpg",
+        "https://sixten.jp/assets/ig/1441-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-14T08:03:17+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "フォックス、右ハムストリング肉離れで数週間離脱\n\n・①右ハムストリングの肉離れ（MRIで判明）\n・②NBAカップ決勝のセルティックス戦で負傷\n・③数週間の離脱見込み、復帰時期は未定\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN（Shams Charania記者）\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1442",
+      "slug": "1442-jayson-tatum-36points-nets",
+      "category": "NBA",
+      "date": "2026-12-14",
+      "headline": "テイタム、ネッツ戦で36得点",
+      "excerpt": "ボストン・セルティックス(Boston Celtics)のジェイソン・テイタム(Jayson Tatum)は現地時間12月13日、敵地でのブルックリン・ネッツ(Brooklyn Nets)戦に38分出場し、フィールドゴール24本中10本・3ポイント13本中5本・フリースロー13本中11本を沈めてリバウンド6・アシスト11を記録し、36得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは115-105でネッツを下した。",
+      "points": [
+        "セルティックスが115-105で勝利",
+        "FG10/24・3PT5/13で36得点",
+        "アシスト11とトリプルダブルに迫る"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1442-jayson-tatum-36points-nets.html",
+      "hero_path": "",
+      "subject": [
+        "Jayson Tatum"
+      ],
+      "question": "テイタムのこの調子、プレーオフまで続く?",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAYSON TATUM",
+        "opponent": "vs. NETS",
+        "points": 36,
+        "stats": [
+          "11 AST",
+          "6 REB",
+          "10/24 FG",
+          "5/13 3PT",
+          "11/13 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1442-1.jpg",
+        "https://sixten.jp/assets/ig/1442-2.jpg",
+        "https://sixten.jp/assets/ig/1442-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-14T08:03:28+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "テイタム、ネッツ戦で36得点\n\n・セルティックスが115-105で勝利\n・FG10/24・3PT5/13で36得点\n・アシスト11とトリプルダブルに迫る\n\n💬 テイタムのこの調子、プレーオフまで続く?\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

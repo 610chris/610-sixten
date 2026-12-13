@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1442-jayson-tatum-36points-nets.html",
+    cat: "NBA",
+    title: "ジェイソン・テイタム、ネッツ戦で36得点 —— セルティックスは115-105で勝利",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のジェイソン・テイタム(Jayson Tatum)は現地時間12月13日、敵地でのブルックリン・ネッツ(Brooklyn Nets)戦に38分出場し、フィールドゴール24本中10本・3ポイント13本中5本・フリースロー13本中11本を沈めてリバウンド6・アシスト11を記録し、36得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは115-105でネッツを下した。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1441-de-aaron-fox-hamstring-injury.html",
+    cat: "NBA",
+    title: "ディアロン・フォックス、右ハムストリングの肉離れと判明 —— MRIで診断確定、数週間の離脱へ",
+    excerpt: "サンアントニオ・スパーズは現地時間12月13日、11日のNBAカップ決勝セルティックス戦で途中退場したディアロン・フォックス(De'Aaron Fox)の負傷がMRI検査で右ハムストリングの肉離れと判明したと発表した。関係者によるとフォックスは数週間の離脱が見込まれており、具体的な復帰時期は球団からまだ示されていない。前シックスマン賞のケルドン・ジョンソン(Keldon Johnson)も同じ右ハムストリングの負傷で既に離脱中で、スパーズはバックコートに故障者が重なっている。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1440-nba-trade-intel-ad-zion-herro.html",
     cat: "NBA",
     title: "ヘロ・AD・ザイオンら元オールスター8人の去就 —— ESPN記者がNBAトレード市場を分析",
