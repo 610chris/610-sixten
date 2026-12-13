@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1438-deni-avdija-25points-hawks.html",
+    cat: "NBA",
+    title: "デニ・アヴディア、ホークス戦で25得点 —— トレイルブレイザーズは114-121で敗戦",
+    excerpt: "ポートランド・トレイルブレイザーズ(Portland Trail Blazers)のデニ・アヴディア(Deni Avdija)は現地時間12月12日、本拠地でのアトランタ・ホークス(Atlanta Hawks)戦に35分出場し、フィールドゴール21本中10本・3ポイント7本中3本を沈めてリバウンド8・アシスト11を記録し、25得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、トレイルブレイザーズは114-121でホークスに敗れた。",
+    date: "2026.12.13",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1437-brice-sensabaugh-35points-nuggets.html",
     cat: "NBA",
     title: "ブライス・センサボー、ナゲッツ戦で35得点 —— ジャズは123-137で敗戦",
