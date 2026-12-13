@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1428-franz-wagner-ankle-injury.html",
+    cat: "NBA",
+    title: "マジック、フランツ・ワグナーが左足首を負傷 —— 敵地76ers戦の第3Qで途中退場、オーランド帰還後に再検査",
+    excerpt: "オーランド・マジック(Orlando Magic)のフランツ・ワグナー(Franz Wagner)は、現地時間12月12日(土)の敵地フィラデルフィア・76ers(Philadelphia 76ers)戦の第3クォーター中に左足首を捻挫し、途中退場した。球団によると、チームがオーランドに戻った後に再検査を受ける予定で、欠場期間は発表時点で未発表。今季チーム最多の1試合平均25.2得点を記録し、ここまで欠場はなかった。",
+    date: "2026.12.13",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1427-brandon-miller-25points-wizards.html",
     cat: "NBA",
     title: "ブランドン・ミラー、ウィザーズ戦で25得点 —— ホーネッツが96-90で勝利",
