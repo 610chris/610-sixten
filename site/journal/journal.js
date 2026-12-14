@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1447-amen-thompson-31points-bulls.html",
+    cat: "NBA",
+    title: "アメン・トンプソン、ブルズ戦で31得点 —— ロケッツは107-115で敗れる",
+    excerpt: "ヒューストン・ロケッツ(Houston Rockets)のアメン・トンプソン(Amen Thompson)は現地時間12月13日、敵地でのシカゴ・ブルズ(Chicago Bulls)戦に38分出場し、フィールドゴール19本中13本・3ポイント3本中2本・フリースロー3本中3本を沈めてオフェンスリバウンド4を含むリバウンド7を記録し、31得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ロケッツは107-115でブルズに敗れた。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1446-aaron-nesmith-32points-pistons.html",
     cat: "NBA",
     title: "アーロン・ネスミス、ピストンズ戦で32得点 —— ペイサーズが122-108で勝利",

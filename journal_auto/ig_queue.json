@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:06:23+09:00",
+  "updated": "2026-12-14T10:57:31+09:00",
   "items": [
     {
       "id": "134",
@@ -49247,6 +49247,52 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ネスミス、ピストンズ戦で32得点\n\n・FG8/14・3P6/8で効率よく32得点\n・リバウンド6・アシスト3、ターンオーバーはゼロ\n・ペイサーズが122-108でピストンズに勝利\n\n💬 ネスミスのこの夜のプレー、何点が一番効いた？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1447",
+      "slug": "1447-amen-thompson-31points-bulls",
+      "category": "NBA",
+      "date": "2026-12-14",
+      "headline": "アメン・トンプソン、ブルズ戦で31得点",
+      "excerpt": "ヒューストン・ロケッツ(Houston Rockets)のアメン・トンプソン(Amen Thompson)は現地時間12月13日、敵地でのシカゴ・ブルズ(Chicago Bulls)戦に38分出場し、フィールドゴール19本中13本・3ポイント3本中2本・フリースロー3本中3本を沈めてオフェンスリバウンド4を含むリバウンド7を記録し、31得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ロケッツは107-115でブルズに敗れた。",
+      "points": [
+        "FG13/19・3P2/3で31得点",
+        "オフェンスリバウンド4を含むリバウンド7",
+        "ロケッツは107-115でブルズに敗戦"
+      ],
+      "source": "ESPN ボックススコア(Rockets vs. Bulls・2026年12月13日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1447-amen-thompson-31points-bulls.html",
+      "hero_path": "",
+      "subject": [
+        "Amen Thompson"
+      ],
+      "question": "31得点も敗戦、トンプソンの出来をどう見る？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "AMEN THOMPSON",
+        "opponent": "vs. BULLS",
+        "points": 31,
+        "stats": [
+          "7 REB",
+          "1 AST",
+          "13/19 FG",
+          "2/3 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1447-1.jpg",
+        "https://sixten.jp/assets/ig/1447-2.jpg",
+        "https://sixten.jp/assets/ig/1447-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-14T10:57:31+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "アメン・トンプソン、ブルズ戦で31得点\n\n・FG13/19・3P2/3で31得点\n・オフェンスリバウンド4を含むリバウンド7\n・ロケッツは107-115でブルズに敗戦\n\n💬 31得点も敗戦、トンプソンの出来をどう見る？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Rockets vs. Bulls・2026年12月13日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
