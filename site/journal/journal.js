@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1445-gunma-crane-thunders-sanen-sweep.html",
+    cat: "JAPAN",
+    title: "群馬クレインサンダーズ、三遠に79-69で勝利 —— アウェー2連戦を連勝で終え17勝4敗、東地区首位守る",
+    excerpt: "群馬クレインサンダーズは12月13日、アウェーの豊橋市総合体育館での三遠ネオフェニックス戦(りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦)で79-69で勝利した。前日に続く連勝で三遠とのアウェー2連戦を終え、17勝4敗で東地区首位を守った。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1444-yokohama-excellence-sweep-ehime.html",
+    cat: "JAPAN",
+    title: "横浜エクセレンス、愛媛に連勝 —— B.LEAGUE ONE第15節、河合HC「オフェンスよりディフェンスで勝てたのが良かった」",
+    excerpt: "横浜エクセレンスは、アウェーの愛媛オレンジバイキングス戦(B.LEAGUE ONE 2026-27シーズン第15節)でGame1を73-84、Game2を77-96で連勝した。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-1444-hero.jpg?v=0eb51e065c"
+  },
+  {
     href: "1443-shai-gilgeous-alexander-32points-raptors.html",
     cat: "NBA",
     title: "シェイ・ギルジャス＝アレクサンダー、ラプターズ戦で32得点 —— サンダーが116-110で勝利",
