@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1453-topy-mikawa-neophoenix-naming-game.html",
+    cat: "JAPAN",
+    title: "トピー工業、三遠ネオフェニックスの冠試合を開催 —— 12月18・19日の名古屋D戦、豊橋市総合体育館で製品展示も",
+    excerpt: "鋼材・自動車用ホイールなどを手がけるトピー工業株式会社(東京都品川区)は、B.LEAGUE所属「三遠ネオフェニックス」(愛知県豊橋市)が2026年12月18日・19日に豊橋市総合体育館で開催する名古屋ダイヤモンドドルフィンズ戦を冠試合として実施すると発表した。2018シーズンから続くオフィシャルパートナー契約のもと、会場では主力製品の展示やファン参加型クイズ企画も行われる。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1452-air-jordan-1-low-se-black-silver.html",
     cat: "KICKS",
     title: "Nike Air Jordan 1 Low SE「Black/Black/Silver」が発売中 —— シルバーのウイングロゴがアクセント、価格18,700円",
