@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1451-darius-acuff-36points-pelicans.html",
+    cat: "NBA",
+    title: "ダリアス・エイカフ・ジュニア、ペリカンズ戦で36得点 —— キングスは110-122で敗れる",
+    excerpt: "サクラメント・キングス(Sacramento Kings)のダリアス・エイカフ・ジュニア(Darius Acuff Jr.)は現地時間12月13日、敵地でのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に38分出場し、フィールドゴール23本中11本・3ポイント10本中7本・フリースロー8本中7本を沈め、リバウンド5・アシスト5を記録して36得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、キングスは110-122でペリカンズに敗れた。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1450-victor-wembanyama-46points-clippers.html",
     cat: "NBA",
     title: "ビクター・ウェンバンヤマ、クリッパーズ戦で46得点 —— スパーズが111-106で勝利",
