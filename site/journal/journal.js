@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1454-espn-newcomer-rankings-2026.html",
+    cat: "NBA",
+    title: "ヤニス・アデトクンボが1位 —— ESPN「今季の新加入選手」ランキング、八村塁は18位",
+    excerpt: "ESPNは14日(現地時間)、今季加入した新戦力の活躍度をランキング形式でまとめた記事を公開した。1位はマイアミ・ヒートのヤニス・アデトクンボ、2位はポートランド・トレイルブレイザーズのデイミアン・リラード、3位はミネソタ・ティンバーウルブズのラメロ・ボール。LAクリッパーズの八村塁は18位にランクインした。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1453-topy-mikawa-neophoenix-naming-game.html",
     cat: "JAPAN",
     title: "トピー工業、三遠ネオフェニックスの冠試合を開催 —— 12月18・19日の名古屋D戦、豊橋市総合体育館で製品展示も",
