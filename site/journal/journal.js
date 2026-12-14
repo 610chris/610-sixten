@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1450-victor-wembanyama-46points-clippers.html",
+    cat: "NBA",
+    title: "ビクター・ウェンバンヤマ、クリッパーズ戦で46得点 —— スパーズが111-106で勝利",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のビクター・ウェンバンヤマ(Victor Wembanyama)は現地時間12月13日、本拠地でのLAクリッパーズ(LA Clippers)戦に39分出場し、フィールドゴール35本中18本・3ポイント6本中2本・フリースロー9本中8本を沈めてリバウンド15・アシスト8・スティール3・ブロック3を記録し、46得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは111-106でクリッパーズを下し21勝5敗とした。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1449-rui-hachimura-14points-spurs.html",
+    cat: "NBA",
+    title: "八村塁、スパーズ戦で14得点 —— クリッパーズは106-111で敗れる",
+    excerpt: "LAクリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月13日、敵地でのサンアントニオ・スパーズ(San Antonio Spurs)戦に33分出場し、フィールドゴール11本中6本・3ポイント6本中2本を沈めてオフェンスリバウンド2を含むリバウンド8を記録し、14得点を挙げた。クリッパーズはダリアス・ガーランドの28得点などで食い下がったが、106-111でスパーズに敗れた。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1448-adidas-crazy-energy-japan-pe-kawamura.html",
+    cat: "KICKS",
+    title: "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日発売 —— 福岡第一高時代のグリーンを纏う3部作第1弾",
+    excerpt: "河村勇輝(Yuki Kawamura)のプレーヤーエディションモデル「Crazy Energy Japan PE(クレイジー エナジー ジャパン PE)」(品番LN1151)が、2026年12月15日にアディダス ジャパン(adidas Japan)から発売される。価格は16,500円(税込)。河村が全国制覇を果たした福岡第一高校時代のチームカラーのグリーンを基調にした、彼のバスケットボール人生を辿る全3カラー企画の第1弾。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1447-amen-thompson-31points-bulls.html",
     cat: "NBA",
     title: "アメン・トンプソン、ブルズ戦で31得点 —— ロケッツは107-115で敗れる",
