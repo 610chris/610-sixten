@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1443-shai-gilgeous-alexander-32points-raptors.html",
+    cat: "NBA",
+    title: "シェイ・ギルジャス＝アレクサンダー、ラプターズ戦で32得点 —— サンダーが116-110で勝利",
+    excerpt: "オクラホマシティ・サンダー(Oklahoma City Thunder)のシェイ・ギルジャス＝アレクサンダー(Shai Gilgeous-Alexander)は現地時間12月13日、本拠地でのトロント・ラプターズ(Toronto Raptors)戦に36分出場し、フィールドゴール19本中13本・フリースロー7本中6本を沈めてアシスト4・スティール2を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンダーは116-110でラプターズを下した。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1442-jayson-tatum-36points-nets.html",
     cat: "NBA",
     title: "ジェイソン・テイタム、ネッツ戦で36得点 —— セルティックスは115-105で勝利",
