@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:58:47+09:00",
+  "updated": "2026-12-14T10:06:23+09:00",
   "items": [
     {
       "id": "134",
@@ -49200,6 +49200,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "群馬クレインサンダーズ、三遠に79-69で勝利\n\n・アウェー2連戦を連勝で終え17勝4敗\n・東地区首位を守る\n・ミリングHC「リバウンドとディフェンスで勝利できた」\n\n💬 群馬、このまま東地区首位をキープできる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: 群馬クレインサンダーズ公式(PR TIMES)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #Bリーグ #日本バスケ"
+    },
+    {
+      "id": "1446",
+      "slug": "1446-aaron-nesmith-32points-pistons",
+      "category": "NBA",
+      "date": "2026-12-14",
+      "headline": "ネスミス、ピストンズ戦で32得点",
+      "excerpt": "インディアナ・ペイサーズ(Indiana Pacers)のアーロン・ネスミス(Aaron Nesmith)は現地時間12月13日、本拠地でのデトロイト・ピストンズ(Detroit Pistons)戦に34分出場し、フィールドゴール14本中8本・3ポイント8本中6本・フリースロー11本中10本を沈めてリバウンド6・アシスト3を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ペイサーズは122-108でピストンズを下した。",
+      "points": [
+        "FG8/14・3P6/8で効率よく32得点",
+        "リバウンド6・アシスト3、ターンオーバーはゼロ",
+        "ペイサーズが122-108でピストンズに勝利"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1446-aaron-nesmith-32points-pistons.html",
+      "hero_path": "",
+      "subject": [
+        "Aaron Nesmith"
+      ],
+      "question": "ネスミスのこの夜のプレー、何点が一番効いた？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "AARON NESMITH",
+        "opponent": "vs. PISTONS",
+        "points": 32,
+        "stats": [
+          "6 REB",
+          "3 AST",
+          "8/14 FG",
+          "6/8 3PT",
+          "10/11 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1446-1.jpg",
+        "https://sixten.jp/assets/ig/1446-2.jpg",
+        "https://sixten.jp/assets/ig/1446-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-14T10:06:19+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ネスミス、ピストンズ戦で32得点\n\n・FG8/14・3P6/8で効率よく32得点\n・リバウンド6・アシスト3、ターンオーバーはゼロ\n・ペイサーズが122-108でピストンズに勝利\n\n💬 ネスミスのこの夜のプレー、何点が一番効いた？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

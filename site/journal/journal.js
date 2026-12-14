@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1446-aaron-nesmith-32points-pistons.html",
+    cat: "NBA",
+    title: "アーロン・ネスミス、ピストンズ戦で32得点 —— ペイサーズが122-108で勝利",
+    excerpt: "インディアナ・ペイサーズ(Indiana Pacers)のアーロン・ネスミス(Aaron Nesmith)は現地時間12月13日、本拠地でのデトロイト・ピストンズ(Detroit Pistons)戦に34分出場し、フィールドゴール14本中8本・3ポイント8本中6本・フリースロー11本中10本を沈めてリバウンド6・アシスト3を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ペイサーズは122-108でピストンズを下した。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1445-gunma-crane-thunders-sanen-sweep.html",
     cat: "JAPAN",
     title: "群馬クレインサンダーズ、三遠に79-69で勝利 —— アウェー2連戦を連勝で終え17勝4敗、東地区首位守る",
