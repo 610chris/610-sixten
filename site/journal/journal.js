@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1452-air-jordan-1-low-se-black-silver.html",
+    cat: "KICKS",
+    title: "Nike Air Jordan 1 Low SE「Black/Black/Silver」が発売中 —— シルバーのウイングロゴがアクセント、価格18,700円",
+    excerpt: "ナイキ(Nike)は、「Air Jordan 1 Low」のスペシャルエディション「Air Jordan 1 Low SE」の新色「Black/Black/Silver(ブラック/ブラック/シルバー)」を発売した。アッパーからシューレース、ソールユニットまでをブラックで統一し、ヒールのシルバーのメタリックプレートがアクセントになった一足。ナイキ公式オンラインストアで販売中、価格は18,700円(税込)。",
+    date: "2026.12.14",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1451-darius-acuff-36points-pelicans.html",
     cat: "NBA",
     title: "ダリアス・エイカフ・ジュニア、ペリカンズ戦で36得点 —— キングスは110-122で敗れる",
