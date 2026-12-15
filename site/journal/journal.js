@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1474-nike-kd6-christmas-2026.html",
+    cat: "KICKS",
+    title: "Nike KD6「Christmas」が12月26日発売 —— 品番IQ0145-600、2013年以来13年ぶりの復刻",
+    excerpt: "ナイキは、ケビン・デュラント(Kevin Durant)のシグネチャーモデル「Nike KD6」の新色「Christmas」(品番IQ0145-600)を2026年12月26日に発売する。Sneaker Newsが公式画像とともに伝え、Sneaker Bar Detroitも同日、発売日を報じた。「Christmas」カラーのKD6が登場するのは、デュラント本人が実際の試合で着用した2013年以来13年ぶり。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1473-aj-dybantsa-td-garden-homecoming.html",
+    cat: "NBA",
+    title: "AJ・ディバンツァ、地元ボストンでプロ初舞台 —— TDガーデンで15得点、ガーネットの背番号に憧れた少年時代",
+    excerpt: "ワシントン・ウィザーズのAJ・ディバンツァ(AJ Dybantsa)は現地時間12月14日、敵地ボストンでのセルティックス戦に34分出場し、フィールドゴール17本中5本で15得点・リバウンド4を記録した。セルティックスは134-103でウィザーズを下した。地元ボストン出身の全体1位ルーキーにとって、プロとして初めてTDガーデンのコートに立った一戦でもあった。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1472-air-jordan-4-bin23-release-date.html",
+    cat: "KICKS",
+    title: "Air Jordan 4「BIN23」が12月26日発売 —— 品番JA3588-200、16年越しのプレミアムライン入り",
+    excerpt: "ジョーダン ブランドは、上質素材で仕立てるプレミアムライン「BIN23」の最新作「Air Jordan 4 BIN23」(品番JA3588-200)を2026年12月26日に発売する。Sneaker Newsが公式画像とともに伝え、Sneaker Bar Detroitも同日、発売日を報じた。BIN23は2010年に5足のみで始まり長く休止していたラインで、2026年にAir Jordan 6・3・8で復活。定番のAir Jordan 4への展開は16年越しとなる。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-1472-hero.jpg?v=8dc43aa975"
+  },
+  {
     href: "1471-lamelo-ball-29points-jazz.html",
     cat: "NBA",
     title: "ラメロ・ボール、ジャズ戦で29得点7アシスト —— ティンバーウルブズが敵地で119-115の接戦制す",
