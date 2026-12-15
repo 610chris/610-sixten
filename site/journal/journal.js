@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1478-nba-all-star-us-vs-world-2027.html",
+    cat: "NBA",
+    title: "NBAオールスター、2027年も「米国 vs ザ・ワールド」3チーム制を継続 —— 2月21日フェニックスでプライムタイム開催",
+    excerpt: "NBAは現地時間12月15日、2027年のNBAオールスターゲームで2026年に初採用した「米国代表 vs ザ・ワールド」3チーム制フォーマットを2年目も続けると発表した。試合は2027年2月21日にアリゾナ州フェニックスで行われ、米国東部時間午後8時からNBC・Peacockがプライムタイムで中継する。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1477-jalen-brunson-ap-athlete-of-the-year.html",
+    cat: "NBA",
+    title: "ジェイレン・ブランソン、AP通信「年間最優秀男子選手」に選出 —— NBA史上6人目、18票でメッシ(9票)を上回る",
+    excerpt: "ニューヨーク・ニックスのジェイレン・ブランソンが現地時間12月15日、AP通信の「年間最優秀男子選手」に選出された。記者・編集者58人の投票で18票を獲得し、ニックスを53年ぶりの優勝に導いた活躍が評価された。NBA選手としては1931年の創設以来史上6人目の受賞となる。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1476-alvark-tokyo-toyo-university-partnership.html",
     cat: "JAPAN",
     title: "アルバルク東京アカデミー、東洋大学バスケ部（男子）へコーチ派遣 —— 指導者・選手育成で連携協定、ユースの進学支援も",
