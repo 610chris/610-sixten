@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:00:11+09:00",
+  "updated": "2026-12-15T12:07:19+09:00",
   "items": [
     {
       "id": "134",
@@ -49913,6 +49913,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ジュリアス・ランドル、ピストンズ戦で試合最多25得点\n\n・リバウンド11のダブルダブルで試合最多25得点\n・3ポイント8本中3本を含むFG9/21\n・ネッツが108-106の2点差で辛勝\n\n💬 この接戦、ネッツとピストンズどっちが勝つと思ってた？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1464",
+      "slug": "1464-anthony-davis-25points-celtics",
+      "category": "NBA",
+      "date": "2026-12-15",
+      "headline": "アンソニー・デイビス、セルティックス戦で25得点",
+      "excerpt": "ワシントン・ウィザーズ(Washington Wizards)のアンソニー・デイビス(Anthony Davis)は現地時間12月14日、敵地でのボストン・セルティックス(Boston Celtics)戦に33分出場し、フィールドゴール15本中7本・フリースロー11本中11本を全て沈めてリバウンド13を記録し、25得点を挙げた。セルティックスのベイラー・シャイアマン(Baylor Scheierman)も同じ25得点を記録し、ウィザーズは103-134の大差でセルティックスに敗れた。",
+      "points": [
+        "①FT11本を全て沈め25得点",
+        "②リバウンド13を記録",
+        "③ウィザーズは103-134で大敗"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1464-anthony-davis-25points-celtics.html",
+      "hero_path": "",
+      "subject": [
+        "Anthony Davis"
+      ],
+      "question": "デイビスの個人スタッツ、31点差のチームでも評価する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "ANTHONY DAVIS",
+        "opponent": "vs. CELTICS",
+        "points": 25,
+        "stats": [
+          "13 REB",
+          "1 AST",
+          "7/15 FG",
+          "11/11 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1464-1.jpg",
+        "https://sixten.jp/assets/ig/1464-2.jpg",
+        "https://sixten.jp/assets/ig/1464-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-15T12:07:12+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "アンソニー・デイビス、セルティックス戦で25得点\n\n・①FT11本を全て沈め25得点\n・②リバウンド13を記録\n・③ウィザーズは103-134で大敗\n\n💬 デイビスの個人スタッツ、31点差のチームでも評価する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1465",
+      "slug": "1465-baylor-scheierman-25points-wizards",
+      "category": "NBA",
+      "date": "2026-12-15",
+      "headline": "ベイラー・シャイアマン、ウィザーズ戦で25得点",
+      "excerpt": "ボストン・セルティックス(Boston Celtics)のベイラー・シャイアマン(Baylor Scheierman)は現地時間12月14日、本拠地でのワシントン・ウィザーズ(Washington Wizards)戦に26分出場し、フィールドゴール12本中9本・3ポイント7本中5本を沈めてリバウンド14・アシスト5・スティール2を記録し、25得点を挙げた。ウィザーズのアンソニー・デイビス(Anthony Davis)も同じ25得点を記録したが、セルティックスは134-103でウィザーズを下した。",
+      "points": [
+        "①FG9/12・3P5/7の高確率で25得点",
+        "②リバウンド14・アシスト5",
+        "③セルティックスが134-103で快勝"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1465-baylor-scheierman-25points-wizards.html",
+      "hero_path": "",
+      "subject": [
+        "Baylor Scheierman"
+      ],
+      "question": "シャイアマンの25得点、今季一番の試合だと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "BAYLOR SCHEIERMAN",
+        "opponent": "vs. WIZARDS",
+        "points": 25,
+        "stats": [
+          "14 REB",
+          "5 AST",
+          "2 STL",
+          "9/12 FG",
+          "5/7 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1465-1.jpg",
+        "https://sixten.jp/assets/ig/1465-2.jpg",
+        "https://sixten.jp/assets/ig/1465-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-15T12:07:16+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ベイラー・シャイアマン、ウィザーズ戦で25得点\n\n・①FG9/12・3P5/7の高確率で25得点\n・②リバウンド14・アシスト5\n・③セルティックスが134-103で快勝\n\n💬 シャイアマンの25得点、今季一番の試合だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

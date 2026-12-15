@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1465-baylor-scheierman-25points-wizards.html",
+    cat: "NBA",
+    title: "ベイラー・シャイアマン、ウィザーズ戦で25得点 —— セルティックスが134-103で快勝",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のベイラー・シャイアマン(Baylor Scheierman)は現地時間12月14日、本拠地でのワシントン・ウィザーズ(Washington Wizards)戦に26分出場し、フィールドゴール12本中9本・3ポイント7本中5本を沈めてリバウンド14・アシスト5・スティール2を記録し、25得点を挙げた。ウィザーズのアンソニー・デイビス(Anthony Davis)も同じ25得点を記録したが、セルティックスは134-103でウィザーズを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1464-anthony-davis-25points-celtics.html",
+    cat: "NBA",
+    title: "アンソニー・デイビス、セルティックス戦で25得点 —— ウィザーズは103-134で大敗",
+    excerpt: "ワシントン・ウィザーズ(Washington Wizards)のアンソニー・デイビス(Anthony Davis)は現地時間12月14日、敵地でのボストン・セルティックス(Boston Celtics)戦に33分出場し、フィールドゴール15本中7本・フリースロー11本中11本を全て沈めてリバウンド13を記録し、25得点を挙げた。セルティックスのベイラー・シャイアマン(Baylor Scheierman)も同じ25得点を記録し、ウィザーズは103-134の大差でセルティックスに敗れた。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1463-julius-randle-25points-pistons.html",
     cat: "NBA",
     title: "ジュリアス・ランドル、ピストンズ戦で25得点 —— ネッツが108-106で辛勝",
