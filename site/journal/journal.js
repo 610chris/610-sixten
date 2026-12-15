@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1468-norman-powell-34points-heat.html",
+    cat: "NBA",
+    title: "ノーマン・パウエル、ヒート戦で34得点 —— ブルズは120-125で敗戦",
+    excerpt: "シカゴ・ブルズ(Chicago Bulls)のノーマン・パウエル(Norman Powell)は現地時間12月14日、本拠地でのマイアミ・ヒート(Miami Heat)戦に34分出場し、フィールドゴール24本中13本・3ポイント11本中5本を沈めて34得点を記録したが、ブルズはヒートに120-125で敗れた。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1467-cooper-flagg-35points-bucks.html",
+    cat: "NBA",
+    title: "クーパー・フラッグ、バックス戦で35得点11アシスト —— マーベリックスが119-104で快勝",
+    excerpt: "ダラス・マーベリックス(Dallas Mavericks)のクーパー・フラッグ(Cooper Flagg)は現地時間12月14日、本拠地でのミルウォーキー・バックス(Milwaukee Bucks)戦に38分出場し、フィールドゴール23本中12本・フリースロー9本中9本を全て沈めてアシスト11・リバウンド7・スティール2を記録し、35得点を挙げた。マーベリックスは119-104でバックスを下し、両チーム通じてこの日の試合最多得点者となった。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1466-cedric-coward-44points-warriors.html",
+    cat: "NBA",
+    title: "セドリック・カワード、ウォリアーズ戦でキャリアハイ44得点 —— グリズリーズが135-129で勝利",
+    excerpt: "メンフィス・グリズリーズ(Memphis Grizzlies)のセドリック・カワード(Cedric Coward)は現地時間12月14日、本拠地でのゴールデンステート・ウォリアーズ(Golden State Warriors)戦に36分出場し、フィールドゴール26本中16本・3ポイント10本中4本・フリースロー10本中8本を沈めてリバウンド6・アシスト6・スティール2を記録し、44得点を挙げた。ウォリアーズのステフィン・カリー(Stephen Curry)も3ポイント14本中8本を沈めて40得点を記録したが、グリズリーズは135-129でウォリアーズを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1465-baylor-scheierman-25points-wizards.html",
     cat: "NBA",
     title: "ベイラー・シャイアマン、ウィザーズ戦で25得点 —— セルティックスが134-103で快勝",
