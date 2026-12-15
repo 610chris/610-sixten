@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1475-austin-reaves-31points-pelicans.html",
+    cat: "NBA",
+    title: "オースティン・リーブス、ペリカンズ戦で31得点10アシスト —— レイカーズが本拠地で111-103の勝利",
+    excerpt: "ロサンゼルス・レイカーズ(Los Angeles Lakers)のオースティン・リーブス(Austin Reaves)は現地時間12月14日、本拠地でのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に36分出場し、フィールドゴール24本中11本・フリースロー10本中8本を沈めてアシスト10を記録して31得点を挙げ、レイカーズは111-103でペリカンズを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1474-nike-kd6-christmas-2026.html",
     cat: "KICKS",
     title: "Nike KD6「Christmas」が12月26日発売 —— 品番IQ0145-600、2013年以来13年ぶりの復刻",
