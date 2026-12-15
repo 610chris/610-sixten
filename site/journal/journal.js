@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1471-lamelo-ball-29points-jazz.html",
+    cat: "NBA",
+    title: "ラメロ・ボール、ジャズ戦で29得点7アシスト —— ティンバーウルブズが敵地で119-115の接戦制す",
+    excerpt: "ミネソタ・ティンバーウルブズ(Minnesota Timberwolves)のラメロ・ボール(LaMelo Ball)は現地時間12月14日、敵地でのユタ・ジャズ(Utah Jazz)戦に30分出場し、フィールドゴール18本中10本・3ポイント12本中7本を沈めてアシスト7を記録して29得点を挙げ、ティンバーウルブズは119-115でジャズを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1470-mikal-bridges-30points-rockets.html",
+    cat: "NBA",
+    title: "ミカル・ブリッジズ、ロケッツ戦で30得点 —— ニックスが敵地で113-107の接戦制す",
+    excerpt: "ニューヨーク・ニックス(New York Knicks)のミカル・ブリッジズ(Mikal Bridges)は現地時間12月14日、敵地でのヒューストン・ロケッツ(Houston Rockets)戦に41分出場し、フィールドゴール20本中12本・3ポイント10本中6本を沈めて30得点を記録し、ニックスは113-107でロケッツを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1469-devin-booker-33points-hawks.html",
+    cat: "NBA",
+    title: "デビン・ブッカー、ホークス戦で33得点 —— サンズが124-106で快勝",
+    excerpt: "フィニックス・サンズ(Phoenix Suns)のデビン・ブッカー(Devin Booker)は現地時間12月14日、本拠地でのアトランタ・ホークス(Atlanta Hawks)戦に33分出場し、フィールドゴール21本中12本・3ポイント10本中4本を沈めて33得点を記録し、サンズは124-106でホークスを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1468-norman-powell-34points-heat.html",
     cat: "NBA",
     title: "ノーマン・パウエル、ヒート戦で34得点 —— ブルズは120-125で敗戦",
