@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1481-nuggets-trade-everyone-but-jokic.html",
+    cat: "NBA",
+    title: "ナゲッツ、ヨキッチ以外は全員トレード対象に —— シャラニア「マレーの名前も挙がっている」、13勝10敗で伸び悩む",
+    excerpt: "デンバー・ナゲッツが、2度のMVPニコラ・ヨキッチを除く全選手をトレード対象にしていると、ESPNのシャムズ・シャラニア記者が番組「NBA Today」で明かした。ジャマール・マレーの名前も複数球団の間で取り沙汰されているという。ヨキッチが来夏の契約延長を見送った経緯もある中、ナゲッツはここまで13勝10敗と伸び悩んでいる。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1480-damian-lillard-blood-clot-review.html",
     cat: "NBA",
     title: "デイミアン・リラード、血栓再発の可能性でNBAの審査中 —— 2025年と同じ右ふくらはぎ、11月25日以来欠場",
