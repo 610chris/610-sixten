@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1458-lakers-spectrum-rsn-dispute.html",
+    cat: "NBA",
+    title: "Spectrum SportsNet、レイカーズ放映権料の支払い停止へ —— 契約は2031-32まで残り10億ドル超、運営終了の意向伝える",
+    excerpt: "レイカーズの地方放送局Spectrum SportsNetは現地時間14日、12月31日期限の放映権料を支払わず運営を順次終了させる意向をレイカーズ側に伝えた。契約は2031-32シーズンまで残っており、未払い分は10億ドル超。レイカーズは「契約を反故にしようとしている」と猛反発する声明を出した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1457-jalen-johnson-ankle-10to14days.html",
     cat: "NBA",
     title: "ホークスのジェイレン・ジョンソン、左足首捻挫で10〜14日の離脱 —— トレイルブレイザーズ戦の負傷、正式に期間発表",
