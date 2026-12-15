@@ -2893,6 +2893,19 @@
   "product": "REELS",
   "timestamp": "2026-11-14T09:57:06+0000"
  },
+ "17933504565430654": {
+  "auto": false,
+  "caption_len": 411,
+  "caption_lines": 21,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "トミー・ロイドの教え「点を取るまでの過程」",
+  "permalink": "https://www.instagram.com/reel/Dg93vHpxxog/",
+  "product": "REELS",
+  "timestamp": "2026-12-15T11:00:40+0000"
+ },
  "17933827573724373": {
   "auto": false,
   "caption_len": 519,
@@ -5831,6 +5844,19 @@
   "template": "news",
   "timestamp": "2026-10-05T23:13:08+0000"
  },
+ "18001286937115182": {
+  "auto": false,
+  "caption_len": 407,
+  "caption_lines": 21,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "佐藤久遠「自分があいつに勝てないのが悔しい」",
+  "permalink": "https://www.instagram.com/reel/Dg8h6CuxK9b/",
+  "product": "REELS",
+  "timestamp": "2026-12-14T22:30:28+0000"
+ },
  "18003825376417546": {
   "auto": false,
   "caption_len": 85,
@@ -5912,6 +5938,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-28T03:42:37+0000"
+ },
+ "18007434500796563": {
+  "auto": false,
+  "caption_len": 458,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "キャンプ前日、佐藤久遠「気持ちで負けたら絶対勝てない」",
+  "permalink": "https://www.instagram.com/reel/Dg7dU-whrBI/",
+  "product": "REELS",
+  "timestamp": "2026-12-14T12:30:13+0000"
  },
  "18008181072034313": {
   "auto": false,
@@ -13023,6 +13062,19 @@
   "template": "score",
   "timestamp": "2026-11-05T03:24:16+0000"
  },
+ "18120557207464774": {
+  "auto": false,
+  "caption_len": 404,
+  "caption_lines": 21,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "佐藤久遠「俺の世代って言わせる」",
+  "permalink": "https://www.instagram.com/reel/Dg9jIx6xhtq/",
+  "product": "REELS",
+  "timestamp": "2026-12-15T08:00:42+0000"
+ },
  "18120680585135670": {
   "article": "1284",
   "auto": true,
@@ -13304,6 +13356,33 @@
   ],
   "template": "score",
   "timestamp": "2026-12-01T04:11:43+0000"
+ },
+ "18121910711023330": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1477",
+  "auto": true,
+  "caption_len": 313,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ブランソン、AP通信「年間最優秀男子選手」に選出",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dg-auZTuOr7/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN",
+  "subject": [
+   "Jalen Brunson"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-15T16:06:14+0000"
  },
  "18121962475894237": {
   "article": "345",
@@ -15280,6 +15359,19 @@
   "template": "news",
   "timestamp": "2026-11-16T22:58:31+0000"
  },
+ "18137056498704947": {
+  "auto": false,
+  "caption_len": 469,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "佐藤久遠がTHE ONE優勝を振り返る「凪にはもう絶対負けたくなかった」",
+  "permalink": "https://www.instagram.com/reel/Dg7WbTnhX7X/",
+  "product": "REELS",
+  "timestamp": "2026-12-14T11:30:11+0000"
+ },
  "18137205730749129": {
   "auto": false,
   "caption_len": 461,
@@ -15425,6 +15517,19 @@
   "permalink": "https://www.instagram.com/reel/DguDCXKh5DH/",
   "product": "REELS",
   "timestamp": "2026-12-09T07:30:08+0000"
+ },
+ "18138690253674084": {
+  "auto": false,
+  "caption_len": 479,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/Dg7Z1urB7oM/",
+  "product": "REELS",
+  "timestamp": "2026-12-14T12:00:20+0000"
  },
  "18138795754651008": {
   "arms": {
@@ -16327,6 +16432,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-05T06:39:51+0000"
+ },
+ "18149103076619781": {
+  "auto": false,
+  "caption_len": 450,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "佐藤久遠が八村塁に思うこと",
+  "permalink": "https://www.instagram.com/reel/Dg9-p7xh-pL/",
+  "product": "REELS",
+  "timestamp": "2026-12-15T12:00:30+0000"
  },
  "18149854045539124": {
   "article": "272",
