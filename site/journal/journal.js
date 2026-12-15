@@ -3,6 +3,46 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1463-julius-randle-25points-pistons.html",
+    cat: "NBA",
+    title: "ジュリアス・ランドル、ピストンズ戦で25得点 —— ネッツが108-106で辛勝",
+    excerpt: "ブルックリン・ネッツ(Brooklyn Nets)のジュリアス・ランドル(Julius Randle)は現地時間12月14日、本拠地でのデトロイト・ピストンズ(Detroit Pistons)戦に35分出場し、フィールドゴール21本中9本・3ポイント8本中3本を沈めてリバウンド11を記録し、25得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ネッツは108-106の2点差でピストンズを振り切った。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1462-anthony-black-26points-76ers.html",
+    cat: "NBA",
+    title: "アンソニー・ブラック、シクサーズ戦で26得点 —— マジックが133-101で大勝",
+    excerpt: "オーランド・マジック(Orlando Magic)のアンソニー・ブラック(Anthony Black)は現地時間12月14日、本拠地でのフィラデルフィア・76ers(Philadelphia 76ers)戦に31分出場し、フィールドゴール13本中10本・3ポイント6本中5本を沈めてアシスト8・リバウンド3を記録し、26得点を挙げた。チームメートのジェイレン・サッグス(Jalen Suggs)も同じ26得点を記録し、マジックは133-101で76ersを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1461-jalen-suggs-26points-76ers.html",
+    cat: "NBA",
+    title: "ジェイレン・サッグス、シクサーズ戦で26得点 —— マジックが133-101で大勝",
+    excerpt: "オーランド・マジック(Orlando Magic)のジェイレン・サッグス(Jalen Suggs)は現地時間12月14日、本拠地でのフィラデルフィア・76ers(Philadelphia 76ers)戦に31分出場し、フィールドゴール17本中10本・3ポイント7本中3本を沈めてリバウンド10・アシスト7・スティール3を記録し、26得点を挙げた。チームメートのアンソニー・ブラック(Anthony Black)も同じ26得点を記録し、マジックは133-101で76ersを下した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1460-joel-embiid-26points-magic.html",
+    cat: "NBA",
+    title: "ジョエル・エンビード、マジック戦で26得点 —— シクサーズは101-133で大敗",
+    excerpt: "フィラデルフィア・76ers(Philadelphia 76ers)のジョエル・エンビード(Joel Embiid)は現地時間12月14日、敵地でのオーランド・マジック(Orlando Magic)戦に29分出場し、フィールドゴール14本中8本・フリースロー10本中10本を沈めてリバウンド9・アシスト4を記録し、26得点を挙げた。マジックのジェイレン・サッグス(Jalen Suggs)とアンソニー・ブラック(Anthony Black)も26得点と並んだが、76ersは101-133でマジックに大敗した。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1459-scottie-barnes-29points-hornets.html",
+    cat: "NBA",
+    title: "スコッティ・バーンズ、ホーネッツ戦で29得点 —— ラプターズは99-110で敗れる",
+    excerpt: "トロント・ラプターズ(Toronto Raptors)のスコッティ・バーンズ(Scottie Barnes)は現地時間12月14日、本拠地でのシャーロット・ホーネッツ(Charlotte Hornets)戦に36分出場し、フィールドゴール20本中10本・フリースロー12本中9本を沈めてリバウンド6・アシスト6を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ラプターズは99-110でホーネッツに敗れた。",
+    date: "2026.12.15",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1458-lakers-spectrum-rsn-dispute.html",
     cat: "NBA",
     title: "Spectrum SportsNet、レイカーズ放映権料の支払い停止へ —— 契約は2031-32まで残り10億ドル超、運営終了の意向伝える",
