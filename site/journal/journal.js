@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1490-cavaliers-jarrett-allen-trade-buzz.html",
+    cat: "NBA",
+    title: "チャラニア「このままなら大きな変化が」—— 10勝15敗のキャバリアーズ、アレンがトレード候補に",
+    excerpt: "ESPNのシャムズ・チャラニア記者は現地時間12月15日、番組「NBA Today」で、10勝15敗のクリーブランド・キャバリアーズがこのままの成績なら「大きな変化」が起こり得ると述べ、ジャレット・アレンがトレード市場で名前の挙がる選手の一人だと明らかにした。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1489-lamelo-ball-easy-fit-timberwolves.html",
+    cat: "NBA",
+    title: "ボール「移籍はとても簡単だった」—— ティンバーウルブズでエドワーズとの絆が支える20勝7敗",
+    excerpt: "ミネソタ・ティンバーウルブズのラメロ・ボールは、ESPNのケンドリック・パーキンス氏とのインタビュー(現地時間12月15日夜公開)で、新天地への適応を「とても簡単だった」と振り返り、アンソニー・エドワーズとの絆を明かした。ティンバーウルブズは20勝7敗で西地区3位。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1488-ibaraki-robots-jingaoka-ryu-shoulder.html",
+    cat: "JAPAN",
+    title: "茨城ロボッツ #10 陳岡流羽、左肩関節脱臼で全治6週間 —— 12月7日の神戸戦で負傷",
+    excerpt: "B.LEAGUE B.PREMIERの茨城ロボッツは12月16日、#10陳岡流羽選手が12月7日の神戸ストークス戦で負傷し、検査の結果「左肩関節脱臼」、全治6週間と診断されたと発表した。陳岡選手は当面公式戦を欠場する見込み。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1487-nikola-jokic-30points-trailblazers.html",
     cat: "NBA",
     title: "ニコラ・ヨキッチ、トレイルブレイザーズ戦で30得点6アシスト —— ナゲッツが120-111で勝利",
