@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T01:54:37+09:00",
+ "fetched_at": "2026-12-16T19:14:37+09:00",
  "items": {
   "17868941985677429": {
    "avg_watch_ms": 4051,
@@ -50,16 +50,16 @@
    "views": 1009
   },
   "17871658587645588": {
-   "avg_watch_ms": 3178,
+   "avg_watch_ms": 3192,
    "comments": 0,
    "interactions": 8,
    "likes": 8,
-   "reach": 263,
+   "reach": 264,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 72.9,
-   "total_watch_ms": 820018,
-   "views": 362
+   "skip_rate": 72.6,
+   "total_watch_ms": 826922,
+   "views": 364
   },
   "17875084125639784": {
    "avg_watch_ms": 14189,
@@ -70,20 +70,20 @@
    "saved": 26,
    "shares": 8,
    "skip_rate": 35.2,
-   "total_watch_ms": 158299984,
-   "views": 15240
+   "total_watch_ms": 158317533,
+   "views": 15242
   },
   "17877390159602267": {
-   "avg_watch_ms": 11795,
+   "avg_watch_ms": 11955,
    "comments": 0,
-   "interactions": 49,
-   "likes": 35,
-   "reach": 1074,
-   "saved": 11,
+   "interactions": 55,
+   "likes": 37,
+   "reach": 1100,
+   "saved": 14,
    "shares": 1,
-   "skip_rate": 63.7,
-   "total_watch_ms": 12372991,
-   "views": 1379
+   "skip_rate": 63.5,
+   "total_watch_ms": 12864429,
+   "views": 1412
   },
   "17877950997637990": {
    "avg_watch_ms": 4046,
@@ -182,16 +182,16 @@
    "views": 757
   },
   "17887471323526507": {
-   "avg_watch_ms": 2895,
+   "avg_watch_ms": 2886,
    "comments": 0,
    "interactions": 4,
    "likes": 4,
-   "reach": 155,
+   "reach": 156,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 84.4,
-   "total_watch_ms": 451639,
-   "views": 247
+   "skip_rate": 84.5,
+   "total_watch_ms": 453198,
+   "views": 248
   },
   "17888297748689513": {
    "avg_watch_ms": 20076,
@@ -362,16 +362,16 @@
    "views": 950
   },
   "17904744366387391": {
-   "avg_watch_ms": 5802,
+   "avg_watch_ms": 5821,
    "comments": 0,
    "interactions": 53,
    "likes": 48,
-   "reach": 1051,
+   "reach": 1054,
    "saved": 2,
    "shares": 2,
    "skip_rate": 63.8,
-   "total_watch_ms": 6150212,
-   "views": 1854
+   "total_watch_ms": 6182897,
+   "views": 1859
   },
   "17905247955672393": {
    "avg_watch_ms": 5177,
@@ -386,15 +386,15 @@
    "views": 1673
   },
   "17905979961377344": {
-   "avg_watch_ms": 2626,
+   "avg_watch_ms": 2621,
    "comments": 0,
    "interactions": 2,
    "likes": 2,
-   "reach": 222,
+   "reach": 223,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 85.9,
-   "total_watch_ms": 580400,
+   "skip_rate": 86.4,
+   "total_watch_ms": 582072,
    "views": 282
   },
   "17907198648597992": {
@@ -602,16 +602,16 @@
    "views": 6089
   },
   "17914922847570493": {
-   "avg_watch_ms": 4548,
+   "avg_watch_ms": 4551,
    "comments": 0,
    "interactions": 17,
    "likes": 17,
-   "reach": 507,
+   "reach": 508,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 65.6,
-   "total_watch_ms": 2378750,
-   "views": 876
+   "skip_rate": 65.5,
+   "total_watch_ms": 2384764,
+   "views": 878
   },
   "17914926531482666": {
    "avg_watch_ms": 2842,
@@ -621,9 +621,9 @@
    "reach": 105,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 81.1,
+   "skip_rate": 80.4,
    "total_watch_ms": 301343,
-   "views": 170
+   "views": 171
   },
   "17915163885589149": {
    "avg_watch_ms": 3049,
@@ -650,7 +650,7 @@
    "views": 1085
   },
   "17915335839309600": {
-   "avg_watch_ms": 2948,
+   "avg_watch_ms": 2949,
    "comments": 0,
    "interactions": 14,
    "likes": 10,
@@ -658,20 +658,20 @@
    "saved": 1,
    "shares": 3,
    "skip_rate": 84.4,
-   "total_watch_ms": 2326375,
-   "views": 1068
+   "total_watch_ms": 2329766,
+   "views": 1071
   },
   "17915589654577799": {
-   "avg_watch_ms": 9099,
+   "avg_watch_ms": 9210,
    "comments": 0,
-   "interactions": 67,
+   "interactions": 68,
    "likes": 51,
-   "reach": 1701,
-   "saved": 11,
+   "reach": 1716,
+   "saved": 12,
    "shares": 1,
-   "skip_rate": 63.1,
-   "total_watch_ms": 15259396,
-   "views": 2032
+   "skip_rate": 63.2,
+   "total_watch_ms": 15583744,
+   "views": 2056
   },
   "17916425283464225": {
    "avg_watch_ms": 5780,
@@ -734,28 +734,28 @@
    "views": 1571
   },
   "17918340399472331": {
-   "avg_watch_ms": 7473,
+   "avg_watch_ms": 7471,
    "comments": 0,
    "interactions": 59,
    "likes": 58,
-   "reach": 1374,
+   "reach": 1376,
    "saved": 1,
    "shares": 0,
-   "skip_rate": 50.8,
-   "total_watch_ms": 10545161,
-   "views": 2729
+   "skip_rate": 50.9,
+   "total_watch_ms": 10556667,
+   "views": 2735
   },
   "17918473326282344": {
-   "avg_watch_ms": 7247,
+   "avg_watch_ms": 7196,
    "comments": 0,
    "interactions": 10,
    "likes": 10,
-   "reach": 317,
+   "reach": 319,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 70.2,
-   "total_watch_ms": 2282930,
-   "views": 480
+   "skip_rate": 70.4,
+   "total_watch_ms": 2288433,
+   "views": 485
   },
   "17918559354532842": {
    "avg_watch_ms": 6129,
@@ -854,7 +854,7 @@
    "views": 598
   },
   "17921705013463201": {
-   "avg_watch_ms": 24365,
+   "avg_watch_ms": 24371,
    "comments": 1,
    "interactions": 201,
    "likes": 178,
@@ -862,8 +862,8 @@
    "saved": 10,
    "shares": 2,
    "skip_rate": 33.8,
-   "total_watch_ms": 352295325,
-   "views": 20384
+   "total_watch_ms": 352436208,
+   "views": 20391
   },
   "17921979138461824": {
    "avg_watch_ms": 3064,
@@ -926,16 +926,16 @@
    "views": 541
   },
   "17924261355531386": {
-   "avg_watch_ms": 17606,
+   "avg_watch_ms": 17540,
    "comments": 0,
-   "interactions": 143,
-   "likes": 95,
-   "reach": 2366,
-   "saved": 36,
+   "interactions": 148,
+   "likes": 98,
+   "reach": 2401,
+   "saved": 38,
    "shares": 3,
-   "skip_rate": 53.6,
-   "total_watch_ms": 42114656,
-   "views": 3177
+   "skip_rate": 53.5,
+   "total_watch_ms": 42693101,
+   "views": 3227
   },
   "17924462949453350": {
    "avg_watch_ms": 4262,
@@ -962,16 +962,16 @@
    "views": 142
   },
   "17927007276225961": {
-   "avg_watch_ms": 3323,
+   "avg_watch_ms": 3398,
    "comments": 0,
-   "interactions": 2,
-   "likes": 2,
-   "reach": 114,
+   "interactions": 3,
+   "likes": 3,
+   "reach": 118,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 84.8,
-   "total_watch_ms": 378896,
-   "views": 169
+   "skip_rate": 84.5,
+   "total_watch_ms": 401078,
+   "views": 175
   },
   "17927484768428852": {
    "avg_watch_ms": 5980,
@@ -1034,16 +1034,16 @@
    "views": 2591
   },
   "17932063578186599": {
-   "avg_watch_ms": 7578,
+   "avg_watch_ms": 7573,
    "comments": 0,
    "interactions": 122,
    "likes": 113,
-   "reach": 2341,
+   "reach": 2344,
    "saved": 4,
    "shares": 5,
-   "skip_rate": 52.8,
-   "total_watch_ms": 17528313,
-   "views": 4810
+   "skip_rate": 52.9,
+   "total_watch_ms": 17539816,
+   "views": 4814
   },
   "17932416837164150": {
    "avg_watch_ms": 5082,
@@ -1054,11 +1054,11 @@
    "saved": 15,
    "shares": 98,
    "skip_rate": 62.2,
-   "total_watch_ms": 123152849,
-   "views": 35528
+   "total_watch_ms": 123154735,
+   "views": 35529
   },
   "17933406945423831": {
-   "avg_watch_ms": 15227,
+   "avg_watch_ms": 15226,
    "comments": 0,
    "interactions": 585,
    "likes": 544,
@@ -1066,20 +1066,20 @@
    "saved": 28,
    "shares": 4,
    "skip_rate": 53.5,
-   "total_watch_ms": 427607553,
-   "views": 44205
+   "total_watch_ms": 427611037,
+   "views": 44207
   },
   "17933504565430654": {
-   "avg_watch_ms": 18553,
+   "avg_watch_ms": 17836,
    "comments": 0,
-   "interactions": 200,
-   "likes": 175,
-   "reach": 4032,
-   "saved": 16,
+   "interactions": 326,
+   "likes": 285,
+   "reach": 7094,
+   "saved": 28,
    "shares": 1,
-   "skip_rate": 41.8,
-   "total_watch_ms": 75607259,
-   "views": 5805
+   "skip_rate": 39.2,
+   "total_watch_ms": 125552375,
+   "views": 9837
   },
   "17937714774399823": {
    "avg_watch_ms": 3077,
@@ -1154,28 +1154,28 @@
    "views": 3714
   },
   "17943628743391480": {
-   "avg_watch_ms": 5327,
+   "avg_watch_ms": 5321,
    "comments": 0,
    "interactions": 28,
    "likes": 23,
-   "reach": 834,
+   "reach": 835,
    "saved": 1,
    "shares": 4,
    "skip_rate": 61,
-   "total_watch_ms": 4570620,
-   "views": 1530
+   "total_watch_ms": 4571042,
+   "views": 1531
   },
   "17943875622399064": {
-   "avg_watch_ms": 4419,
+   "avg_watch_ms": 4400,
    "comments": 0,
    "interactions": 8,
    "likes": 8,
-   "reach": 584,
+   "reach": 589,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 60.5,
-   "total_watch_ms": 2594416,
-   "views": 908
+   "skip_rate": 60.6,
+   "total_watch_ms": 2605088,
+   "views": 914
   },
   "17944210653091814": {
    "avg_watch_ms": 5385,
@@ -1214,16 +1214,16 @@
    "views": 3520
   },
   "17946813525377755": {
-   "avg_watch_ms": 5573,
+   "avg_watch_ms": 5580,
    "comments": 0,
    "interactions": 27,
    "likes": 23,
-   "reach": 1394,
+   "reach": 1400,
    "saved": 3,
    "shares": 0,
    "skip_rate": 53.9,
-   "total_watch_ms": 8042601,
-   "views": 2491
+   "total_watch_ms": 8103502,
+   "views": 2506
   },
   "17947333257358527": {
    "avg_watch_ms": 2671,
@@ -1236,6 +1236,18 @@
    "skip_rate": 82.4,
    "total_watch_ms": 667853,
    "views": 345
+  },
+  "17948406207385480": {
+   "avg_watch_ms": 6094,
+   "comments": 1,
+   "interactions": 54,
+   "likes": 51,
+   "reach": 1063,
+   "saved": 0,
+   "shares": 1,
+   "skip_rate": 52,
+   "total_watch_ms": 6442401,
+   "views": 1939
   },
   "17948808051368188": {
    "avg_watch_ms": 3732,
@@ -1274,16 +1286,16 @@
    "views": 366
   },
   "17951196213358489": {
-   "avg_watch_ms": 4454,
+   "avg_watch_ms": 4458,
    "comments": 0,
-   "interactions": 21,
-   "likes": 21,
-   "reach": 668,
+   "interactions": 22,
+   "likes": 22,
+   "reach": 671,
    "saved": 0,
    "shares": 0,
    "skip_rate": 65.4,
-   "total_watch_ms": 3131268,
-   "views": 1161
+   "total_watch_ms": 3147435,
+   "views": 1166
   },
   "17951622483300353": {
    "avg_watch_ms": 3617,
@@ -1442,16 +1454,16 @@
    "views": 2922
   },
   "17958743157275188": {
-   "avg_watch_ms": 18061,
+   "avg_watch_ms": 18059,
    "comments": 0,
-   "interactions": 1302,
-   "likes": 954,
+   "interactions": 1304,
+   "likes": 956,
    "reach": 42525,
    "saved": 253,
    "shares": 68,
    "skip_rate": 50.2,
-   "total_watch_ms": 777468854,
-   "views": 69451
+   "total_watch_ms": 777950335,
+   "views": 69499
   },
   "17959634916266574": {
    "avg_watch_ms": 8391,
@@ -1466,7 +1478,7 @@
    "views": 5745
   },
   "17961923973269791": {
-   "avg_watch_ms": 4208,
+   "avg_watch_ms": 4213,
    "comments": 0,
    "interactions": 44,
    "likes": 42,
@@ -1474,32 +1486,32 @@
    "saved": 0,
    "shares": 2,
    "skip_rate": 65.3,
-   "total_watch_ms": 4419245,
-   "views": 1632
+   "total_watch_ms": 4441525,
+   "views": 1639
   },
   "17962058487269784": {
-   "avg_watch_ms": 2746,
+   "avg_watch_ms": 2774,
    "comments": 0,
-   "interactions": 2,
-   "likes": 2,
-   "reach": 121,
+   "interactions": 3,
+   "likes": 3,
+   "reach": 126,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 77.2,
-   "total_watch_ms": 337784,
-   "views": 179
+   "skip_rate": 76.6,
+   "total_watch_ms": 355151,
+   "views": 187
   },
   "17962987059277756": {
-   "avg_watch_ms": 14991,
+   "avg_watch_ms": 14982,
    "comments": 0,
    "interactions": 75,
    "likes": 63,
-   "reach": 1626,
+   "reach": 1641,
    "saved": 9,
    "shares": 0,
-   "skip_rate": 52.2,
-   "total_watch_ms": 24240965,
-   "views": 2434
+   "skip_rate": 52.3,
+   "total_watch_ms": 24541031,
+   "views": 2459
   },
   "17963499471218540": {
    "avg_watch_ms": 4545,
@@ -1514,16 +1526,16 @@
    "views": 1189
   },
   "17963894013249685": {
-   "avg_watch_ms": 10742,
+   "avg_watch_ms": 10739,
    "comments": 1,
    "interactions": 64,
    "likes": 48,
-   "reach": 1507,
+   "reach": 1510,
    "saved": 7,
    "shares": 6,
-   "skip_rate": 51.9,
-   "total_watch_ms": 16295949,
-   "views": 2292
+   "skip_rate": 51.8,
+   "total_watch_ms": 16301851,
+   "views": 2293
   },
   "17964756438209713": {
    "avg_watch_ms": 3343,
@@ -1694,16 +1706,16 @@
    "views": 223
   },
   "17972897952209982": {
-   "avg_watch_ms": 15552,
+   "avg_watch_ms": 15518,
    "comments": 0,
    "interactions": 60,
    "likes": 53,
-   "reach": 1860,
+   "reach": 1867,
    "saved": 4,
    "shares": 1,
    "skip_rate": 55.3,
-   "total_watch_ms": 29441796,
-   "views": 2719
+   "total_watch_ms": 29453533,
+   "views": 2724
   },
   "17973003023964045": {
    "avg_watch_ms": 3223,
@@ -1814,16 +1826,16 @@
    "views": 669
   },
   "17978453373133034": {
-   "avg_watch_ms": 6796,
+   "avg_watch_ms": 6803,
    "comments": 0,
    "interactions": 38,
    "likes": 38,
-   "reach": 1048,
+   "reach": 1049,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 52.2,
-   "total_watch_ms": 7333361,
-   "views": 1922
+   "skip_rate": 52.1,
+   "total_watch_ms": 7347628,
+   "views": 1924
   },
   "17978837484148980": {
    "avg_watch_ms": 7772,
@@ -1850,16 +1862,16 @@
    "views": 404
   },
   "17981266860173151": {
-   "avg_watch_ms": 3299,
+   "avg_watch_ms": 3292,
    "comments": 0,
    "interactions": 11,
    "likes": 11,
-   "reach": 328,
+   "reach": 329,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 74.1,
-   "total_watch_ms": 1105308,
-   "views": 469
+   "skip_rate": 74.2,
+   "total_watch_ms": 1106428,
+   "views": 470
   },
   "17982118040912267": {
    "avg_watch_ms": 5236,
@@ -1874,16 +1886,16 @@
    "views": 830
   },
   "17983349699918077": {
-   "avg_watch_ms": 3625,
+   "avg_watch_ms": 3618,
    "comments": 0,
    "interactions": 14,
    "likes": 14,
-   "reach": 509,
+   "reach": 515,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 71.2,
-   "total_watch_ms": 1823481,
-   "views": 812
+   "skip_rate": 71.3,
+   "total_watch_ms": 1838124,
+   "views": 818
   },
   "17985506414905957": {
    "avg_watch_ms": 3307,
@@ -1934,16 +1946,16 @@
    "views": 524
   },
   "17992369721881034": {
-   "avg_watch_ms": 15953,
+   "avg_watch_ms": 15926,
    "comments": 0,
    "interactions": 72,
    "likes": 65,
-   "reach": 2757,
+   "reach": 2761,
    "saved": 2,
    "shares": 1,
    "skip_rate": 48.9,
-   "total_watch_ms": 42692441,
-   "views": 3544
+   "total_watch_ms": 42700212,
+   "views": 3552
   },
   "17992547385095941": {
    "avg_watch_ms": 3733,
@@ -2030,16 +2042,16 @@
    "views": 1153
   },
   "17997477018025781": {
-   "avg_watch_ms": 3683,
+   "avg_watch_ms": 3679,
    "comments": 0,
    "interactions": 8,
    "likes": 8,
-   "reach": 385,
+   "reach": 386,
    "saved": 0,
    "shares": 0,
    "skip_rate": 72.1,
-   "total_watch_ms": 1484362,
-   "views": 613
+   "total_watch_ms": 1486332,
+   "views": 614
   },
   "17997536900843617": {
    "avg_watch_ms": 4043,
@@ -2102,16 +2114,28 @@
    "views": 998
   },
   "18001286937115182": {
-   "avg_watch_ms": 8338,
+   "avg_watch_ms": 7894,
    "comments": 0,
-   "interactions": 415,
-   "likes": 369,
-   "reach": 12528,
-   "saved": 20,
+   "interactions": 460,
+   "likes": 410,
+   "reach": 17892,
+   "saved": 24,
    "shares": 5,
-   "skip_rate": 80.5,
-   "total_watch_ms": 113274747,
-   "views": 18346
+   "skip_rate": 79.8,
+   "total_watch_ms": 158693522,
+   "views": 25919
+  },
+  "18004495304817707": {
+   "avg_watch_ms": 0,
+   "comments": 0,
+   "interactions": 2,
+   "likes": 2,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "skip_rate": 0,
+   "total_watch_ms": 0,
+   "views": 9
   },
   "18005645678807782": {
    "avg_watch_ms": 2808,
@@ -2150,28 +2174,28 @@
    "views": 366
   },
   "18007434500796563": {
-   "avg_watch_ms": 8321,
+   "avg_watch_ms": 8282,
    "comments": 1,
-   "interactions": 402,
-   "likes": 363,
-   "reach": 10101,
-   "saved": 16,
+   "interactions": 410,
+   "likes": 369,
+   "reach": 10398,
+   "saved": 18,
    "shares": 2,
-   "skip_rate": 74.4,
-   "total_watch_ms": 83331665,
-   "views": 17918
+   "skip_rate": 74.3,
+   "total_watch_ms": 86033986,
+   "views": 18466
   },
   "18008181072034313": {
-   "avg_watch_ms": 21953,
+   "avg_watch_ms": 21909,
    "comments": 0,
    "interactions": 107,
    "likes": 95,
-   "reach": 4196,
+   "reach": 4203,
    "saved": 6,
    "shares": 1,
    "skip_rate": 50.3,
-   "total_watch_ms": 94004697,
-   "views": 6071
+   "total_watch_ms": 94078621,
+   "views": 6090
   },
   "18008794401003820": {
    "avg_watch_ms": 4037,
@@ -2270,16 +2294,16 @@
    "views": 537
   },
   "18017687837764157": {
-   "avg_watch_ms": 10147,
+   "avg_watch_ms": 10226,
    "comments": 0,
-   "interactions": 49,
-   "likes": 48,
-   "reach": 1483,
+   "interactions": 51,
+   "likes": 50,
+   "reach": 1520,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 59.7,
-   "total_watch_ms": 15028792,
-   "views": 2547
+   "skip_rate": 59.2,
+   "total_watch_ms": 15646099,
+   "views": 2631
   },
   "18017697056956993": {
    "avg_watch_ms": 4275,
@@ -2390,16 +2414,16 @@
    "views": 3043
   },
   "18023045243785954": {
-   "avg_watch_ms": 23693,
+   "avg_watch_ms": 23625,
    "comments": 0,
    "interactions": 14,
    "likes": 14,
-   "reach": 656,
+   "reach": 658,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 64.1,
-   "total_watch_ms": 15590467,
-   "views": 1045
+   "skip_rate": 64.2,
+   "total_watch_ms": 15592967,
+   "views": 1047
   },
   "18023100572734327": {
    "avg_watch_ms": 2384,
@@ -2486,16 +2510,16 @@
    "views": 1954
   },
   "18032219882920510": {
-   "avg_watch_ms": 3318,
+   "avg_watch_ms": 3319,
    "comments": 0,
    "interactions": 6,
    "likes": 6,
-   "reach": 309,
+   "reach": 310,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 78.9,
-   "total_watch_ms": 1065106,
-   "views": 485
+   "skip_rate": 78.7,
+   "total_watch_ms": 1069003,
+   "views": 486
   },
   "18032295176715668": {
    "avg_watch_ms": 3851,
@@ -2618,31 +2642,31 @@
    "views": 796
   },
   "18038353277855063": {
-   "avg_watch_ms": 12745,
+   "avg_watch_ms": 12747,
    "comments": 0,
    "interactions": 128,
    "likes": 125,
-   "reach": 2831,
+   "reach": 2839,
    "saved": 2,
    "shares": 0,
    "skip_rate": 50.2,
-   "total_watch_ms": 36668714,
-   "views": 4805
+   "total_watch_ms": 36712219,
+   "views": 4814
   },
   "18039658538668806": {
-   "avg_watch_ms": 9316,
+   "avg_watch_ms": 9580,
    "comments": 1,
-   "interactions": 35,
-   "likes": 24,
-   "reach": 643,
-   "saved": 8,
+   "interactions": 40,
+   "likes": 26,
+   "reach": 669,
+   "saved": 10,
    "shares": 1,
-   "skip_rate": 65.3,
-   "total_watch_ms": 6046717,
-   "views": 846
+   "skip_rate": 65.1,
+   "total_watch_ms": 6514756,
+   "views": 892
   },
   "18041549537904683": {
-   "avg_watch_ms": 9098,
+   "avg_watch_ms": 9097,
    "comments": 3,
    "interactions": 472,
    "likes": 444,
@@ -2650,8 +2674,8 @@
    "saved": 20,
    "shares": 2,
    "skip_rate": 59.8,
-   "total_watch_ms": 368911889,
-   "views": 61202
+   "total_watch_ms": 368940663,
+   "views": 61207
   },
   "18041555792824591": {
    "avg_watch_ms": 3014,
@@ -2786,7 +2810,7 @@
    "views": 2602
   },
   "18062972765795848": {
-   "avg_watch_ms": 18759,
+   "avg_watch_ms": 18763,
    "comments": 1,
    "interactions": 208,
    "likes": 175,
@@ -2794,8 +2818,8 @@
    "saved": 20,
    "shares": 7,
    "skip_rate": 34.9,
-   "total_watch_ms": 197597045,
-   "views": 14903
+   "total_watch_ms": 197675932,
+   "views": 14911
   },
   "18065133158768926": {
    "avg_watch_ms": 4336,
@@ -2918,16 +2942,16 @@
    "views": 688
   },
   "18078325934759259": {
-   "avg_watch_ms": 5670,
+   "avg_watch_ms": 5660,
    "comments": 0,
    "interactions": 44,
    "likes": 43,
-   "reach": 998,
+   "reach": 1000,
    "saved": 1,
    "shares": 0,
    "skip_rate": 58.9,
-   "total_watch_ms": 5743936,
-   "views": 1599
+   "total_watch_ms": 5745802,
+   "views": 1602
   },
   "18078737792426198": {
    "avg_watch_ms": 3414,
@@ -3062,40 +3086,40 @@
    "views": 466
   },
   "18083083259387856": {
-   "avg_watch_ms": 5984,
+   "avg_watch_ms": 5985,
    "comments": 0,
    "interactions": 48,
    "likes": 40,
-   "reach": 1096,
+   "reach": 1098,
    "saved": 0,
    "shares": 5,
    "skip_rate": 54.2,
-   "total_watch_ms": 6858172,
-   "views": 2006
+   "total_watch_ms": 6871615,
+   "views": 2009
   },
   "18083275322743017": {
-   "avg_watch_ms": 15782,
+   "avg_watch_ms": 15776,
    "comments": 0,
-   "interactions": 173,
+   "interactions": 174,
    "likes": 160,
-   "reach": 7934,
-   "saved": 6,
+   "reach": 8048,
+   "saved": 7,
    "shares": 1,
-   "skip_rate": 44.8,
-   "total_watch_ms": 124867232,
-   "views": 11349
+   "skip_rate": 44.7,
+   "total_watch_ms": 125955658,
+   "views": 11448
   },
   "18083697299473130": {
-   "avg_watch_ms": 6319,
+   "avg_watch_ms": 6311,
    "comments": 1,
-   "interactions": 62,
-   "likes": 53,
-   "reach": 1088,
+   "interactions": 63,
+   "likes": 54,
+   "reach": 1096,
    "saved": 3,
    "shares": 1,
-   "skip_rate": 65.4,
-   "total_watch_ms": 6875641,
-   "views": 1516
+   "skip_rate": 65.2,
+   "total_watch_ms": 6929792,
+   "views": 1529
   },
   "18083916092735875": {
    "avg_watch_ms": 15335,
@@ -3110,16 +3134,16 @@
    "views": 3663
   },
   "18084340340549463": {
-   "avg_watch_ms": 3144,
+   "avg_watch_ms": 3146,
    "comments": 1,
    "interactions": 236,
    "likes": 222,
    "reach": 21065,
    "saved": 2,
    "shares": 5,
-   "skip_rate": 73.4,
-   "total_watch_ms": 67097312,
-   "views": 25700
+   "skip_rate": 73.3,
+   "total_watch_ms": 67166656,
+   "views": 25717
   },
   "18084365222343488": {
    "avg_watch_ms": 5190,
@@ -3194,16 +3218,16 @@
    "views": 5313
   },
   "18090617021316251": {
-   "avg_watch_ms": 12305,
+   "avg_watch_ms": 12273,
    "comments": 0,
-   "interactions": 54,
+   "interactions": 55,
    "likes": 40,
-   "reach": 1264,
-   "saved": 10,
+   "reach": 1341,
+   "saved": 11,
    "shares": 1,
-   "skip_rate": 65.4,
-   "total_watch_ms": 16009544,
-   "views": 1748
+   "skip_rate": 66,
+   "total_watch_ms": 17023618,
+   "views": 1856
   },
   "18091286642281033": {
    "avg_watch_ms": 3821,
@@ -3290,16 +3314,16 @@
    "views": 915
   },
   "18092810465271120": {
-   "avg_watch_ms": 2598,
+   "avg_watch_ms": 2587,
    "comments": 0,
    "interactions": 3,
    "likes": 3,
-   "reach": 112,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 86.4,
-   "total_watch_ms": 291055,
-   "views": 163
+   "skip_rate": 85.7,
+   "total_watch_ms": 295018,
+   "views": 165
   },
   "18093142214201837": {
    "avg_watch_ms": 5258,
@@ -3398,16 +3422,16 @@
    "views": 283
   },
   "18096409139222422": {
-   "avg_watch_ms": 3349,
+   "avg_watch_ms": 3365,
    "comments": 0,
    "interactions": 6,
    "likes": 6,
-   "reach": 165,
+   "reach": 167,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 80.5,
-   "total_watch_ms": 565995,
-   "views": 277
+   "skip_rate": 80.1,
+   "total_watch_ms": 575443,
+   "views": 279
   },
   "18097882295244301": {
    "avg_watch_ms": 3499,
@@ -3542,16 +3566,16 @@
    "views": 1095
   },
   "18102992264394412": {
-   "avg_watch_ms": 3620,
+   "avg_watch_ms": 3625,
    "comments": 0,
    "interactions": 14,
    "likes": 14,
-   "reach": 430,
+   "reach": 431,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 72.1,
-   "total_watch_ms": 1589348,
-   "views": 688
+   "skip_rate": 71.9,
+   "total_watch_ms": 1595406,
+   "views": 690
   },
   "18103030289558668": {
    "avg_watch_ms": 8059,
@@ -3710,16 +3734,28 @@
    "views": 325
   },
   "18106470149648628": {
-   "avg_watch_ms": 9249,
+   "avg_watch_ms": 9245,
    "comments": 0,
-   "interactions": 134,
-   "likes": 112,
-   "reach": 2304,
+   "interactions": 135,
+   "likes": 113,
+   "reach": 2322,
    "saved": 10,
    "shares": 5,
-   "skip_rate": 58.3,
-   "total_watch_ms": 22828380,
-   "views": 3154
+   "skip_rate": 58.2,
+   "total_watch_ms": 23003184,
+   "views": 3176
+  },
+  "18106538534551460": {
+   "avg_watch_ms": 18908,
+   "comments": 0,
+   "interactions": 115,
+   "likes": 99,
+   "reach": 2859,
+   "saved": 11,
+   "shares": 1,
+   "skip_rate": 39.1,
+   "total_watch_ms": 55024107,
+   "views": 3825
   },
   "18106597109350933": {
    "avg_watch_ms": 3169,
@@ -3866,16 +3902,16 @@
    "views": 1723
   },
   "18109632470529249": {
-   "avg_watch_ms": 14923,
+   "avg_watch_ms": 14960,
    "comments": 0,
-   "interactions": 84,
+   "interactions": 85,
    "likes": 48,
-   "reach": 1582,
-   "saved": 17,
+   "reach": 1597,
+   "saved": 18,
    "shares": 16,
-   "skip_rate": 58,
-   "total_watch_ms": 23325297,
-   "views": 1867
+   "skip_rate": 57.9,
+   "total_watch_ms": 23532840,
+   "views": 1880
   },
   "18109851470377896": {
    "avg_watch_ms": 4442,
@@ -4086,12 +4122,12 @@
    "comments": 0,
    "interactions": 50,
    "likes": 47,
-   "reach": 685,
+   "reach": 686,
    "saved": 1,
    "shares": 1,
    "skip_rate": 66.5,
-   "total_watch_ms": 3159305,
-   "views": 1182
+   "total_watch_ms": 3163868,
+   "views": 1183
   },
   "18112231288886642": {
    "avg_watch_ms": 7832,
@@ -4370,16 +4406,16 @@
    "views": 7164
   },
   "18116513461882087": {
-   "avg_watch_ms": 3704,
+   "avg_watch_ms": 3736,
    "comments": 0,
    "interactions": 6,
    "likes": 6,
-   "reach": 383,
+   "reach": 384,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 70.8,
-   "total_watch_ms": 1396477,
-   "views": 561
+   "skip_rate": 70.6,
+   "total_watch_ms": 1412493,
+   "views": 563
   },
   "18116540669597187": {
    "avg_watch_ms": 5468,
@@ -4586,16 +4622,16 @@
    "views": 515
   },
   "18119226875587634": {
-   "avg_watch_ms": 8069,
+   "avg_watch_ms": 8062,
    "comments": 1,
-   "interactions": 117,
-   "likes": 112,
-   "reach": 2193,
+   "interactions": 118,
+   "likes": 113,
+   "reach": 2207,
    "saved": 2,
    "shares": 1,
-   "skip_rate": 49.3,
-   "total_watch_ms": 17817972,
-   "views": 4372
+   "skip_rate": 49.1,
+   "total_watch_ms": 17931427,
+   "views": 4405
   },
   "18119261191976637": {
    "avg_watch_ms": 3749,
@@ -4754,28 +4790,28 @@
    "views": 298
   },
   "18120557207464774": {
-   "avg_watch_ms": 9111,
+   "avg_watch_ms": 9775,
    "comments": 1,
-   "interactions": 515,
-   "likes": 467,
-   "reach": 12829,
-   "saved": 11,
-   "shares": 7,
-   "skip_rate": 76.4,
-   "total_watch_ms": 120249033,
-   "views": 20967
+   "interactions": 672,
+   "likes": 604,
+   "reach": 16267,
+   "saved": 26,
+   "shares": 8,
+   "skip_rate": 73.3,
+   "total_watch_ms": 164143960,
+   "views": 26040
   },
   "18120680585135670": {
-   "avg_watch_ms": 3853,
+   "avg_watch_ms": 3841,
    "comments": 0,
    "interactions": 11,
    "likes": 11,
    "reach": 272,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 70.1,
-   "total_watch_ms": 1078877,
-   "views": 450
+   "skip_rate": 70.3,
+   "total_watch_ms": 1079530,
+   "views": 451
   },
   "18120760991020953": {
    "avg_watch_ms": 3018,
@@ -4790,16 +4826,16 @@
    "views": 240
   },
   "18120791900155228": {
-   "avg_watch_ms": 5247,
+   "avg_watch_ms": 5243,
    "comments": 0,
    "interactions": 23,
    "likes": 23,
-   "reach": 746,
+   "reach": 747,
    "saved": 0,
    "shares": 0,
    "skip_rate": 63.7,
-   "total_watch_ms": 3914659,
-   "views": 1359
+   "total_watch_ms": 3917163,
+   "views": 1361
   },
   "18120804529778380": {
    "avg_watch_ms": 3703,
@@ -4874,7 +4910,7 @@
    "views": 275
   },
   "18121840865068512": {
-   "avg_watch_ms": 15979,
+   "avg_watch_ms": 15972,
    "comments": 1,
    "interactions": 202,
    "likes": 179,
@@ -4882,8 +4918,8 @@
    "saved": 11,
    "shares": 3,
    "skip_rate": 40.5,
-   "total_watch_ms": 99153124,
-   "views": 9227
+   "total_watch_ms": 99186713,
+   "views": 9232
   },
   "18121895231277810": {
    "avg_watch_ms": 2631,
@@ -4898,40 +4934,40 @@
    "views": 345
   },
   "18121910711023330": {
-   "avg_watch_ms": 4759,
+   "avg_watch_ms": 4355,
    "comments": 0,
-   "interactions": 8,
-   "likes": 8,
-   "reach": 90,
+   "interactions": 17,
+   "likes": 17,
+   "reach": 643,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 40.3,
-   "total_watch_ms": 428365,
-   "views": 250
+   "skip_rate": 64.2,
+   "total_watch_ms": 2700116,
+   "views": 1039
   },
   "18121985305797618": {
-   "avg_watch_ms": 11627,
+   "avg_watch_ms": 11584,
    "comments": 0,
-   "interactions": 62,
-   "likes": 61,
-   "reach": 1562,
+   "interactions": 63,
+   "likes": 62,
+   "reach": 1584,
    "saved": 0,
    "shares": 0,
    "skip_rate": 58.4,
-   "total_watch_ms": 18545595,
-   "views": 2734
+   "total_watch_ms": 18697566,
+   "views": 2763
   },
   "18122281622073761": {
-   "avg_watch_ms": 3075,
+   "avg_watch_ms": 3069,
    "comments": 0,
    "interactions": 5,
    "likes": 5,
-   "reach": 139,
+   "reach": 142,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 81.5,
-   "total_watch_ms": 452087,
-   "views": 266
+   "skip_rate": 80.7,
+   "total_watch_ms": 463495,
+   "views": 270
   },
   "18122413489937447": {
    "avg_watch_ms": 4139,
@@ -5018,7 +5054,7 @@
    "views": 334
   },
   "18123374422953890": {
-   "avg_watch_ms": 4865,
+   "avg_watch_ms": 4864,
    "comments": 0,
    "interactions": 36,
    "likes": 36,
@@ -5026,8 +5062,8 @@
    "saved": 0,
    "shares": 0,
    "skip_rate": 59.2,
-   "total_watch_ms": 3688215,
-   "views": 1229
+   "total_watch_ms": 3691804,
+   "views": 1231
   },
   "18123967447977883": {
    "avg_watch_ms": 3549,
@@ -5066,16 +5102,16 @@
    "views": 849
   },
   "18124151597318698": {
-   "avg_watch_ms": 12194,
+   "avg_watch_ms": 12189,
    "comments": 1,
    "interactions": 92,
    "likes": 81,
    "reach": 2110,
    "saved": 3,
    "shares": 0,
-   "skip_rate": 51.3,
-   "total_watch_ms": 26218788,
-   "views": 3210
+   "skip_rate": 51.4,
+   "total_watch_ms": 26219764,
+   "views": 3211
   },
   "18124757123514625": {
    "avg_watch_ms": 2791,
@@ -5282,16 +5318,16 @@
    "views": 756
   },
   "18130119781906869": {
-   "avg_watch_ms": 4057,
+   "avg_watch_ms": 4035,
    "comments": 0,
-   "interactions": 21,
-   "likes": 19,
-   "reach": 625,
+   "interactions": 22,
+   "likes": 20,
+   "reach": 630,
    "saved": 0,
    "shares": 2,
-   "skip_rate": 66.5,
-   "total_watch_ms": 2616953,
-   "views": 1010
+   "skip_rate": 66.7,
+   "total_watch_ms": 2630863,
+   "views": 1017
   },
   "18130147492859711": {
    "avg_watch_ms": 4454,
@@ -5330,16 +5366,16 @@
    "views": 758
   },
   "18131018230742011": {
-   "avg_watch_ms": 3405,
+   "avg_watch_ms": 3397,
    "comments": 0,
    "interactions": 8,
    "likes": 8,
-   "reach": 356,
+   "reach": 359,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 77.8,
-   "total_watch_ms": 1208869,
-   "views": 524
+   "skip_rate": 78,
+   "total_watch_ms": 1212799,
+   "views": 529
   },
   "18131393623856005": {
    "avg_watch_ms": 4543,
@@ -5486,16 +5522,16 @@
    "views": 321
   },
   "18133321787306844": {
-   "avg_watch_ms": 3524,
+   "avg_watch_ms": 3501,
    "comments": 0,
    "interactions": 13,
    "likes": 11,
-   "reach": 387,
+   "reach": 391,
    "saved": 0,
    "shares": 2,
-   "skip_rate": 78.7,
-   "total_watch_ms": 1388647,
-   "views": 602
+   "skip_rate": 78.9,
+   "total_watch_ms": 1393773,
+   "views": 609
   },
   "18134039668790671": {
    "avg_watch_ms": 4316,
@@ -5546,16 +5582,16 @@
    "views": 3077
   },
   "18134649619688339": {
-   "avg_watch_ms": 15143,
+   "avg_watch_ms": 15158,
    "comments": 0,
    "interactions": 105,
    "likes": 95,
-   "reach": 3549,
+   "reach": 3555,
    "saved": 5,
    "shares": 2,
    "skip_rate": 58,
-   "total_watch_ms": 53776264,
-   "views": 5319
+   "total_watch_ms": 53902220,
+   "views": 5325
   },
   "18134786542740940": {
    "avg_watch_ms": 2840,
@@ -5654,28 +5690,28 @@
    "views": 750
   },
   "18137056498704947": {
-   "avg_watch_ms": 7929,
+   "avg_watch_ms": 8161,
    "comments": 0,
-   "interactions": 59,
-   "likes": 51,
-   "reach": 1008,
-   "saved": 2,
+   "interactions": 63,
+   "likes": 53,
+   "reach": 1102,
+   "saved": 4,
    "shares": 0,
-   "skip_rate": 69.6,
-   "total_watch_ms": 7977241,
-   "views": 1370
+   "skip_rate": 70.3,
+   "total_watch_ms": 8879860,
+   "views": 1466
   },
   "18137205730749129": {
-   "avg_watch_ms": 10417,
+   "avg_watch_ms": 10362,
    "comments": 0,
    "interactions": 29,
    "likes": 25,
-   "reach": 779,
+   "reach": 783,
    "saved": 0,
    "shares": 1,
-   "skip_rate": 61.7,
-   "total_watch_ms": 8135697,
-   "views": 1022
+   "skip_rate": 61.9,
+   "total_watch_ms": 8144804,
+   "views": 1027
   },
   "18137249137731951": {
    "avg_watch_ms": 2440,
@@ -5738,28 +5774,28 @@
    "views": 1170
   },
   "18138048385672842": {
-   "avg_watch_ms": 12511,
+   "avg_watch_ms": 12487,
    "comments": 0,
    "interactions": 44,
    "likes": 38,
-   "reach": 1018,
+   "reach": 1021,
    "saved": 2,
    "shares": 1,
-   "skip_rate": 64.9,
-   "total_watch_ms": 12674595,
-   "views": 1485
+   "skip_rate": 64.8,
+   "total_watch_ms": 12687707,
+   "views": 1488
   },
   "18138690253674084": {
-   "avg_watch_ms": 11790,
+   "avg_watch_ms": 11881,
    "comments": 1,
-   "interactions": 290,
-   "likes": 221,
-   "reach": 9732,
-   "saved": 52,
+   "interactions": 300,
+   "likes": 228,
+   "reach": 10214,
+   "saved": 55,
    "shares": 5,
-   "skip_rate": 65.8,
-   "total_watch_ms": 111488714,
-   "views": 15025
+   "skip_rate": 65.5,
+   "total_watch_ms": 117616558,
+   "views": 15651
   },
   "18138795754651008": {
    "avg_watch_ms": 5048,
@@ -5834,16 +5870,16 @@
    "views": 513
   },
   "18139618051655985": {
-   "avg_watch_ms": 2946,
+   "avg_watch_ms": 2929,
    "comments": 0,
    "interactions": 3,
    "likes": 3,
-   "reach": 135,
+   "reach": 136,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 77.2,
-   "total_watch_ms": 403642,
-   "views": 202
+   "skip_rate": 77.4,
+   "total_watch_ms": 404302,
+   "views": 203
   },
   "18140335555724354": {
    "avg_watch_ms": 3859,
@@ -5906,16 +5942,16 @@
    "views": 445
   },
   "18142644133646822": {
-   "avg_watch_ms": 8820,
+   "avg_watch_ms": 9247,
    "comments": 0,
    "interactions": 25,
    "likes": 18,
-   "reach": 444,
+   "reach": 463,
    "saved": 3,
    "shares": 0,
    "skip_rate": 68.8,
-   "total_watch_ms": 3934072,
-   "views": 575
+   "total_watch_ms": 4328002,
+   "views": 606
   },
   "18142680781611458": {
    "avg_watch_ms": 2672,
@@ -5942,16 +5978,16 @@
    "views": 1399
   },
   "18143113681556667": {
-   "avg_watch_ms": 3103,
+   "avg_watch_ms": 3095,
    "comments": 0,
    "interactions": 4,
    "likes": 4,
-   "reach": 206,
+   "reach": 207,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 78.2,
-   "total_watch_ms": 645446,
-   "views": 296
+   "skip_rate": 78.3,
+   "total_watch_ms": 646951,
+   "views": 298
   },
   "18143306953651409": {
    "avg_watch_ms": 3986,
@@ -6022,8 +6058,8 @@
    "saved": 7,
    "shares": 9,
    "skip_rate": 47.3,
-   "total_watch_ms": 39449772,
-   "views": 9384
+   "total_watch_ms": 39455679,
+   "views": 9385
   },
   "18147864313720959": {
    "avg_watch_ms": 5064,
@@ -6062,16 +6098,16 @@
    "views": 240
   },
   "18148882789561101": {
-   "avg_watch_ms": 4715,
+   "avg_watch_ms": 4729,
    "comments": 1,
    "interactions": 24,
    "likes": 22,
-   "reach": 381,
+   "reach": 383,
    "saved": 0,
    "shares": 1,
-   "skip_rate": 70.4,
-   "total_watch_ms": 1862602,
-   "views": 641
+   "skip_rate": 70.2,
+   "total_watch_ms": 1872829,
+   "views": 643
   },
   "18149009212603802": {
    "avg_watch_ms": 4064,
@@ -6086,16 +6122,16 @@
    "views": 604
   },
   "18149103076619781": {
-   "avg_watch_ms": 10317,
+   "avg_watch_ms": 10367,
    "comments": 0,
-   "interactions": 33,
-   "likes": 27,
-   "reach": 466,
-   "saved": 1,
+   "interactions": 49,
+   "likes": 41,
+   "reach": 778,
+   "saved": 3,
    "shares": 0,
-   "skip_rate": 59.7,
-   "total_watch_ms": 4859760,
-   "views": 653
+   "skip_rate": 56.6,
+   "total_watch_ms": 8066174,
+   "views": 1025
   },
   "18152765788558260": {
    "avg_watch_ms": 4154,
@@ -6122,16 +6158,16 @@
    "views": 703
   },
   "18155361274557370": {
-   "avg_watch_ms": 22679,
+   "avg_watch_ms": 22682,
    "comments": 2,
    "interactions": 713,
    "likes": 473,
-   "reach": 15177,
+   "reach": 15214,
    "saved": 155,
    "shares": 59,
    "skip_rate": 39.7,
-   "total_watch_ms": 350264196,
-   "views": 23178
+   "total_watch_ms": 351346552,
+   "views": 23242
   },
   "18156896953515649": {
    "avg_watch_ms": 4724,
@@ -6146,16 +6182,16 @@
    "views": 775
   },
   "18158455873529723": {
-   "avg_watch_ms": 12786,
+   "avg_watch_ms": 12837,
    "comments": 0,
-   "interactions": 1259,
-   "likes": 1031,
-   "reach": 26317,
-   "saved": 152,
+   "interactions": 1298,
+   "likes": 1061,
+   "reach": 26692,
+   "saved": 160,
    "shares": 17,
-   "skip_rate": 61.4,
-   "total_watch_ms": 340259018,
-   "views": 42504
+   "skip_rate": 61.3,
+   "total_watch_ms": 348947634,
+   "views": 43327
   },
   "18158478634455097": {
    "avg_watch_ms": 2439,
@@ -6206,7 +6242,7 @@
    "views": 313
   },
   "18165101155492888": {
-   "avg_watch_ms": 8351,
+   "avg_watch_ms": 8349,
    "comments": 1,
    "interactions": 206,
    "likes": 188,
@@ -6214,8 +6250,8 @@
    "saved": 9,
    "shares": 1,
    "skip_rate": 37.5,
-   "total_watch_ms": 46899912,
-   "views": 10432
+   "total_watch_ms": 46900553,
+   "views": 10433
   },
   "18165355519491420": {
    "avg_watch_ms": 4472,
@@ -6374,16 +6410,16 @@
    "views": 1521
   },
   "18177618973449198": {
-   "avg_watch_ms": 16202,
+   "avg_watch_ms": 16197,
    "comments": 0,
-   "interactions": 163,
+   "interactions": 164,
    "likes": 120,
-   "reach": 4891,
-   "saved": 32,
+   "reach": 4902,
+   "saved": 33,
    "shares": 7,
    "skip_rate": 40.7,
-   "total_watch_ms": 82598980,
-   "views": 7233
+   "total_watch_ms": 82640785,
+   "views": 7237
   },
   "18179838670450977": {
    "avg_watch_ms": 6168,
@@ -6410,16 +6446,16 @@
    "views": 386
   },
   "18182520943453168": {
-   "avg_watch_ms": 4526,
+   "avg_watch_ms": 4525,
    "comments": 0,
    "interactions": 21,
    "likes": 21,
-   "reach": 632,
+   "reach": 636,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 64.4,
-   "total_watch_ms": 2951146,
-   "views": 1094
+   "skip_rate": 64.3,
+   "total_watch_ms": 2968823,
+   "views": 1099
   },
   "18183299434449172": {
    "avg_watch_ms": 2931,
@@ -6446,16 +6482,16 @@
    "views": 290
   },
   "18185057356440635": {
-   "avg_watch_ms": 7721,
+   "avg_watch_ms": 7757,
    "comments": 0,
-   "interactions": 290,
-   "likes": 237,
-   "reach": 11608,
-   "saved": 38,
-   "shares": 4,
-   "skip_rate": 66.9,
-   "total_watch_ms": 91486892,
-   "views": 17221
+   "interactions": 304,
+   "likes": 245,
+   "reach": 11848,
+   "saved": 42,
+   "shares": 5,
+   "skip_rate": 66.8,
+   "total_watch_ms": 94471558,
+   "views": 17694
   },
   "18185621797416091": {
    "avg_watch_ms": 6734,
@@ -6470,16 +6506,16 @@
    "views": 2671
   },
   "18186672325426966": {
-   "avg_watch_ms": 2883,
+   "avg_watch_ms": 2875,
    "comments": 0,
    "interactions": 6,
    "likes": 6,
-   "reach": 211,
+   "reach": 212,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 83,
-   "total_watch_ms": 594031,
-   "views": 290
+   "skip_rate": 83.1,
+   "total_watch_ms": 595173,
+   "views": 291
   },
   "18189755533421199": {
    "avg_watch_ms": 4546,
@@ -6492,6 +6528,18 @@
    "skip_rate": 63.7,
    "total_watch_ms": 1868566,
    "views": 678
+  },
+  "18189892666421709": {
+   "avg_watch_ms": 4688,
+   "comments": 0,
+   "interactions": 23,
+   "likes": 23,
+   "reach": 515,
+   "saved": 0,
+   "shares": 0,
+   "skip_rate": 56.5,
+   "total_watch_ms": 2433236,
+   "views": 830
   },
   "18190379230420571": {
    "avg_watch_ms": 3236,
@@ -6506,16 +6554,16 @@
    "views": 308
   },
   "18191636050418295": {
-   "avg_watch_ms": 2159,
+   "avg_watch_ms": 2174,
    "comments": 0,
    "interactions": 4,
    "likes": 4,
-   "reach": 178,
+   "reach": 179,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 86.7,
-   "total_watch_ms": 393034,
-   "views": 261
+   "skip_rate": 86.2,
+   "total_watch_ms": 397975,
+   "views": 262
   },
   "18192780337408061": {
    "avg_watch_ms": 3874,
@@ -6638,16 +6686,16 @@
    "views": 389
   },
   "18219288880349803": {
-   "avg_watch_ms": 7895,
+   "avg_watch_ms": 7893,
    "comments": 0,
    "interactions": 125,
    "likes": 122,
-   "reach": 2060,
+   "reach": 2063,
    "saved": 0,
    "shares": 1,
-   "skip_rate": 52.2,
-   "total_watch_ms": 16360144,
-   "views": 4043
+   "skip_rate": 52.1,
+   "total_watch_ms": 16364090,
+   "views": 4044
   },
   "18223133608342643": {
    "avg_watch_ms": 3491,
@@ -6794,16 +6842,16 @@
    "views": 230
   },
   "18343635601272980": {
-   "avg_watch_ms": 4794,
+   "avg_watch_ms": 4819,
    "comments": 0,
    "interactions": 17,
    "likes": 15,
-   "reach": 540,
+   "reach": 542,
    "saved": 0,
    "shares": 2,
-   "skip_rate": 69.5,
-   "total_watch_ms": 2637249,
-   "views": 955
+   "skip_rate": 69.3,
+   "total_watch_ms": 2655457,
+   "views": 958
   },
   "18343842364277766": {
    "avg_watch_ms": 3855,
@@ -6902,16 +6950,16 @@
    "views": 343
   },
   "18358638820265218": {
-   "avg_watch_ms": 15298,
+   "avg_watch_ms": 15303,
    "comments": 0,
    "interactions": 35,
    "likes": 31,
-   "reach": 1691,
+   "reach": 1698,
    "saved": 1,
    "shares": 1,
    "skip_rate": 55.4,
-   "total_watch_ms": 26619801,
-   "views": 2269
+   "total_watch_ms": 26674433,
+   "views": 2274
   },
   "18358936951221671": {
    "avg_watch_ms": 3539,
@@ -6938,28 +6986,28 @@
    "views": 3037
   },
   "18364746277220061": {
-   "avg_watch_ms": 3710,
+   "avg_watch_ms": 3694,
    "comments": 0,
    "interactions": 11,
    "likes": 11,
-   "reach": 617,
+   "reach": 621,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 68.5,
-   "total_watch_ms": 2345113,
-   "views": 975
+   "skip_rate": 68.6,
+   "total_watch_ms": 2353308,
+   "views": 980
   },
   "18365780512219150": {
-   "avg_watch_ms": 4842,
+   "avg_watch_ms": 4843,
    "comments": 0,
    "interactions": 10,
    "likes": 10,
-   "reach": 693,
+   "reach": 695,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 62.6,
-   "total_watch_ms": 3351073,
-   "views": 1165
+   "skip_rate": 62.5,
+   "total_watch_ms": 3356545,
+   "views": 1166
   },
   "18375313312211155": {
    "avg_watch_ms": 5107,
@@ -7046,16 +7094,16 @@
    "views": 611
   },
   "18386498101239727": {
-   "avg_watch_ms": 3330,
+   "avg_watch_ms": 3311,
    "comments": 0,
    "interactions": 3,
    "likes": 3,
-   "reach": 115,
+   "reach": 116,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 76.9,
-   "total_watch_ms": 403014,
-   "views": 199
+   "skip_rate": 77,
+   "total_watch_ms": 404005,
+   "views": 200
   },
   "18390792175227118": {
    "avg_watch_ms": 4165,
@@ -7074,7 +7122,7 @@
    "comments": 0,
    "interactions": 10,
    "likes": 10,
-   "reach": 215,
+   "reach": 216,
    "saved": 0,
    "shares": 0,
    "skip_rate": 69.9,
@@ -7190,16 +7238,16 @@
    "views": 293
   },
   "18419962297088957": {
-   "avg_watch_ms": 3590,
+   "avg_watch_ms": 3596,
    "comments": 0,
    "interactions": 6,
    "likes": 6,
-   "reach": 316,
+   "reach": 317,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 74,
-   "total_watch_ms": 1152626,
-   "views": 523
+   "skip_rate": 73.8,
+   "total_watch_ms": 1158206,
+   "views": 524
   },
   "18432234145147065": {
    "avg_watch_ms": 6079,
@@ -7406,28 +7454,28 @@
    "views": 1341
   },
   "18503455072110741": {
-   "avg_watch_ms": 5126,
+   "avg_watch_ms": 5125,
    "comments": 0,
    "interactions": 16,
    "likes": 10,
-   "reach": 1039,
+   "reach": 1049,
    "saved": 1,
    "shares": 5,
-   "skip_rate": 59.6,
-   "total_watch_ms": 5429198,
-   "views": 1747
+   "skip_rate": 59.4,
+   "total_watch_ms": 5468733,
+   "views": 1759
   },
   "18509924032098239": {
-   "avg_watch_ms": 3553,
+   "avg_watch_ms": 3517,
    "comments": 0,
    "interactions": 6,
    "likes": 6,
-   "reach": 323,
+   "reach": 330,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 74.4,
-   "total_watch_ms": 1137193,
-   "views": 473
+   "skip_rate": 74.8,
+   "total_watch_ms": 1146562,
+   "views": 480
   },
   "18573710785078696": {
    "avg_watch_ms": 3680,
@@ -7454,16 +7502,16 @@
    "views": 1154
   },
   "18583364110078832": {
-   "avg_watch_ms": 4964,
+   "avg_watch_ms": 4949,
    "comments": 0,
    "interactions": 26,
    "likes": 26,
-   "reach": 438,
+   "reach": 440,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 67.9,
-   "total_watch_ms": 2238819,
-   "views": 800
+   "skip_rate": 67.7,
+   "total_watch_ms": 2246984,
+   "views": 803
   },
   "18617528566071046": {
    "avg_watch_ms": 2695,
@@ -7586,7 +7634,7 @@
    "views": 2662
   },
   "18652852975008730": {
-   "avg_watch_ms": 16633,
+   "avg_watch_ms": 16631,
    "comments": 2,
    "interactions": 270,
    "likes": 182,
@@ -7594,8 +7642,8 @@
    "saved": 55,
    "shares": 21,
    "skip_rate": 46,
-   "total_watch_ms": 91882758,
-   "views": 8341
+   "total_watch_ms": 91936903,
+   "views": 8347
   },
   "18654028246022157": {
    "avg_watch_ms": 2907,
@@ -7610,16 +7658,16 @@
    "views": 541
   },
   "18654553660050594": {
-   "avg_watch_ms": 4747,
+   "avg_watch_ms": 4731,
    "comments": 0,
    "interactions": 14,
    "likes": 14,
-   "reach": 506,
+   "reach": 507,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 60.6,
-   "total_watch_ms": 2492424,
-   "views": 804
+   "skip_rate": 60.8,
+   "total_watch_ms": 2498461,
+   "views": 807
   },
   "18656780827031142": {
    "avg_watch_ms": 4066,
@@ -7634,16 +7682,16 @@
    "views": 949
   },
   "18656888452012043": {
-   "avg_watch_ms": 3664,
+   "avg_watch_ms": 3681,
    "comments": 0,
    "interactions": 5,
    "likes": 5,
-   "reach": 107,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
-   "skip_rate": 81.5,
-   "total_watch_ms": 399400,
-   "views": 166
+   "skip_rate": 81.7,
+   "total_watch_ms": 405014,
+   "views": 168
   },
   "18658919416017233": {
    "avg_watch_ms": 3237,
