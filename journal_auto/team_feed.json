@@ -1,8 +1,37 @@
 {
- "updated_utc": "2026-12-16 01:30 UTC",
+ "updated_utc": "2026-12-16 12:51 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-defeat-trail-blazers-on-wednesday",
+   "url": "https://www.nba.com/nuggets/news/nuggets-defeat-trail-blazers-on-wednesday",
+   "canonical_url": "https://nuggets.com/news/nuggets-defeat-trail-blazers-on-wednesday",
+   "title": "Nuggets defeat Trail Blazers on Wednesday",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-16T08:40:07Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets got another big win on the road and defeated the Portland Trail Blazers, 120-111. Denver is now 14-10 overall. They've won three of their last four games and rank seventh in the Western Conference.",
+   "facts": [
+    "The Denver Nuggets got another big win on the road and defeated the Portland Trail Blazers, 120-111.",
+    "Denver is now 14-10 overall.",
+    "Nikola Jokić led the charge with 30 points, five rebounds, six assists, and one steal.",
+    "He got to the free-throw line an impressive 16 times and made 11 of his foul shots.",
+    "The two teams combined for a whopping 65 total free throws.",
+    "That did not stop Denver's bench from putting together another strong performance, as they outscored Portland's reserves, 44-29.",
+    "Collectively, Denver's backups are averaging 50.5 points per game over their last four outings.",
+    "DeMar DeRozan led that group with 17 points on 5-of-8 shooting and 6-of-6 from the free-throw line."
+   ],
+   "quotes": []
+  },
   {
    "source": "NOP 公式（nba.com）",
    "team": "NOP",
@@ -1567,217 +1596,6 @@
     "Tip-off is set for 7:00 p.m."
    ],
    "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-bounce-back-with-win-over-jazz",
-   "url": "https://www.nba.com/nuggets/news/nuggets-bounce-back-with-win-over-jazz",
-   "canonical_url": "https://nuggets.com/news/nuggets-bounce-back-with-win-over-jazz",
-   "title": "Nuggets bounce back with win over Jazz",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-13T06:05:36Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets got a big bounce-back win and defeated the Utah Jazz, 137-123.",
-   "facts": [
-    "The Denver Nuggets got a big bounce-back win and defeated the Utah Jazz, 137-123.",
-    "Denver had lost four of its last five games heading into Saturday's game, but they used an efficient shooting night to improve to 13-10 on the season.",
-    "The Nuggets made 55.1 percent of their field goals and 43.2 percent of their shots from three-point range.",
-    "They also got out and ran on Saturday, leading to 28 fast-break points.",
-    "Their leading scorer was Jamal Murray, who totalled 31 points on 11-of-18 shooting from the field and 5-of-8 from distance.",
-    "This was Murray's ninth 30-point game of the year.",
-    "Nikola Jokić recorded his 18th double-double of the season with 19 points on 9-of-14 shooting and 10 rebounds.",
-    "Only Karl-Anthony Towns, with 22, has recorded more double-doubles this season."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "MIA 公式（nba.com）",
-   "team": "MIA",
-   "team_ja": "ヒート",
-   "team_id": 1610612748,
-   "kind": "quotes",
-   "key": "https://www.nba.com/heat/news/coups-takeaways-clutch-win-knicks-strong-start-strong-finish-antetokounmpo-adebayo-brunson-anunoby",
-   "url": "https://www.nba.com/heat/news/coups-takeaways-clutch-win-knicks-strong-start-strong-finish-antetokounmpo-adebayo-brunson-anunoby",
-   "canonical_url": "https://heat.com/news/coups-takeaways-clutch-win-knicks-strong-start-strong-finish-antetokounmpo-adebayo-brunson-anunoby",
-   "title": "Coup’s Takeaways: HEAT Start Strong, Finish Strong In Another Clutch Win Over Knicks",
-   "author": "Couper Moorhead",
-   "published_utc": "2026-12-13T05:26:35Z",
-   "tags": [
-    "Coups Takeaways",
-    "News",
-    "Trending"
-   ],
-   "summary": "1. Win or lose, it doesn’t get much better than this in the regular season, a high pressure, high leverage Saturday night against a rival team.",
-   "facts": [
-    "No Pelle Larsson tonight, with Myron Gardner starting in his place, as OG Anunoby makes his return from an injury absence.",
-    "Maybe it was the 8:30 pm start, maybe it was just the Knicks being in town, maybe Miami’s play over the past month-plus has energized everyone, maybe it’s all of those things at once – whatever it was, the early atmosphe…",
-    "Giannis Antetokounmpo had the same approach he’s had since the first weeks, hitting the open options when the Knicks tilted bodies his way, set hard picks that opened up relocation looks for the Klay Thompson’s and Ryan …",
-    "Davion Mitchell, up against Jalen Brunson, was just as good, putting a body on Brunson every step of the way – Brunson had just 12 points on 13 shots at the break – while darting around the floor off the ball to provide …",
-    "New York had just 17 points and a 65.4 Offensive Rating after 12 minutes.",
-    "It all swung back toward New York early in the second, Miami toggling in zone, as the Knicks ripped off a 10-0 run to tie things up, but the HEAT had the perfect response out of the timeout, three straight threes – Conwe…",
-    "Throw in Thompson hitting a physics-bending tippy-toe three in the corner, and it was all good for a 10-of-23 half from the arc for Miami, their advantage there – not all just variance, they were generating open looks at…",
-    "Midway through the period, the Knicks had taken 14 more shots than the HEAT thanks to 13 offensive boards, but had just six second-chance points to show for it."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "quotes",
-   "key": "https://www.nba.com/jazz/news/utah-jazz-struggle-to-get-stops-in-loss-to-nuggets-key-takeaways",
-   "url": "https://www.nba.com/jazz/news/utah-jazz-struggle-to-get-stops-in-loss-to-nuggets-key-takeaways",
-   "canonical_url": "https://utahjazz.com/news/utah-jazz-struggle-to-get-stops-in-loss-to-nuggets-key-takeaways",
-   "title": "Utah Jazz Struggle to Get Stops in Loss to Nuggets: Key Takeaways",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-13T05:22:40Z",
-   "tags": [
-    "Brice Sensabaugh",
-    "Utah Jazz",
-    "Will Hardy"
-   ],
-   "summary": "Although the Utah Jazz have found more success in recent weeks, they continue to search for 48 minutes of consistent play.",
-   "facts": [
-    "Although the Utah Jazz have found more success in recent weeks, they continue to search for 48 minutes of consistent play.",
-    "Returning home after the dramatic road win over the Los Angeles Lakers, Utah hosted a familiar foe in the form of the Denver Nuggets.",
-    "Despite Denver’s recent struggles, the visitors came ready to play Saturday night, as a lights-out effort on the offensive end pushed the Nuggets to a 137-123 victory.",
-    "Brice Sensabaugh poured in 35 points off the bench, but Utah couldn’t consistently knock down shots from deep or take care of the ball in the loss.",
-    "The Nuggets hit 13 of their first 17 attempts from the field and quickly built a double-digit lead.",
-    "By the end of the opening quarter, Denver had 38 points and dished out 10 assists.",
-    "Meanwhile, the Jazz struggled mightily from deep (2-of-12) to start the game, but remained in striking distance following a burst from Brice Sensabaugh off the bench.",
-    "Sensabaugh provided 11 points in three minutes and helped Utah get within five by the end of the quarter."
-   ],
-   "quotes": [
-    "Credit to Denver, they played well and made a lot of shots to start the game,",
-    "You go in at halftime in a very winnable game and we came out with 14 turnovers in the second half. That’s our focus right now.",
-    "There’s so much variance in our league from a shooting standpoint night to night, which makes the ball security and possession game so much more important,",
-    "It gives you a chance to win on nights where you don’t shoot it well."
-   ]
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261214",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261214",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261214",
-   "title": "Game Preview: Warriors at Memphis Grizzlies - 12/14/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-13T04:27:46Z",
-   "tags": [],
-   "summary": "WARRIORS VISIT GRIZZLIES ON MONDAY The Warriors are 3-0 since Stephen Curry’s return and look to extend their winning streak as they visit the Memphis Grizzlies at FedExForum on Monday. The Grizzlies have been one of the league's most improved teams this season, currently sitting in fifth place in the Western Conference and fresh off advancing to the NBA Cup semifinals. The Dubs sit two games behi…",
-   "facts": [
-    "WARRIORS VISIT GRIZZLIES ON MONDAY The Warriors are 3-0 since Stephen Curry’s return and look to extend their winning streak as they visit the Memphis Grizzlies at FedExForum on Monday.",
-    "WATCH OUT FOR: Yaxel Lendeborg's passing—he's set new career-highs in assists in back-to-back gamesBrandin Podziemski's efficient buckets—he's shooting 17-for-19 from the field over the last two games LAST TIME OUT Steph…",
-    "Saturday marked the second consecutive game in which each member of the Curry, Lendeborg and Podziemski trio scored over 20 points—Lendeborg led with 27, while Curry and Podziemski had 24 each.",
-    "The Warriors overcame a once 13-point deficit to win by 10, earning their third straight win and handing the Cavaliers their third consecutive defeat. »Full Story INJURY & ROSTER NOTES GSW: TBD.",
-    "Team Notes Check out the Betway Insider for NBA news, picks and opinions across the 2026-27 season.",
-    "COMPELLING NOTE: Warriors: The Warriors are 10-3 this season with Stephen Curry in the lineup.",
-    "This includes the Houston Rockets game in which he got injured six minutes into the contest.",
-    "Grizzlies: The Grizzlies have been without standout rookie Cameron Boozer since he sprained his ankle against the Warriors on Nov. 19."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHA 公式（nba.com）",
-   "team": "CHA",
-   "team_ja": "ホーネッツ",
-   "team_id": 1610612766,
-   "kind": "feature",
-   "key": "https://www.nba.com/hornets/news/hornets-shock-wizards-match-largest-comeback-road-win-in-team-history",
-   "url": "https://www.nba.com/hornets/news/hornets-shock-wizards-match-largest-comeback-road-win-in-team-history",
-   "canonical_url": "https://hornets.com/news/hornets-shock-wizards-match-largest-comeback-road-win-in-team-history",
-   "title": "Hornets Shock Wizards, Match Largest Comeback Road Win In Team History",
-   "author": "Sam Perley",
-   "published_utc": "2026-12-13T04:01:38Z",
-   "tags": [
-    "Featured",
-    "Press Release"
-   ],
-   "summary": "Midway through the second quarter on Saturday night in Washington DC, things weren’t looking pretty for the Charlotte Hornets, who found themselves in a deep 23-point hole. Two-and-a-half frames later, they were on the right side of a much-needed 96-90 road victory over the Wizards.",
-   "facts": [
-    "Midway through the second quarter on Saturday night in Washington DC, things weren’t looking pretty for the Charlotte Hornets, who found themselves in a deep 23-point hole.",
-    "Two-and-a-half frames later, they were on the right side of a much-needed 96-90 road victory over the Wizards.",
-    "Top Performers: Brandon Miller worked around some very early foul trouble to finish with a game-high 25 points on 9-of-17 shooting, four 3-pointers, nine rebounds, two blocks and a +23 plus-minus in 36 minutes.",
-    "Coby White added 16 points and a game-high eight assists, Moussa Diabate (11 points, 10 rebounds) double-doubled for the eighth time this season and Naz Reid chipped in eight points and a season-high-tying 14 rebounds (s…",
-    "Trae Young led all five Washington starters in double figures with a team-high 16 points on 6-of-16 shooting and four assists in the loss.",
-    "Anthony Davis (12 points, 11 rebounds) and rookie first overall pick AJ Dybantsa (12 points, 10 rebounds) both notched double-doubles, which for Davis, was his sixth straight.",
-    "Turning Point: Utilizing takeaways and interior scoring, the Wizards uncorked a 16-2 first quarter surge for a quick double-digit advantage, eventually going up 23 in the second quarter before cruising into halftime with…",
-    "By fixing some of the turnover and rebounding issues, Charlotte began crawling back with a 19-2 run to open the third, though still found itself down 11 at the 7:00 mark of the fourth."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-recap-20261212",
-   "url": "https://www.nba.com/warriors/news/gameday-recap-20261212",
-   "canonical_url": "https://warriors.com/news/gameday-recap-20261212",
-   "title": "Curry, Lendeborg, Podziemski Combine for 75 Points in Warriors' Win Over Cavaliers",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-13T03:37:15Z",
-   "tags": [],
-   "summary": "Stephen Curry, Yaxel Lendeborg and Brandin Podziemski combined for 75 points in the Warriors’ 116-106 victory over the Cleveland Cavaliers at Rocket Arena on Saturday. Saturday marked the second consecutive game in which each member of the Curry, Lendeborg and Podziemski trio scored over 20 points—Lendeborg led with 27, while Curry and Podziemski had 24 each. The Warriors overcame a once 13-point …",
-   "facts": [
-    "Stephen Curry, Yaxel Lendeborg and Brandin Podziemski combined for 75 points in the Warriors’ 116-106 victory over the Cleveland Cavaliers at Rocket Arena on Saturday.",
-    "Saturday marked the second consecutive game in which each member of the Curry, Lendeborg and Podziemski trio scored over 20 points—Lendeborg led with 27, while Curry and Podziemski had 24 each.",
-    "The Warriors overcame a once 13-point deficit to win by 10, earning their third straight win and handing the Cavaliers their third consecutive defeat.",
-    "ANOTHER PERFECT START FOR PODZIEMSKI Fresh off a perfect 9-for-9 shooting performance at Chase Center, Brandin Podziemski stayed hot in Cleveland, making his first five field-goal attempts.",
-    "Three of Podziemski’s made field goals during this span were 3-pointers.",
-    "He delivered in those moments, sinking a floater just in front of the free-throw line and banking in a 25-footer, both just barely beating the shot clock buzzer.",
-    "He ended the half as the Warriors’ top scorer with 15 points in 17 minutes.",
-    "Podziemski finished with 24 points on 8-for-10 and became the first player in NBA history to have consecutive games of at least 20 points, five rebounds, five assists and a 100 true shooting percentage."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-never-trail-in-dominant-road-win-over-philadelphia-76ers-20261212",
-   "url": "https://www.nba.com/magic/news/orlando-magic-never-trail-in-dominant-road-win-over-philadelphia-76ers-20261212",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-never-trail-in-dominant-road-win-over-philadelphia-76ers-20261212",
-   "title": "Orlando Magic Never Trail in Dominant Road Win Over Philadelphia 76ers",
-   "author": "Josh Cohen",
-   "published_utc": "2026-12-13T03:36:43Z",
-   "tags": [
-    "Game Recap",
-    "Josh Cohen",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "Ankle sprain cuts Franz Wagner’s night short",
-   "facts": [
-    "Ankle sprain cuts Franz Wagner’s night short Early in the third quarter, with the Orlando Magic up 14, Franz Wagner made a sharp cut down the lane.",
-    "In fact, after the Philadelphia 76ers pulled within seven shortly after Wagner’s injury, Orlando responded with eight straight points to reclaim momentum and then cruise to a 118-100 victory at Xfinity Mobile Arena to im…",
-    "Wagner, who scored 18 in his limited minutes, will be evaluated further upon the team’s return to Orlando.",
-    "Anthony Black, meanwhile, who had 10 points, eight rebounds and six assists, was a plus-five when he was on the court.",
-    "The Magic this season are now 8-0 this season when Black has a positive plus-minus and 2-8 when he has a negative plus-minus.",
-    "The Magic, who never trailed, accumulated 29 assists, made 41 percent of their threes, pulled down 12 offensive boards and held the Sixers to just 31 percent shooting from beyond the arc.",
-    "Maxey led Philly with 29 points.",
-    "He went 15-of-18 from the free throw line."
-   ],
-   "quotes": [
-    "We’ve seen a lot of adversity this year,",
-    "We’ve been without a lot of our guys for different stretches. I thought we kept our poise. We came together, moved the ball, played fast (and) most importantly got stops on the defensive end and it ga…",
-    "We have a lot of guys that can do a lot of different things,",
-    "We have a lot of trust in them. We’ve been consistent with our habits all year long and they’ve been producing. They’ve been huge for us."
-   ]
   }
  ]
 }
