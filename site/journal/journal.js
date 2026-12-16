@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1493-joe-mazzulla-mma-training.html",
+    cat: "NBA",
+    title: "マズーラHC、UFCコーナーに学んだタイムアウト采配 —— 柔術青帯の指揮官、サマーに1日2回のMMA特訓",
+    excerpt: "ボストン・セルティックスのジョー・マズーラHCは今年7月、NBAサマーリーグ期間中にラスベガスでMMAコーチのエリック・ニックシックの下、1日2回・7日間の特訓を受けた。2022年から本格化させた柔術は青帯まで到達し、UFCのコーナー采配を参考にしたタイムアウトの仕切り方は、昨季1月のクリッパーズ戦でアシスタントのサム・キャセルが「とても鋭くなった」と評するまでになった。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1492-nike-kobe-af1-protro-coals.html",
     cat: "KICKS",
     title: "Nike Kobe Air Force 1 Low Protro「Coals」が発売 —— 150ドル、コービーのクリスマスデー魂をヘビ柄に",
