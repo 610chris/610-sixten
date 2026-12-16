@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1484-victor-wembanyama-39points-cavaliers.html",
+    cat: "NBA",
+    title: "ビクター・ウェンバンヤマ、キャバリアーズ戦で39得点12リバウンド —— スパーズが117-113で勝利",
+    excerpt: "サンアントニオ・スパーズのビクター・ウェンバンヤマは現地時間12月15日、敵地クリーブランドでのキャバリアーズ戦に31分出場し、39得点12リバウンド・スティール2を記録した。両チーム通じてこの日の試合最多得点者となり、スパーズは117-113でキャバリアーズに勝利した。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1483-new-balance-kawhi-5-slate-grey.html",
     cat: "KICKS",
     title: "New Balance Kawhi 5「Slate Grey」が発売中 —— 160ドル、カワイ・レナードのシグネチャーに新色・品番UKLS3QZ",
