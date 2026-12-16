@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1483-new-balance-kawhi-5-slate-grey.html",
+    cat: "KICKS",
+    title: "New Balance Kawhi 5「Slate Grey」が発売中 —— 160ドル、カワイ・レナードのシグネチャーに新色・品番UKLS3QZ",
+    excerpt: "New Balanceはカワイ・レナード(トロント・ラプターズ)のシグネチャーシューズ「Kawhi 5」の新色「Slate Grey」を発売した。品番UKLS3QZ、価格160ドル。12月11日に発売開始、ユニセックスサイズでNew Balanceおよび一部取扱店で購入できる。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1482-puma-hali-2-night-vision.html",
+    cat: "KICKS",
+    title: "PUMA Hali 2「Night Vision」が12月18日発売 —— 130ドル、タイリース・ハリバートンの\"0 Doubt\"モデルに新色",
+    excerpt: "PUMAはタイリース・ハリバートン(インディアナ・ペイサーズ)のシグネチャーシューズ「PUMA Hali 2」の新色「Night Vision」を発表した。黒から緑へのグラデーションを採用し、12月18日(現地時間)に130ドルで発売される。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1481-nuggets-trade-everyone-but-jokic.html",
     cat: "NBA",
     title: "ナゲッツ、ヨキッチ以外は全員トレード対象に —— シャラニア「マレーの名前も挙がっている」、13勝10敗で伸び悩む",
