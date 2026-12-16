@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1487-nikola-jokic-30points-trailblazers.html",
+    cat: "NBA",
+    title: "ニコラ・ヨキッチ、トレイルブレイザーズ戦で30得点6アシスト —— ナゲッツが120-111で勝利",
+    excerpt: "デンバー・ナゲッツのニコラ・ヨキッチは現地時間12月15日、本拠地でのポートランド・トレイルブレイザーズ戦に34分出場し、30得点6アシスト5リバウンドを記録した。両チーム通じてこの日の試合最多得点者となり、ナゲッツは120-111でトレイルブレイザーズに勝利した。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1486-damian-lillard-blood-clot-denial.html",
     cat: "NBA",
     title: "リラード、血栓の疑いを否定 —— ブレイザーズは右ふくらはぎのケガ管理でナゲッツ戦欠場",
