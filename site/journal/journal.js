@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1498-curry-elbow-inflammation-pacers.html",
+    cat: "NBA",
+    title: "ステフィン・カリー、右肘の炎症でペイサーズ戦を欠場 —— 今季12試合目の欠場、不在時のウォリアーズは4勝7敗",
+    excerpt: "ゴールデンステート・ウォリアーズは現地時間12月16日、ステフィン・カリーが右肘の炎症のためインディアナ・ペイサーズ戦を欠場すると発表した。カリーは同日朝の負傷者リストでquestionable扱いとなり、チームのシュートアラウンドにも参加しなかった。今季の欠場は12試合目で、ウォリアーズはカリー出場時10勝4敗に対し不在時は4勝7敗。ESPNが伝えた。",
+    date: "2026.12.17",
+    thumb: "../assets/journal-1498-hero.jpg?v=63e17cfd71"
+  },
+  {
     href: "1497-nba-expansion-vegas-seattle-owners-named.html",
     cat: "NBA",
     title: "NBA拡張、ラスベガスはウォルトン・ローリー夫妻に105億ドル、シアトルはハロウェイ氏に80億ドルで授与へ",
