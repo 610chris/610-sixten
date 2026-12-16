@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1486-damian-lillard-blood-clot-denial.html",
+    cat: "NBA",
+    title: "リラード、血栓の疑いを否定 —— ブレイザーズは右ふくらはぎのケガ管理でナゲッツ戦欠場",
+    excerpt: "ポートランド・トレイルブレイザーズのデイミアン・リラードは現地時間12月15日、右ふくらはぎに新たな血栓があるのではという懸念について「血栓はない」と否定した。NBAの審査結果を待っており、この日のナゲッツ戦は右ふくらはぎのケガ管理を理由に欠場した。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1485-leading-edge-funfun-blocker.html",
+    cat: "CULTURE",
+    title: "元日本代表プロコーチ共同開発 —— LEADING EDGEのオフハンド強化ギア「FUN-FUNブロッカー」が12月中旬発売",
+    excerpt: "トレーニングブランド「LEADING EDGE（リーディングエッジ）」を展開する株式会社YOCABITO（岐阜県岐阜市、代表取締役・菅野祐介）は12月16日、元バスケットボール日本代表プロコーチと共同開発したオフハンド強化用トレーニングギア「FUN-FUNブロッカー」（品番: LES-FFB）を発表した。2026年12月中旬から公式ストア・楽天市場・Amazon・Yahoo!ショッピングで発売する。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-1485-hero.jpg?v=f243bec1b1"
+  },
+  {
     href: "1484-victor-wembanyama-39points-cavaliers.html",
     cat: "NBA",
     title: "ビクター・ウェンバンヤマ、キャバリアーズ戦で39得点12リバウンド —— スパーズが117-113で勝利",
