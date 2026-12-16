@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1492-nike-kobe-af1-protro-coals.html",
+    cat: "KICKS",
+    title: "Nike Kobe Air Force 1 Low Protro「Coals」が発売 —— 150ドル、コービーのクリスマスデー魂をヘビ柄に",
+    excerpt: "ナイキは、コービー・ブライアントのシグネチャーラインとエア フォース1を組み合わせた新作「Nike Kobe Air Force 1 Low Protro \"Coals\"」を12月15日(現地時間)に発売した。品番はIV4920-001、価格は大人向け150ドル・キッズ向け105ドル。クリスマスデーに発売されるKobe 6 Protroに先駆けての登場。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1491-adidas-harden-vol11-year-of-the-goat.html",
+    cat: "KICKS",
+    title: "adidas Harden Vol. 11「Year of the Goat」が2026年12月発売 —— 160ドル、ハーデン11代目シグネチャーはadidas干支コレクション第2弾",
+    excerpt: "adidasは、クリーブランド・キャバリアーズのジェームズ・ハーデンの11代目シグネチャーシューズ「adidas Harden Vol. 11」の新色「Year of the Goat」を発表した。カラーはジェイド/ブラック-レッド、品番はLB3188、2026年12月に160ドルで発売される。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1490-cavaliers-jarrett-allen-trade-buzz.html",
     cat: "NBA",
     title: "チャラニア「このままなら大きな変化が」—— 10勝15敗のキャバリアーズ、アレンがトレード候補に",
