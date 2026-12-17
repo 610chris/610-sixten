@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:03:03+09:00",
+  "updated": "2026-12-17T11:41:42+09:00",
   "items": [
     {
       "id": "134",
@@ -51349,6 +51349,237 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ドンチッチ、ふくらはぎ打撲から復帰\n\n・①右ふくらはぎの打撲\n・②12/6サンダー戦でキャルーソと接触して負傷\n・③2試合欠場を経てウルブズ戦で出場可能に\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Lakers upgrade Luka Doncic to available vs. Timberwolves」\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1502",
+      "slug": "1502-rui-hachimura-6points-hornets",
+      "category": "NBA",
+      "date": "2026-12-17",
+      "headline": "八村塁、ホーネッツ戦で6得点6リバウンド",
+      "excerpt": "ロサンゼルス・クリッパーズ(LA Clippers)の八村塁(Rui Hachimura)は現地時間12月16日、敵地シャーロットでのホーネッツ(Charlotte Hornets)戦に19分出場し、フィールドゴール7本中2本・3ポイント4本中2本を沈めて6得点、リバウンド6を記録した。クリッパーズは86-109でホーネッツに完敗し、プラスマイナスは-13だった。",
+      "points": [
+        "6得点・リバウンド6、19分の出場",
+        "3ポイント4本中2本と外角は好調",
+        "クリッパーズは86-109で完敗、今季5勝20敗"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1502-rui-hachimura-6points-hornets.html",
+      "hero_path": "",
+      "subject": [
+        "Rui Hachimura"
+      ],
+      "question": "クリッパーズ、八村の出場時間は増えるべき？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RUI HACHIMURA",
+        "opponent": "vs. HORNETS",
+        "points": 6,
+        "stats": [
+          "6 REB",
+          "2/7 FG",
+          "2/4 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1502-1.jpg",
+        "https://sixten.jp/assets/ig/1502-2.jpg",
+        "https://sixten.jp/assets/ig/1502-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-17T11:41:41+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "八村塁、ホーネッツ戦で6得点6リバウンド\n\n・6得点・リバウンド6、19分の出場\n・3ポイント4本中2本と外角は好調\n・クリッパーズは86-109で完敗、今季5勝20敗\n\n💬 クリッパーズ、八村の出場時間は増えるべき？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1503",
+      "slug": "1503-devin-booker-40points-pistons",
+      "category": "NBA",
+      "date": "2026-12-17",
+      "headline": "デビン・ブッカー、ピストンズ戦で今季最多40得点",
+      "excerpt": "フェニックス・サンズ(Phoenix Suns)のデビン・ブッカー(Devin Booker)は現地時間12月16日、敵地デトロイトでのピストンズ(Detroit Pistons)戦に36分出場し、フィールドゴール29本中13本・3ポイント7本中2本・フリースロー13本中12本を沈めて40得点を記録した。両チーム通じてこの日の試合最多得点者となり、サンズは120-108でピストンズに勝利した。",
+      "points": [
+        "40得点、FG29本中13本・FT13本中12本",
+        "第2クオーターの33得点で主導権",
+        "サンズが120-108で勝利、12勝14敗に"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1503-devin-booker-40points-pistons.html",
+      "hero_path": "",
+      "subject": [
+        "Devin Booker"
+      ],
+      "question": "今季のブッカー、MVP争いに絡む？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DEVIN BOOKER",
+        "opponent": "vs. PISTONS",
+        "points": 40,
+        "stats": [
+          "4 REB",
+          "4 AST",
+          "2 STL",
+          "13/29 FG",
+          "2/7 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1503-1.jpg",
+        "https://sixten.jp/assets/ig/1503-2.jpg",
+        "https://sixten.jp/assets/ig/1503-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-17T11:41:19+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デビン・ブッカー、ピストンズ戦で今季最多40得点\n\n・40得点、FG29本中13本・FT13本中12本\n・第2クオーターの33得点で主導権\n・サンズが120-108で勝利、12勝14敗に\n\n💬 今季のブッカー、MVP争いに絡む？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1504",
+      "slug": "1504-kelly-oubre-33points-warriors",
+      "category": "NBA",
+      "date": "2026-12-17",
+      "headline": "ケリー・ウーブレ・ジュニア、ウォリアーズ戦で33得点",
+      "excerpt": "インディアナ・ペイサーズ(Indiana Pacers)のケリー・ウーブレ・ジュニア(Kelly Oubre Jr.)は現地時間12月16日、本拠地インディアナポリスでのウォリアーズ(Golden State Warriors)戦に30分出場し、フィールドゴール18本中12本・3ポイント12本中8本を沈めて33得点を記録した。両チーム通じてこの日の試合最多得点者となり、ペイサーズは129-106でウォリアーズに勝利した。",
+      "points": [
+        "33得点、3ポイント12本中8本の高確率",
+        "ペイサーズが129-106で快勝",
+        "ハリバートンは途中で左脚の張りによりベンチへ"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1504-kelly-oubre-33points-warriors.html",
+      "hero_path": "",
+      "subject": [
+        "Kelly Oubre Jr."
+      ],
+      "question": "この試合のベストパフォーマー、誰だと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "KELLY OUBRE JR.",
+        "opponent": "vs. WARRIORS",
+        "points": 33,
+        "stats": [
+          "2 REB",
+          "1 AST",
+          "12/18 FG",
+          "8/12 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1504-1.jpg",
+        "https://sixten.jp/assets/ig/1504-2.jpg",
+        "https://sixten.jp/assets/ig/1504-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-17T11:41:24+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ケリー・ウーブレ・ジュニア、ウォリアーズ戦で33得点\n\n・33得点、3ポイント12本中8本の高確率\n・ペイサーズが129-106で快勝\n・ハリバートンは途中で左脚の張りによりベンチへ\n\n💬 この試合のベストパフォーマー、誰だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1505",
+      "slug": "1505-james-harden-26points-magic",
+      "category": "NBA",
+      "date": "2026-12-17",
+      "headline": "ジェームズ・ハーデン、マジック戦で26得点7アシスト",
+      "excerpt": "クリーブランド・キャバリアーズ(Cleveland Cavaliers)のジェームズ・ハーデン(James Harden)は現地時間12月16日、本拠地クリーブランドでのマジック(Orlando Magic)戦に33分出場し、フィールドゴール15本中8本・3ポイント8本中4本・フリースロー6本中6本を沈めて26得点・アシスト7・スティール3を記録した。両チーム通じてこの日の試合最多得点者となり、キャバリアーズは130-112でマジックに勝利した。",
+      "points": [
+        "26得点・アシスト7・スティール3",
+        "プラスマイナス+16はこの試合最高",
+        "キャバリアーズが130-112で勝利、11勝16敗に"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1505-james-harden-26points-magic.html",
+      "hero_path": "",
+      "subject": [
+        "James Harden"
+      ],
+      "question": "ハーデンとモーブリー、今季一番効いたのはどっち？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAMES HARDEN",
+        "opponent": "vs. MAGIC",
+        "points": 26,
+        "stats": [
+          "7 AST",
+          "4 REB",
+          "3 STL",
+          "8/15 FG",
+          "4/8 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1505-1.jpg",
+        "https://sixten.jp/assets/ig/1505-2.jpg",
+        "https://sixten.jp/assets/ig/1505-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-17T11:41:30+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジェームズ・ハーデン、マジック戦で26得点7アシスト\n\n・26得点・アシスト7・スティール3\n・プラスマイナス+16はこの試合最高\n・キャバリアーズが130-112で勝利、11勝16敗に\n\n💬 ハーデンとモーブリー、今季一番効いたのはどっち？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1506",
+      "slug": "1506-brandon-miller-23points-clippers",
+      "category": "NBA",
+      "date": "2026-12-17",
+      "headline": "ブランドン・ミラー、クリッパーズ戦で23得点13リバウンド6アシスト",
+      "excerpt": "シャーロット・ホーネッツ(Charlotte Hornets)のブランドン・ミラー(Brandon Miller)は現地時間12月16日、本拠地シャーロットでのクリッパーズ(LA Clippers)戦に32分出場し、フィールドゴール22本中7本・3ポイント9本中1本を沈めて23得点に加え、リバウンド13・アシスト6を記録した。両チーム通じてこの日の試合最多得点者となり、ホーネッツは109-86でクリッパーズに快勝した。",
+      "points": [
+        "23得点・リバウンド13・アシスト6",
+        "第3クオーター32得点で突き放す",
+        "ホーネッツが109-86で快勝、8勝17敗に"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1506-brandon-miller-23points-clippers.html",
+      "hero_path": "",
+      "subject": [
+        "Brandon Miller"
+      ],
+      "question": "ミラーのオールラウンドな23得点、評価する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "BRANDON MILLER",
+        "opponent": "vs. CLIPPERS",
+        "points": 23,
+        "stats": [
+          "13 REB",
+          "6 AST",
+          "7/22 FG",
+          "8/9 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1506-1.jpg",
+        "https://sixten.jp/assets/ig/1506-2.jpg",
+        "https://sixten.jp/assets/ig/1506-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-17T11:41:34+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ブランドン・ミラー、クリッパーズ戦で23得点13リバウンド6アシスト\n\n・23得点・リバウンド13・アシスト6\n・第3クオーター32得点で突き放す\n・ホーネッツが109-86で快勝、8勝17敗に\n\n💬 ミラーのオールラウンドな23得点、評価する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
