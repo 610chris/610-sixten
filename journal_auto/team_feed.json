@@ -1,8 +1,120 @@
 {
- "updated_utc": "2026-12-16 21:54 UTC",
+ "updated_utc": "2026-12-17 02:45 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "GSW 公式（nba.com）",
+   "team": "GSW",
+   "team_ja": "ウォリアーズ",
+   "team_id": 1610612744,
+   "kind": "feature",
+   "key": "https://www.nba.com/warriors/news/gameday-recap-20261216",
+   "url": "https://www.nba.com/warriors/news/gameday-recap-20261216",
+   "canonical_url": "https://warriors.com/news/gameday-recap-20261216",
+   "title": "Brandin Podziemski Scores Season-High 26 Points in Warriors' Loss to Pacers",
+   "author": "Kalyb Champion",
+   "published_utc": "2026-12-17T02:27:05Z",
+   "tags": [],
+   "summary": "Brandin Podziemski scored a season-high 26 points in the Warriors’ 129-106 loss to the Indiana Pacers at Gainbridge Fieldhouse on Wednesday. Podziemski went 7-for-11 from the field and 10-for-11 from the foul line, a bright spot in the sizeable defeat. The Warriors trailed by as many as 29 points, and their second unit was outscored by 29, 74-45, as former Warrior Kelly Oubre Jr. led all scorers w…",
+   "facts": [
+    "Brandin Podziemski scored a season-high 26 points in the Warriors’ 129-106 loss to the Indiana Pacers at Gainbridge Fieldhouse on Wednesday.",
+    "Podziemski went 7-for-11 from the field and 10-for-11 from the foul line, a bright spot in the sizeable defeat.",
+    "The Warriors trailed by as many as 29 points, and their second unit was outscored by 29, 74-45, as former Warrior Kelly Oubre Jr. led all scorers with 33 points and eight 3-pointers off the bench.",
+    "The Pacers decisively out-shot the Dubs, going 18-for-33 from deep (54.5 3PT%) compared to 10-for-40 (25.0 3PT%) for Golden State.",
+    "SIGNIFICANT SHOOTING DEFICIT The Warriors fell behind by as many as 16 points in the first half and were at a significant disadvantage from beyond the arc without the NBA’s all-time leader in 3-pointers, Stephen Curry.",
+    "Curry missed the game with right elbow inflammation, and the Dubs surely missed his shooting prowess as they made half as many threes as the Pacers in the first half (12-6).",
+    "The Pacers made seven 3-pointers in the first quarter and hardly slowed down in the second, as Kelly Oubre Jr. added three more.",
+    "Oubre led all scorers with 18 points and four made threes in the half."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/rewind-pacers-warriors-261216",
+   "url": "https://www.nba.com/pacers/news/rewind-pacers-warriors-261216",
+   "canonical_url": "https://pacers.com/news/rewind-pacers-warriors-261216",
+   "title": "Game Rewind: Pacers 129, Warriors 106",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2026-12-17T02:23:00Z",
+   "tags": [
+    "2026-27 Game Preview"
+   ],
+   "summary": "Wednesday, Dec. 16 at 7:00 PM ET at Gainbridge Fieldhouse",
+   "facts": [
+    "Wednesday, Dec. 16 at 7:00 PM ET at Gainbridge Fieldhouse Game Recap Kelly Oubre had been having a solid first season in Indiana, but he delivered his first breakout performance on Wednesday night at Gainbridge Fieldhous…",
+    "Oubre erupted for 33 points off the bench to lead Indiana (11-15) to a 129-106 win over the Golden State Warriors (14-12).",
+    "Oubre finished the night 12-for-17 from the field, including 8-for-12 from 3-point range, becoming just the 10th player in franchise history to make eight or more threes in a game.",
+    "Oubre — a 12-year veteran who turned 31 on Dec. 9 — had reached double figures in 15 of his last 19 contests entering Wednesday, but had yet to score more than 20 points in a game in a Pacers uniform.",
+    "He nearly equaled that in the first half against the Warriors, scoring 18 points before halftime while going 7-for-10 from the field and 4-for-6 from 3-point range.",
+    "He followed that up with 12 points in just 4:08 of action in the third quarter, then knocked down his eighth three of the night on his only shot attempt in the fourth quarter.",
+    "The Pacers got off to a strong start shooting the ball, knocking down seven of their first 11 3-point attempts, with Tyrese Haliburton and Obi Toppin making two threes apiece.",
+    "Six Indiana turnovers allowed the Warriors to hang around for much of the opening frame, but the Blue & Gold outscored the visitors 12-3 over the final 3:21 of the first quarter to take a 31-22 lead into the second."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "LAC 公式（nba.com）",
+   "team": "LAC",
+   "team_ja": "クリッパーズ",
+   "team_id": 1610612746,
+   "kind": "feature",
+   "key": "https://www.nba.com/clippers/news/clippers-vs-hornets-preview-2026-12-16",
+   "url": "https://www.nba.com/clippers/news/clippers-vs-hornets-preview-2026-12-16",
+   "canonical_url": "https://clippers.com/news/clippers-vs-hornets-preview-2026-12-16",
+   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Hornets",
+   "author": "LAClippers",
+   "published_utc": "2026-12-16T22:15:00Z",
+   "tags": [
+    "2026-27 Season",
+    "Brandon Ingram",
+    "Brandon Miller",
+    "Broadcast Information",
+    "Charlotte Hornets",
+    "Clippers Basketball",
+    "Coby White",
+    "Darius Garland"
+   ],
+   "summary": "The LA Clippers visit the Charlotte Hornets on Wednesday, December 16, with a chance to extend their 17-game winning streak in the series. Here are 5 things to know about the matchup, including key team trends and player milestones.",
+   "facts": [
+    "The LA Clippers visit the Charlotte Hornets on Wednesday, December 16, with a chance to extend their 17-game winning streak in the series.",
+    "Here are 5 things to know about the matchup, including key team trends and player milestones.",
+    "FIVE THINGS TO KNOW 1.",
+    "Clippers Seek 18th Straight Win Against Charlotte The Clippers defeated the Hornets, 113-105, on November 15, 2026.",
+    "Darius Garland led Los Angeles with 27 points, while Charlotte’s Coby White scored 21 points. 2.",
+    "The streak is also tied for the NBA’s longest active run of one team defeating another. 3.",
+    "Clippers Continue to Shoot Well From the Free-Throw Line Los Angeles is shooting 81.1% from the free-throw line in road games this season, the third-best mark in the NBA.",
+    "The Clippers are also one of 3 teams to shoot at least 80.0% from the line in at least 3 of the last 4 seasons. 4."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "CHI 公式（nba.com）",
+   "team": "CHI",
+   "team_ja": "ブルズ",
+   "team_id": 1610612741,
+   "kind": "injury",
+   "key": "https://www.nba.com/bulls/news/caleb-wilson-medical-update-2",
+   "url": "https://www.nba.com/bulls/news/caleb-wilson-medical-update-2",
+   "canonical_url": "https://bulls.com/news/caleb-wilson-medical-update-2",
+   "title": "Caleb Wilson Medical Update",
+   "author": "Bulls.com",
+   "published_utc": "2026-12-16T21:59:01Z",
+   "tags": [
+    "injury",
+    "Injury update",
+    "Medical Update"
+   ],
+   "summary": "Chicago Bulls forward Caleb Wilson, who sustained a fracture in his right hand on Nov. 11, continues to make progress in his rehabilitation and has been cleared for controlled contact.",
+   "facts": [
+    "Chicago Bulls forward Caleb Wilson, who sustained a fracture in his right hand on Nov. 11, continues to make progress in his rehabilitation and has been cleared for controlled contact."
+   ],
+   "quotes": []
+  },
   {
    "source": "UTA 公式（nba.com）",
    "team": "UTA",
@@ -1484,134 +1596,6 @@
     "To be down eight at halftime, to regroup and play with a level of energy, I thought that was good.",
     "As we continue to grow as a team, you’re constantly hitting small, mental psychological milestones, and then that bar is constantly raising,",
     "So I think [Tatum] has that ability to keep raising the bar, and that’s one of the ways that he leads. And I think it’s the same with our team. I think our team continues to push the boundaries of the…"
-   ]
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/rewind-pacers-pistons-261213",
-   "url": "https://www.nba.com/pacers/news/rewind-pacers-pistons-261213",
-   "canonical_url": "https://pacers.com/news/rewind-pacers-pistons-261213",
-   "title": "Game Rewind: Pacers 122, Pistons 108",
-   "author": "Madie Chandler-Donahue",
-   "published_utc": "2026-12-14T02:17:33Z",
-   "tags": [
-    "2026-27 Game Rewind"
-   ],
-   "summary": "Sunday, Dec. 13 at 5:00 PM ET at Gainbridge Fieldhouse",
-   "facts": [
-    "Sunday, Dec. 13 at 5:00 PM ET at Gainbridge Fieldhouse Game Recap Aaron Nesmith tied his career-high with 32 points and Ivica Zubac recorded a 22-point, 10-rebound first half as the Pacers defeated the Pistons, 122-108.",
-    "Detroit was missing Duren, and 6-foot-9 John Collins was no match for Zubac down low.",
-    "He started 4-for-5 from the field and had eight of Indiana’s 13 points by the six-minute mark of the first quarter.",
-    "The Pacers were just 1-for-7 from deep in the first quarter as Aaron Nesmith was the only Pacer to hit a shot from beyond the arc.",
-    "Zubac finished the frame with 10 points and four rebounds, but the Pacers trailed after one, 24-23.",
-    "He connected on his third triple in three tries, and the Pacers led by seven points, 33-26, just two minutes into the frame.",
-    "Nesmith scored eight of Indiana’s points in its 11-4 scoring run early in the second quarter.",
-    "Detroit recovered to within a point of the Pacers lead, 34-33, after Ausar Thompson’s putback dunk off a Duncan Robinson miss."
-   ],
-   "quotes": [
-    "When he plays like that, it makes our jobs a lot easier,",
-    "They’ve got to dive to the rim whenever he presents himself like that, and [that] allows everybody else to get open shots.",
-    "Zubac had obviously a very impactful game. With the way that Detroit plays right now – so fast and small, smaller than normal – on paper, it doesn't look like a game where he would thrive. But Zu deci…",
-    "Nesmith was great. I thought Siakam didn't have a spectacular game scoring the ball like he usually does, but defensively he was terrific…Nembhard, McConnell, these guys battled…Much needed victory…Yo…"
-   ]
-  },
-  {
-   "source": "PHX 公式（nba.com）",
-   "team": "PHX",
-   "team_ja": "サンズ",
-   "team_id": 1610612756,
-   "kind": "feature",
-   "key": "https://www.nba.com/suns/news/12-14-2026-suns-vs-hawks-game-preview",
-   "url": "https://www.nba.com/suns/news/12-14-2026-suns-vs-hawks-game-preview",
-   "canonical_url": "https://suns.com/news/12-14-2026-suns-vs-hawks-game-preview",
-   "title": "12/14/2026 Suns vs Hawks Game Preview",
-   "author": "Phoenix Suns",
-   "published_utc": "2026-12-14T02:01:54Z",
-   "tags": [
-    "2026-27"
-   ],
-   "summary": "Date: Monday, December 14, 2026Time: 7:00 p.m. MSTLocation: Mortgage Matchup CenterTV: 3TV, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Icon Edition (Purple) | Hawks: Association Edition (White)",
-   "facts": [
-    "Game Info Date: Monday, December 14, 2026Time: 7:00 p.m.",
-    "MSTLocation: Mortgage Matchup CenterTV: 3TV, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Icon Edition (Purple) | Hawks: Association Edition (White) Series Notes This wi…",
-    "The Suns are 2-0 against the East this season, a 117-104 win on Nov. 5 vs.",
-    "Orlando and a 101-96 win on Nov. 12 vs.",
-    "Charlotte.The Hawks have won three straight against the Suns and seven of the past nine, dating back to Feb. 3, 2022.",
-    "Phoenix is 2-1 against Atlanta at home over the past three contests in the Valley.The Suns own an all-time 77-65 advantage against Atlanta, with a 50-20 home mark.Devin Booker led the Suns in scoring against the Hawks la…",
-    "He averages the most points per game on the Suns roster against the Hawks.Against Atlanta, Collin Gillespie owns his highest scoring average against any NBA opponent at 15.5 PPG in two games.",
-    "Key Connections Suns guard Dejounte Murray played two seasons for the Hawks from 2022-24, averaging 21.5 PPG, 6.3 APG, 5.3 RPG and 1.5 SPG across 152 games (all starts).Suns guard Luke Kennard played part of a season wit…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "feature",
-   "key": "https://www.nba.com/celtics/news/game-recap-keys-20261213-bosbkn",
-   "url": "https://www.nba.com/celtics/news/game-recap-keys-20261213-bosbkn",
-   "canonical_url": "https://celtics.com/news/game-recap-keys-20261213-bosbkn",
-   "title": "Keys to the Game: Celtics 115, Nets 105",
-   "author": "Taylor Snow",
-   "published_utc": "2026-12-13T23:28:31Z",
-   "tags": [
-    "Keys to the Game",
-    "Postgame",
-    "Regular Season"
-   ],
-   "summary": "The Celtics got off to a bit of a sluggish start Sunday afternoon in their first game since winning the NBA Cup, shooting just 15-of-38 from the field during the first half while facing a 55-47 halftime deficit against the Brooklyn Nets at Barclays Center.",
-   "facts": [
-    "Key Moment The Celtics got off to a bit of a sluggish start Sunday afternoon in their first game since winning the NBA Cup, shooting just 15-of-38 from the field during the first half while facing a 55-47 halftime defici…",
-    "Boston came out swinging in the third quarter, outscoring Brooklyn 44-22 while nearly matching its scoring output from the entire first half.",
-    "The C’s did match their first-half field goal total on 18 fewer attempts, shooting a whopping 15-of-20 from the field.",
-    "The momentum began to shift midway through the third when Jayson Tatum went on a personal 14-3 run.",
-    "JT tallied 20 points and five assists while shooting a perfect 5-of-5 from 3-point range during the third, becoming just the second player in NBA history to record such a stat line in a single quarter, joining Detroit’s …",
-    "After trailing by double digits during the first half, the Celtics pulled ahead by as many as 18 during the fourth quarter before finishing off Brooklyn with a 115-105 win.",
-    "His historic third quarter was the highlight of another stellar all-around performance, as he finished with game highs of 36 points and 11 assists while also ranking second on the Celtics with six rebounds.",
-    "Tatum scored at all three levels, knocking down five shots from inside the arc, five from beyond it and 11 from the free-throw line."
-   ],
-   "quotes": [
-    "They may have to hide my jersey."
-   ]
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-bucks-preview-whats-daniel-gafford-doing-for-an-encore",
-   "url": "https://www.nba.com/mavs/news/mavericks-bucks-preview-whats-daniel-gafford-doing-for-an-encore",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-bucks-preview-whats-daniel-gafford-doing-for-an-encore",
-   "title": "Mavericks-Bucks preview: What's Daniel Gafford doing for an encore?",
-   "author": "Eddie Sefko",
-   "published_utc": "2026-12-13T22:00:00Z",
-   "tags": [
-    "dallas mavericks",
-    "Daniel Gafford",
-    "nba"
-   ],
-   "summary": "When the Milwaukee Bucks are confronted on their defensive end with Daniel Gafford stationed near the top of the key just outside the three-point arc, it’s going to be interesting to see how the Bucks respond.",
-   "facts": [
-    "As May said, the 6-10 Arkansas product had 11 deflections in Thursday’s win over Portland.",
-    "Gafford is a career 70.1 percent shooter and that’s a byproduct of taking virtually all his shots within arm’s length of the rim.",
-    "He is planning on playing through the injury, which is on his non-dominant hand, although he uses his left extensively on drives to the basket.",
-    "However, Irving is listed as doubtful for tonight's game.Caleb Martin’s return to the lineup on Thursday against Portland was like welcoming home an old friend.",
-    "They have the worst record in the Eastern Conference and are beset with injuries to Myles Turner (knee), who is out and Kyle Kuzma and Gary Trent Jr., who both missed Saturday’s game against Memphis with adductor strains…",
-    "Trent is probable.Two players acquired in the Miami trade lead the Bucks with Tyler Herro averaging 21.7 points and Jaime Jaquez averaging 14.8.",
-    "Also, rookie Brayden Burries, who was on the Mavericks’ radar in this year’s draft, is averaging 11.7 points and 5.6 rebounds per game.",
-    "Milwaukee Bucks (5-21) vs."
-   ],
-   "quotes": [
-    "It gives us another dimension,",
-    "It unlocks a lot of things. I think he’s in a really good place and he knows when and where to shoot them. Overall Gaff is playing high, high level basketball.",
-    "Pretty impressive for a big guy,",
-    "It’s one thing if you got a big (man) that’s not shooting,"
    ]
   }
  ]
