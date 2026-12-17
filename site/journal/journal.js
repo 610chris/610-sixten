@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1530-celtics-brad-stevens-extension.html",
+    cat: "NBA",
+    title: "ブラッド・スティーブンス球団社長、セルティックスと複数年契約延長 —— 「バナー19」目指し15シーズン目へ",
+    excerpt: "ボストン・セルティックスは17日(現地時間)、バスケットボール運営部門社長のブラッド・スティーブンスと複数年契約の延長で合意したと発表した。2013年にヘッドコーチとして加入して以来、セルティックスでの在任は15シーズン目に入る。契約条件は非公表。ESPNが伝えた。",
+    date: "2026.12.18",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1529-haliburton-hamstring-setback-pacers.html",
     cat: "NBA",
     title: "タイリース・ハリバートン、左ハムストリングで再び離脱 —— ウォリアーズ戦第3Qで途中交代、復帰直後に新たな誤算",
