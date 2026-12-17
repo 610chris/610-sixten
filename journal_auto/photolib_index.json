@@ -761721,6 +761721,36 @@
    "oc": 0.9953,
    "oc_top": "a basketball player in his team jersey playing in an NBA gam",
    "gr": 0.0264
+  },
+  "https://a.espncdn.com/photo/2026/1217/r1761052.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9998,
+   "oc_top": "a basketball player in a sleeveless game jersey reacting on ",
+   "gr": 0.0005
+  },
+  "https://a.espncdn.com/photo/2026/1216/r1760797.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9914,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0054
+  },
+  "https://a.espncdn.com/photo/2026/1217/r1761269.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9611,
+   "oc_top": "a basketball player in a sleeveless game jersey reacting on ",
+   "gr": 0.0003
+  },
+  "https://a.espncdn.com/photo/2026/1217/r1761047.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9931,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0442
+  },
+  "https://a.espncdn.com/photo/2026/1217/r1761051.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9948,
+   "oc_top": "a basketball player in his team jersey playing in an NBA gam",
+   "gr": 0.0103
   }
  },
  "photo_score": {
@@ -761729,7 +761759,7 @@
   "oncourt_min": 0.75,
   "graphic_max": 0.3,
   "days": 21,
-  "updated": "2026-12-16T22:01:17+00:00",
+  "updated": "2026-12-17T22:02:14+00:00",
   "about": "journal_auto/photo_score.py（Mac 側）が付けた写真の判定点数。本番は読むだけ"
  }
 }
