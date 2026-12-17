@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1527-nike-lebron-nxxt-gen-by-juju-pearlized.html",
+    cat: "KICKS",
+    title: "Nike LeBron NXXT Gen by JuJu「Pearlized」登場 —— 品番IQ8494-900、12月26日発売でパールとメタルスタッドを装飾",
+    excerpt: "ナイキは、ジュジュ・ワトキンス(JuJu Watkins)仕様の「Nike LeBron NXXT Gen by JuJu」に新色「Pearlized」を投入する。品番IQ8494-900、価格170ドル(米国)、発売日は12月26日。パールとメタルスタッドの装飾が特徴。米Hypebeastが伝えた。",
+    date: "2026.12.17",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1526-air-jordan-8-knicks.html",
+    cat: "KICKS",
+    title: "Air Jordan 8「Knicks」が12月24日発売へ —— 品番IX8479-010、黒ベースにオレンジとブルーのニックスカラー",
+    excerpt: "ジョーダン ブランドは「Air Jordan 8」に、ニューヨーク・ニックス(New York Knicks)のチームカラーを取り入れた新色「Knicks」を投入する。品番IX8479-010、価格215ドル(米国)、発売日は12月24日。米Hypebeastが伝えた。",
+    date: "2026.12.17",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1525-warriors-porzingis-trade-flexibility.html",
     cat: "NBA",
     title: "ウォリアーズ、ポルジンギスの2000万ドル放出は継続 —— ムーディーは合流、バトラーはインディアナで復帰調整",
