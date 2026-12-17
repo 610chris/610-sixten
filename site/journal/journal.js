@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1501-doncic-calf-return-wolves.html",
+    cat: "NBA",
+    title: "ルカ・ドンチッチ、右ふくらはぎ打撲から復帰 —— 2試合欠場を経てウルブズ戦で出場可能に",
+    excerpt: "ロサンゼルス・レイカーズは12月16日(現地時間)、ルカ・ドンチッチが右ふくらはぎの打撲から回復し、同日のミネソタ・ティンバーウルブズ戦で出場可能(available)になったと発表した。12月6日のサンダー戦でアレックス・キャルーソと接触して負傷し、直近2試合を欠場していた。",
+    date: "2026.12.17",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1500-gunma-thunders-kyoto-streak12.html",
+    cat: "JAPAN",
+    title: "群馬クレインサンダーズ、京都に76-58で快勝・12連勝 —— ミリングHC「いいディフェンスから相手のミスを引き出せた」",
+    excerpt: "群馬クレインサンダーズは12月16日、アウェーの京都ハンナリーズ戦(りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦)で76-58と快勝し、12連勝を記録した。京都のターンオーバーを前半15・後半11と誘う守備で58失点に抑えた。",
+    date: "2026.12.16",
+    thumb: "../assets/journal-1500-hero.jpg?v=e4943482e2"
+  },
+  {
     href: "1499-pelicans-louisville-relocation-talks.html",
     cat: "NBA",
     title: "ペリカンズのベンソン・オーナー、ルイビル移転の協議を認める —— アリーナ改修費の負担で対立、リースは2029年満了",
