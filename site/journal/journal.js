@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1529-haliburton-hamstring-setback-pacers.html",
+    cat: "NBA",
+    title: "タイリース・ハリバートン、左ハムストリングで再び離脱 —— ウォリアーズ戦第3Qで途中交代、復帰直後に新たな誤算",
+    excerpt: "インディアナ・ペイサーズのタイリース・ハリバートンは現地時間12月17日、ウォリアーズ戦の第3クォーターに左ハムストリングの違和感を訴えて途中交代した。数日以内にMRI検査を受けるが、復帰時期は未定。昨季のアキレス腱断裂以来、左ハムストリングの不調を繰り返してきた中での新たな離脱となる。ESPNが伝えた。",
+    date: "2026.12.17",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1528-kawhi-leonard-punishment-nbpa-deal.html",
+    cat: "NBA",
+    title: "カワイ・レナードへの制裁はわずか70万ドル —— 選手会がNBAと密約、クリッパーズの運命を決めた",
+    excerpt: "ESPNは17日（現地時間）、ロサンゼルス・クリッパーズとカワイ・レナードを巡るサラリーキャップ規定違反調査で、全米バスケットボール選手会（NBPA）がNBAと水面下で交渉し、レナード個人への制裁を最小限に抑える合意を結んでいたと報じた。レナードの制裁金はわずか70万ドル（年俸の約1.4%）で、1巡目指名権5本剥奪・罰金3000万ドルを科されたクリッパーズとは対照的だった。",
+    date: "2026.12.17",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1527-nike-lebron-nxxt-gen-by-juju-pearlized.html",
     cat: "KICKS",
     title: "Nike LeBron NXXT Gen by JuJu「Pearlized」登場 —— 品番IQ8494-900、12月26日発売でパールとメタルスタッドを装飾",
