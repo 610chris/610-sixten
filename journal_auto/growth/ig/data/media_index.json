@@ -981,6 +981,33 @@
   "template": "news",
   "timestamp": "2026-10-19T23:05:33+0000"
  },
+ "17903094624395722": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1479",
+  "auto": true,
+  "caption_len": 297,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ジャズのピーターソン、鼠径部負傷で1〜2週間離脱",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhAn3qeBEwz/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Sources: Jazz rookie Peterson out 1-2 weeks with groin injury」",
+  "subject": [
+   "Darryn Peterson"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-16T12:39:54+0000"
+ },
  "17903822925565509": {
   "article": "299",
   "auto": true,
@@ -1988,6 +2015,33 @@
   "permalink": "https://www.instagram.com/reel/DgfMBsrhdR1/",
   "product": "REELS",
   "timestamp": "2026-12-03T13:00:06+0000"
+ },
+ "17917961580489995": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1480",
+  "auto": true,
+  "caption_len": 315,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "リラード、血栓再発の可能性でNBA審査中",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhAoRehRQSV/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「NBA buzz」",
+  "subject": [
+   "Damian Lillard"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-16T12:43:17+0000"
  },
  "17917973352498352": {
   "article": "918",
@@ -4276,6 +4330,33 @@
   "template": "news",
   "timestamp": "2026-10-30T01:50:49+0000"
  },
+ "17959794660339206": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1496",
+  "auto": true,
+  "caption_len": 297,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ナース、76ersのエンビード放出説を否定",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhBp6M4JaBQ/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Nick Nurse|Joel Embiid|Anthony Davis"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-16T22:16:29+0000"
+ },
  "17960183594076983": {
   "auto": false,
   "caption_len": 76,
@@ -4853,6 +4934,33 @@
   "template": "score",
   "timestamp": "2026-11-28T05:16:59+0000"
  },
+ "17974435101201246": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1494",
+  "auto": true,
+  "caption_len": 294,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "アービング、親指骨折から出場可能に",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhBpjZOTT9f/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Kyrie Irving"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-16T22:14:02+0000"
+ },
  "17974472022187134": {
   "article": "1170",
   "auto": true,
@@ -5223,6 +5331,33 @@
   ],
   "template": "news",
   "timestamp": "2026-12-02T03:57:18+0000"
+ },
+ "17981710974188865": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1490",
+  "auto": true,
+  "caption_len": 299,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "チャラニア「このままなら大きな変化が」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhAo2loBHkl/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「NBA buzz」(シャムズ・チャラニア記者、NBA Todayでの発言)",
+  "subject": [
+   "Jarrett Allen"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-16T12:48:18+0000"
  },
  "17982118040912267": {
   "arms": {
@@ -7492,6 +7627,31 @@
   ],
   "template": "news",
   "timestamp": "2026-11-26T01:04:46+0000"
+ },
+ "18049879247683743": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1488",
+  "auto": true,
+  "caption_len": 240,
+  "caption_lines": 13,
+  "category": "JAPAN",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "茨城ロボッツ #10 陳岡流羽、左肩関節脱臼で全治6週間",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhAomkHNPDW/",
+  "product": "REELS",
+  "route": "source",
+  "source": "株式会社茨城ロボッツ・スポーツエンターテインメント（PR TIMES）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-16T12:45:59+0000"
  },
  "18050731220819600": {
   "article": "1027",
@@ -15833,6 +15993,19 @@
   "permalink": "https://www.instagram.com/reel/DfZazsYDAGR/",
   "product": "REELS",
   "timestamp": "2026-11-06T10:43:57+0000"
+ },
+ "18141256900632011": {
+  "auto": false,
+  "caption_len": 386,
+  "caption_lines": 14,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "【30点ゲーム回数ランキング推移】12/15時点の1位はシェイ・ギルジャス＝アレクサンダー（16回）",
+  "permalink": "https://www.instagram.com/reel/DhCJJxRh8ZN/",
+  "product": "REELS",
+  "timestamp": "2026-12-17T02:49:49+0000"
  },
  "18141379165627346": {
   "arms": {
