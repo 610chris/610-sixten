@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1510-charania-anthony-davis-trade-not-extend.html",
+    cat: "NBA",
+    title: "チャラニア「AD(デイビス)はトレードで決着する」—— ウィザーズとの延長交渉は『今は行われていない』",
+    excerpt: "Shams Charania（ESPN）はNBA Countdownで、ワシントン・ウィザーズのアンソニー・デイビスについて「リーグ内の見方はトレードで決着するというもの」と伝え、延長契約の交渉は現在行われておらず、2月11日のトレード期限までに実質的な協議が始まる見込みもないと語った。",
+    date: "2026.12.17",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1509-victor-wembanyama-26points-raptors.html",
     cat: "NBA",
     title: "ビクター・ウェンバンヤマ、ラプターズ戦で26得点16リバウンド8ブロック —— スパーズが106-93で勝利",
