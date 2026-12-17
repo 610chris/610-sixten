@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1533-psg-air-jordan-5-2027.html",
+    cat: "KICKS",
+    title: "PSG×Air Jordan 5、2027年1月発売へ —— 2018年コラボの再演、品番JU4907-100",
+    excerpt: "ジョーダン ブランドとサッカークラブ、パリ・サンジェルマン(PSG)のコラボレーション第2弾「PSG x Air Jordan 5」が2027年1月に発売される。品番はJU4907-100。2018年の初代PSGコレクション以来となるAir Jordan 5の起用で、アッパーにはキャンバスとスエードを組み合わせた。Sneaker Bar Detroit・Sneaker Newsが伝えた。",
+    date: "2026.12.18",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1530-celtics-brad-stevens-extension.html",
     cat: "NBA",
     title: "ブラッド・スティーブンス球団社長、セルティックスと複数年契約延長 —— 「バナー19」目指し15シーズン目へ",
