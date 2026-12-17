@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:01:49+09:00",
+  "updated": "2026-12-17T13:10:05+09:00",
   "items": [
     {
       "id": "134",
@@ -52048,6 +52048,52 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ザイオン・ウィリアムソン、ニックス戦で28得点\n\n・28得点・リバウンド5・アシスト2・ブロック1\n・フリースロー12本中10本\n・ペリカンズは113-114の1点差でニックスに惜敗\n\n💬 ペリカンズ、この1点差の悔しさをどう次に生かす？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Pelicans vs. Knicks・2026年12月16日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1519",
+      "slug": "1519-kevin-durant-21points-bucks",
+      "category": "NBA",
+      "date": "2026-12-17",
+      "headline": "ケビン・デュラント、バックス戦で21得点",
+      "excerpt": "ヒューストン・ロケッツのケビン・デュラントは現地時間12月16日、本拠地ヒューストンでのバックス戦に30分出場し、フィールドゴール14本中7本・フリースロー8本中7本を沈めてリバウンド1・アシスト3・スティール1を記録し、21得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ロケッツは122-111でバックスに勝利した。",
+      "points": [
+        "21得点・FG7/14・FT7/8",
+        "リバウンド1・アシスト3・スティール1",
+        "ロケッツが122-111でバックスに勝利"
+      ],
+      "source": "ESPN ボックススコア(Rockets vs. Bucks)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1519-kevin-durant-21points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Kevin Durant"
+      ],
+      "question": "ロケッツ、このままプレーオフ上位行ける？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "KEVIN DURANT",
+        "opponent": "vs. BUCKS",
+        "points": 21,
+        "stats": [
+          "3 AST",
+          "1 REB",
+          "7/14 FG",
+          "7/8 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1519-1.jpg",
+        "https://sixten.jp/assets/ig/1519-2.jpg",
+        "https://sixten.jp/assets/ig/1519-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-17T13:10:02+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ケビン・デュラント、バックス戦で21得点\n\n・21得点・FG7/14・FT7/8\n・リバウンド1・アシスト3・スティール1\n・ロケッツが122-111でバックスに勝利\n\n💬 ロケッツ、このままプレーオフ上位行ける？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Rockets vs. Bucks)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
