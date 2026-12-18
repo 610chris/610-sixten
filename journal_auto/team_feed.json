@@ -1,8 +1,34 @@
 {
- "updated_utc": "2026-12-18 07:08 UTC",
+ "updated_utc": "2026-12-18 14:20 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "feature",
+   "key": "https://www.nba.com/sixers/news/sixers-snap-skid-beat-mavs-111-108",
+   "url": "https://www.nba.com/sixers/news/sixers-snap-skid-beat-mavs-111-108",
+   "canonical_url": "https://sixers.com/news/sixers-snap-skid-beat-mavs-111-108",
+   "title": "Sixers Snap Skid, Beat Mavs 111-108",
+   "author": "76ers PR",
+   "published_utc": "2026-12-18T13:53:12Z",
+   "tags": [],
+   "summary": "The Philadelphia 76ers defeated the Dallas Mavericks, 111-108, in the first regular season contest between the two teams, snapping a four-game losing streak. The 76ers improved to a 14-1 record in \"clutch games\" after tonight's win over the Mavericks.",
+   "facts": [
+    "The Philadelphia 76ers defeated the Dallas Mavericks, 111-108, in the first regular season contest between the two teams, snapping a four-game losing streak.",
+    "The 76ers improved to a 14-1 record in \"clutch games\" after tonight's win over the Mavericks.",
+    "TYRESE MAXEY led all scorers with 31 points (9-16 FG) on 5-of-8 shooting from beyond the arc (tied season high).",
+    "Maxey's performance marked his fourth game with at least 30 points, which is the most by a 76er this season.",
+    "JOEL EMBIID posted 30 points on 11-of-19 shooting from the field, while he tied a season-high three steals and grabbed three rebounds.",
+    "LEBRON JAMES tallied 21 points (7-11 FG) on 75.0-percent shooting from three, to go along with seven rebounds, six assists, one steal, and a blocked shot.",
+    "To hear Nick Nurse’s postgame press conference and game highlights as called by Tom McGinnis, check out the 76ers Insiders podcast: SPOTIFY LINK | APPLE PODCASTS LINK VJ EDGECOMBE recorded 16 points (6-13 FG), including …",
+    "NEXT UP: The Philadelphia 76ers will head to Charlotte to face off against the Hornets at Spectrum Center on Monday, Dec. 21."
+   ],
+   "quotes": []
+  },
   {
    "source": "DAL 公式（nba.com）",
    "team": "DAL",
@@ -16,8 +42,10 @@
    "author": "Dwain Price",
    "published_utc": "2026-12-18T05:30:33Z",
    "tags": [
+    "Cooper Flagg",
     "dallas mavericks",
-    "nba"
+    "nba",
+    "Santi Aldama"
    ],
    "summary": "PHILADELPHIA – It’s moments like Thursday night where the Dallas Mavericks can point to why they got involved in a six-team trade this past July that helped them acquire center Santi Aldama from the Memphis Grizzlies.",
    "facts": [
@@ -57,18 +85,18 @@
    "facts": [
     "PHILADELPHIA – In his 95th career NBA game Thursday night, Dallas Mavericks forward Cooper Flagg was able to accomplish something only a few players have ever accomplished.",
     "But unfortunately, it wasn’t enough as the Philadelphia 76ers took advantage of a wild three-pointer by South Garland High Schol product Tyrese Maxey en route to slipping by the Mavs, 111-108, before a sellout crowd of 2…",
-    "The loss snapped the Mavs’ three-game winning streak and left them with a 15-11 record going into Saturday’s home gam against the Chicago Bulls.",
-    "The Sixers, meanwhile, improved to 18-9 after they were able to snap their season-high four-game losing streak.",
+    "The loss snapped the Mavs’ three-game winning streak and left them with a 15-11 record going into Saturday’s home game against the Chicago Bulls.",
+    "The Sixers, meanwhile, improved to 18-9 after they were able to snap their four-game losing streak.",
     "Flagg finished with 19 points, a career-high 13 rebounds and a career-high tying 13 assists in joining LaMelo Ball, Cameron Boozer, Luka Doncic, Markelle Fultz and Josh Giddey as the only teenagers to register an NBA tri…",
     "But the 19-year old also was frustrated that he picked up 10 of the 18 turnovers the Mavs committed.",
-    "But the clutch basket that helped do in the Mavs occurred when – following a pair of offensive rebounds from Philadelphia – Maxey hurriedly launched an improbable 26-foot three-pointer from the logo just before the 24-se…",
-    "That crucial three-pointer put the Sixers ahead, 108-104, with 53.5 seconds remaining."
+    "But the clutch basket that ruffled the Mavs’ feathers occurred when – following a pair of offensive rebounds from Philadelphia – Maxey hurriedly launched and converted an improbable 26-foot three-pointer from the logo ju…",
+    "Daniel Gafford slammed home a lob dunk off a pass from Flagg to get the Mavs within 108-106 of Philadelphia with 14.9 seconds left."
    ],
    "quotes": [
     "I think it started with me,",
     "It’ll be extra good for me to learn from this and be able to watch the film and see the areas that I can grow in that, and as a team we’ll be able to learn from it. And the more teams do that we’ll be…",
-    "The ball was flying around,",
-    "He made a great shot, obviously. We were going for the boards, but when he made that shot there’s not much you can do."
+    "He made a great shot, obviously,",
+    "We were going for the boards, but when he makes that shot there’s not much you can do."
    ]
   },
   {
@@ -304,6 +332,32 @@
     "A lot of times we say the game (is decided) in that moment, but it’s not,",
     "It’s previous parts of the game, (such as) taking care of the ball, the turnovers, communication (on defense). But the fight, the energy, the effort, the way we played is a lot of the right things."
    ]
+  },
+  {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "feature",
+   "key": "https://www.nba.com/cavaliers/news/preview-cledet-261218",
+   "url": "https://www.nba.com/cavaliers/news/preview-cledet-261218",
+   "canonical_url": "https://cavs.com/news/preview-cledet-261218",
+   "title": "Cavs at Pistons | Rocket Game Preview",
+   "author": "Cavaliers",
+   "published_utc": "2026-12-17T19:18:50Z",
+   "tags": [
+    "2026-27 Season"
+   ],
+   "summary": "For the first time this season - and since Game 7 of the Second Round - the Cavs take on the Detroit Pistons. Cleveland snapped a four-game skid on Wednesday while Detroit has dropped three straight.",
+   "facts": [
+    "FIRST MATCHUP AGAINST THE PISTONS For the first time this season - and since Game 7 of the Second Round - the Cavs take on the Detroit Pistons.",
+    "GAME INFORMATION LAST TIME OUT Cleveland got back in the win column on Wednesday night, topping the Magic in Orlando by 18.",
+    "James Harden led the way with 26 points and seven assists while Evan Mobley doubled-up with 24 points and 12 rebounds.",
+    "Sam Merrill added 12 points, all on three pointers.",
+    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Nae'Qwan Tomlin - Back - OUT -Khalifa Diop - G-League (on assignment) - OUT -Ernest Udeh Jr. - G-League (two-way) - OUT -Zack Austin - G-League (two-way) - OUT…",
+    "UP NEXT The Cavs return home to start the week off with a back-to-back, hosting the Jazz on Sunday and the Knicks on Monday."
+   ],
+   "quotes": []
   },
   {
    "source": "MEM 公式（nba.com）",
@@ -1692,92 +1746,6 @@
     "Every time we cut and moved the ball, we got great looks,",
     "When we stand still, we tried to play one-on-one. We ended up with 20 turnovers. That team has great length, great size. If you allow them to just stay in place, they make it difficult on you."
    ]
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "feature",
-   "key": "https://www.nba.com/sixers/news/sixers-fall-to-magic-drop-season-series-in-orlando",
-   "url": "https://www.nba.com/sixers/news/sixers-fall-to-magic-drop-season-series-in-orlando",
-   "canonical_url": "https://sixers.com/news/sixers-fall-to-magic-drop-season-series-in-orlando",
-   "title": "Sixers Fall to Magic, Drop Season Series in Orlando",
-   "author": "Matt Murphy",
-   "published_utc": "2026-12-15T14:00:42Z",
-   "tags": [],
-   "summary": "The Philadelphia 76ers (18-9) fell to the Orlando Magic (13-11) 133-101 on Monday in Orlando, in a rematch of Saturday’s Magic victory in Philadelphia.",
-   "facts": [
-    "The Philadelphia 76ers (18-9) fell to the Orlando Magic (13-11) 133-101 on Monday in Orlando, in a rematch of Saturday’s Magic victory in Philadelphia.",
-    "With the loss, the Sixers dropped the season series to the Magic, 2-1, and ultimately fell from first to third in the Eastern Conference standings following wins by Boston (18-8) and Miami (17-8).",
-    "For the second consecutive game, the Magic led the Sixers 68-52 at halftime.",
-    "LeBron James scored 10 of his 14 points in the first quarter, including back-to-back corner 3-pointers that gave the Sixers a 17-16 lead during what became an 11-2 run.",
-    "Joel Embiid scored 11 of his 26 points in the second quarter and added nine rebounds and four assists in the game.",
-    "The Magic made 19 3-pointers, tying their season high, en route to a season-high 133 points.",
-    "Orlando shot 56.2% from the field (50-for-89) and 46.3% from 3-point range (19-for-41).",
-    "One of the Magic’s two other games with 19 3-pointers came in their Nov. 18 home loss to the Sixers."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday",
-   "url": "https://www.nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday",
-   "canonical_url": "https://nuggets.com/news/nuggets-play-trail-blazers-on-tuesday",
-   "title": "Nuggets play Trail Blazers on Tuesday",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-15T13:40:11Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets face the Portland Trail Blazers on Tuesday.",
-   "facts": [
-    "INJURY REPORT Denver: DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Assignment) Spencer Jones — OUT (Left Thumb Sprain) Cam Whitmore — OUT (G League Two-Way Assignment) Portland: Toumani Camar…",
-    "Jamal Murray paced the Nuggets with 31 points on 11-of-18 shooting from the field and 5-of-8 from distance.",
-    "Denver's bench scored at least 50 points for the third consecutive game, thanks to Julian Strawther's 17 points on 6-of-10 shooting from the field.",
-    "The win helped the Nuggets improve to 13-10 on the year.",
-    "Ahead of them is Portland, who has had a strong start to the season at 15-10.",
-    "The Trail Blazers boast a top-10 defense, thanks to their rebounding, which ranks third in the NBA.",
-    "They also block the fifth-most shots per game in the league with an average of 5.6.",
-    "TUNE-IN: Tuesday, December 15, 9:00 p.m."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-vs-76ers-20261215",
-   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-vs-76ers-20261215",
-   "canonical_url": "https://orlandomagic.com/news/magic-four-point-play-follow-up-vs-76ers-20261215",
-   "title": "Magic Four-Point Play: Follow-Up vs. 76ers",
-   "author": "Josh Cohen",
-   "published_utc": "2026-12-15T13:37:10Z",
-   "tags": [
-    "Featured News",
-    "Josh Cohen",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "Since Nov. 10, no team is giving up fewer points in the paint on defense than the Orlando Magic. Opponents are averaging just 37.2 points in that region over these last 15 games. The Magic are doing a great job containing the ball on drives, showing a crowd when opponents do attack the paint, forcing ball handlers away from the middle of the floor, and then gobbling up defensive rebounds to preven…",
-   "facts": [
-    "Magic’s Paint Defense Has Become Elite Since Nov. 10, no team is giving up fewer points in the paint on defense than the Orlando Magic.",
-    "Opponents are averaging just 37.2 points in that region over these last 15 games.",
-    "For the season, opponents are averaging just 22 shot attempts per 100 possessions within five feet of the basket, second fewest in the league with only the Celtics giving up fewer.",
-    "When they’ve been on the court together this season, opponents have only taken 28 non-transition shots within five feet of the hoop, and they’ve made just half of them.",
-    "Orlando, without both Franz Wagner and Paolo Banchero, totaled 33 assists, pulled down 16 offensive rebounds, and held the Sixers to just eight fast break points.",
-    "Suggs flirted with a triple-double with 26 points, 10 rebounds and seven assists, while Black racked up 26 points, three boards and eight dimes.",
-    "Orlando, which outscored Philly by 21 when Black was on the court, is now 9-0 this season when Black has a positive plus-minus and 65-9 since the start of the 2024-25 campaign when that is the case.",
-    "Magic Continue to Take Best Threes in League A 3-point shot attempt on a possession when the ball touches the paint has a way higher chance of going in than one when the ball does not touch the paint."
-   ],
-   "quotes": []
   }
  ]
 }
