@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1548-haliburton-extended-hamstring-diagnosis.html",
+    cat: "NBA",
+    title: "タイリース・ハリバートン、左ハムストリングの「悪化した肉離れ」で長期離脱へ —— 期間は未発表、ペイサーズは不在時6勝13敗",
+    excerpt: "インディアナ・ペイサーズのタイリース・ハリバートンは、12月17日のウォリアーズ戦で再発した左ハムストリングが「悪化した肉離れ」と判明し、長期離脱することが分かった。離脱期間はまだ発表されていない。今季序盤の同じ部位の負傷では5週間の離脱となっており、ペイサーズは今季ハリバートン不在時に6勝13敗と苦しんでいる。ESPNのシャムズ・シャラニア記者が伝えた。",
+    date: "2026.12.19",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1547-air-jordan-7-og-playoffs-35th.html",
     cat: "KICKS",
     title: "Air Jordan 7 OG「Playoffs」が35周年で復刻 —— 2027年2月20日発売、品番JJ5628-001",
