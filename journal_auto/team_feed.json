@@ -1,8 +1,43 @@
 {
- "updated_utc": "2026-12-18 19:14 UTC",
+ "updated_utc": "2026-12-18 23:02 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "LAC 公式（nba.com）",
+   "team": "LAC",
+   "team_ja": "クリッパーズ",
+   "team_id": 1610612746,
+   "kind": "feature",
+   "key": "https://www.nba.com/clippers/news/clippers-vs-heat-preview-2026-12-18",
+   "url": "https://www.nba.com/clippers/news/clippers-vs-heat-preview-2026-12-18",
+   "canonical_url": "https://clippers.com/news/clippers-vs-heat-preview-2026-12-18",
+   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Heat",
+   "author": "LAClippers",
+   "published_utc": "2026-12-18T21:45:00Z",
+   "tags": [
+    "2026-27 Season",
+    "Bam Adebayo",
+    "Broadcast Information",
+    "Clippers Basketball",
+    "Darius Garland",
+    "Five Things to Know",
+    "Game Preview",
+    "Keaton Wagler"
+   ],
+   "summary": "The LA Clippers visit Miami on Friday, December 18, in a matchup that has produced contrasting results in each team’s home arena. The Clippers’ last 2 trips to Miami have been decided by at least 15 points, while their last 2 home games against the Heat have each been decided by 1 point.",
+   "facts": [
+    "The LA Clippers visit Miami on Friday, December 18, in a matchup that has produced contrasting results in each team’s home arena.",
+    "The Clippers’ last 2 trips to Miami have been decided by at least 15 points, while their last 2 home games against the Heat have each been decided by 1 point.",
+    "FIVE THINGS TO KNOW 1.",
+    "Last Matchup The Heat defeated the Clippers, 117-116, on November 4, 2026.",
+    "Darius Garland led Los Angeles with 26 points, while Bam Adebayo led Miami with 35 points. 2.",
+    "Keaton Wagler Continues Historic Production Off the Bench Through the first 25 games of his career, Keaton Wagler has recorded 278 points and 63 assists off the bench.",
+    "He is 1 of 6 players over the last 40 seasons to record at least 250 points and 50 assists as a reserve through the first 25 games of his career. 3.",
+    "Clippers Continue to Shoot Well From the Free-Throw Line Los Angeles is shooting 81.1% from the free-throw line in road games this season, the third-best mark in the NBA."
+   ],
+   "quotes": []
+  },
   {
    "source": "CHI 公式（nba.com）",
    "team": "CHI",
@@ -66,6 +101,29 @@
     "There was about an eight-possession stretch where we deserved to get booed,",
     "So I think that has to make you better -- by saying 'Hey, you're right. We gotta be better.' To me, that's constructive criticism, and I thought that's how we took it. "
    ]
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "roster",
+   "key": "https://www.nba.com/jazz/news/roundball-roundup-early-season-impressions-clips-nuggets-trade-eastern-conference-with-lauren-green",
+   "url": "https://www.nba.com/jazz/news/roundball-roundup-early-season-impressions-clips-nuggets-trade-eastern-conference-with-lauren-green",
+   "canonical_url": "https://utahjazz.com/news/roundball-roundup-early-season-impressions-clips-nuggets-trade-eastern-conference-with-lauren-green",
+   "title": "Roundball Roundup: Early Season Impressions, Clips-Nuggets Trade, Eastern Conference with Lauren Green",
+   "author": "JP Chunga",
+   "published_utc": "2026-12-18T18:22:48Z",
+   "tags": [
+    "podcast",
+    "Roundball Roundup",
+    "Utah Jazz Podcast Network"
+   ],
+   "summary": "UtahJazz.com’s JP Chunga and Eric Spyropoulos caught up with Lauren Green (Jazz TV Sideline Reporter) to discuss their early impressions roughly 33% through the season, players returning from injury, Ace Bailey, Keyonte George, the Aaron Gordon trade, and Eastern Conference opponents.",
+   "facts": [
+    "UtahJazz.com’s JP Chunga and Eric Spyropoulos caught up with Lauren Green (Jazz TV Sideline Reporter) to discuss their early impressions roughly 33% through the season, players returning from injury, Ace Bailey, Keyonte …"
+   ],
+   "quotes": []
   },
   {
    "source": "NOP 公式（nba.com）",
@@ -481,10 +539,10 @@
     "LAST TIME OUT Brandin Podziemski scored a season-high 26 points in the Warriors’ 129-106 loss to the Indiana Pacers at Gainbridge Fieldhouse on Wednesday.",
     "Podziemski went 7-for-11 from the field and 10-for-11 from the foul line, a bright spot in the sizeable defeat.",
     "The Warriors trailed by as many as 29 points, and their second unit was outscored by 29, 74-45, as former Warrior Kelly Oubre Jr. led all scorers with 33 points and eight 3-pointers off the bench.",
-    "The Pacers decisively out-shot the Dubs, going 18-for-33 from deep (54.5 3PT%) compared to 10-for-40 (25.0 3PT%) for Golden State. »Full Story INJURY & ROSTER NOTES GSW: TBD.",
-    "Team Notes Check out the Betway Insider for NBA news, picks and opinions across the 2026-27 season.",
-    "COMPELLING NOTE: Warriors: Brandin Podziemski is fresh off a season-high 26-point game against the Indiana Pacers, tied for the fifth-most points he’s had in any game in his career.",
-    "Podziemski is averaging a career-high 16.3 points this season."
+    "The Pacers decisively out-shot the Dubs, going 18-for-33 from deep (54.5 3PT%) compared to 10-for-40 (25.0 3PT%) for Golden State. »Full Story INJURY & ROSTER NOTES GSW: Stephen Curry (Right Elbow Inflammation/Soreness) …",
+    "Draymond Green (Left Abdominal Injury Management), Jimmy Butler III (Right ACL Repair/Surgery), Moses Moody (Left Patellar Tendon Repair/Surgery) and Kristaps Porzingis (Not With Team) are OUT.",
+    "Team Notes TOR: Scottie Barnes (Right Knee Contusion/Bone Bruise), Kawhi Leonard (Left Knee Surgery) Trayce Jackson-Davis (Left Ankle Sprain) are OUT.",
+    "Team Notes Check out the Betway Insider for NBA news, picks and opinions across the 2026-27 season."
    ],
    "quotes": []
   },
@@ -1682,201 +1740,6 @@
     "Chicago plays at a fast pace and prioritizes attacking at the rim or from behind the 3-point line, making Wednesday’s game a good test for an improved Jazz defense.",
     "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Kobe Bufkin (G League - Two-Way), Josh Green (Right Ankle; Sprain), Harrison Ingram (G League - Two-Way), Darryn Peterson (Right Adductor Strain) Bulls injury r…",
     "Chicago ranks in the bottom 10 in both turnover percentage and opponent turnover percentage, while the team’s 27th-ranked defensive rebound percentage could create second-chance opportunities for Utah."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "PHX 公式（nba.com）",
-   "team": "PHX",
-   "team_ja": "サンズ",
-   "team_id": 1610612756,
-   "kind": "feature",
-   "key": "https://www.nba.com/suns/news/12-16-2026-suns-vs-pistons-game-preview",
-   "url": "https://www.nba.com/suns/news/12-16-2026-suns-vs-pistons-game-preview",
-   "canonical_url": "https://suns.com/news/12-16-2026-suns-vs-pistons-game-preview",
-   "title": "12/16/2026 Suns vs Pistons Game Preview",
-   "author": "Phoenix Suns",
-   "published_utc": "2026-12-15T22:59:17Z",
-   "tags": [
-    "2026-27"
-   ],
-   "summary": "Date: Wednesday, December 16, 2026Time: 5:00 p.m. MSTLocation: Little Caesars ArenaTV: 3TV, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Association Edition (White) | Pistions: Icon Edition (Blue)",
-   "facts": [
-    "Game Info Date: Wednesday, December 16, 2026Time: 5:00 p.m.",
-    "MSTLocation: Little Caesars ArenaTV: 3TV, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Association Edition (White) | Pistions: Icon Edition (Blue) Series Notes The Suns …",
-    "Ishbia's United Wholesale Mortgage company is located in Detroit Last Game's Starters #3 – Dillon BrooksLAST GAME: Totaled 16 points and 4 assists in 31 minutesJust had his tied-career-long streak of scoring 20+ points s…",
-    "OKCHas career-high shooting numbers to 49.0 FG% and 44.2 3PT%#22 – Miles BridgesLAST GAME: Posted 19 points (7-13 FG) and 8 rebounds in 33 minutesRecorded a season-high 26 points (10-11 FG, 2-3 3P), to go with 6 rebounds…",
-    "MinnesotaStarted Saturday's game 9-for-9 shooting (2-2 3PT), and became the first Suns player with a 90+ FG% on 11+ FGA in a game since Deandre Ayton went 10-for-11 vs.",
-    "Sacramento on April 15, 2021Is averaging 1.0 SPG, his best mark in a single-season in his careerIs 8 steals short of 400 for his career#10 – Khaman MaluachLAST GAME: Had 12 points (4-6 FG) and 10 rebounds, earning his th…",
-    "Sacramento)Just tied his season-high 12 pointsHas made five straight starts, averaging 7.4 PPG and 8.4 RPGIn his second career season, averaging career highs across the board#15 – Devin BookerLAST GAME: Totaled 33 points…",
-    "Los Angeles LakersJust set a season-high for three-point makes and his third most in a game in his career; his 7 three-point makes are the most by a Suns player this season.Has started each of the past five Suns gamesHas…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261216",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261216",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261216",
-   "title": "Game Preview: Warriors at Indiana Pacers - 12/16/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-15T22:43:10Z",
-   "tags": [],
-   "summary": "WARRIORS VISIT PACERS ON WEDNESDAY The Warriors head to Indiana to face the Pacers at Gainbridge Fieldhouse on Wednesday. The Dubs are 1-1 on the road trip and face a Pacers team that has won four of their last five. The Pacers are looking to recapture the magic from their 2025 NBA Finals run, with Tyrese Haliburton playing for the first time since he tore his Achilles in the decisive Game 7.",
-   "facts": [
-    "The Dubs are 1-1 on the road trip and face a Pacers team that has won four of their last five.",
-    "The Pacers are looking to recapture the magic from their 2025 NBA Finals run, with Tyrese Haliburton playing for the first time since he tore his Achilles in the decisive Game 7.",
-    "Yaxel Lendeborg and Draymond Green LAST TIME OUT Stephen Curry scored 40 points and sank eight 3-pointers in the Warriors’ 135-129 loss to the Memphis Grizzlies at FedExForum on Monday.",
-    "Curry moved to 16th on the NBA’s all-time scoring list, passing DeMar DeRozan in his 1,083rd career game, which tied his father Dell.",
-    "He recorded his fourth 40-point game of the season, tying Shai Gilgeous-Alexander for the third-most in the league.",
-    "Curry tied LeBron James and Allen Iverson for the sixth-most 40-point games in NBA history (79).",
-    "However, his remarkable performance was outshined by Grizzlies guard Cedic Coward, who led all scorers with a career-high 44 points.",
-    "Both teams were stellar offensively, shooting over 50% from the field and 40% from three."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/warriors-fan-guide-2027-nba-all-star-voting-20261215",
-   "url": "https://www.nba.com/warriors/news/warriors-fan-guide-2027-nba-all-star-voting-20261215",
-   "canonical_url": "https://warriors.com/news/warriors-fan-guide-2027-nba-all-star-voting-20261215",
-   "title": "Warriors Fan Guide: 2027 NBA All-Star Voting",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-15T21:43:10Z",
-   "tags": [
-    "Player Spotlight"
-   ],
-   "summary": "Dub Nation, it’s time to fill out your 2027 NBA All-Star ballot. Dub the Vote, presented by IREN, lets you vote for who you think should represent the Warriors in the 2027 All-Star Game at Mortgage Matchup Center in Phoenix, Arizona. Read below for a comprehensive voting guide.",
-   "facts": [
-    "Dub Nation, it’s time to fill out your 2027 NBA All-Star ballot.",
-    "Dub the Vote, presented by IREN, lets you vote for who you think should represent the Warriors in the 2027 All-Star Game at Mortgage Matchup Center in Phoenix, Arizona.",
-    "VOTING TIMELINE You can submit an All-Star voting ballot every day until voting closes at 9 p.m. (PT) on Jan. 19, 2027.",
-    "Each voting day begins at 9 p.m. (PT) and ends at 8:59 p.m. (PT).",
-    "There are six 3-for-1 voting days when your vote triples in value.",
-    "Those dates are: Dec. 22, Dec. 25, Dec. 9, Jan. 5, Jan. 12, and Jan. 18. »Vote Now WHERE TO VOTE All voters must have an NBA ID, a free account created with your email address that provides access to personalized content…",
-    "Using that NBA ID, you can vote on either NBA.com or the NBA App. »Vote Now VOTING SLOTS Your 2027 All-Star voting ballot will have 10 slots total, five per conference.",
-    "Fans are encouraged to vote for their favorite Warriors, regardless of position, using the five Western Conference slots. »Vote Now CASE FOR STEPHEN CURRY Stephen Curry is in the midst of one of the most remarkable scori…"
-   ],
-   "quotes": [
-    "The guy's a national treasure. He's such an incredible human being to go along with the exploits, the shooting, the flow, the grace, the beauty. I can't imagine anyone being more entertaining than Ste…",
-    "He’s playing so well and took on the load with Steph out. Clearly one of the best rookies in the league. He’s such a skilled, talented guy at his size that he’s going to make a big impact.",
-    "I’m excited that Podz is getting better and taking the appropriate steps in his career. The little plays he makes, like charges, offensive rebounds, and timely threes, all those things matter.",
-    "If you see the fear he instills in every opponent. He never gets brought up into actions. Guys that are supposed to iso don’t iso him. They go and pass the ball and set screens. Do you know what that …"
-   ]
-  },
-  {
-   "source": "NYK 公式（nba.com）",
-   "team": "NYK",
-   "team_ja": "ニックス",
-   "team_id": 1610612752,
-   "kind": "feature",
-   "key": "https://www.nba.com/knicks/news/knicks-vs-pelicans-game-notes-december-16-2026",
-   "url": "https://www.nba.com/knicks/news/knicks-vs-pelicans-game-notes-december-16-2026",
-   "canonical_url": "https://knicks.com/news/knicks-vs-pelicans-game-notes-december-16-2026",
-   "title": "Knicks vs Pelicans Game Notes | December 16, 2026",
-   "author": "nykcmulqueen",
-   "published_utc": "2026-12-15T21:24:11Z",
-   "tags": [
-    "Charlotte Hornets",
-    "Game Notes"
-   ],
-   "summary": "December 16, 2026 8:00 PM ET | Smoothie King Center (New Orleans, LA) | Game 27; Away Game 14",
-   "facts": [
-    "December 16, 2026 8:00 PM ET | Smoothie King Center (New Orleans, LA) | Game 27; Away Game 14 TV: MSG Networks | Radio: SiriusXM This Day in Knicks History December 16, 1993: Patrick Ewing becomes the Knicks’ all-time le…",
-    "Ewing’s record-breaker is a 12-foot baseline jumper (Oakley assist) with 9:39 left in the third quarter of a 108-85 win over the Lakers at MSG.",
-    "NOP: New York (3/24/26) – The New York Knicks defeated the New Orleans Pelicans, 121- 116.",
-    "Jalen Brunson led New York with 32 points on 57.9-percent shooting, seven assists and one rebound.",
-    "Karl-Anthony Towns collected 21 points, 14 rebounds and one assist.",
-    "OG Anunoby registered 21 points, four rebounds, four assists, three steals and one block.",
-    "Zion Williamson led New Orleans with 22 points on 80.0-percent shooting, four rebounds, two assists, one block and one steal.",
-    "Jeremiah Fears scored 21 points on 75.0-percent shooting, three assists, two steals and one rebound."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "feature",
-   "key": "https://www.nba.com/celtics/news/beyond-the-parquet-ari-williams",
-   "url": "https://www.nba.com/celtics/news/beyond-the-parquet-ari-williams",
-   "canonical_url": "https://celtics.com/news/beyond-the-parquet-ari-williams",
-   "title": "Beyond the Parquet: Ari Williams",
-   "author": "Boston Celtics",
-   "published_utc": "2026-12-15T20:32:33Z",
-   "tags": [
-    "Beyond the Parquet"
-   ],
-   "summary": "This month’s edition of Beyond the Parquet highlights Ari Williams, the Boston Celtics’ senior director of community engagement.",
-   "facts": [
-    "She joined the Celtics in November 2012, shortly after graduating.",
-    "I graduated in 2012 and joined the Celtics that November.",
-    "My sister was a patient there in December 1995, and she wasn’t going to be home for Christmas."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-nets-preview-three-reasons-why-expectations-are-surpassed-so-far",
-   "url": "https://www.nba.com/mavs/news/mavericks-nets-preview-three-reasons-why-expectations-are-surpassed-so-far",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-nets-preview-three-reasons-why-expectations-are-surpassed-so-far",
-   "title": "Mavericks-Nets preview: Three reasons why expectations are surpassed, so far",
-   "author": "Eddie Sefko",
-   "published_utc": "2026-12-15T20:30:00Z",
-   "tags": [
-    "Cooper Flagg",
-    "dallas mavericks",
-    "nba"
-   ],
-   "summary": "The Mavericks have a stated goal of playing meaningful games late in the season and as the season nears the end of the first trimester, they are solidly on pace to make that happen.",
-   "facts": [
-    "At 14-10, they have exceeded any realistic expectations, and that’s a tribute to president and alternate governor Masai Ujiri, general manager Mike Schmitz and their staff.",
-    "And those numbers have risen steadily over the last 10 games, usually a sign that players are buying what the coach is selling.",
-    "Against teams with losing records as of Tuesday, the Mavericks are 7-2.",
-    "Here’s what else to look for as the Mavericks play the Nets: The Nets are 12th in the Eastern Conference, but actually have won six of their last nine and four of their last five.",
-    "They are squarely in play-in contention, a game behind the teams tied for 10th place in the East.",
-    "Julius Randle, acquired in the offseason from Minnesota, leads the Nets at 22.7 points per game.",
-    "But Brown has responded, averaging 14.2 points and 4 assists while shooting 38.3 percent from three-point range.",
-    "Looking back at the 119-104 win over Milwaukee on Monday, May said that the second half, in which they outscored the Bucks 71-52, was a great response after a blah first half."
-   ],
-   "quotes": [
-    "We want to be a team that’s aggressive defensively and known as a great passing team and a team defensively that’s flying around and covering for each other,",
-    "Their confidence I’m sure increases as something works or decreases as it doesn’t work,",
-    "And we also have to make a calculated risk. We have some shortcomings in other areas, so how do you make up for your shortcomings. You got to find other facets of the game. We knew for us to score as …",
-    "As long as we keep winning, I’m not going to worry about it,"
-   ]
-  },
-  {
-   "source": "MIN 公式（nba.com）",
-   "team": "MIN",
-   "team_ja": "ティンバーウルブズ",
-   "team_id": 1610612750,
-   "kind": "feature",
-   "key": "https://www.nba.com/timberwolves/news/timberwolves-and-lynx-support-trinas-kids-for-holiday-gift-distribution-event",
-   "url": "https://www.nba.com/timberwolves/news/timberwolves-and-lynx-support-trinas-kids-for-holiday-gift-distribution-event",
-   "canonical_url": "https://timberwolves.com/news/timberwolves-and-lynx-support-trinas-kids-for-holiday-gift-distribution-event",
-   "title": "Timberwolves and Lynx Support Trina's Kids for Holiday Gift Distribution Event",
-   "author": "Minnesota Timberwolves",
-   "published_utc": "2026-12-15T20:17:51Z",
-   "tags": [],
-   "summary": "Minneapolis/St. Paul – The Minnesota Timberwolves and Lynx, in partnership with Trina's Kids and the Stad Impact Fund, hosted a holiday gift distribution event Monday evening at Target Center, welcoming more than 1,000 Twin Cities families and youth for an evening of holiday celebration and giving back.",
-   "facts": [
-    "Paul – The Minnesota Timberwolves and Lynx, in partnership with Trina's Kids and the Stad Impact Fund, hosted a holiday gift distribution event Monday evening at Target Center, welcoming more than 1,000 Twin Cities famil…",
-    "About Trina’s Kids Foundation Trina’s Kids Foundation is a Los Angeles-based 501(c)(3) nonprofit organization rooted in faith, generosity and the belief that every child deserves the opportunity to dream big.",
-    "Now in its 13th year, the foundation’s World’s Largest Toy Drive is expanding its reach nationwide, uniting professional sports organizations, influential figures, community partners and volunteers to bring joy, hope and…"
    ],
    "quotes": []
   }
