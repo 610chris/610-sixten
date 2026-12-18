@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1547-air-jordan-7-og-playoffs-35th.html",
+    cat: "KICKS",
+    title: "Air Jordan 7 OG「Playoffs」が35周年で復刻 —— 2027年2月20日発売、品番JJ5628-001",
+    excerpt: "ジョーダン ブランドは「Air Jordan 7」の35周年を記念し、1992年発売の「Playoffs」カラーを2027年2月20日に復刻発売する。品番JJ5628-001、価格215ドル(米国)。米Hypebeastが伝えた。",
+    date: "2026.12.18",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1546-nike-kobe-10-year-of-the-goat.html",
+    cat: "KICKS",
+    title: "Nike Kobe 10 Flyknit Elite Protro「Year of the Goat」が2027年2月25日発売 —— 品番IU7420-100",
+    excerpt: "Nikeは「Kobe 10 Flyknit Elite Protro」の新色「Year of the Goat」を2027年2月25日に発売する。ヒールにコービー・ブライアントのSheathロゴとヤギの顔、蛇のホーンを組み合わせる。品番IU7420-100、価格230ドル(米国)。米Hypebeastが伝えた。",
+    date: "2026.12.18",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1544-air-jordan-1-element-low-dark-obsidian.html",
     cat: "KICKS",
     title: "Air Jordan 1 Element Low「Dark Obsidian」登場 —— 品番FV4227-401、GORE-TEX仕様で12月発売",
