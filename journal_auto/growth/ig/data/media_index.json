@@ -2794,6 +2794,33 @@
   "template": "news",
   "timestamp": "2026-11-12T13:05:38+0000"
  },
+ "17929128216443045": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1524",
+  "auto": true,
+  "caption_len": 345,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ドンチッチ、ティンバーウルブズ戦で42得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhEU_4yP2-W/",
+  "product": "REELS",
+  "route": "clip",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-17T23:11:58+0000"
+ },
  "17929514577180061": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -6019,6 +6046,33 @@
   "product": "REELS",
   "timestamp": "2026-12-14T22:30:28+0000"
  },
+ "18002163672019627": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1501",
+  "auto": true,
+  "caption_len": 291,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ドンチッチ、ふくらはぎ打撲から復帰",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhDQBOqhoR_/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Lakers upgrade Luka Doncic to available vs. Timberwolves」",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T13:08:53+0000"
+ },
  "18003825376417546": {
   "auto": false,
   "caption_len": 85,
@@ -6140,6 +6194,33 @@
   "permalink": "https://www.instagram.com/reel/Dg7dU-whrBI/",
   "product": "REELS",
   "timestamp": "2026-12-14T12:30:13+0000"
+ },
+ "18008066858798812": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1525",
+  "auto": true,
+  "caption_len": 336,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウォリアーズ、ポルジンギスの2000万ドル放出は継続",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhDRX6WxK66/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Anthony Slater記者）",
+  "subject": [
+   "Kristaps Porzingis|Jimmy Butler|Moses Moody"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T13:21:03+0000"
  },
  "18008181072034313": {
   "auto": false,
@@ -6945,6 +7026,33 @@
   "permalink": "https://www.instagram.com/reel/Cj-L9uBgjdA/",
   "product": "REELS",
   "timestamp": "2022-10-21T10:20:32+0000"
+ },
+ "18028424390944966": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1531",
+  "auto": true,
+  "caption_len": 293,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ヨキッチ×モラント乱闘で罰金25000ドルずつ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhDpsu8n8iU/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Nikola Jokic|Ja Morant"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T16:53:05+0000"
  },
  "18028957118928365": {
   "article": "1140",
@@ -10161,6 +10269,33 @@
   "template": "quote",
   "timestamp": "2026-11-17T13:02:40+0000"
  },
+ "18103123091108746": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1520",
+  "auto": true,
+  "caption_len": 363,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ドンチッチ、第1Qだけで31得点 —— レイカーズ史上最多",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhDQuXxHKot/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Lakers' Luka Doncic has 31-point 1st quarter vs. Timberwolves」",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T13:14:53+0000"
+ },
  "18103143518641063": {
   "article": "1071",
   "auto": true,
@@ -12461,6 +12596,31 @@
   "template": "score",
   "timestamp": "2026-11-23T03:04:31+0000"
  },
+ "18117136757227178": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1499",
+  "auto": true,
+  "caption_len": 297,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ペリカンズ、ルイビル移転の協議が浮上",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhDPo7jhLyB/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-17T13:06:35+0000"
+ },
  "18117187552868560": {
   "auto": false,
   "caption_len": 93,
@@ -13774,6 +13934,33 @@
   "template": "score",
   "timestamp": "2026-11-10T04:17:37+0000"
  },
+ "18122662139106511": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1523",
+  "auto": true,
+  "caption_len": 237,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ティンバーウルブズ、ベリンジャーが膝の捻挫で離脱",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhDQ_heNZtC/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Joan Beringer"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T13:17:43+0000"
+ },
  "18122746478486844": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -14054,6 +14241,33 @@
   ],
   "template": "news",
   "timestamp": "2026-09-29T11:24:40+0000"
+ },
+ "18124750883066002": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1502",
+  "auto": true,
+  "caption_len": 304,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "八村塁、ホーネッツ戦で6得点6リバウンド",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhEUR03TtgN/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-17T23:05:37+0000"
  },
  "18124757123514625": {
   "arms": {
@@ -15785,6 +15999,33 @@
   "template": "news",
   "timestamp": "2026-10-19T23:17:16+0000"
  },
+ "18139118764666200": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1515",
+  "auto": true,
+  "caption_len": 393,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "八村塁、ナゲッツへ移籍 —— ゴードン・ナジら放出",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhCPi1gyVoL/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn」",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T03:46:21+0000"
+ },
  "18139155592631587": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -16394,6 +16635,33 @@
   ],
   "template": "score",
   "timestamp": "2026-11-19T06:16:40+0000"
+ },
+ "18144265021625381": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1536",
+  "auto": true,
+  "caption_len": 367,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "セルティックス、ベンチ評価で6位→2位に急浮上",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhEVZ9dxCE8/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「NBA power rankings: Who is the most impactful bench player on all 30 teams?」",
+  "subject": [
+   "Payton Pritchard|Julian Champagnie"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T23:15:27+0000"
  },
  "18145465441612180": {
   "article": "990",
@@ -18544,6 +18812,33 @@
   "product": "REELS",
   "timestamp": "2026-12-06T04:00:07+0000"
  },
+ "18243941365322032": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1508",
+  "auto": true,
+  "caption_len": 381,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "テイタム、ウィザーズ戦で36得点 —— セルティックス接戦制す",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhEUmXjNt2D/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Celtics vs. Wizards・2026年12月16日)",
+  "subject": [
+   "Jayson Tatum"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-17T23:08:19+0000"
+ },
  "18247256785065198": {
   "auto": false,
   "caption_len": 168,
@@ -20060,6 +20355,33 @@
   "template": "news",
   "timestamp": "2026-11-08T06:02:48+0000"
  },
+ "18459103954126821": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1507",
+  "auto": true,
+  "caption_len": 312,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "マーベリックス、アービングが復帰戦で左膝に張り",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhDQZDLB0wA/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Mavericks' Irving exits return with left knee soreness」",
+  "subject": [
+   "Kyrie Irving"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T13:12:02+0000"
+ },
  "18462453433192244": {
   "auto": false,
   "caption_len": 115,
@@ -20202,6 +20524,33 @@
   ],
   "template": "score",
   "timestamp": "2026-10-27T01:59:28+0000"
+ },
+ "18481340539138900": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1528",
+  "auto": true,
+  "caption_len": 299,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "カワイの制裁はわずか70万ドル —— 選手会がNBAと密約",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhDjp9uTutq/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Kawhi Leonard"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-17T16:00:28+0000"
  },
  "18484184263116748": {
   "article": "1169",
