@@ -1,8 +1,91 @@
 {
- "updated_utc": "2026-12-17 21:28 UTC",
+ "updated_utc": "2026-12-18 00:58 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/indiana-pacers-and-portland-trail-blazers-to-play-two-preseason-games-in-macao-in-october",
+   "url": "https://www.nba.com/pacers/news/indiana-pacers-and-portland-trail-blazers-to-play-two-preseason-games-in-macao-in-october",
+   "canonical_url": "https://pacers.com/news/indiana-pacers-and-portland-trail-blazers-to-play-two-preseason-games-in-macao-in-october",
+   "title": "Indiana Pacers and Portland Trail Blazers to Play Two Preseason Games in Macao in October",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2026-12-18T00:16:13Z",
+   "tags": [
+    "Macao",
+    "NBA China Games"
+   ],
+   "summary": "– The NBA China Games 2027 Presented By Taobao 88VIP Will Feature the Pacers and Trail Blazers Playing Preseason Games on Oct. 9 and 11 at The Venetian Arena –",
+   "facts": [
+    "– The NBA China Games 2027 Presented By Taobao 88VIP Will Feature the Pacers and Trail Blazers Playing Preseason Games on Oct. 9 and 11 at The Venetian Arena – MACAO, CHINA, Dec. 18, 2026 – The National Basketball Associ…",
+    "The NBA China Games 2027 will reach fans in more than 200 countries and territories on television, digital media and social media.",
+    "In addition to Presenting Partner Taobao 88VIP, the games and surrounding events will be supported by a roster of marketing partners, including Alibaba Cloud, Luzhou Laojiao, Alipay+, Amazon Web Services, Ant Bank (Macao…",
+    "We’re excited to build on that momentum by bringing the Pacers and Trail Blazers to Macao in 2027 and, together with Sands, creating more opportunities for fans to connect with our teams and players while celebrating the…"
+   ],
+   "quotes": [
+    "The response to our games in Macao over the past two seasons has underscored the tremendous passion for basketball throughout the region. We’re excited to build on that momentum by bringing the Pacers…",
+    "We are excited to represent the state of Indiana, the city of Indianapolis, and the NBA in the upcoming China Games. This is a unique opportunity for Pacers Sports & Entertainment and the Indiana Pace…",
+    "We are proud to bring Trail Blazers basketball to Macao for The NBA China Games 2027 and be part of this global preseason experience. Basketball connects communities across cultures, and opportunities…"
+   ]
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "injury",
+   "key": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-12-18-2026",
+   "url": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-12-18-2026",
+   "canonical_url": "https://pelicans.com/news/pelicans-vs-kings-injury-report-game-preview-12-18-2026",
+   "title": "Pelicans vs. Kings: Injury Report, Game Preview 12/18/2026",
+   "author": "Pelicans.com",
+   "published_utc": "2026-12-17T23:45:00Z",
+   "tags": [],
+   "summary": "The New Orleans Pelicans host the Sacramento Kings at Smoothie King Center on Friday at 7:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+   "facts": [
+    "The New Orleans Pelicans host the Sacramento Kings at Smoothie King Center on Friday at 7:00 pm CT.",
+    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+    "Get the latest Pelicans-Kings injury report, team news, tune in details, and gameday information: PELICANS VS KINGS INJURY UPDATE PELICANS INJURY REPORT Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assign…",
+    "OUT (G League two-way) Julian Reese OUT (G League two-way) Bryce McGowens QUESTIONABLE (Flu-Like Symptoms) KINGS INJURY REPORT Alex Karaban OUT (G League on assignment) Jonathan Mogbo OUT (G League two-way) Keegan Murray…",
+    "NEW ORLEANS PELICANS (8-20) Previous Game Lineup: December 16 loss vs New York Knicks Michael Porter Jr., Zion Williamson, Yves Missi, Jalen Green, Jeremiah Fears PELICANS VS KINGS HOW TO WATCH & LISTEN Where to Watch Pe…",
+    "Kings | Game Time, TV Channel, Radio & Location 📅 Game Time: Friday, Dec. 18 at 7:00 pm CT🏟️ Location: Smoothie King Center in New Orleans, LA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Pelicans TV: Gulf Coast …"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "roster",
+   "key": "https://www.nba.com/celtics/news/pressrelease20261217-celtics-sign-brad-stevens-to-contract-extension",
+   "url": "https://www.nba.com/celtics/news/pressrelease20261217-celtics-sign-brad-stevens-to-contract-extension",
+   "canonical_url": "https://celtics.com/news/pressrelease20261217-celtics-sign-brad-stevens-to-contract-extension",
+   "title": "Celtics Sign Brad Stevens to Contract Extension",
+   "author": "Vidhyut Gurrala",
+   "published_utc": "2026-12-17T21:57:08Z",
+   "tags": [
+    "Press Release"
+   ],
+   "summary": "BOSTON – The Boston Celtics announced today that they have signed President of Basketball Operations to a multi-year contract extension. Per team policy, terms of the deal were not disclosed.",
+   "facts": [
+    "BOSTON – The Boston Celtics announced today that they have signed President of Basketball Operations to a multi-year contract extension.",
+    "Under his leadership, Boston has been among the NBA’s most successful organizations, highlighted by the franchise’s record-setting 18th NBA championship in 2024.",
+    "The Celtics have reached the playoffs in each season since Stevens assumed his current role, including three Eastern Conference Finals appearances and two trips to the NBA Finals (2022, 2024).",
+    "The Celtics have finished as a top-two seed in the Eastern Conference with at least 50 wins in each of the last five seasons.",
+    "Stevens is one of just 12 NBA executives to earn the NBA Executive of the Year honor multiple times (2023-24, 2025-26) since it was first presented in 1972-73."
+   ],
+   "quotes": [
+    "Brad's commitment to excellence has been a foundational part of the team's success the entire time he's been here,",
+    "Beyond his exceptional basketball acumen, the character that he both exemplifies and seeks in others is essential to what the Celtics stand for. There is no one I'd rather have leading our basketball …",
+    "Brad has been so important to the Celtics, first as a winning head coach and then as a championship general manager,",
+    "I’m so glad he is staying with us for the long term."
+   ]
+  },
   {
    "source": "NOP 公式（nba.com）",
    "team": "NOP",
@@ -301,7 +384,7 @@
    "key": "https://www.nba.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
    "url": "https://www.nba.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
    "canonical_url": "https://mavs.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
-   "title": "Mavericks-Sixers preview: Flagg right on LeBron's heels in historical teenager race",
+   "title": "Mavericks-Sixers preview: Flagg right on LeBron's heels in historic teenager race",
    "author": "Dwain Price",
    "published_utc": "2026-12-17T10:07:42Z",
    "tags": [
@@ -312,19 +395,19 @@
    "summary": "In one corner is Cooper Flagg and the Dallas Mavericks as they try to extend their winning streak to four consecutive games. In the other corner is LeBron James and the Philadelphia 76ers as they try and snap a season-high four-game losing streak.",
    "facts": [
     "In the other corner is LeBron James and the Philadelphia 76ers as they try and snap a season-high four-game losing streak.",
-    "Way back during his teenage days, James produced an NBA-record 20 games where he scored at least 30 points in a game.",
-    "Flagg, who only has two games remaining before he turns 20, has scored 30 or more points in 19 games as an NBA teenager.",
-    "Obviously, I always believe in myself, but I think that when I was 13, I didn’t really have a clear understanding of what I was capable or to where I could get to.",
+    "Way back during his teenage days, James produced an NBA-record 20 games where he scored at least 30 points in a game before turning 20.",
+    "Flagg, who only has two games remaining before he turns 20, has scored 30 or more points in 19 games.",
+    "Obviously, I always believe in myself, but I think that when I was 13, I didn’t really have a clear understanding of what I was capable of or to where I could get to.",
     "That came a game after Flagg finished with 35 points, seven rebounds and 11 assists, on Monday against Milwaukee.",
     "That means Flagg is the first teenager in NBA history to score at least 35 points and distribute at least 10 assists in back-to-back games.",
     "Still, Flagg, who averages 25.7 points, 6.6 rebounds, 7.2 assists and is third in the league in steals with 2.1 per game, is confident that he has more to add to his game.",
-    "Washington (left fourth finger sprain) for Thursday’s game, and may also be without guard Kyrie Irving (left knee tightness)."
+    "Washington (left fourth finger sprain), guard Kyrie Irving (left knee injury), center Dereck Lively II (right foot surgery), forward Tarik Biberovic (right heel bursitis) and guard Jett Howard (right knee sprain)."
    ],
    "quotes": [
-    "To be in the conversation with his name is really cool, and that’s something I don’t take for granted.",
+    "Obviously, (James is) one of, if not the greatest player of all time. To be in the conversation with his name is really cool, and that’s something I don’t take for granted.",
     "I was just working hard every single day and believing in myself. But I don’t think at that point I thought it was a true reality, and it’s still just a dream. But it’ll be pretty cool to be able to s…",
     "I’m always trying to get better at everything,",
-    "But I’m confident that the shots will fall. I think rebounding, I wish I could rebound better. But all around, I always try to get better and there’s always room for improvement."
+    "Obviously, you point to the shooting and say I wish I could be shooting better from three. But I’m confident that the shots will fall. I think rebounding, I wish I could rebound better. But all around…"
    ]
   },
   {
@@ -408,14 +491,14 @@
    "key": "https://www.nba.com/mavs/news/naji-marshall-trusted-his-work-and-broke-out-of-slump-with-season-high-24-points-against-nets",
    "url": "https://www.nba.com/mavs/news/naji-marshall-trusted-his-work-and-broke-out-of-slump-with-season-high-24-points-against-nets",
    "canonical_url": "https://mavs.com/mavs/news/naji-marshall-trusted-his-work-and-broke-out-of-slump-with-season-high-24-points-against-nets",
-   "title": "Naji Marshall trusted his work and broke out of slump with season-high 24 points against Nets",
+   "title": "Trusting his work, Naji Marshall breaks out of slump with season-high 24 points",
    "author": "Dwain Price",
    "published_utc": "2026-12-17T05:15:57Z",
    "tags": [
     "dallas mavericks",
     "nba"
    ],
-   "summary": "BROOKLYN – By his own admission, Dallas Mavericks forward Naji Marshall has been struggling this season. But that struggle took a back seat Wednesday night when the seven-year veteran scored a season-high 24 points in helping the Mavs defeat the Brooklyn Nets, 124-118, at Barclays Center.",
+   "summary": "NEW YORK – By his own admission, Dallas Mavericks forward Naji Marshall has been struggling this season. But that struggle took a back seat Wednesday night when the seven-year veteran scored a season-high 24 points in helping the Mavs defeat the Brooklyn Nets, 124-118, at Barclays Center.",
    "facts": [
     "But that struggle took a back seat Wednesday night when the seven-year veteran scored a season-high 24 points in helping the Mavs defeat the Brooklyn Nets, 124-118, at Barclays Center.",
     "Marshall was 7-of-11 from the field, 3-of-6 from three-point range and 7-of-8 from the free throw line in his most impressive performance since he tallied 22 points against the San Antonio Spurs on Nov. 4.",
@@ -426,9 +509,9 @@
    ],
    "quotes": [
     "I was just trusting my work tonight,",
-    "That’s what I expect out of myself. It feels good.",
+    "I don’t know where I was at mentally (before Wednesday). I just felt like the old Naji (against the Nets). That’s what I expect out of myself. It feels good.",
     "I just think it’s basketball and the ups and downs, no matter who you are or how good you are,",
-    "I’m here for a reason, and it’s going to be OK. I just got to grind it out. I think I did that tonight."
+    "You just have to trust the work you put in. I’m here for a reason, and it’s going to be OK. I just got to grind it out. I think I did that tonight."
    ]
   },
   {
@@ -472,27 +555,31 @@
    "key": "https://www.nba.com/mavs/news/flagg-scored-35-and-added-a-career-high-13-assists-to-lead-mavs-to-124-118-win-over-nets",
    "url": "https://www.nba.com/mavs/news/flagg-scored-35-and-added-a-career-high-13-assists-to-lead-mavs-to-124-118-win-over-nets",
    "canonical_url": "https://mavs.com/mavs/news/flagg-scored-35-and-added-a-career-high-13-assists-to-lead-mavs-to-124-118-win-over-nets",
-   "title": "Flagg scored 35 and added a career-high 13 assists to lead Mavs to 124-118 win over Nets",
+   "title": "Flagg's 35 points, career-best 13 assists lead Mavs to 124-118 win over Nets",
    "author": "Dwain Price",
    "published_utc": "2026-12-17T04:19:14Z",
    "tags": [
+    "Cooper Flagg",
     "dallas mavericks",
-    "nba"
+    "Morez Johnson Jr.",
+    "nba",
+    "Santi Aldama",
+    "Walter Clayton Jr."
    ],
-   "summary": "BROOKLYN – Cooper Flagg continues to show why he arguably should be considered to be mentioned among the top 15 best players in the entire NBA.",
+   "summary": "NEW YORK – Cooper Flagg continues to show why he arguably should be considered to be mentioned among the top 15 best players in the NBA.",
    "facts": [
-    "BROOKLYN – Cooper Flagg continues to show why he arguably should be considered to be mentioned among the top 15 best players in the entire NBA.",
+    "NEW YORK – Cooper Flagg continues to show why he arguably should be considered to be mentioned among the top 15 best players in the NBA.",
     "With Kyrie Irving limited to just 20 minutes in Wednesday’s game against Brooklyn after suffering from tightness in his left knee, Flagg took over and strategically led the Dallas Mavericks to a hard-fought 124-118 trium…",
     "In directing the Mavs (15-10) to their third straight victory, Flagg poured in 35 points, grabbed seven rebounds, distributed a career-high 13 assists and recorded four steals in yet another awesome display of stuffing t…",
-    "Coming on the heels of this past Monday’s outstanding performance against the Milwaukee Bucks when he finished with 35 points, seven rebounds and 11 assists, Flagg is the first teenager in NBA history to score at least 3…",
+    "Coming on the heels of Monday’s outstanding performance against the Milwaukee Bucks when he finished with 35 points, seven rebounds and 11 assists, Flagg is the first teenager in NBA history to score at least 35 points a…",
     "Things are going to happen, and guys are going to go out, so God willing, I’ve been fortunate not to have any injuries.",
-    "And for the second time over the past three games, he already had registered a double-double by halftime when the Mavs trailed, 61-58, at the game’s midway point.",
-    "Flagg produced seven of his assists in the first quarter when the Mavs mounted a 35-17 lead as he kept using his 6-9 frame to look over the defense and find wide open teammates.",
+    "And for the second time over the past three games, he had registered a double-double by halftime when the Mavs trailed, 61-58.",
+    "Flagg produced seven of his assists in the first quarter when the Mavs mounted a 35-17 lead as he kept using his 6-9 frame to look over the defense and find wide-open teammates.",
     "Marshall, who scored a season-high 24 points, remembers it well and tipped his hat to the way Flagg is ripping defenses into itty-bitty pieces."
    ],
    "quotes": [
     "I’m just sticking to my routine, being comfortable with what I do and recovering and getting my body in a good spot to be ready every single night and trying to be really professional,",
-    "I think I’m just staying prepared and being ready every single night and not being lazy, sticking to my routine and getting my preparation and my routine in and taking care of my body in the right way…",
+    "I’m just staying prepared and being ready every single night and not being lazy, sticking to my routine and getting my preparation and my routine in and taking care of my body in the right way. It pro…",
     "Most guys have to make the decisions (to pass or shoot the ball) before they get into the paint,",
     "But because of his athleticism and his overall court awareness, I know one time he kind of got stuck and found Naji (Marshall) in the short corner late clock. Those are back-breaking plays for the def…"
    ]
@@ -1070,29 +1157,6 @@
     "That did not stop Denver's bench from putting together another strong performance, as they outscored Portland's reserves, 44-29.",
     "Collectively, Denver's backups are averaging 50.5 points per game over their last four outings.",
     "DeMar DeRozan led that group with 17 points on 5-of-8 shooting and 6-of-6 from the free-throw line."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "injury",
-   "key": "https://www.nba.com/pelicans/news/pelicans-vs-knicks-injury-report-game-preview-12-16-2026",
-   "url": "https://www.nba.com/pelicans/news/pelicans-vs-knicks-injury-report-game-preview-12-16-2026",
-   "canonical_url": "https://pelicans.com/news/pelicans-vs-knicks-injury-report-game-preview-12-16-2026",
-   "title": "Pelicans vs. Knicks: Injury Report, Game Preview 12/16/2026",
-   "author": "Pelicans.com",
-   "published_utc": "2026-12-15T23:44:47Z",
-   "tags": [],
-   "summary": "The Knicks visit the New Orleans Pelicans at Smoothie King Center on Wednesday at 7:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-   "facts": [
-    "The Knicks visit the New Orleans Pelicans at Smoothie King Center on Wednesday at 7:00 pm CT.",
-    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-    "Get the latest Pelicans-Knicks injury report, team news, tune in details, and gameday information: PELICANS VS KNICKS INJURY UPDATE PELICANS INJURY REPORT Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assi…",
-    "OUT (G League two-way) Julian Reese OUT (G League two-way) KNICKS INJURY REPORT Jordan Clarkson OUT (right plantar fasciitis) Mohamed Diawara OUT (left calf strain) Miles McBride OUT (left athletic pubalgia) PELICANS VS …",
-    "Knicks | Game Time, TV Channel, Radio & Location 📅 Game Time: Wednesday, Dec. 16 at 7:00 pm CT🏟️ Location: Smoothie King Center in New Orleans, LA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Pelicans TV: Gulf Co…"
    ],
    "quotes": []
   },
