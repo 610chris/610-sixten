@@ -1,8 +1,8 @@
 """推移リールの IG 投稿（キャプションを組む・投稿する）。
 
-投稿の手順は reel_post.py と同じ（me/media REELS → FINISHED 待ち → media_publish → 同じ動画をストーリーにも）。
+投稿の手順は reel_post.py と同じ（me/media REELS → FINISHED 待ち → media_publish → そのリールをシェア待ちに積む）。
 reel_post.post_one はキュー（記事）の item を要求するので使わず、関数（token / call / wait_finished /
-thumb_offset_ms / post_story）だけ借りる。呼ぶのは race_reel.py だけ（スイッチ RACE_POST が許した時）。
+thumb_offset_ms / mark_share_pending）だけ借りる。呼ぶのは race_reel.py だけ（スイッチ RACE_POST が許した時）。
 キャプションの書式は ig_queue.build_caption と同じ並び（見出し→要点3行→💬問いかけ→👉フォロー→写真→タグ。出典の行は入れない＝クリス指示）。
 """
 import os, sys
@@ -68,8 +68,9 @@ def caption(data, meta, photo_credits):
     return "\n".join(lines)
 
 
-def post(url, cap, share_to_feed=True, story=True):
-    """リールを公開（＋ストーリー）→ (reel_media_id, story_media_id)。トークンが無ければ RuntimeError"""
+def post(url, cap, share_to_feed=True, share=True):
+    """リールを公開 → (reel_media_id, reel_permalink)。share=True なら呼び出し側がシェア待ちに積む。
+    同じ動画を別アップでストーリーにはしない（リールのままシェア・2026-12-18）。トークンが無ければ RuntimeError"""
     import ig_queue as Q
     import reel_post as RP
     tok = RP.token()
@@ -83,10 +84,10 @@ def post(url, cap, share_to_feed=True, story=True):
     cid = RP.call("me/media", params, "POST", tok)["id"]
     RP.wait_finished(cid, tok)
     rid = RP.call("me/media_publish", {"creation_id": cid}, "POST", tok)["id"]
-    sid = None
-    if story:
+    permalink = ""
+    if share:
         try:
-            sid = RP.post_story({"url": url}, tok)
+            permalink = RP.call(rid, {"fields": "permalink"}, tok=tok).get("permalink", "")
         except Exception as e:  # noqa: BLE001  リールは出ているので止めない
-            print(f"  ✗ ストーリー失敗（リールは出ている）: {e}", file=sys.stderr)
-    return rid, sid
+            print(f"  WARN: permalink が取れなかった: {e}", file=sys.stderr)
+    return rid, permalink

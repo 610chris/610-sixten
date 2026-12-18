@@ -95,6 +95,8 @@ def fake_call(path, params, method="GET", tok=None):
         return {"id": f"c{len(sent)}"}
     if path == "me/media_publish":
         return {"id": f"m{len(sent)}"}
+    if params.get("fields") == "permalink":
+        return {"permalink": f"https://www.instagram.com/reel/{path}/"}
     raise AssertionError(f"想定外の API 呼び出し {path}")
 
 
@@ -146,7 +148,9 @@ check("12/8 12:00: 全キャプションのタグ5個以下", all(len(TAG.findal
       [len(TAG.findall(c)) for c in caps])
 score_params = [p for p in raw if p.get("media_type") == "REELS" and p.get("share_to_feed") == "false"]
 check("12/8 12:00: 得点型は share_to_feed=false のまま", len(score_params) == 1)
-check("12/8 12:00: ストーリーも出す（リール2本→ストーリー2本）", sum(1 for p in raw if p.get("media_type") == "STORIES") == 2)
+check("12/8 12:00: 同じ動画の別アップ(STORIES)は出さない", not any(p.get("media_type") == "STORIES" for p in raw))
+check("12/8 12:00: 公開したリール2本がシェア待ち(pending+permalink)に積まれる",
+      sum(1 for s_ in status.values() if s_.get("share_status") == "pending" and s_.get("reel_permalink", "").startswith("https://www.instagram.com/reel/")) == 2)
 check("12/8 12:00: exp_arms に T1 を記録", status[nA["id"]].get("exp_arms", {}).get(X.T1_ID) == "A")
 print("  例: A群のキャプション末尾 →", caps[0].split("\n")[-1])
 

@@ -270,11 +270,13 @@ def main():
             status["reel_attempts"] = 0
         status["attempt_data_through"] = key
         try:
-            rid, sid = RPo.post(url, cap, cfg["share_to_feed"], cfg["story"])
-            status.update(reel_media_id=rid, story_media_id=sid, posted_data_through=key,
-                          reel_posted_at=datetime.now(JST).isoformat(timespec="seconds"))
+            rid, plink = RPo.post(url, cap, cfg["share_to_feed"], cfg["story"])
+            now_s = datetime.now(JST).isoformat(timespec="seconds")
+            status.update(reel_media_id=rid, posted_data_through=key, reel_posted_at=now_s)
+            if cfg["story"]:   # リールのままストーリーにシェアする待ちに積む（別アップはしない）
+                status.update(share_status="pending", reel_permalink=plink, reel_published_at=now_s)
             status.pop("reel_error", None)
-            posted = f"投稿した reel={rid} story={sid}"
+            posted = f"投稿した reel={rid}（シェア待ち）"
         except Exception as e:  # noqa: BLE001
             status["reel_attempts"] = status.get("reel_attempts", 0) + 1
             status["reel_error"] = str(e)[:500]
