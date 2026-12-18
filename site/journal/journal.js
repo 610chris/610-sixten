@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1538-nba-doha-preseason-qatar.html",
+    cat: "NBA",
+    title: "NBA、2027年からドーハで毎年プレシーズン開催へ —— カタール投資庁と提携、欧州新リーグ構想の布石",
+    excerpt: "NBAは現地時間12月17日、カタール投資庁(QSI)との複数年提携を発表し、2027年からカタール・ドーハのルサイル・スポーツ・アリーナで毎年プレシーズンゲームを1試合開催すると明らかにした。出場チームは後日発表。QSIはパリ・サンジェルマン(PSG)の大株主で、NBAは2027年秋の開幕を目指す欧州新リーグでパリ進出を狙っており、ドーハはFIBAバスケットボールW杯も来夏開催予定。EuroLeagueは10月にNBAの統合提案を拒否しており、NBAは単独で欧州進出を進めている。",
+    date: "2026.12.18",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1537-nba-expansion-draft-roster-protection.html",
     cat: "NBA",
     title: "NBA拡張ドラフト新案、2巡目指名権3本で全ロースター保護も可能に —— 2004年の「8人まで」から一新、ラスベガス・シアトルは2029-30年加入",
