@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1544-air-jordan-1-element-low-dark-obsidian.html",
+    cat: "KICKS",
+    title: "Air Jordan 1 Element Low「Dark Obsidian」登場 —— 品番FV4227-401、GORE-TEX仕様で12月発売",
+    excerpt: "ジョーダン ブランドは「Air Jordan 1 Element Low」に新色「Dark Obsidian」を投入する。品番FV4227-401、価格205ドル(米国)、発売は2026年12月予定。GORE-TEX仕様と光を受けて反射するスウッシュが特徴。米Hypebeastが伝えた。",
+    date: "2026.12.18",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1543-cooper-flagg-triple-double-76ers.html",
     cat: "NBA",
     title: "クーパー・フラッグ、キャリア初トリプルダブル —— 19歳、NBA史上6人目の10代記録",
