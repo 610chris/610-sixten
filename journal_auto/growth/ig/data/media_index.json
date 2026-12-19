@@ -3427,6 +3427,33 @@
   "product": "REELS",
   "timestamp": "2022-10-25T07:29:26+0000"
  },
+ "17943340122123505": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1548",
+  "auto": true,
+  "caption_len": 329,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ハリバートン、左ハムストリング「肉離れ」と判明",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhG0f_UQpA_/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain」",
+  "subject": [
+   "Tyrese Haliburton"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-18T22:25:24+0000"
+ },
  "17943628743391480": {
   "article": "966",
   "auto": true,
@@ -6045,6 +6072,33 @@
   "permalink": "https://www.instagram.com/reel/Dg8h6CuxK9b/",
   "product": "REELS",
   "timestamp": "2026-12-14T22:30:28+0000"
+ },
+ "18001891719024523": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1534",
+  "auto": true,
+  "caption_len": 243,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "カワイ・レナード、左膝の手術で最低2カ月離脱",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhF8A6jBjUA/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Kawhi Leonard"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-18T14:11:41+0000"
  },
  "18002163672019627": {
   "arms": {
@@ -12684,6 +12738,33 @@
   "template": "score",
   "timestamp": "2026-11-19T06:11:58+0000"
  },
+ "18117426688896102": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1543",
+  "auto": true,
+  "caption_len": 377,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "クーパー・フラッグ、キャリア初トリプルダブル",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhFHlPonYvb/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win」",
+  "subject": [
+   "Cooper Flagg"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-18T06:33:40+0000"
+ },
  "18117441415777105": {
   "article": "354",
   "auto": true,
@@ -12802,6 +12883,33 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-10-16T22:26:42+0000"
+ },
+ "18117778214154561": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "B",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1535",
+  "auto": true,
+  "caption_len": 279,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "エンビード代理人、76ers残留への意志を代弁",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhF8OgGIdxJ/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN",
+  "subject": [
+   "Joel Embiid"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-18T14:13:47+0000"
  },
  "18117822778805330": {
   "arms": {

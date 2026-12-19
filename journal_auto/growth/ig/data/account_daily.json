@@ -1470,7 +1470,7 @@
   "shares": 632,
   "total_interactions": 14370,
   "unfollows": 13,
-  "views": 482140,
+  "views": 482143,
   "website_clicks": 6
  },
  "2026-12-15": {
@@ -1485,22 +1485,37 @@
   "shares": 1082,
   "total_interactions": 20524,
   "unfollows": 12,
-  "views": 570816,
+  "views": 570827,
   "website_clicks": 6
  },
  "2026-12-16": {
-  "accounts_engaged": 18953,
-  "comments": 112,
-  "follows": 34,
-  "likes": 21962,
+  "accounts_engaged": 19657,
+  "comments": 114,
+  "follows": 101,
+  "likes": 22831,
+  "new_followers": 67,
+  "profile_views": 2014,
+  "reach": 8453,
+  "saves": 1182,
+  "shares": 1010,
+  "total_interactions": 25022,
+  "unfollows": 13,
+  "views": 758117,
+  "website_clicks": 6
+ },
+ "2026-12-17": {
+  "accounts_engaged": 14323,
+  "comments": 79,
+  "follows": 67,
+  "likes": 16494,
   "new_followers": 0,
-  "profile_views": 1909,
-  "reach": 7558,
-  "saves": 1127,
-  "shares": 990,
-  "total_interactions": 24035,
-  "unfollows": 6,
-  "views": 721494,
+  "profile_views": 1708,
+  "reach": 3269,
+  "saves": 813,
+  "shares": 536,
+  "total_interactions": 17873,
+  "unfollows": 7,
+  "views": 603675,
   "website_clicks": 5
  }
 }
