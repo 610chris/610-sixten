@@ -1,8 +1,42 @@
 {
- "updated_utc": "2026-12-19 08:29 UTC",
+ "updated_utc": "2026-12-19 14:35 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/sidebar-post-20261218-tatum-extends-historic-hot-streak-in-rout-of-jazz",
+   "url": "https://www.nba.com/celtics/news/sidebar-post-20261218-tatum-extends-historic-hot-streak-in-rout-of-jazz",
+   "canonical_url": "https://celtics.com/news/sidebar-post-20261218-tatum-extends-historic-hot-streak-in-rout-of-jazz",
+   "title": "Tatum Extends Historic Hot Streak in Rout of Jazz",
+   "author": "Taylor Snow",
+   "published_utc": "2026-12-19T04:59:00Z",
+   "tags": [
+    "Postgame",
+    "Regular Season"
+   ],
+   "summary": "BOSTON – Since capturing the NBA Cup MVP award last week, Jayson Tatum has been playing like the NBA MVP.",
+   "facts": [
+    "In three games since hoisting the trophy, he hasn’t scored fewer than 35 points, grabbed fewer than six rebounds, dished out fewer than six assists, or knocked down fewer than four 3-pointers.",
+    "Tatum continued one of the hottest stretches of his career Friday night with a 35-point, six-rebound, 11-assist, two-steal performance against the Utah Jazz at TD Garden.",
+    "He accomplished it all in just 30 minutes, earning the entire fourth quarter off during a 144-129 win in which the Boston Celtics led by as many as 39 points.",
+    "The Celtics have now won eight straight games (nine including their NBA Cup title win), remain unbeaten in December and have climbed back into the No. 1 spot in the Eastern Conference.",
+    "Head coach Joe Mazzulla said Friday night that Tatum is “just getting either the shot he wants or the read he wants, doing a good job of accelerating and decelerating on drives and slowing down.” Tatum has also been gett…",
+    "Prior to Friday night’s win, Tatum had logged a 36-point, seven-rebound, six-assist effort against the Washington Wizards and a 36-point, six-rebound, 11-assist performance against the Nets.",
+    "That’s a total of 107 points, 28 assists and 19 rebounds across three games, making him just the second player in Celtics history to reach each of those marks over a three-game span, joining Larry Bird.",
+    "He also joined John Havlicek as the only Celtics to tally at least 35 points, six rebounds and six assists in three consecutive games."
+   ],
+   "quotes": [
+    "just getting either the shot he wants or the read he wants, doing a good job of accelerating and decelerating on drives and slowing down.",
+    "So just feeling contact, reading the defense, keeping the defense honest, driving the ball, and just making the right play for himself or for others,",
+    "I'm not perfect, but the game has slowed down,",
+    "I just try to make the right read, watch a lot of film, my coach, Tony Dobbins, helps me out a lot. I just try not to get sped up, play at my own pace."
+   ]
+  },
   {
    "source": "BOS 公式（nba.com）",
    "team": "BOS",
@@ -1992,98 +2026,6 @@
     "At that point, I’d never yet played basketball. I didn't even play pickup basketball,",
     "When I went down to play the G, I was like, ‘Guys, let me get some shots, because today I need to go score a lot,"
    ]
-  },
-  {
-   "source": "CLE 公式（nba.com）",
-   "team": "CLE",
-   "team_ja": "キャバリアーズ",
-   "team_id": 1610612739,
-   "kind": "feature",
-   "key": "https://www.nba.com/cavaliers/news/preview-cleorl-261216",
-   "url": "https://www.nba.com/cavaliers/news/preview-cleorl-261216",
-   "canonical_url": "https://cavs.com/news/preview-cleorl-261216",
-   "title": "Cavs at Magic | Rocket Game Preview",
-   "author": "Cavaliers",
-   "published_utc": "2026-12-16T14:03:59Z",
-   "tags": [
-    "2026-27 Season"
-   ],
-   "summary": "Cleveland wraps-up its fourth back-to-back of the season tonight when taking on the Orlando Magic. Orlando topped the Cavs in Cleveland on Dec. 6 in a game added to the schedule after NBA Cup group play concluded.",
-   "facts": [
-    "Orlando topped the Cavs in Cleveland on Dec. 6 in a game added to the schedule after NBA Cup group play concluded.",
-    "A back-and-forth game saw the visitors hit a couple more shots down the stretch as Wemby dropped 39 points and 12 rebounds.",
-    "James Harden scored 24 and Donovan Mitchell scored 23 for the Cavs as Mitchell moved into 9th place in scoring in franchise history.",
-    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -TBD - Back-to-Back Magic: -Franz Wager - Angle - OUT -Noah Penda - Hamstring - OUT -Jonathan Isaac - Knee - OUT -Paolo Banchero - Ankle- OUT KEEP UP WITH THE A…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CLE 公式（nba.com）",
-   "team": "CLE",
-   "team_ja": "キャバリアーズ",
-   "team_id": 1610612739,
-   "kind": "feature",
-   "key": "https://www.nba.com/cavaliers/news/releases-kids-day-261216",
-   "url": "https://www.nba.com/cavaliers/news/releases-kids-day-261216",
-   "canonical_url": "https://cavs.com/news/releases-kids-day-261216",
-   "title": "Cleveland Cavaliers to Host Kids Day presented by Cleveland Clinic Children’s",
-   "author": "Cavaliers",
-   "published_utc": "2026-12-16T13:00:00Z",
-   "tags": [
-    "2026-27 Season"
-   ],
-   "summary": "CLEVELAND – The Cleveland Cavaliers will host their annual Kids Day presented by Cleveland Clinic Children’s on Sunday, December 27 at 6:00 p.m. when they face the Washington Wizards at Rocket Arena. Kids Day celebrates young fans, giving the next generation a game day made for them.",
-   "facts": [
-    "CLEVELAND – The Cleveland Cavaliers will host their annual Kids Day presented by Cleveland Clinic Children’s on Sunday, December 27 at 6:00 p.m. when they face the Washington Wizards at Rocket Arena.",
-    "In-Game Activations Fans can enjoy several experiences and activations throughout the night: National anthem performed by Revere Middle School ChoirCleveland Clinic Children’s Social Zone on the Street Level concourseBab…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "MIN 公式（nba.com）",
-   "team": "MIN",
-   "team_ja": "ティンバーウルブズ",
-   "team_id": 1610612750,
-   "kind": "feature",
-   "key": "https://www.nba.com/timberwolves/news/your-vote-our-all-stars",
-   "url": "https://www.nba.com/timberwolves/news/your-vote-our-all-stars",
-   "canonical_url": "https://timberwolves.com/news/your-vote-our-all-stars",
-   "title": "Your Vote. Our All-Stars.",
-   "author": "minbtramel",
-   "published_utc": "2026-12-16T13:00:00Z",
-   "tags": [],
-   "summary": "",
-   "facts": [],
-   "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-defeat-trail-blazers-on-wednesday",
-   "url": "https://www.nba.com/nuggets/news/nuggets-defeat-trail-blazers-on-wednesday",
-   "canonical_url": "https://nuggets.com/news/nuggets-defeat-trail-blazers-on-wednesday",
-   "title": "Nuggets defeat Trail Blazers on Wednesday",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-16T08:40:07Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets got another big win on the road and defeated the Portland Trail Blazers, 120-111. Denver is now 14-10 overall. They've won three of their last four games and rank seventh in the Western Conference.",
-   "facts": [
-    "The Denver Nuggets got another big win on the road and defeated the Portland Trail Blazers, 120-111.",
-    "Denver is now 14-10 overall.",
-    "Nikola Jokić led the charge with 30 points, five rebounds, six assists, and one steal.",
-    "He got to the free-throw line an impressive 16 times and made 11 of his foul shots.",
-    "The two teams combined for a whopping 65 total free throws.",
-    "That did not stop Denver's bench from putting together another strong performance, as they outscored Portland's reserves, 44-29.",
-    "Collectively, Denver's backups are averaging 50.5 points per game over their last four outings.",
-    "DeMar DeRozan led that group with 17 points on 5-of-8 shooting and 6-of-6 from the free-throw line."
-   ],
-   "quotes": []
   }
  ]
 }
