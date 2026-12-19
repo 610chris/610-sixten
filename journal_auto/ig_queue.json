@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:01:36+09:00",
+  "updated": "2026-12-19T13:10:04+09:00",
   "items": [
     {
       "id": "134",
@@ -53697,6 +53697,144 @@
       "ig_media_id": null,
       "error": null,
       "caption": "シェングン、グリズリーズ戦で25得点\n\n・シェングンがアシスト7・25得点\n・ロケッツが131-104でグリズリーズに勝利\n・スペンサーも高確率の25得点で対抗\n\n💬 シェングンのロケッツ、西地区トップ争いに残れる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1565",
+      "slug": "1565-cam-spencer-25points-rockets",
+      "category": "NBA",
+      "date": "2026-12-19",
+      "headline": "キャム・スペンサーがロケッツ戦で25得点",
+      "excerpt": "メンフィス・グリズリーズのキャム・スペンサーは現地時間12月18日、本拠地でのヒューストン・ロケッツ戦に27分出場し、フィールドゴール8本中6本・3ポイント3本中2本・フリースロー11本中11本を沈めてリバウンド5・アシスト3を記録し、25得点を挙げた。両チーム通じてこの日の試合最多得点者に並んだが、グリズリーズは104-131でロケッツに敗れた。",
+      "points": [
+        "キャム・スペンサーが27分出場で25得点",
+        "FG6/8・3P2/3・FT11/11の高確率",
+        "グリズリーズはロケッツに104-131で敗戦"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1565-cam-spencer-25points-rockets.html",
+      "hero_path": "",
+      "subject": [
+        "Cam Spencer"
+      ],
+      "question": "この試合、スペンサーの高確率は光った？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "CAM SPENCER",
+        "opponent": "vs. ROCKETS",
+        "points": 25,
+        "stats": [
+          "5 REB",
+          "3 AST",
+          "6/8 FG",
+          "2/3 3PT",
+          "11/11 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1565-1.jpg",
+        "https://sixten.jp/assets/ig/1565-2.jpg",
+        "https://sixten.jp/assets/ig/1565-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-19T13:09:53+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "キャム・スペンサーがロケッツ戦で25得点\n\n・キャム・スペンサーが27分出場で25得点\n・FG6/8・3P2/3・FT11/11の高確率\n・グリズリーズはロケッツに104-131で敗戦\n\n💬 この試合、スペンサーの高確率は光った？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1566",
+      "slug": "1566-zach-lavine-24points-pelicans",
+      "category": "NBA",
+      "date": "2026-12-19",
+      "headline": "ザック・ラビーンがペリカンズ戦で24得点",
+      "excerpt": "サクラメント・キングスのザック・ラビーンは現地時間12月18日、敵地ニューオーリンズでのニューオーリンズ・ペリカンズ戦に27分出場し、フィールドゴール12本中8本・3ポイント9本中5本・フリースロー3本中3本を沈めて24得点を挙げた。両チーム通じてこの日の試合最多得点者に並び、キングスは123-112でペリカンズを下した。",
+      "points": [
+        "ザック・ラビーンが27分出場で24得点",
+        "FG8/12・3P5/9の高確率",
+        "キングスがペリカンズに123-112で勝利"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1566-zach-lavine-24points-pelicans.html",
+      "hero_path": "",
+      "subject": [
+        "Zach LaVine"
+      ],
+      "question": "キングス、このままもっと勝てる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "ZACH LAVINE",
+        "opponent": "vs. PELICANS",
+        "points": 24,
+        "stats": [
+          "2 REB",
+          "8/12 FG",
+          "5/9 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1566-1.jpg",
+        "https://sixten.jp/assets/ig/1566-2.jpg",
+        "https://sixten.jp/assets/ig/1566-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-19T13:09:59+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ザック・ラビーンがペリカンズ戦で24得点\n\n・ザック・ラビーンが27分出場で24得点\n・FG8/12・3P5/9の高確率\n・キングスがペリカンズに123-112で勝利\n\n💬 キングス、このままもっと勝てる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1567",
+      "slug": "1567-michael-porter-jr-24points-kings",
+      "category": "NBA",
+      "date": "2026-12-19",
+      "headline": "マイケル・ポーター・ジュニアがキングス戦で24得点",
+      "excerpt": "ニューオーリンズ・ペリカンズのマイケル・ポーター・ジュニアは現地時間12月18日、本拠地ニューオーリンズでのサクラメント・キングス戦に31分出場し、フィールドゴール19本中8本・3ポイント14本中4本・フリースロー4本中4本を沈めてリバウンド6・アシスト3を記録し、24得点を挙げた。両チーム通じてこの日の試合最多得点者に並んだが、ペリカンズは112-123でキングスに敗れた。",
+      "points": [
+        "マイケル・ポーター・ジュニアが31分出場で24得点",
+        "リバウンド6・アシスト3",
+        "ペリカンズはキングスに112-123で敗戦"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1567-michael-porter-jr-24points-kings.html",
+      "hero_path": "",
+      "subject": [
+        "Michael Porter Jr."
+      ],
+      "question": "ペリカンズ、第4Qの失速はどう見る？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "MICHAEL PORTER JR.",
+        "opponent": "vs. KINGS",
+        "points": 24,
+        "stats": [
+          "6 REB",
+          "3 AST",
+          "8/19 FG",
+          "4/14 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1567-1.jpg",
+        "https://sixten.jp/assets/ig/1567-2.jpg",
+        "https://sixten.jp/assets/ig/1567-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-19T13:10:00+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "マイケル・ポーター・ジュニアがキングス戦で24得点\n\n・マイケル・ポーター・ジュニアが31分出場で24得点\n・リバウンド6・アシスト3\n・ペリカンズはキングスに112-123で敗戦\n\n💬 ペリカンズ、第4Qの失速はどう見る？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
