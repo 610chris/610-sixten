@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:41:53+09:00",
+  "updated": "2026-12-19T11:49:31+09:00",
   "items": [
     {
       "id": "134",
@@ -53147,6 +53147,96 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ナゲッツ-クリッパーズのゴードン・トレード、幹部評価は賛否両論\n\n・ナゲッツは税・給与を5000万ドル超圧縮も戦力アップに懐疑論\n・クリッパーズはキャバリアーズの2031年1巡目指名権を獲得\n・低迷するキャバリアーズは守備崩壊が深刻\n\n💬 このトレード、ナゲッツとクリッパーズどっちが得した？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1552",
+      "slug": "1552-grayson-allen-28points-thunder",
+      "category": "NBA",
+      "date": "2026-12-19",
+      "headline": "グレイソン・アレン、サンダー戦で28得点",
+      "excerpt": "シャーロット・ホーネッツのグレイソン・アレンは現地時間12月18日、本拠地でのオクラホマシティ・サンダー戦に36分出場し、フィールドゴール16本中10本・3ポイント11本中5本・フリースロー3本中3本を沈めてアシスト4を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ホーネッツは121-109でサンダーを下した。",
+      "points": [
+        "28得点(FG10/16・3P5/11)",
+        "アシスト4、36分出場",
+        "ホーネッツが121-109で勝利"
+      ],
+      "source": "ESPN ボックススコア(Thunder vs. Hornets・2026年12月18日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1552-grayson-allen-28points-thunder.html",
+      "hero_path": "",
+      "subject": [
+        "Grayson Allen"
+      ],
+      "question": "アレンのこの夜のシュート、採点するなら何点？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "GRAYSON ALLEN",
+        "opponent": "vs. THUNDER",
+        "points": 28,
+        "stats": [
+          "4 AST",
+          "10/16 FG",
+          "5/11 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1552-1.jpg",
+        "https://sixten.jp/assets/ig/1552-2.jpg",
+        "https://sixten.jp/assets/ig/1552-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-19T11:49:27+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "グレイソン・アレン、サンダー戦で28得点\n\n・28得点(FG10/16・3P5/11)\n・アシスト4、36分出場\n・ホーネッツが121-109で勝利\n\n💬 アレンのこの夜のシュート、採点するなら何点？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Thunder vs. Hornets・2026年12月18日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1553",
+      "slug": "1553-jalen-brunson-28points-wizards",
+      "category": "NBA",
+      "date": "2026-12-19",
+      "headline": "ジェイレン・ブランソン、ウィザーズ戦で28得点",
+      "excerpt": "ニューヨーク・ニックスのジェイレン・ブランソンは現地時間12月18日、敵地ワシントンでのウィザーズ戦に37分出場し、フィールドゴール22本中10本・3ポイント7本中2本・フリースロー10本中6本を沈めてアシスト4を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ニックスは105-108でウィザーズに敗れた。",
+      "points": [
+        "28得点(FG10/22・FT6/10)",
+        "アシスト4、37分出場",
+        "ニックスは105-108で敗戦"
+      ],
+      "source": "ESPN ボックススコア(Knicks vs. Wizards・2026年12月18日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1553-jalen-brunson-28points-wizards.html",
+      "hero_path": "",
+      "subject": [
+        "Jalen Brunson"
+      ],
+      "question": "ニックスのこの敗戦、立て直せると思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JALEN BRUNSON",
+        "opponent": "vs. WIZARDS",
+        "points": 28,
+        "stats": [
+          "4 AST",
+          "10/22 FG",
+          "6/10 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1553-1.jpg",
+        "https://sixten.jp/assets/ig/1553-2.jpg",
+        "https://sixten.jp/assets/ig/1553-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-19T11:49:28+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジェイレン・ブランソン、ウィザーズ戦で28得点\n\n・28得点(FG10/22・FT6/10)\n・アシスト4、37分出場\n・ニックスは105-108で敗戦\n\n💬 ニックスのこの敗戦、立て直せると思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Knicks vs. Wizards・2026年12月18日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
