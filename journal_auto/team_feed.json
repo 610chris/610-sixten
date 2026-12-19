@@ -1,8 +1,76 @@
 {
- "updated_utc": "2026-12-18 23:02 UTC",
+ "updated_utc": "2026-12-19 02:35 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "CHA 公式（nba.com）",
+   "team": "CHA",
+   "team_ja": "ホーネッツ",
+   "team_id": 1610612766,
+   "kind": "feature",
+   "key": "https://www.nba.com/hornets/news/swarm-eyeing-more-hardware-at-winter-showcase-cup-tournament",
+   "url": "https://www.nba.com/hornets/news/swarm-eyeing-more-hardware-at-winter-showcase-cup-tournament",
+   "canonical_url": "https://hornets.com/news/swarm-eyeing-more-hardware-at-winter-showcase-cup-tournament",
+   "title": "Swarm Eyeing More Hardware At Winter Showcase Cup Tournament",
+   "author": "Sam Perley",
+   "published_utc": "2026-12-18T23:36:51Z",
+   "tags": [
+    "Featured",
+    "Press Release"
+   ],
+   "summary": "For the second straight season, the Greensboro Swarm have ventured south to sunny Orlando, FL, where it’ll be vying with seven other teams this weekend for the right to hoist the NBA G League Winter Showcase Tournament crown.",
+   "facts": [
+    "The remaining 23 G League teams will also all play a pair of consolation games at either the Hyatt Regency Orlando or Orange County Convention Center.",
+    "Dozens of NBA scouts and front office personnel will be on hand, too, with the first official day that G League players can start signing 10-day deals quickly approaching on Jan. 5.",
+    "During the G League season, you’re just dealt so many different things in terms of injuries, assignment players and two-way players.",
+    "The winner of this quarterfinal contest will advance to play either the No. 7 Windy City Bulls or No. 2 Sioux Falls Skyforce, while the loser heads to a consolation game (note: the next game for both teams will be on Mon…",
+    "Last season, Greensboro made the Winter Showcase Cup Tournament (now in its seventh year) for the first time, earning the No. 6 seed.",
+    "The team dropped its quarterfinal showdown with the No. 3 Grand Rapids Gold, 119-106, as the No. 2 Salt Lake City Stars topped No. 1 Raptors 905 in the final, 137-112, to claim the $100,000 prize.",
+    "Other past champions include the Westchester Knicks (2023 and 2024), Ontario Clippers (2022), Delaware Blue Coats (2021) and Salt Lake City (2019).",
+    "Across its 14 group play games, Greensboro ranked 18th in the G League in offense (112.4), fifth in defense (104.7) and third in net rating (+7.7 points per 100 possessions), while also sitting first in rebounding percen…"
+   ],
+   "quotes": [
+    "I’m super excited about the position that we’re in,",
+    "Really excited for ZP (Peterson) to get the opportunity to coach in the Showcase,",
+    "Honestly, what I’ve been most proud of is the growth of the group,",
+    "The group has just continued to grow in a pretty connected way. It’s been pretty cool to see. I think everybody has had a big role in that and contributed. It’s really been like a true, collective con…"
+   ]
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/bulls-mavericks-preview-lebron-gives-soon-to-be-ex-teenager-flagg-high-praise",
+   "url": "https://www.nba.com/mavs/news/bulls-mavericks-preview-lebron-gives-soon-to-be-ex-teenager-flagg-high-praise",
+   "canonical_url": "https://mavs.com/mavs/news/bulls-mavericks-preview-lebron-gives-soon-to-be-ex-teenager-flagg-high-praise",
+   "title": "Bulls-Mavericks preview: LeBron gives soon-to-be-ex-teenager Flagg high praise",
+   "author": "Eddie Sefko",
+   "published_utc": "2026-12-18T23:11:56Z",
+   "tags": [
+    "Cooper Flagg",
+    "dallas mavericks"
+   ],
+   "summary": "After he put in 38 minutes of work to help beat the Mavericks 111-108 on Thursday in Philadelphia, LeBron James was asked what he was going to do with three off days upcoming.",
+   "facts": [
+    "After he put in 38 minutes of work to help beat the Mavericks 111-108 on Thursday in Philadelphia, LeBron James was asked what he was going to do with three off days upcoming.",
+    "How many minutes did I play? 38?",
+    "The Mavericks superstar is only 19 and still has all the boyish energy and enthusiasm that James had in abundance so many years ago.",
+    "James turns 42 on Dec. 30.",
+    "Flagg’s 20th birthday is Monday.",
+    "After Flagg got 19 points, 13 rebounds and 13 assists on Thursday, the legendary four-time NBA champion was asked what he thought of Flagg getting his first triple-double – something James did not do as a teenager.",
+    "But here he is with a chance to match James’ total of 20 games with 30-plus points as a teenager.",
+    "Flagg has 19 and his last chance to add to the total is Saturday."
+   ],
+   "quotes": [
+    "I’m going to rest, for sure,",
+    "I don’t know what these young boys are going to do. But I’m going to rest. How many minutes did I play? 38? Oh yeah, Definitely. I’m going to rest.",
+    "Yeah, I’m a big fan of his. I love everything about him. And any of the young guys coming along that continue to keep the game going in the right direction. Coop is one of those guys and it’s great to…",
+    "These are becoming incredibly normal for him to do this,"
+   ]
+  },
   {
    "source": "LAC 公式（nba.com）",
    "team": "LAC",
@@ -190,6 +258,37 @@
     "It starts with our preparation in the morning. Game plan discipline, tonight, will be very important with the type of players they’ve got and the personnel they’ve got. Really just want to be engaged …",
     "In the NBA, everything has to be short-lived in your mind, (whether) that’s losses or wins,",
     "We just have to continue to move on. We had a tough loss, but it’s another opportunity tonight."
+   ]
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-create-holiday-memories-for-underserved-children-with-star-tree-holiday-party-and-gift-delivery-at-kia-center-20261218",
+   "url": "https://www.nba.com/magic/news/orlando-magic-create-holiday-memories-for-underserved-children-with-star-tree-holiday-party-and-gift-delivery-at-kia-center-20261218",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-create-holiday-memories-for-underserved-children-with-star-tree-holiday-party-and-gift-delivery-at-kia-center-20261218",
+   "title": "Orlando Magic Create Holiday Memories for Underserved Children with Star Tree Holiday Party and Gift Delivery at Kia Center",
+   "author": "Dan Savage",
+   "published_utc": "2026-12-18T18:00:28Z",
+   "tags": [
+    "CommunityNews",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "ORLANDO – Getting a special holiday gift can create a memory that lasts a lifetime.",
+   "facts": [
+    "Orlando Magic star forward Paolo Banchero vividly recalls getting a Nintendo DS system when he was around 7 years old and playing it for three days straight with his sister and his cousin.",
+    "The team hosted over 100 children from Eatonville, Pine Hills, and Sanford Community Centers at Kia Center and provided them with gifts from their holiday wish lists.",
+    "For the 23rd year, Magic staff members, including Managing Director Ryan DeVos, his wife Michelle, Business Management Associate Cole DeVos, his wife Lexi, President of Business Operations Charlie Freeman, his wife Pam, …",
+    "On Wednesday, Magic guard Jevon Carter and his foundation, the Treadmill Mentality Foundation, provided 140 local youth from the James R."
+   ],
+   "quotes": [
+    "It truly is what it's all about,",
+    "It's incredible that the organization all comes around and is able to do it together. It takes a village to uplift this community, and we have an amazing group that sees the value in that and wants to…",
+    "It's so great to see players helping to carry that mantle,",
+    "They can (make) unique connections and really help continue to extend what we're able to do as an organization in their own unique ways ... We have a great group of players who know and understand tha…"
    ]
   },
   {
@@ -1711,35 +1810,6 @@
     "That did not stop Denver's bench from putting together another strong performance, as they outscored Portland's reserves, 44-29.",
     "Collectively, Denver's backups are averaging 50.5 points per game over their last four outings.",
     "DeMar DeRozan led that group with 17 points on 5-of-8 shooting and 6-of-6 from the free-throw line."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-chicago-bulls",
-   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-chicago-bulls",
-   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-begin-road-trip-against-chicago-bulls",
-   "title": "Preview: Utah Jazz Begin Road Trip Against Chicago Bulls",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-15T23:25:10Z",
-   "tags": [
-    "Jaren Jackson Jr.",
-    "Utah Jazz"
-   ],
-   "summary": "The Utah Jazz are hitting the road during the holiday season.",
-   "facts": [
-    "The most recent home game was a tough 119-115 loss to the Minnesota Timberwolves.",
-    "In Jaren Jackson Jr.’s return to action, Utah stormed back from 21 down and had a chance to tie the game in the final seconds before they ultimately fell short.",
-    "Jackson Jr. scored 13 points in his 16 minutes of action and Keyonte George had 25 points and eight assists as six Jazzmen finished in double-figures.",
-    "However, LaMelo Ball also made his return for the Timberwolves and led the visitors with 29 points and eight assists.",
-    "Chicago (10-15) has found more success as of late after a slow start, going 6-4 in its last 10 games.",
-    "Chicago plays at a fast pace and prioritizes attacking at the rim or from behind the 3-point line, making Wednesday’s game a good test for an improved Jazz defense.",
-    "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Kobe Bufkin (G League - Two-Way), Josh Green (Right Ankle; Sprain), Harrison Ingram (G League - Two-Way), Darryn Peterson (Right Adductor Strain) Bulls injury r…",
-    "Chicago ranks in the bottom 10 in both turnover percentage and opponent turnover percentage, while the team’s 27th-ranked defensive rebound percentage could create second-chance opportunities for Utah."
    ],
    "quotes": []
   }
