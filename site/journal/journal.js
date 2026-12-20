@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1582-bitadze-pectoral-tear-magic.html",
+    cat: "NBA",
+    title: "ゴガ・ビタゼ、左胸筋腱断裂で今季絶望 —— マジックの故障者リストにバンケロ・ワグナーも並ぶ",
+    excerpt: "オーランド・マジックのゴガ・ビタゼは、現地12月19日のアトランタ・ホークス戦第4クォーターで負傷し、20日のMRI検査で左胸筋腱の断裂が確認された。チームは今季絶望と発表。ポロ・バンケロ(右足首高位捻挫)、フランツ・ワグナー(足首、近日中に再検査)に続く故障者で、マジックは14勝13敗、東カンファレンス7位。",
+    date: "2026.12.21",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1581-nike-air-force-1-canvas-woodland-camo.html",
     cat: "KICKS",
     title: "Nike Air Force 1 '07 Low「Canvas/Woodland Camo」が発売中 —— 品番IW7885-200、ミリタリー風キャンバス仕立てに",
