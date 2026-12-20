@@ -1,8 +1,125 @@
 {
- "updated_utc": "2026-12-20 18:47 UTC",
+ "updated_utc": "2026-12-20 22:45 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "LAC 公式（nba.com）",
+   "team": "LAC",
+   "team_ja": "クリッパーズ",
+   "team_id": 1610612746,
+   "kind": "feature",
+   "key": "https://www.nba.com/clippers/news/clippers-vs-pacers-2026-12-20",
+   "url": "https://www.nba.com/clippers/news/clippers-vs-pacers-2026-12-20",
+   "canonical_url": "https://clippers.com/news/clippers-vs-pacers-2026-12-20",
+   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Pacers",
+   "author": "LAClippers",
+   "published_utc": "2026-12-20T22:00:00Z",
+   "tags": [
+    "2026-27 Season",
+    "Aaron Gordon",
+    "Andrew Nembhard",
+    "Broadcast Information",
+    "Brook Lopez",
+    "Clippers Basketball",
+    "Darius Garland",
+    "Five Things to Know"
+   ],
+   "summary": "The LA Clippers host the Indiana Pacers on Sunday, December 20, looking to extend their 14-game streak of scoring at least 110 points against Indiana. The Clippers also enters the matchup averaging 27.1 assists per game through its first 11 home contests this season.",
+   "facts": [
+    "The LA Clippers host the Indiana Pacers on Sunday, December 20, looking to extend their 14-game streak of scoring at least 110 points against Indiana.",
+    "The Clippers also enters the matchup averaging 27.1 assists per game through its first 11 home contests this season.",
+    "FIVE THINGS TO KNOW 1.",
+    "Clippers Edged Pacers in Their Last Meeting The Clippers defeated the Pacers, 114-113, on March 27, 2026.",
+    "Darius Garland led Los Angeles with 30 points, while Andrew Nembhard scored 26 points for Indiana. 2.",
+    "Clippers Have Scored at Least 110 Points in 14 Straight Meetings The Clippers have scored at least 110 points in 14 consecutive matchups with Indiana.",
+    "It is the second-longest streak in franchise history against a single opponent, trailing the Clippers’ 16-game streak against Charlotte. 3.",
+    "Gordon Brings a Rare Combination of Scoring and Athleticism Since the 2021-22 season, Clippers newcomer Aaron Gordon has recorded 609 dunks and 343 made 3-pointers."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "POR 公式（nba.com）",
+   "team": "POR",
+   "team_ja": "トレイルブレイザーズ",
+   "team_id": 1610612757,
+   "kind": "feature",
+   "key": "https://www.nba.com/blazers/news/game-time-change-portland-trail-blazers-jan-12-game-vs-orlando-to-tip-off-at-8-p-m-pt-at-moda-center",
+   "url": "https://www.nba.com/blazers/news/game-time-change-portland-trail-blazers-jan-12-game-vs-orlando-to-tip-off-at-8-p-m-pt-at-moda-center",
+   "canonical_url": "https://blazers.com/news/game-time-change-portland-trail-blazers-jan-12-game-vs-orlando-to-tip-off-at-8-p-m-pt-at-moda-center",
+   "title": "Game Time Change: Portland Trail Blazers Jan. 12 Game vs. Orlando to Tip Off At 8 P.M. PT at Moda Center",
+   "author": "Portland Trail Blazers",
+   "published_utc": "2026-12-20T21:02:22Z",
+   "tags": [
+    "Schedule"
+   ],
+   "summary": "PORTLAND, Ore. (December 20, 2026) – The Portland Trail Blazers home game against the Orlando Magic on January 12 has been moved to an 8 p.m. PT tip-off at Moda Center and will be broadcasted nationally on NBC, the NBA announced today.",
+   "facts": [
+    "Game to be broadcasted nationally on NBC PORTLAND, Ore. (December 20, 2026) – The Portland Trail Blazers home game against the Orlando Magic on January 12 has been moved to an 8 p.m.",
+    "The matchup was originally scheduled to tip-off at 7 p.m."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/goga-bitadze-orlando-magic-to-miss-remainder-of-season-20261220",
+   "url": "https://www.nba.com/magic/news/goga-bitadze-orlando-magic-to-miss-remainder-of-season-20261220",
+   "canonical_url": "https://orlandomagic.com/news/goga-bitadze-orlando-magic-to-miss-remainder-of-season-20261220",
+   "title": "Goga Bitadze to Miss Remainder of the 2026-27 Season",
+   "author": "Official Release",
+   "published_utc": "2026-12-20T20:00:03Z",
+   "tags": [
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "Orlando center suffers ruptured left pectoral tendon",
+   "facts": [
+    "Bitadze will miss the remainder of the 2026-27 season.",
+    "He suffered the injury with 10:29 remaining in the fourth quarter of Orlando’s game on December 19 @ Atlanta.",
+    "As of December 20, he was tied for 21st in the NBA in blocked shots.",
+    "He scored in double figures four times, including a season-high 16 points on December 14 vs.",
+    "Bitadze also pulled down 10+ rebounds four times and had one double-double.",
+    "Originally selected in the first round (18th overall) of the 2019 NBA Draft by Indiana, Bitadze has appeared in 408 career NBA regular season games (110 starts) with Indiana and Orlando, averaging 5.5 ppg., 4.4 rpg., 1.2…",
+    "He has also appeared in 11 career NBA playoff outings, averaging 1.7 ppg., 2.7 rpg. and 1.00 blkpg. in 9.5 minpg.",
+    "Bitadze was signed as a free agent by Orlando on February 13, 2023."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/as-flagg-evolves-he-acknowledges-that-you-wont-learn-without-failure",
+   "url": "https://www.nba.com/mavs/news/as-flagg-evolves-he-acknowledges-that-you-wont-learn-without-failure",
+   "canonical_url": "https://mavs.com/mavs/news/as-flagg-evolves-he-acknowledges-that-you-wont-learn-without-failure",
+   "title": "As Flagg evolves, he acknowledges that 'you won't learn without failure'",
+   "author": "Eddie Sefko",
+   "published_utc": "2026-12-20T20:00:00Z",
+   "tags": [],
+   "summary": "As he celebrates his 20th birthday on Monday, isn’t it crazy that Cooper Flagg is the one giving out the gifts, not receiving them.",
+   "facts": [
+    "As he celebrates his 20th birthday on Monday, isn’t it crazy that Cooper Flagg is the one giving out the gifts, not receiving them.",
+    "He has delivered more exciting and memorable presents to Mavericks’ fans than they could have ever hoped for from a kid who three Decembers ago was a high-school senior playing against teams like Sunrise Christian Academ…",
+    "Flagg had seven of his eight assists after halftime (along with 23 of his 48 points).",
+    "The Mavericks shot 63 percent in the second half and only 10 of their shots were from three-point range (making four).",
+    "Flagg referenced the 10 turnovers he had on Thursday in a narrow loss at Philadelphia as the reason why he was thrilled when the Bulls tried to take the ball out of his hands on Saturday.",
+    "I think the 10 turnovers the other night were a prime example of that.",
+    "On Monday, he turns 20.",
+    "And the way he is getting to the free-throw line (eight or more in six of the last seven games and an average of 10.4)."
+   ],
+   "quotes": [
+    "just scratching the surface.",
+    "Being a rook (first-year NBA coach), it’s hard for me to speak on anything more than just from a fan’s perspective,",
+    "Talking about the double-teams, I struggled a little bit in Philly,",
+    "I was glad they (the Bulls) started trapping me. I was excited to get to work on that. Being able to watch the film and see how much growth I could have and help my team get easy advantages like that."
+   ]
+  },
   {
    "source": "BOS 公式（nba.com）",
    "team": "BOS",
@@ -1657,128 +1774,6 @@
     "Draymond Green (Left Abdominal Injury Management), Jimmy Butler III (Right ACL Repair/Surgery), Moses Moody (Left Patellar Tendon Repair/Surgery) and Kristaps Porzingis (Not With Team) are OUT.",
     "Team Notes TOR: Scottie Barnes (Right Knee Contusion/Bone Bruise), Kawhi Leonard (Left Knee Surgery) Trayce Jackson-Davis (Left Ankle Sprain) are OUT.",
     "Team Notes Check out the Betway Insider for NBA news, picks and opinions across the 2026-27 season."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-continue-road-trip-against-boston-celtics",
-   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-continue-road-trip-against-boston-celtics",
-   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-continue-road-trip-against-boston-celtics",
-   "title": "Preview: Utah Jazz Continue Road Trip Against Boston Celtics",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-17T22:16:56Z",
-   "tags": [
-    "Jaren Jackson Jr.",
-    "Jusuf Nurkić",
-    "Lauri Markkanen",
-    "Utah Jazz",
-    "Will Hardy"
-   ],
-   "summary": "The Utah Jazz are getting familiar with the Eastern Conference.",
-   "facts": [
-    "In a disjointed effort, the Jazz fell 131-96 to the Chicago Bulls on a night in which their defense struggled to get stops and their offense failed to consistently generate quality looks.",
-    "Boston (19-8) continues to thrive, having won seven-consecutive games, which doesn’t include the NBA Cup Championship victory over the San Antonio Spurs.",
-    "The Celtics are dominant on both ends, ranking second in defensive rating and sixth in offensive rating, which has resulted in the league’s third-best net-rating (plus-9.6 points per 100 possessions).",
-    "Despite the seismic offseason trade that sent Jaylen Brown to the Philadelphia 76ers, Boston continues to find high-level success in the regular season.",
-    "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Kobe Bufkin (G League - Two-Way), Josh Green (Right Ankle; Sprain), Harrison Ingram (G League - Two-Way), Darryn Peterson (Right Adductor Strain) Celtics Injury…",
-    "The battle beyond the arc It’s no secret that any matchup against the Celtics will often focus on the 3-point line.",
-    "Once again, Boston ranks near the top of the league in 3-point volume, with 46 percent of the team’s shots coming from downtown.",
-    "That high volume is also matched with impressive efficiency (37.3 percent, fourth-best in the league), making it a potent attack."
-   ],
-   "quotes": [
-    "We’ve tried to introduce some things offensively that will be in the mix more when those guys are full go,",
-    "But I’ve also tried to emphasize to Lauri and Jaren that they are merging onto the highway (and that) they need to meet the group. Ultimately everyone thinks this is a good thing. We’ve been in unfami…"
-   ]
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "roster",
-   "key": "https://www.nba.com/celtics/news/pressrelease20261217-celtics-sign-brad-stevens-to-contract-extension",
-   "url": "https://www.nba.com/celtics/news/pressrelease20261217-celtics-sign-brad-stevens-to-contract-extension",
-   "canonical_url": "https://celtics.com/news/pressrelease20261217-celtics-sign-brad-stevens-to-contract-extension",
-   "title": "Celtics Sign Brad Stevens to Contract Extension",
-   "author": "Vidhyut Gurrala",
-   "published_utc": "2026-12-17T21:57:08Z",
-   "tags": [
-    "Press Release"
-   ],
-   "summary": "BOSTON – The Boston Celtics announced today that they have signed President of Basketball Operations to a multi-year contract extension. Per team policy, terms of the deal were not disclosed.",
-   "facts": [
-    "BOSTON – The Boston Celtics announced today that they have signed President of Basketball Operations to a multi-year contract extension.",
-    "Under his leadership, Boston has been among the NBA’s most successful organizations, highlighted by the franchise’s record-setting 18th NBA championship in 2024.",
-    "The Celtics have reached the playoffs in each season since Stevens assumed his current role, including three Eastern Conference Finals appearances and two trips to the NBA Finals (2022, 2024).",
-    "The Celtics have finished as a top-two seed in the Eastern Conference with at least 50 wins in each of the last five seasons.",
-    "Stevens is one of just 12 NBA executives to earn the NBA Executive of the Year honor multiple times (2023-24, 2025-26) since it was first presented in 1972-73."
-   ],
-   "quotes": [
-    "Brad's commitment to excellence has been a foundational part of the team's success the entire time he's been here,",
-    "Beyond his exceptional basketball acumen, the character that he both exemplifies and seeks in others is essential to what the Celtics stand for. There is no one I'd rather have leading our basketball …",
-    "Brad has been so important to the Celtics, first as a winning head coach and then as a championship general manager,",
-    "I’m so glad he is staying with us for the long term."
-   ]
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "feature",
-   "key": "https://www.nba.com/pelicans/news/pelicans-trying-to-bounce-back-from-series-of-narrow-defeats",
-   "url": "https://www.nba.com/pelicans/news/pelicans-trying-to-bounce-back-from-series-of-narrow-defeats",
-   "canonical_url": "https://pelicans.com/news/pelicans-trying-to-bounce-back-from-series-of-narrow-defeats",
-   "title": "Pelicans trying to bounce back from series of narrow defeats",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-12-17T20:38:20Z",
-   "tags": [],
-   "summary": "Following Thursday’s practice, New Orleans forward Trendon Watford seemed to channel the current state of mind of the average Pelicans fan, who’s watched their favorite team continually play competitive basketball lately, only to lose at the buzzer by one point or one possession.",
-   "facts": [
-    "I think we’re (something like) 2-13 in games decided by five points or less.",
-    "That doesn’t include a pair of winnable Dec. 2 and Dec. 14 meetings with the Lakers that went into clutch time.",
-    "New Orleans is now 4-12 in clutch games this season (via NBA.com), including 1-6 over its last seven nail-biters.",
-    "Wednesday’s 114-113 defeat to defending NBA champion New York was another what-could-have-been night for the Pelicans (8-20).",
-    "There have been plenty of outstanding New Orleans halves and quarters this month, including a 44-point eruption in Wednesday’s third period, vaulting the Pelicans to a lead entering the final 12 minutes.",
-    "Incredibly, New Orleans has held a lead entering the fourth quarter 18 times out of its 28 games, but turned that advantage into only eight victories.",
-    "Though there have been encouraging stretches and moments when the Pelicans look like a much better team than their 8-20 record, some damaging sequences and mistakes have helped turn potential victories into frustrating d…",
-    "After Thursday practice, forward Zion Williamson – who posted 28 points vs."
-   ],
-   "quotes": [
-    "I can’t take too many more losses like this, or I’m going to go crazy,",
-    "I feel like we’re right there (to be able to get wins). I think we’re (something like) 2-13 in games decided by five points or less. But we’re right there. We’re going to figure it out soon.",
-    "A lot of times we say the game (is decided) in that moment, but it’s not,",
-    "It’s previous parts of the game, (such as) taking care of the ball, the turnovers, communication (on defense). But the fight, the energy, the effort, the way we played is a lot of the right things."
-   ]
-  },
-  {
-   "source": "CLE 公式（nba.com）",
-   "team": "CLE",
-   "team_ja": "キャバリアーズ",
-   "team_id": 1610612739,
-   "kind": "feature",
-   "key": "https://www.nba.com/cavaliers/news/preview-cledet-261218",
-   "url": "https://www.nba.com/cavaliers/news/preview-cledet-261218",
-   "canonical_url": "https://cavs.com/news/preview-cledet-261218",
-   "title": "Cavs at Pistons | Rocket Game Preview",
-   "author": "Cavaliers",
-   "published_utc": "2026-12-17T19:18:50Z",
-   "tags": [
-    "2026-27 Season"
-   ],
-   "summary": "For the first time this season - and since Game 7 of the Second Round - the Cavs take on the Detroit Pistons. Cleveland snapped a four-game skid on Wednesday while Detroit has dropped three straight.",
-   "facts": [
-    "FIRST MATCHUP AGAINST THE PISTONS For the first time this season - and since Game 7 of the Second Round - the Cavs take on the Detroit Pistons.",
-    "GAME INFORMATION LAST TIME OUT Cleveland got back in the win column on Wednesday night, topping the Magic in Orlando by 18.",
-    "James Harden led the way with 26 points and seven assists while Evan Mobley doubled-up with 24 points and 12 rebounds.",
-    "Sam Merrill added 12 points, all on three pointers.",
-    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Nae'Qwan Tomlin - Back - OUT -Khalifa Diop - G-League (on assignment) - OUT -Ernest Udeh Jr. - G-League (two-way) - OUT -Zack Austin - G-League (two-way) - OUT…",
-    "UP NEXT The Cavs return home to start the week off with a back-to-back, hosting the Jazz on Sunday and the Knicks on Monday."
    ],
    "quotes": []
   }
