@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1581-nike-air-force-1-canvas-woodland-camo.html",
+    cat: "KICKS",
+    title: "Nike Air Force 1 '07 Low「Canvas/Woodland Camo」が発売中 —— 品番IW7885-200、ミリタリー風キャンバス仕立てに",
+    excerpt: "ナイキは「Air Force 1 '07 Low」にウッドランドカモ柄のキャンバス素材を使った新色「Canvas/Woodland Camo」を発売した。品番IW7885-200、価格は18,150円。米Hypebeastが伝えた。",
+    date: "2026.12.20",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1580-jamal-murray-29points-nuggets-lakers.html",
     cat: "NBA",
     title: "ジャマール・マレー、レイカーズ戦で29得点10アシスト —— ナゲッツは106-114で敗戦",
