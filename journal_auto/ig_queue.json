@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:53:57+09:00",
+  "updated": "2026-12-20T12:55:40+09:00",
   "items": [
     {
       "id": "134",
@@ -54206,6 +54206,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "アレクサンダー=ウォーカー、マジック戦で24得点\n\n・32分出場でFG7/21・3PT3/10・FT7/9\n・リバウンド7・アシスト6\n・ホークスが99-91でマジックに勝利\n\n💬 ホークス、このままカンファレンス上位残れる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1578",
+      "slug": "1578-cooper-flagg-48points-teenager-bulls",
+      "category": "NBA",
+      "date": "2026-12-20",
+      "headline": "クーパー・フラッグ、ブルズ戦でシーズン自己最多48得点",
+      "excerpt": "ダラス・マーベリックスのクーパー・フラッグは現地時間12月19日、本拠地でのシカゴ・ブルズ戦に33分出場し、フィールドゴール24本中18本(3ポイント5本中2本)・フリースロー12本中10本を沈めてリバウンド7・アシスト8・スティール3・ブロック2を記録し、今シーズン自己最多の48得点を挙げた。AP通信は、間もなく20歳を迎えるフラッグにとって「ティーンエイジャーとして最後の試合」での48得点で、自身のNBAキャリアハイ51得点にはあと3点届かなかったと伝えている。マーベリックスは128-107でブルズを下し、16勝11敗とした。",
+      "points": [
+        "フィールドゴール24本中18本(75%)で48得点",
+        "リバウンド7・アシスト8・スティール3・ブロック2",
+        "キャリアハイの51得点にあと3点届かず"
+      ],
+      "source": "ESPN（AP通信）",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1578-cooper-flagg-48points-teenager-bulls.html",
+      "hero_path": "",
+      "subject": [
+        "Cooper Flagg"
+      ],
+      "question": "フラッグ、今季このままMVP級の活躍を続けられる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "COOPER FLAGG",
+        "opponent": "vs. BULLS",
+        "points": 48,
+        "stats": [
+          "8 AST",
+          "7 REB",
+          "3 STL",
+          "2 BLK",
+          "18/24 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1578-1.jpg",
+        "https://sixten.jp/assets/ig/1578-2.jpg",
+        "https://sixten.jp/assets/ig/1578-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-20T12:55:36+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "クーパー・フラッグ、ブルズ戦でシーズン自己最多48得点\n\n・フィールドゴール24本中18本(75%)で48得点\n・リバウンド7・アシスト8・スティール3・ブロック2\n・キャリアハイの51得点にあと3点届かず\n\n💬 フラッグ、今季このままMVP級の活躍を続けられる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN（AP通信）\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
