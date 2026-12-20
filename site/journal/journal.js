@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1584-embiid-ankle-sprain-bone-bruise.html",
+    cat: "NBA",
+    title: "ジョエル・エンビード、左足首の捻挫と骨挫傷でホーネッツ戦を欠場 —— 1週間後に再評価",
+    excerpt: "フィラデルフィア・76ersのジョエル・エンビードは、左足首の捻挫と骨挫傷のため現地12月22日のホーネッツ戦を欠場する。17日のマーベリックス戦第1クォーターで負傷しながらプレーを続け30得点を記録(610既報)、翌日に痛みと腫れが増し、20日のMRIで骨挫傷が判明した。1週間後に再評価される見込み。",
+    date: "2026.12.21",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1583-cameron-boozer-ankle-return-grizzlies.html",
     cat: "NBA",
     title: "キャメロン・ブーザー、右足首捻挫から「デイ・トゥ・デイ」に ―― 実戦復帰が近づく、グリズリーズは欠場中7勝6敗",
