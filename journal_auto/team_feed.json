@@ -1,8 +1,183 @@
 {
- "updated_utc": "2026-12-20 07:02 UTC",
+ "updated_utc": "2026-12-20 18:47 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/gamepreview-20261220-detbos",
+   "url": "https://www.nba.com/celtics/news/gamepreview-20261220-detbos",
+   "canonical_url": "https://celtics.com/news/gamepreview-20261220-detbos",
+   "title": "12/20 Game Preview: Pistons at Celtics",
+   "author": "Vidhyut Gurrala",
+   "published_utc": "2026-12-20T17:09:29Z",
+   "tags": [
+    "Game Preview",
+    "Pregame",
+    "Regular Season"
+   ],
+   "summary": "The visiting Detroit Pistons and Boston Celtics could each be without their starting center when the teams meet on Sunday night.",
+   "facts": [
+    "Boston's Neemias Queta left Boston's 144-129 victory over Utah on Friday in the second quarter because of a knee injury and did not return to the game.",
+    "Jalen Duren was a late scratch because of right hamstring tightness Friday night, when Detroit ended a three-game losing streak by beating Cleveland 118-109.",
+    "An All-Star last season, Duren is averaging 12.3 points, 7.0 rebounds and 2.3 assists over three games this season.",
+    "The Pistons have also been without leading scorer Cade Cunningham, who hasn't played in a game since Nov. 22 because of right knee tendinopathy and was ruled out for Sunday.",
+    "Cunningham is averaging 24.2 points, 5.1 rebounds and 8.3 assists in 15 games.",
+    "Ausar Thompson (18 points, 13 rebounds) and Kevin Huerter (17 points on 7-of-10 shooting) helped pick up the scoring slack against Cleveland.",
+    "The Celtics made 28 3-pointers -- one shy of the NBA record for made 3-pointers in a game -- on Friday.",
+    "Few NBA players are performing better than Celtics star Jayson Tatum, who is averaging 27.4 points, 7.1 rebounds and a career-high 7.0 assists per game."
+   ],
+   "quotes": [
+    "I think he went knee-to-knee or something like that,",
+    "I haven't heard exactly what the diagnosis is. ... We'll find out here soon.",
+    "He started to feel something in his pregame workout,",
+    "But I haven't had a chance to talk to the medical staff."
+   ]
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "roster",
+   "key": "https://www.nba.com/pacers/news/indiana-pacers-sign-blake-wesley",
+   "url": "https://www.nba.com/pacers/news/indiana-pacers-sign-blake-wesley",
+   "canonical_url": "https://pacers.com/news/indiana-pacers-sign-blake-wesley",
+   "title": "Indiana Pacers Sign Blake Wesley",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2026-12-20T16:48:47Z",
+   "tags": [],
+   "summary": "INDIANAPOLIS – The Indiana Pacers announced Sunday the team signed guard Blake Wesley.",
+   "facts": [
+    "Wesley will wear number 8 and be available for tonight’s game against the Los Angeles Clippers."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/gameday-update-spurs-at-pelicans-12-20-2026",
+   "url": "https://www.nba.com/pelicans/news/gameday-update-spurs-at-pelicans-12-20-2026",
+   "canonical_url": "https://pelicans.com/news/gameday-update-spurs-at-pelicans-12-20-2026",
+   "title": "Gameday update: Spurs at Pelicans (12/20/2026)",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2026-12-20T16:45:26Z",
+   "tags": [],
+   "summary": "SAN ANTONIO SPURS (23-6) AT NEW ORLEANS PELICANS (8-21)",
+   "facts": [
+    "SAN ANTONIO SPURS (23-6) AT NEW ORLEANS PELICANS (8-21) Overview A month after San Antonio superstar center Victor Wembanyama played one of the best games of his NBA career against New Orleans – rolling to 50 points, 18 …",
+    "San Antonio’s 114-91 home victory roughly a month ago was in stark contrast to its four matchups with Southwest Division counterpart New Orleans last season, when the Pelicans were highly competitive in every meeting, in…",
+    "New Orleans enters Sunday’s tilt against the league-leading Spurs featuring a much different lineup than the one on the Frost Bank Center floor a few days prior to Thanksgiving, having made multiple recent trades.",
+    "Herb Jones, Saddiq Bey and Derik Queen each started for the shorthanded Pelicans on Nov. 21, but all three have been coming off the bench lately in a reconfigured rotation for Jamahl Mosley.",
+    "Players to Watch SPURS Victor Wembanyama “Wemby” notched his third career game of 50-plus points on Nov. 21 against the Pelicans, connecting on 20 of his 29 shot attempts from the field, including going 5/11 from three-p…",
+    "The MVP candidate only logged 32 minutes vs.",
+    "Dylan Harper While New Orleans missed key players Nov. 21, San Antonio also didn’t have a rising talent in the backcourt, with Harper out due to injury.",
+    "Harper has yet to log big minutes against the Pelicans in any matchup, playing just 26, 26 and 17 last season, though he had 22 points in one narrow road victory."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-hawks-20261220",
+   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-at-hawks-20261220",
+   "canonical_url": "https://orlandomagic.com/news/magic-four-point-play-follow-up-at-hawks-20261220",
+   "title": "Magic Four-Point Play: Follow-Up at Hawks",
+   "author": "Josh Cohen",
+   "published_utc": "2026-12-20T15:27:14Z",
+   "tags": [
+    "Featured News",
+    "Josh Cohen",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "The Orlando Magic had a tough shooting night on Saturday in Atlanta. They made just 38 percent of their floor shots overall and 27 percent of their threes. Perhaps tired legs being on short rest factored into that. But, in just about every other category, they played extremely well, especially defensively. What the Magic are doing, arguably, better than every other team is creating visual congesti…",
+   "facts": [
+    "They made just 38 percent of their floor shots overall and 27 percent of their threes.",
+    "Since Nov. 10, opponents are averaging a league-low 21.9 shot attempts within five feet of the basket and they’ve made just 59 percent of those shots, third lowest.",
+    "His assist to turnover ratio is 8.0 in this span, which ranks No. 1 in the league among those who averaged at least 30 minutes per contest in this stretch.",
+    "Goga Injures Shoulder Already without Paolo Banchero (ankle), Franz Wagner (ankle), Noah Penda (hamstring) and Jonathan Isaac (knee), Goga Bitadze was unable to finish Saturday’s game in Atlanta because of a left shoulde…",
+    "The injury occurred early in the fourth quarter as he was scrambling for a loose ball on the floor.",
+    "The Magic had gotten Carter Jr. back after he missed Friday’s game in Brooklyn with an ankle sprain.",
+    "It had nothing to do with an injury, though, as he was ejected after picking up his second technical foul after getting into a scuffle with Lu Dort."
+   ],
+   "quotes": [
+    "That’s the way we like to play. That’s how we are built – big, physical, tough players – and we have a coach that matches that. That’s us through and through."
+   ]
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-fall-to-lakers-on-saturday",
+   "url": "https://www.nba.com/nuggets/news/nuggets-fall-to-lakers-on-saturday",
+   "canonical_url": "https://nuggets.com/news/nuggets-fall-to-lakers-on-saturday",
+   "title": "Nuggets fall to Lakers on Saturday",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-20T06:48:00Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets lost to the Los Angeles Lakers, 114-106. Denver is now 14-12 this season. They're 5-6 at home and rank eighth in the Western Conference standings.",
+   "facts": [
+    "The Denver Nuggets lost to the Los Angeles Lakers, 114-106.",
+    "Denver is now 14-12 this season.",
+    "They're 5-6 at home and rank eighth in the Western Conference standings.",
+    "The three of them were acquired in the blockbuster trade that sent Aaron Gordon, Zeke Nnaji, and a draft pick to the LA Clippers.",
+    "Hachimura was the lone newcomer who got the start on Saturday and finished with nine points on 4-of-10 shooting and six rebounds.",
+    "Jones Jr. paced the bench in scoring with 12 points on 5-of-9 shooting from the field and 2-of-4 from the three-point line, three rebounds, one assist, and one steal.",
+    "Lastly, Kris Dunn had a performance that popped more than the stat sheet would indicate, finishing with five points on 2-of-5 shooting from the field, one rebound, two assists, and one steal.",
+    "Jamal Murray led the entire team in scoring with 29 points on 10-of-19 shooting and 3-of-7 from distance."
+   ],
+   "quotes": [
+    " after this high-flying alley-oop dunk in the fourth quarter. Lastly, Kris Dunn had a performance that popped more than the stat sheet would indicate, finishing with five points on 2-of-5 shooting fro…"
+   ]
+  },
+  {
+   "source": "CHI 公式（nba.com）",
+   "team": "CHI",
+   "team_ja": "ブルズ",
+   "team_id": 1610612741,
+   "kind": "feature",
+   "key": "https://www.nba.com/bulls/news/bulls-overpowered-by-cooper-flagg-fall-to-mavericks-128-107",
+   "url": "https://www.nba.com/bulls/news/bulls-overpowered-by-cooper-flagg-fall-to-mavericks-128-107",
+   "canonical_url": "https://bulls.com/news/bulls-overpowered-by-cooper-flagg-fall-to-mavericks-128-107",
+   "title": "Bulls overpowered by Cooper Flagg, fall to Mavericks 128-107",
+   "author": "Sam Smith",
+   "published_utc": "2026-12-20T05:34:55Z",
+   "tags": [
+    "Game Recap",
+    "Sam Smith"
+   ],
+   "summary": "Bulls coach Tiago Splitter finally waved the white flag with about five minutes remaining and the Dallas Mavericks leading by 25 points on the way to a 128-107 victory over the Bulls on Saturday in Dallas.",
+   "facts": [
+    "Bulls coach Tiago Splitter finally waved the white flag with about five minutes remaining and the Dallas Mavericks leading by 25 points on the way to a 128-107 victory over the Bulls on Saturday in Dallas.",
+    "The larger problem was the Mavericks waved Flagg in the faces of the Bulls players all game, the Mavericks super sophomore teenager Cooper Flagg hammering down spectacular driving slam dunks for his last three scores on …",
+    "It was yet another near legendary performance for the superstar to be who only turns 20 years old next week and already has NBA fans waving flags to celebrate his brilliance.",
+    "After being substituted out with 5:05 left and a basket shy of a second 50-point game in his young career, Flagg jumped up on the bench a few minutes later to pantomime reentering the game.",
+    "Pretty much a laugher all game for the surprising Mavericks at 16-11.",
+    "The Bulls, in the second of the back to back set, dropped to 12-16 after the exciting — and perhaps draining — last minute win in San Antonio on Friday.",
+    "And the Bulls might even have had a chance despite playing without the apparently resting Jalen Smith and Noa Essengue nursing a back injury.",
+    "The Mavericks got a little from Zaccharie Risacher with 15 points and 14 each from Chicagoan Morez Johnson Jr. and reserve Walter Clayton Jr."
+   ],
+   "quotes": [
+    "They’d kind of thrown in the towel. There's like five minutes left or whatever, and I didn't see there was any reason for me to still be in the game.,",
+    "I think obviously I might have had a different outlook if I hadn't had 50 before. But at the end of the day, they obviously had put their bench in, and it was clear we were going to win the game. I lo…"
+   ]
+  },
   {
    "source": "DAL 公式（nba.com）",
    "team": "DAL",
@@ -12,23 +187,23 @@
    "key": "https://www.nba.com/mavs/news/as-he-reached-the-one-third-mark-of-his-rookie-nba-season-dusty-may-is-happy-a-lot-of-fun",
    "url": "https://www.nba.com/mavs/news/as-he-reached-the-one-third-mark-of-his-rookie-nba-season-dusty-may-is-happy-a-lot-of-fun",
    "canonical_url": "https://mavs.com/mavs/news/as-he-reached-the-one-third-mark-of-his-rookie-nba-season-dusty-may-is-happy-a-lot-of-fun",
-   "title": "As he reached the one-third mark of his rookie NBA season, Dusty May is having a lot of fun",
+   "title": "At the one-third mark of his rookie NBA season, Dusty May is having a lot of fun",
    "author": "Dwain Price",
    "published_utc": "2026-12-20T04:45:29Z",
    "tags": [
     "dallas mavericks",
     "nba"
    ],
-   "summary": "With Saturday’s game against the Chicago Bulls, Dusty May reached the one-third mark of the 82-game NBA season. And 27 games into his first season coaching the Dallas Mavericks, May is just as enthusiastic about coaching the Mavs as he was about coaching the Michigan Wolverines, which he coached to an NCAA national championship last spring.",
+   "summary": "With Saturday’s game against the Chicago Bulls, Dusty May reached the one-third mark of the 82-game NBA season. And 27 games into his first season leading the Dallas Mavericks, May is just as enthusiastic as he was about coaching the Michigan Wolverines that he led to the NCAA national championship last spring.",
    "facts": [
     "With Saturday’s game against the Chicago Bulls, Dusty May reached the one-third mark of the 82-game NBA season.",
-    "And 27 games into his first season coaching the Dallas Mavericks, May is just as enthusiastic about coaching the Mavs as he was about coaching the Michigan Wolverines, which he coached to an NCAA national championship la…",
+    "And 27 games into his first season leading the Dallas Mavericks, May is just as enthusiastic as he was about coaching the Michigan Wolverines that he led to the NCAA national championship last spring.",
     "In the meantime, the Mavs want to finish the 2026 version of their schedule before flipping the calendar to 2027.",
     "We don’t want to get lost in this is just game 32 or 48.",
     "At 6-9, Johnson had been playing some games as an under-sized center.",
     "The seven-footer was acquired by the Mavs in a six-team trade on July 8, but missed this season’s first eight games while recuperating from last season’s injury.",
     "Then, in this past Thursday’s 111-108 loss to the Philadelphia 76ers, Aldama scored a season-high 23 points as he reminded everyone of his skill set.",
-    "The rookie from Spain hasn’t played since suffering a right knee sprain on Oct. 26 during a game in Miami."
+    "The rookie from Spain hasn’t played since suffering a right knee sprain on Oct. 26 in Miami."
    ],
    "quotes": [
     "Our guys -- the way they’ve bonded together and supported each other -- has made it that much more fun to go to work every day.",
@@ -409,6 +584,29 @@
     "Keaton Wagler, the No. 5 overall pick in the draft, led Los Angeles with 20 points off the bench.",
     "The Clippers selected Wagler with one of the draft picks that Indiana sent to Los Angeles in the Zubac trade.",
     "Los Angeles made another sizable trade with the Denver Nuggets last week as the Clippers acquired Aaron Gordon and Zeke Nnaji from Denver in exchange for Rui Hachimura, Derrick Jones Jr., and Kris Dunn."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "feature",
+   "key": "https://www.nba.com/cavaliers/news/preview-utacle-261220",
+   "url": "https://www.nba.com/cavaliers/news/preview-utacle-261220",
+   "canonical_url": "https://cavs.com/news/preview-utacle-261220",
+   "title": "Cavs vs Jazz | Rocket Game Preview",
+   "author": "Cavaliers",
+   "published_utc": "2026-12-19T16:55:24Z",
+   "tags": [
+    "2026-27 Season"
+   ],
+   "summary": "Cleveland plays host to the Utah Jazz tonight in what is the first night of a home back-to-back for the Cavs. Utah is at 7-22 on the season and is on a four-game losing streak.",
+   "facts": [
+    "Utah is at 7-22 on the season and is on a four-game losing streak.",
+    "Donovan Mitchell was the high-man of the game, scoring 26, as Cleveland knocked down just 12 threes on the night.",
+    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Nae'Qwan Tomlin - Back - OUT -Khalifa Diop - G-League (on assignment) - OUT -Ernest Udeh Jr. - G-League (two-way) - OUT -Zack Austin - G-League (two-way) - OUT…"
    ],
    "quotes": []
   },
@@ -1118,7 +1316,9 @@
    "author": "Atlanta Hawks",
    "published_utc": "2026-12-18T16:19:33Z",
    "tags": [
-    "Atlanta Hawks"
+    "Atlanta Hawks",
+    "rich kidz",
+    "travis porter"
    ],
    "summary": "Atlanta Hip-Hop Groups to Ignite the Crowd for First Home Game of the New Year; Tickets at Hawks.com/tickets",
    "facts": [
@@ -1581,302 +1781,6 @@
     "UP NEXT The Cavs return home to start the week off with a back-to-back, hosting the Jazz on Sunday and the Knicks on Monday."
    ],
    "quotes": []
-  },
-  {
-   "source": "MEM 公式（nba.com）",
-   "team": "MEM",
-   "team_ja": "グリズリーズ",
-   "team_id": 1610612763,
-   "kind": "feature",
-   "key": "https://www.nba.com/grizzlies/news/grizzlies-defeat-heat-113-106",
-   "url": "https://www.nba.com/grizzlies/news/grizzlies-defeat-heat-113-106",
-   "canonical_url": "https://grizzlies.com/news/grizzlies-defeat-heat-113-106",
-   "title": "GRIZZLIES DEFEAT HEAT 113-106",
-   "author": "Memphis Grizzlies",
-   "published_utc": "2026-12-17T18:03:43Z",
-   "tags": [
-    "Postgame Report"
-   ],
-   "summary": "MEMPHIS, Tenn (Dec. 16, 2026) - The Memphis Grizzlies (19-9) defeated the Miami Heat (17-9) 113-106 on Wednesday at FedExForum. The Grizzlies won for the fourth time in their last five games to move to a season-high 10 games above .500 (19-9).",
-   "facts": [
-    "MEMPHIS, Tenn (Dec. 16, 2026) - The Memphis Grizzlies (19-9) defeated the Miami Heat (17-9) 113-106 on Wednesday at FedExForum.",
-    "The Grizzlies won for the fourth time in their last five games to move to a season-high 10 games above .500 (19-9).",
-    "Cedric Coward led Memphis with 27 points and 10 rebounds for his ninth double-double of the season, the most in the NBA among guards and wings.",
-    "Coward tallied 17 points in the fourth quarter, a career high for any single quarter and the most by any Grizzlies player in a quarter this season, and scored 11 straight for the Grizzlies during the final frame.",
-    "Cam Spencer had 20 points and 11 assists for his second double-double of the season.",
-    "Bam Adebayo led all scorers with 30 points and shot 8-of-8 from the free throw line.",
-    "Giannis Antetokounmpo posted 12 points and 20 rebounds.",
-    "Davion Mitchell finished with 16 points and 10 assists."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHA 公式（nba.com）",
-   "team": "CHA",
-   "team_ja": "ホーネッツ",
-   "team_id": 1610612766,
-   "kind": "feature",
-   "key": "https://www.nba.com/hornets/news/how-first-nba-jerseys-help-tell-the-hornets-basketball-stories",
-   "url": "https://www.nba.com/hornets/news/how-first-nba-jerseys-help-tell-the-hornets-basketball-stories",
-   "canonical_url": "https://hornets.com/news/how-first-nba-jerseys-help-tell-the-hornets-basketball-stories",
-   "title": "How First NBA Jerseys Help Tell The Hornets’ Basketball Stories",
-   "author": "Sam Perley",
-   "published_utc": "2026-12-17T17:34:05Z",
-   "tags": [
-    "Featured",
-    "Press Release"
-   ],
-   "summary": "For nearly four decades now, replica jerseys have been the most common way for NBA fans to represent their favorite teams, players and cities. Recently, jersey collecting – especially vintage originals – has seen a huge boom in popularity, as older generations look to secure versions that they were particularly fond of during their earliest years following the league. But no matter how many jersey…",
-   "facts": [
-    "While Dallas native Liam McNeeley’s first jersey was naturally Dirk Nowitzki (#41), German-born Hannes Steinbach – whose father Burkhard played professional with Nowitzki in Würzburg – surprisingly had somebody different…",
-    "The reason might be as simple as the Chicago Bulls were and continue to be immensely popular in Europe, dating back to their dynastic run in the 1990’s coinciding with the sport’s global explosion.",
-    "Originally from Jacksonville, FL, Grayson Allen (Tracy McGrady Magic #1) also went the local route, while Tidjane Salaün (LeBron James #23) and Christian Anderson Jr. (Kobe Bryant #8 or #24) both donned basketball supers…",
-    "Michael Ajayi used to wear his dad’s Ben Wallace jersey (#3), who was a four-time NBA Defensive Player of the Year, a 2004 NBA champion and Basketball Hall-of-Famer.",
-    "Like Ajayi, Wallace also went undrafted out of Division II Virginia Union University in 1996.",
-    "Kon Knueppel and his younger brothers used to hunt for discounted jerseys at their local Goodwill, which is where the NBA’s reigning 3-point leader found one of local Bucks star Brandon Jennings (#3).",
-    "Jennings, the 10th overall pick in 2009 when Knueppel was only four years old, famously went off for 55 points in just his seventh NBA appearance, which is still the highest scoring performance by any rookie since 1968.",
-    "After four seasons in Milwaukee, Jennings was traded to Detroit in a deal that sent Brandon Knight and Khris Middleton – who coincidentally became a player Knueppel came to model his game after – back to the Bucks."
-   ],
-   "quotes": [
-    "Yeah, being a Bucks fan and going to watch [Jennings] was fun,",
-    "I don’t think we had to custom order [the jersey], but I think somebody got it for me as a gift,",
-    "I still got it. It was really cool [seeing McCaw get drafted] because he’d be around every now and then and you’d get to see him play in person. I was always blown away by how talented he was, so then…",
-    "I rarely do it on the court,"
-   ]
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-host-hawks-on-tuesday",
-   "url": "https://www.nba.com/nuggets/news/nuggets-host-hawks-on-tuesday",
-   "canonical_url": "https://nuggets.com/news/nuggets-host-hawks-on-tuesday",
-   "title": "Nuggets host Hawks on Thursday",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-17T17:24:32Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets host the Atlanta Hawks on Thursday.",
-   "facts": [
-    "INJURY REPORT Denver: DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Assignment) Spencer Jones — OUT (Left Thumb Sprain) Cam Whitmore — OUT (G League Two-Way Assignment) Atlanta: Rafael Castro …",
-    "The Hawks have had a strong start to the year at 15-10, the fourth-best record in the Eastern Conference.",
-    "Defense plays a major role in Atlanta's success; they rank top-five in defensive rating and have swiped away the fifth-most steals per game, averaging 9.5.",
-    "Their starting shooting guard, Dyson Daniels, leads the league in steals with 2.8 per game.",
-    "The Nuggets are on the heels of a major trade, sending Aaron Gordon and Zeke Nnaji to the LA Clippers for Rui Hachimura, Kris Dunn, and Derrick Jones Jr.",
-    "Trevon Brazile and Marvin Bagley III could be names to watch, given that forward Spencer Jones is still sidelined with a thumb injury.",
-    "Denver sits at 14-10 overall.",
-    "TUNE-IN: Thursday, December 17, 7:00 p.m."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/preview-pacers-trailblazers-261217",
-   "url": "https://www.nba.com/pacers/news/preview-pacers-trailblazers-261217",
-   "canonical_url": "https://pacers.com/news/preview-pacers-trailblazers-261217",
-   "title": "Game Preview: Pacers vs Trail Blazers",
-   "author": "Madie Chandler-Donahue",
-   "published_utc": "2026-12-17T15:44:16Z",
-   "tags": [
-    "2026-27 Game Preview"
-   ],
-   "summary": "Thursday, Dec. 17 at 7:00 PM ET at Gainbridge Fieldhouse",
-   "facts": [
-    "Thursday, Dec. 17 at 7:00 PM ET at Gainbridge Fieldhouse Game Preview The Pacers (11-15) return to Gainbridge Fieldhouse on Thursday night as they host the Portland Trail Blazers (15-11) on the second night of a back-to-…",
-    "Indiana defeated the Golden State Warriors on Wednesday, 129-106, behind a season-high 33 points from Kelly Oubre Jr.",
-    "Portland fell to the Denver Nuggets in its last game out, 120-111.",
-    "Deni Avdija led the Trail Blazers with 25 points and six assists.",
-    "The Trail Blazers are eighth in the Western Conference with a 15-11 record.",
-    "Avdija leads the Trail Blazers in scoring this season at 24 points per game, and provides seven rebounds alongside six assists.",
-    "Portland is missing its second leading scorer as Damian Lillard navigates a calf injury that has kept him sidelined since late November.",
-    "The Trail Blazers acquired Ja Morant from the Memphis Grizzlies in the offseason in exchange for Jerami Grant and Kris Murray."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ATL 公式（nba.com）",
-   "team": "ATL",
-   "team_ja": "ホークス",
-   "team_id": 1610612737,
-   "kind": "feature",
-   "key": "https://www.nba.com/hawks/news/atlanta-hawks-to-officially-debut-inaugural-flight-crew-skate-team-on-sunday-dec-20",
-   "url": "https://www.nba.com/hawks/news/atlanta-hawks-to-officially-debut-inaugural-flight-crew-skate-team-on-sunday-dec-20",
-   "canonical_url": "https://hawks.com/news/atlanta-hawks-to-officially-debut-inaugural-flight-crew-skate-team-on-sunday-dec-20",
-   "title": "Atlanta Hawks to Officially Debut Inaugural Flight Crew Skate Team on Sunday, Dec. 20",
-   "author": "Atlanta Hawks",
-   "published_utc": "2026-12-17T14:55:00Z",
-   "tags": [
-    "Atlanta Hawks",
-    "flight crew skate team"
-   ],
-   "summary": "Hawks Become First Atlanta Sports Team to Introduce a Roller-Skating Team, Celebrating the City’s Rich Skating Culture",
-   "facts": [
-    "Hawks Become First Atlanta Sports Team to Introduce a Roller-Skating Team, Celebrating the City’s Rich Skating Culture The Atlanta Hawks today announced that their inaugural Flight Crew Skate Team will officially debut d…",
-    "The five-person, co-ed Skate Team joins the Hawks Flight Crew, a multidisciplinary group of brand ambassadors, entertainers, stunt team, drummers, and break dancers who represent the organization at home games and partic…",
-    "In June, the Hawks held auditions at Cascade Skating Rink, one of city’s most iconic skating destinations since 2000, where more than 45 participants learned choreography and performed before a panel of judges to earn a …",
-    "To purchase tickets for the Dec. 20 matchup against the Oklahoma City Thunder, visit Hawks.com/tickets."
-   ],
-   "quotes": [
-    "Atlanta’s skate culture is deeply woven into the fabric of our city, carrying a worldwide reputation for creativity and style shaped by generations of talent,",
-    "Integrating a dedicated Skate Team into the Flight Crew allows us to celebrate that legacy, elevate skilled local performers, and bring a fresh energy to our fan experience. It’s a natural extension o…"
-   ]
-  },
-  {
-   "source": "ATL 公式（nba.com）",
-   "team": "ATL",
-   "team_ja": "ホークス",
-   "team_id": 1610612737,
-   "kind": "feature",
-   "key": "https://www.nba.com/hawks/news/hawks-and-skyhawks-spread-holiday-cheer-and-fulfill-wish-lists-of-nearly-100-students",
-   "url": "https://www.nba.com/hawks/news/hawks-and-skyhawks-spread-holiday-cheer-and-fulfill-wish-lists-of-nearly-100-students",
-   "canonical_url": "https://hawks.com/news/hawks-and-skyhawks-spread-holiday-cheer-and-fulfill-wish-lists-of-nearly-100-students",
-   "title": "Hawks and Skyhawks Spread Holiday Cheer and Fulfill Wish Lists of Nearly 100 Students",
-   "author": "Atlanta Hawks",
-   "published_utc": "2026-12-17T14:48:54Z",
-   "tags": [
-    "Atlanta Hawks",
-    "community",
-    "community-primary"
-   ],
-   "summary": "Hawks Forward Asa Newell and Volunteers Came Together for Fifth Annual Event at The Boyce L. Ansley School in Downtown Atlanta",
-   "facts": [
-    "Ansley School, gifting items from personal wish lists for nearly 100 students and faculty members.",
-    "Across the prior five years of collaboration, the organizations’ combined outreach has touched the lives of nearly 300 students through memorable holiday celebrations, intentional engagement, and personalized gift delive…"
-   ],
-   "quotes": [
-    "It is a privilege to bring a little extra joy, warmth, and holiday magic to the incredible students and educators at The Boyce L. Ansley School,",
-    "The Boyce L. Ansley School provides extraordinary support to children and families through compassion, dignity, and educational access. Our entire organization is grateful for the opportunity to celeb…",
-    "We are profoundly grateful for the dedicated partnership and enduring generosity the Atlanta Hawks consistently extend to our school community,"
-   ]
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "injury",
-   "key": "https://www.nba.com/pelicans/news/midseason-trade-for-carl-landry-helped-spark-return-to-playoffs-25-on-the-court",
-   "url": "https://www.nba.com/pelicans/news/midseason-trade-for-carl-landry-helped-spark-return-to-playoffs-25-on-the-court",
-   "canonical_url": "https://pelicans.com/news/midseason-trade-for-carl-landry-helped-spark-return-to-playoffs-25-on-the-court",
-   "title": "Midseason trade for Carl Landry helped spark return to playoffs | 25 On the Court",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-12-17T14:00:00Z",
-   "tags": [],
-   "summary": "Each Thursday throughout the 2026-27 regular season, Pelicans.com will look back at a notable player from the 25 campaigns since New Orleans returned to the NBA a quarter-century ago.",
-   "facts": [
-    "Each Thursday throughout the 2026-27 regular season, Pelicans.com will look back at a notable player from the 25 campaigns since New Orleans returned to the NBA a quarter-century ago.",
-    "From the best start in team history, to the NBA being forced to step in to purchase the club, to a franchise cornerstone sustaining a season-ending injury, to a memorable first-round playoff series against the league’s t…",
-    "Under new head coach Monty Williams, the Hornets raced to an 8-0 start, before losing 12 of the next 20 games, amid the Dec. 20 news that NBA commissioner David Stern was now the squad’s nominal owner.",
-    "Behind Chris Paul and David West, New Orleans steadied itself and finished 46-36, but not before West’s March 24 ACL tear at Utah ended his season.",
-    "After a midseason trade from Sacramento, power forward Carl Landry helped fill that enormous void in the lineup, admirably taking over for West.",
-    "In the playoffs, the Hornets won a memorable Game 1 on the road against the Lakers, before being eliminated in six games.",
-    "Landry averaged 15.8 points in the series.",
-    "Season overview (in 25 words or less) Under a new coach, a chaotic year – on and off the court – ended with New Orleans reaching the playoffs for a third time in four seasons."
-   ],
-   "quotes": [
-    "not four, not five, not six…"
-   ]
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "injury",
-   "key": "https://www.nba.com/sixers/news/sixers-vs-mavericks-specter-edition-game-preview-injury-report-and-how-to-watch-12-17-2026",
-   "url": "https://www.nba.com/sixers/news/sixers-vs-mavericks-specter-edition-game-preview-injury-report-and-how-to-watch-12-17-2026",
-   "canonical_url": "https://sixers.com/news/sixers-vs-mavericks-specter-edition-game-preview-injury-report-and-how-to-watch-12-17-2026",
-   "title": "Sixers vs. Mavericks: Specter Edition Game Preview, Injury Report and How to Watch 12/17/2026",
-   "author": "Matt Murphy",
-   "published_utc": "2026-12-17T13:21:27Z",
-   "tags": [],
-   "summary": "Following two days off, the Philadelphia 76ers (18-9) return home Thursday to meet the Dallas Mavericks (15-10), who won Wednesday in Brooklyn. Tipoff is scheduled for 7 p.m. EST at Xfinity Mobile Arena.",
-   "facts": [
-    "Following two days off, the Philadelphia 76ers (18-9) return home Thursday to meet the Dallas Mavericks (15-10), who won Wednesday in Brooklyn.",
-    "Tipoff is scheduled for 7 p.m.",
-    "The Mavericks defeated the Nets, 124-118, despite trailing by 10 points early in the second half.",
-    "Cooper Flagg finished with 35 points (8-16 FG, 1-4 3FG, 18-20 FT), seven rebounds, a career-high 13 assists, four steals and one block in 41 minutes.",
-    "Flagg also scored 35 points Monday against Milwaukee, adding seven rebounds and 11 assists.",
-    "Dallas acquired Santi Aldama, Zaccharie Risacher and Marcus Sasser via trade in the offseason.",
-    "The Mavericks also selected Morez Johnson Jr. from the University of Michigan with the No. 9 overall pick and acquired No. 25 pick Sergio De Larrea.",
-    "Their new head coach is Dusty May, who led Michigan to the 2026 NCAA Division I men’s basketball championship."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-vs-cavs-20261217",
-   "url": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-vs-cavs-20261217",
-   "canonical_url": "https://orlandomagic.com/news/magic-four-point-play-follow-up-vs-cavs-20261217",
-   "title": "Magic Four-Point Play: Follow-Up vs. Cavs",
-   "author": "Josh Cohen",
-   "published_utc": "2026-12-17T13:18:06Z",
-   "tags": [
-    "Featured News",
-    "Josh Cohen",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "The Orlando Magic have done a lot well on the defensive end the last several weeks. That wasn’t the case Wednesday against the Cavs, however. Cleveland shot 52 percent from the field overall and 51 percent from 3-point range. Orlando also only had seven steals and two blocks, and it gave up 11 offensive rebounds, which led to 20 Cavs second chance points. What the Magic do well defensively, genera…",
-   "facts": [
-    "Cleveland shot 52 percent from the field overall and 51 percent from 3-point range.",
-    "Orlando also only had seven steals and two blocks, and it gave up 11 offensive rebounds, which led to 20 Cavs second chance points.",
-    "For the season, opponents are shooting 37.6 percent from 3-point range, which ranks 29th, and opponents are averaging just 14.4 turnovers against them, which ranks 20th.",
-    "Bane Continues to Light It Up From Deep The franchise record for most times a player has made six-plus 3-pointers in a game is nine, which was Dennis Scott’s total during the 1995-96 season.",
-    "The Magic players who did this six times throughout the course of an entire season were Ryan Anderson (2011-12), Terrence Ross (2018-19) and Evan Fournier (2019-20).",
-    "Unlike Previous Years, Magic Are Fueled by Their 3-Point Shooting What’s really interesting about the Magic this season is they are shooting it much better from 3-point distance than in recent years.",
-    "Orlando now ranks sixth in 3-point percentage (37 percent), but is 29th in transition frequency."
-   ],
-   "quotes": [
-    "The way you start quarters (and) the way you end quarters says a lot about your team. I think we've done a good job of that in stretches this year. Really coming out and playing with energy, other tea…"
-   ]
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
-   "url": "https://www.nba.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-sixers-preview-flagg-right-on-lebrons-heels-in-historical-teenager-race",
-   "title": "Mavericks-Sixers preview: Flagg right on LeBron's heels in historic teenager race",
-   "author": "Dwain Price",
-   "published_utc": "2026-12-17T10:07:42Z",
-   "tags": [
-    "Cooper Flagg",
-    "dallas mavericks",
-    "nba"
-   ],
-   "summary": "In one corner is Cooper Flagg and the Dallas Mavericks as they try to extend their winning streak to four consecutive games. In the other corner is LeBron James and the Philadelphia 76ers as they try and snap a season-high four-game losing streak.",
-   "facts": [
-    "In the other corner is LeBron James and the Philadelphia 76ers as they try and snap a season-high four-game losing streak.",
-    "Way back during his teenage days, James produced an NBA-record 20 games where he scored at least 30 points in a game before turning 20.",
-    "Flagg, who only has two games remaining before he turns 20, has scored 30 or more points in 19 games.",
-    "Obviously, I always believe in myself, but I think that when I was 13, I didn’t really have a clear understanding of what I was capable of or to where I could get to.",
-    "That came a game after Flagg finished with 35 points, seven rebounds and 11 assists, on Monday against Milwaukee.",
-    "That means Flagg is the first teenager in NBA history to score at least 35 points and distribute at least 10 assists in back-to-back games.",
-    "Still, Flagg, who averages 25.7 points, 6.6 rebounds, 7.2 assists and is third in the league in steals with 2.1 per game, is confident that he has more to add to his game.",
-    "Washington (left fourth finger sprain), guard Kyrie Irving (left knee injury), center Dereck Lively II (right foot surgery), forward Tarik Biberovic (right heel bursitis) and guard Jett Howard (right knee sprain)."
-   ],
-   "quotes": [
-    "Obviously, (James is) one of, if not the greatest player of all time. To be in the conversation with his name is really cool, and that’s something I don’t take for granted.",
-    "I was just working hard every single day and believing in myself. But I don’t think at that point I thought it was a true reality, and it’s still just a dream. But it’ll be pretty cool to be able to s…",
-    "I’m always trying to get better at everything,",
-    "Obviously, you point to the shooting and say I wish I could be shooting better from three. But I’m confident that the shots will fall. I think rebounding, I wish I could rebound better. But all around…"
-   ]
   }
  ]
 }
