@@ -160,6 +160,33 @@
   "template": "score",
   "timestamp": "2026-10-22T05:19:26+0000"
  },
+ "17873714343659848": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1570",
+  "auto": true,
+  "caption_len": 375,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "アデルマンHC「電話を受けた瞬間、固まった」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhH3DIDBcye/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Nuggets' David Adelman feels sting of trading away Aaron Gordon」",
+  "subject": [
+   "David Adelman|Aaron Gordon"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-19T08:07:05+0000"
+ },
  "17874463604734987": {
   "auto": false,
   "caption_len": 76,
@@ -722,6 +749,19 @@
   "template": "news",
   "timestamp": "2026-10-28T06:57:04+0000"
  },
+ "17894031750624123": {
+  "auto": false,
+  "caption_len": 477,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhHsBnXBjaY/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T06:30:06+0000"
+ },
  "17896044342416852": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -926,6 +966,33 @@
   ],
   "template": "news",
   "timestamp": "2026-10-03T02:32:20+0000"
+ },
+ "17901997596410268": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1573",
+  "auto": true,
+  "caption_len": 357,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "八村塁、ナゲッツ移籍後初戦は古巣レイカーズ戦へ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhJdgYwKeyD/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Hachimura, Jones, Dunn to make Nuggets debut vs. Lakers」",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-19T23:02:32+0000"
  },
  "17902348482604259": {
   "arms": {
@@ -2153,6 +2220,33 @@
   "permalink": "https://www.instagram.com/reel/DfzLdSXCnWR/",
   "product": "REELS",
   "timestamp": "2026-11-16T10:50:10+0000"
+ },
+ "17919148281502598": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1557",
+  "auto": true,
+  "caption_len": 336,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "サッグス45得点、マジックがネッツ破る",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhJcvjxxHG7/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Magic vs. Nets・2026年12月18日)",
+  "subject": [
+   "Jalen Suggs"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-19T22:55:41+0000"
  },
  "17919718239537881": {
   "article": "1177",
@@ -4331,6 +4425,33 @@
   "template": "news",
   "timestamp": "2026-11-22T23:59:17+0000"
  },
+ "17958726747358026": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1571",
+  "auto": true,
+  "caption_len": 361,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ナズ・リード「ここにいたい」—— トレード噂渦中の残留表明",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhJdA8dqbzP/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte」",
+  "subject": [
+   "Naz Reid"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-19T22:58:25+0000"
+ },
  "17958743157275188": {
   "auto": false,
   "caption_len": 117,
@@ -4866,6 +4987,19 @@
   "template": "news",
   "timestamp": "2026-11-12T22:00:32+0000"
  },
+ "17970521601230098": {
+  "auto": false,
+  "caption_len": 451,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "太田莉央の1日目「熱量がもう違った」",
+  "permalink": "https://www.instagram.com/reel/DhHomaWBHTe/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T06:00:07+0000"
+ },
  "17971554924196508": {
   "article": "1079",
   "auto": true,
@@ -5304,6 +5438,19 @@
   "template": "news",
   "timestamp": "2026-10-26T23:06:11+0000"
  },
+ "17979118065154039": {
+  "auto": false,
+  "caption_len": 97,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "THE ONEとは？高校生以下で世界一1on1が強いやつを決める大会",
+  "permalink": "https://www.instagram.com/reel/DhIK8s8hoZy/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T11:00:06+0000"
+ },
  "17979752872733450": {
   "auto": false,
   "caption_len": 76,
@@ -5505,6 +5652,19 @@
   "permalink": "https://www.instagram.com/reel/CcPOPiMgksg/",
   "product": "REELS",
   "timestamp": "2022-04-12T04:37:42+0000"
+ },
+ "17984614182135927": {
+  "auto": false,
+  "caption_len": 476,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhH5v75vM9P/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T08:30:05+0000"
  },
  "17985506414905957": {
   "article": "914",
@@ -6560,6 +6720,19 @@
   "template": "score",
   "timestamp": "2026-10-13T02:02:50+0000"
  },
+ "18013306397782453": {
+  "auto": false,
+  "caption_len": 467,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhHvj4ShOHW/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T07:00:07+0000"
+ },
  "18013452416993147": {
   "auto": false,
   "caption_len": 117,
@@ -7130,6 +7303,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-24T05:35:56+0000"
+ },
+ "18029664773930497": {
+  "auto": false,
+  "caption_len": 445,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "八村塁の吸収力",
+  "permalink": "https://www.instagram.com/reel/DhHlL2ABvlE/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T05:30:07+0000"
  },
  "18031140029691203": {
   "arms": {
@@ -10062,6 +10248,19 @@
   "template": "score",
   "timestamp": "2026-11-05T02:50:06+0000"
  },
+ "18100391501131693": {
+  "auto": false,
+  "caption_len": 475,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhIAprYvW4Y/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T09:30:06+0000"
+ },
  "18100398095435424": {
   "auto": false,
   "caption_len": 103,
@@ -10374,6 +10573,19 @@
   "template": "news",
   "timestamp": "2026-11-19T06:23:42+0000"
  },
+ "18103299926213853": {
+  "auto": false,
+  "caption_len": 453,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1日目を終えた佐藤久遠「全部の練習が繋がってる」",
+  "permalink": "https://www.instagram.com/reel/DhHhufEBahC/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T05:00:06+0000"
+ },
  "18103323728346900": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -10400,6 +10612,33 @@
   ],
   "template": "score",
   "timestamp": "2026-10-15T03:06:51+0000"
+ },
+ "18103369277430980": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1551",
+  "auto": true,
+  "caption_len": 332,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ナゲッツ-クリッパーズのゴードン・トレード、幹部評価は賛否両論",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhHSrVollFR/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN",
+  "subject": [
+   "Aaron Gordon"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-19T02:49:46+0000"
  },
  "18103669319356653": {
   "article": "1013",
@@ -10471,6 +10710,19 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-10-30T23:02:10+0000"
+ },
+ "18103855388090161": {
+  "auto": false,
+  "caption_len": 91,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "名古屋予選で圧倒した佐藤凰臥｜ジョーダンのストリート文化",
+  "permalink": "https://www.instagram.com/reel/DhIYr8Ph54r/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T13:00:06+0000"
  },
  "18103958306386441": {
   "article": "940",
@@ -11244,6 +11496,19 @@
   "permalink": "https://www.instagram.com/reel/Dg59INCh70M/",
   "product": "REELS",
   "timestamp": "2026-12-13T22:30:07+0000"
+ },
+ "18109806734196998": {
+  "auto": false,
+  "caption_len": 352,
+  "caption_lines": 14,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "【アシスト王争い推移】12/18時点の1位はトレイ・ヤング（8.9本）",
+  "permalink": "https://www.instagram.com/reel/DhJuWq4hoLA/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T01:29:34+0000"
  },
  "18109851470377896": {
   "article": "1257",
@@ -12346,6 +12611,19 @@
   "template": "news",
   "timestamp": "2026-10-30T01:48:50+0000"
  },
+ "18115529165100348": {
+  "auto": false,
+  "caption_len": 453,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "小さい選手はスペースを見つける",
+  "permalink": "https://www.instagram.com/reel/DhHXg31By7a/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T03:30:07+0000"
+ },
  "18115635262855212": {
   "article": "951",
   "auto": true,
@@ -12787,6 +13065,19 @@
   ],
   "template": "news",
   "timestamp": "2026-10-04T00:28:53+0000"
+ },
+ "18117493706615994": {
+  "auto": false,
+  "caption_len": 473,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhHy8g7vsLq/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T07:30:06+0000"
  },
  "18117635840276389": {
   "article": "1036",
@@ -14042,6 +14333,19 @@
   "template": "score",
   "timestamp": "2026-11-10T04:17:37+0000"
  },
+ "18122551046602249": {
+  "auto": false,
+  "caption_len": 473,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhIEEYphXfD/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T10:00:08+0000"
+ },
  "18122662139106511": {
   "arms": {
    "ig-2026-12-t1-post-time": "B",
@@ -15069,6 +15373,33 @@
   "template": "news",
   "timestamp": "2026-11-15T01:00:32+0000"
  },
+ "18130309186899266": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1554",
+  "auto": true,
+  "caption_len": 340,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "テイタムがジャズ戦で35得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhJcWZTylyj/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア（Jazz vs. Celtics・2026年12月18日）",
+  "subject": [
+   "Jayson Tatum"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-19T22:52:15+0000"
+ },
  "18130334041880566": {
   "article": "938",
   "auto": true,
@@ -15359,6 +15690,19 @@
   ],
   "template": "score",
   "timestamp": "2026-10-23T05:00:10+0000"
+ },
+ "18132475648879521": {
+  "auto": false,
+  "caption_len": 454,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "神戸ストークスにワークアウトを頼んでみた",
+  "permalink": "https://www.instagram.com/reel/DhHeXFGhjXs/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T04:30:06+0000"
  },
  "18132523831682441": {
   "arms": {
@@ -15811,6 +16155,19 @@
   "template": "news",
   "timestamp": "2026-11-09T14:06:35+0000"
  },
+ "18135778912688933": {
+  "auto": false,
+  "caption_len": 474,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "KOBE CAMP開幕。フィル・ハンディが最初に言ったのは「量というより質」",
+  "permalink": "https://www.instagram.com/reel/DhHQp-kB87Y/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T02:30:07+0000"
+ },
  "18136226377685565": {
   "article": "1172",
   "auto": true,
@@ -16009,6 +16366,33 @@
   ],
   "template": "news",
   "timestamp": "2026-10-24T17:05:42+0000"
+ },
+ "18137555092682553": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1560",
+  "auto": true,
+  "caption_len": 292,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ドンチッチ、ティンバーウルブズ戦で42得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhJewtKBSor/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-19T23:13:10+0000"
  },
  "18137720227660933": {
   "article": "968",
@@ -16303,6 +16687,33 @@
   ],
   "template": "score",
   "timestamp": "2026-12-04T04:01:55+0000"
+ },
+ "18140221672735560": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1559",
+  "auto": true,
+  "caption_len": 377,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "エンビード「俺はトレードされない」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhHWcLthFjP/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Embiid shrugs off trade rumors, scores 30 in Sixers' win」",
+  "subject": [
+   "Joel Embiid"
+  ],
+  "template": "quote",
+  "timestamp": "2026-12-19T03:21:48+0000"
  },
  "18140335555724354": {
   "arms": {
@@ -17124,6 +17535,33 @@
   "permalink": "https://www.instagram.com/reel/CkJZ7Jmgo5Q/",
   "product": "REELS",
   "timestamp": "2022-10-25T18:35:39+0000"
+ },
+ "18151065127574242": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "na",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1556",
+  "auto": true,
+  "caption_len": 287,
+  "caption_lines": 14,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ドノバン・ミッチェル、ピストンズ戦で26得点",
+  "n_points": 1,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhJckN6ytan/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Cavaliers vs. Pistons・2026年12月18日)",
+  "subject": [
+   "Donovan Mitchell"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-19T22:53:48+0000"
  },
  "18151538374553714": {
   "arms": {
@@ -18520,6 +18958,19 @@
   "product": "REELS",
   "timestamp": "2022-03-10T08:59:57+0000"
  },
+ "18205695097386001": {
+  "auto": false,
+  "caption_len": 473,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhH2VXrPXyA/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T08:00:06+0000"
+ },
  "18206476765329085": {
   "article": "1259",
   "auto": true,
@@ -18626,6 +19077,33 @@
   "subject": [],
   "template": "news",
   "timestamp": "2026-09-30T14:08:33+0000"
+ },
+ "18217741657365286": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1549",
+  "auto": true,
+  "caption_len": 317,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ヨキッチ×モラント、乱闘で揃って退場 —— NBAが罰金2万5000ドルずつ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhHSe-CPAgH/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN",
+  "subject": [
+   "Nikola Jokic|Ja Morant"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-19T02:47:23+0000"
  },
  "18219288880349803": {
   "arms": {
@@ -19103,6 +19581,46 @@
   "product": "REELS",
   "timestamp": "2022-04-12T04:36:28+0000"
  },
+ "18292716682290974": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1572",
+  "auto": true,
+  "caption_len": 312,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "エイジェイ・ミッチェル、左膝ACL・MCL断裂で今季絶望",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhJdRS0Nv-0/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL」",
+  "subject": [
+   "Ajay Mitchell"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-19T23:00:18+0000"
+ },
+ "18293581393293100": {
+  "auto": false,
+  "caption_len": 457,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "「相手が大きい時のジャンパーは？」佐藤久遠がキャンプで質問",
+  "permalink": "https://www.instagram.com/reel/DhHUCGXBVDo/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T03:00:08+0000"
+ },
  "18326574829026473": {
   "auto": false,
   "caption_len": 76,
@@ -19311,6 +19829,33 @@
   ],
   "template": "news",
   "timestamp": "2026-11-02T02:46:42+0000"
+ },
+ "18346171231276604": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1568",
+  "auto": true,
+  "caption_len": 309,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "サイブル、右膝打撲でウルブズ戦を途中退場",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhHhlkHl5J9/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（AP）「Lakers' Matisse Thybulle injures knee in win over Timberwolves」",
+  "subject": [
+   "Matisse Thybulle"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-19T04:59:21+0000"
  },
  "18350291671251373": {
   "article": "1091",
@@ -20186,6 +20731,19 @@
   ],
   "template": "score",
   "timestamp": "2026-12-02T07:03:28+0000"
+ },
+ "18421657156085363": {
+  "auto": false,
+  "caption_len": 453,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "午前を終えて、誰よりも早くコートに戻る佐藤久遠",
+  "permalink": "https://www.instagram.com/reel/DhHa4DUhutp/",
+  "product": "REELS",
+  "timestamp": "2026-12-19T04:00:07+0000"
  },
  "18432234145147065": {
   "arms": {
