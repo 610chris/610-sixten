@@ -249,6 +249,33 @@
   "template": "news",
   "timestamp": "2026-11-26T06:05:08+0000"
  },
+ "17880053241593225": {
+  "arms": {
+   "ig-2026-12-t1-post-time": "A",
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1576",
+  "auto": true,
+  "caption_len": 360,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "バックスに1巡目指名権2つ剥奪・制裁金1500万ドル",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhJyh3XqbOI/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Sources: NBA to strip Bucks of two first-round picks for Trent deal」（ジャマール・コリアー記者）",
+  "subject": [
+   "Gary Trent Jr."
+  ],
+  "template": "news",
+  "timestamp": "2026-12-20T02:06:13+0000"
+ },
  "17880929573479767": {
   "auto": false,
   "caption_len": 159,
@@ -3901,6 +3928,32 @@
   "template": "score",
   "timestamp": "2026-11-01T01:18:27+0000"
  },
+ "17949142431089603": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1582",
+  "auto": true,
+  "caption_len": 315,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ビタゼ、左胸筋腱断裂で今季絶望",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhL9xWls7au/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Magic's Bitadze out for season with ruptured pectoral tendon」",
+  "subject": [
+   "Goga Bitadze"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-20T22:22:37+0000"
+ },
  "17950217553339548": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -4532,6 +4585,19 @@
   "template": "news",
   "timestamp": "2026-12-16T22:16:29+0000"
  },
+ "17960088855296915": {
+  "auto": false,
+  "caption_len": 472,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhLA_QYBEF3/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T13:30:07+0000"
+ },
  "17960183594076983": {
   "auto": false,
   "caption_len": 76,
@@ -4544,6 +4610,32 @@
   "permalink": "https://www.instagram.com/reel/CkCitxfA1TK/",
   "product": "REELS",
   "timestamp": "2022-10-23T02:38:00+0000"
+ },
+ "17960568252295731": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1583",
+  "auto": true,
+  "caption_len": 362,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ブーザー、右足首「デイ・トゥ・デイ」に進む",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhL9-PwKFsb/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Grizzlies rookie Boozer on verge of return from ankle injury」",
+  "subject": [
+   "Cameron Boozer"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-20T22:24:31+0000"
  },
  "17960691278014582": {
   "auto": false,
@@ -6395,6 +6487,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-28T03:42:37+0000"
+ },
+ "18007120323010574": {
+  "auto": false,
+  "caption_len": 93,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "優勝したらグローバルファイナルズ「1on1は絶対に負けない」",
+  "permalink": "https://www.instagram.com/reel/DhK9jhNBPek/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T13:00:07+0000"
  },
  "18007434500796563": {
   "auto": false,
@@ -8845,6 +8950,19 @@
   "template": "score",
   "timestamp": "2026-10-15T02:23:00+0000"
  },
+ "18079357064771761": {
+  "auto": false,
+  "caption_len": 475,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhL-vz5BTUP/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T22:30:06+0000"
+ },
  "18079421327438008": {
   "article": "978",
   "auto": true,
@@ -8990,6 +9108,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-08T23:17:13+0000"
+ },
+ "18081504956448592": {
+  "auto": false,
+  "caption_len": 92,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "「勝ち切るやつは全員持っていた」強い思いとウインターカップ",
+  "permalink": "https://www.instagram.com/reel/DhKiC_mBqf9/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T09:00:06+0000"
  },
  "18082182794468086": {
   "article": "1095",
@@ -9316,6 +9447,19 @@
   ],
   "template": "news",
   "timestamp": "2026-10-17T01:48:35+0000"
+ },
+ "18089283350707229": {
+  "auto": false,
+  "caption_len": 469,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhMFjfIBR1V/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T23:30:06+0000"
  },
  "18089794103276481": {
   "arms": {
@@ -11123,6 +11267,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-02T05:04:03+0000"
+ },
+ "18107704814377770": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1584",
+  "auto": true,
+  "caption_len": 321,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "エンビード、左足首捻挫と骨挫傷でホーネッツ戦を欠場",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhL_W2eiZxX/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Source: 76ers' Embiid (ankle) to be reevaluated in one week」",
+  "subject": [
+   "Joel Embiid"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-20T22:36:46+0000"
  },
  "18107936777256136": {
   "arms": {
@@ -13628,6 +13798,19 @@
   "template": "news",
   "timestamp": "2026-11-03T15:01:28+0000"
  },
+ "18120046583036764": {
+  "auto": false,
+  "caption_len": 471,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhK6HcMhy4n/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T12:30:07+0000"
+ },
  "18120112393978206": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -14029,6 +14212,19 @@
   ],
   "template": "score",
   "timestamp": "2026-10-15T02:16:23+0000"
+ },
+ "18121347398010871": {
+  "auto": false,
+  "caption_len": 470,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhMI-Y5BSYe/",
+  "product": "REELS",
+  "timestamp": "2026-12-21T00:00:07+0000"
  },
  "18121372910057098": {
   "arms": {
@@ -15942,6 +16138,32 @@
   "template": "news",
   "timestamp": "2026-11-09T12:46:20+0000"
  },
+ "18134193922637814": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1578",
+  "auto": true,
+  "caption_len": 300,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "クーパー・フラッグ、ブルズ戦でシーズン自己最多48得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhL9ixli3Xe/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN（AP通信）",
+  "subject": [
+   "Cooper Flagg"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-20T22:20:53+0000"
+ },
  "18134210575757258": {
   "article": "862",
   "auto": true,
@@ -16688,6 +16910,19 @@
   "template": "score",
   "timestamp": "2026-12-04T04:01:55+0000"
  },
+ "18140019217662057": {
+  "auto": false,
+  "caption_len": 471,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhL7WJGBs3v/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T22:00:06+0000"
+ },
  "18140221672735560": {
   "arms": {
    "ig-2026-12-t1-post-time": "na",
@@ -16740,6 +16975,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-03T05:57:10+0000"
+ },
+ "18140793967565075": {
+  "auto": false,
+  "caption_len": 466,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhKzKsYBvsG/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T11:30:07+0000"
  },
  "18141044386623634": {
   "auto": false,
@@ -17522,6 +17770,19 @@
   ],
   "template": "news",
   "timestamp": "2026-10-08T23:07:04+0000"
+ },
+ "18150293908598743": {
+  "auto": false,
+  "caption_len": 89,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "緊張するけど楽しみたい｜THE ONE出場選手に聞く",
+  "permalink": "https://www.instagram.com/reel/DhKvwypBNLw/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T11:00:07+0000"
  },
  "18150767386263283": {
   "auto": false,
@@ -18460,6 +18721,32 @@
   "template": "news",
   "timestamp": "2026-10-17T23:12:02+0000"
  },
+ "18185953492434939": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1575",
+  "auto": true,
+  "caption_len": 369,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ジャ・モラント、ホーネッツ戦で延長の末31得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhL9RnulqIG/",
+  "product": "REELS",
+  "route": "clip",
+  "source": "ESPN ボックススコア(Trail Blazers vs. Hornets・2026年12月19日)",
+  "subject": [
+   "Ja Morant"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-20T22:18:17+0000"
+ },
  "18186313264239742": {
   "auto": false,
   "caption_len": 85,
@@ -18898,6 +19185,19 @@
   ],
   "template": "score",
   "timestamp": "2026-10-24T05:22:44+0000"
+ },
+ "18202883245392368": {
+  "auto": false,
+  "caption_len": 471,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "NBA優勝3回のアシスタントコーチ、フィル・ハンディに高校生が教わった",
+  "permalink": "https://www.instagram.com/reel/DhMCJjaBk7v/",
+  "product": "REELS",
+  "timestamp": "2026-12-20T23:00:06+0000"
  },
  "18203235250380065": {
   "article": "1222",
@@ -20872,6 +21172,33 @@
   ],
   "template": "score",
   "timestamp": "2026-11-14T03:05:23+0000"
+ },
+ "18442890724150085": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1589",
+  "auto": true,
+  "caption_len": 376,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "バックス、トレントは規定でウェイブ必至 —— ジェンキンスHC「厳しい1日」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhMWOVgB4hC/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Bucks' Jenkins details 'difficult day' in wake of NBA probe」",
+  "subject": [
+   "Taylor Jenkins",
+   "Gary Trent Jr."
+  ],
+  "template": "news",
+  "timestamp": "2026-12-21T01:56:17+0000"
  },
  "18447959788123751": {
   "article": "273",
