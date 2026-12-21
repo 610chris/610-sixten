@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1600-nike-terminates-durant-futures-league.html",
+    cat: "NBA",
+    title: "ナイキ、デュラントとの契約を即時打ち切り —— レブロンが興す新育成リーグ「Futures League」との対立が発端",
+    excerpt: "ナイキは現地時間12月21日、ロケッツのケビン・デュラントとの契約を即時打ち切ったとESPNに伝えた。原因は、デュラントとレブロン・ジェームズが11月に発表した新しい育成リーグ「Futures Basketball League」が、ナイキ自身の育成プログラムと直接競合する点にある。ナイキはジェームズに対してもFutures Leagueからの出資引き揚げを求めて協議中だが、現時点でジェームズとの契約関係に変更はないという。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1599-bucks-cap-scandal-giannis-warning.html",
     cat: "NBA",
     title: "バックスの規定違反、本当の教訓は「ジアニスの本音を聞き逃した」こと —— 2025年5月の“5分間”が、トレント問題の原点に",
