@@ -1,8 +1,119 @@
 {
- "updated_utc": "2026-12-20 22:45 UTC",
+ "updated_utc": "2026-12-21 02:35 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/spurs-109-pelicans-96-zion-williamson-17-points-postgame-wrap",
+   "url": "https://www.nba.com/pelicans/news/spurs-109-pelicans-96-zion-williamson-17-points-postgame-wrap",
+   "canonical_url": "https://pelicans.com/news/spurs-109-pelicans-96-zion-williamson-17-points-postgame-wrap",
+   "title": "Spurs 109, Pelicans 96: Zion Williamson 17 points | Postgame wrap",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2026-12-21T02:31:26Z",
+   "tags": [],
+   "summary": "Victor Wembanyama produced one of the best games of his career vs. New Orleans last month in a one-sided San Antonio victory. During Sunday’s rematch against the Pelicans, the Spurs didn’t need their star center to dominate at that level in order to control the scoreboard.",
+   "facts": [
+    "The Pelicans were under 40 percent from the field for a majority of the game, unable to reach the century mark in points for the fourth time this season (second instance vs.",
+    "Wembanyama, who had 50 points in a Nov. 21 win over New Orleans, this time delivered 27 points.",
+    "BY THE NUMBERS 19, 18: New Orleans points in the middle quarters.",
+    "A drastic slowdown in offensive production allowed San Antonio to go up by as many as 22 points. 39:40: Zion Williamson season high in minutes.",
+    "He logged 21:33 in the opening half out of a possible 24 minutes.",
+    "NEXT FOR NEW ORLEANS A return to the Smoothie King Center floor for a Monday back-to-back vs."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "quotes",
+   "key": "https://www.nba.com/jazz/news/utah-jazz-fall-short-in-final-minute-against-cavaliers-key-takeaways",
+   "url": "https://www.nba.com/jazz/news/utah-jazz-fall-short-in-final-minute-against-cavaliers-key-takeaways",
+   "canonical_url": "https://utahjazz.com/news/utah-jazz-fall-short-in-final-minute-against-cavaliers-key-takeaways",
+   "title": "Utah Jazz Fall Short in Final Minute Against Cavaliers: Key Takeaways",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-12-21T02:02:05Z",
+   "tags": [
+    "Ace Bailey",
+    "Keyonte George",
+    "Lauri Markkanen",
+    "Utah Jazz",
+    "Will Hardy"
+   ],
+   "summary": "As they navigate a four-game road trip against Eastern Conference opponents, the Utah Jazz are facing new challenges each stop along the way.",
+   "facts": [
+    "In a back-and-forth affair that came down to the final minutes, the home team was able to hold on for a 119-115 victory.",
+    "The Jazz offense was a balanced attack (30 assists, five players in double-figures), but Cleveland won the battle from beyond the arc (17 made threes) and consistently got to the free-throw line (24-of-30).",
+    "Utah shot 52-percent from the field (including 67 percent inside the arc) and got inside the paint often (16 points) as the team’s advantage was built.",
+    "Lauri Markkanen led the way with nine points, but 13 points off the bench were also key.",
+    "The visitors also dished out 12 assists on 13 made shots over the opening frame.",
+    "What hurt the Jazz was an inability to avoid fouls, as the Cavaliers relied on the free-throw line (12-of-15) to put points on the board.",
+    "After 12 minutes, Utah held a 33-25 edge.",
+    "The Jazz lead didn’t last long as the Cavaliers used a 12-2 run to regain the advantage."
+   ],
+   "quotes": [
+    "Games like that are always decided in the margins,",
+    "I thought the response from the last game in terms of the possession battle was great… Down the stretch we had a couple of pretty big defensive errors and they made us pay every time we made a mistake…",
+    "I feel for the guys, because I thought they did a lot of good things tonight,",
+    "I thought our crashing was really good and we were more disruptive on the defensive side,"
+   ]
+  },
+  {
+   "source": "GSW 公式（nba.com）",
+   "team": "GSW",
+   "team_ja": "ウォリアーズ",
+   "team_id": 1610612744,
+   "kind": "feature",
+   "key": "https://www.nba.com/warriors/news/golden-state-vs-sacramento-game-time-change-20261220",
+   "url": "https://www.nba.com/warriors/news/golden-state-vs-sacramento-game-time-change-20261220",
+   "canonical_url": "https://warriors.com/news/golden-state-vs-sacramento-game-time-change-20261220",
+   "title": "Golden State vs. Sacramento Game Time Change",
+   "author": "Kalyb Champion",
+   "published_utc": "2026-12-21T00:05:00Z",
+   "tags": [],
+   "summary": "The tip-off time for Golden State’s game vs. the Sacramento Kings on Tuesday, January 12, has been changed to 7 p.m. (PST), the league announced Sunday. The game was originally scheduled for 8 p.m. The contest will air locally on NBC Sports Bay Area and can be heard on the team’s flagship radio station, 95.7 The Game.",
+   "facts": [
+    "The tip-off time for Golden State’s game vs. the Sacramento Kings on Tuesday, January 12, has been changed to 7 p.m. (PST), the league announced Sunday.",
+    "The game was originally scheduled for 8 p.m.",
+    "The contest will air locally on NBC Sports Bay Area and can be heard on the team’s flagship radio station, 95.7 The Game."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NYK 公式（nba.com）",
+   "team": "NYK",
+   "team_ja": "ニックス",
+   "team_id": 1610612752,
+   "kind": "feature",
+   "key": "https://www.nba.com/knicks/news/knicks-vs-cavaliers-game-notes-december-21-2026",
+   "url": "https://www.nba.com/knicks/news/knicks-vs-cavaliers-game-notes-december-21-2026",
+   "canonical_url": "https://knicks.com/news/knicks-vs-cavaliers-game-notes-december-21-2026",
+   "title": "Knicks vs Cavaliers Game Notes | December 21, 2026",
+   "author": "nykcmulqueen",
+   "published_utc": "2026-12-20T23:15:55Z",
+   "tags": [
+    "Charlotte Hornets",
+    "Game Notes"
+   ],
+   "summary": "December 21, 2026 7:00 PM ET | Rocket Arena (Cleveland, OH) | Game 29; Away Game 16",
+   "facts": [
+    "December 21, 2026 7:00 PM ET | Rocket Arena (Cleveland, OH) | Game 29; Away Game 16 TV: MSG Networks/NBC/Peacock | Radio: SiriusXM This Day in Knicks History December 21, 1984: Bernard King scores 43 points as the Knicks…",
+    "The performance starts a streak in which King sets the franchise record for most points in two (103), three (139), four (178), and five (215) consecutive games.",
+    "December 21, 2008: Chris Duhon (6-7 FT) surpasses Latrell Sprewell’s mark of 41 consecutive free throws made in the 124-105 loss at Boston, setting a Knicks franchise record of 44 straight free throws made.",
+    "CLE: New York (11/25/26) – The New York Knicks defeated the Cleveland Cavaliers, 121-102.",
+    "Jose Alvarado led New York with 21 points on 80.0-percent shooting, three assists, one rebound and two steals off the bench.",
+    "Karl-Anthony Towns totaled 12 points on 50.0-percent shooting, 10 rebounds, seven assists, three blocks and one steal.",
+    "Josh Hart added 15 points, 11 assists, seven rebounds, three steals and one block.",
+    "Donovan Mitchell led Cleveland with 30 points on 50.0-percent shooting, four rebounds, four assists, four steals and two blocks."
+   ],
+   "quotes": []
+  },
   {
    "source": "LAC 公式（nba.com）",
    "team": "LAC",
@@ -1671,111 +1782,6 @@
     "The slow start certainly was a problem. The rebounding was a problem…They’re a good team, and they were ready, and very motivated having dropped a few games…We got better as the game went on, just obv…",
     "They made it difficult. They're big, they're physical…I think it was simply a matter of their size and level of physicality, [is] something we haven't seen in a while, and it just had us on our heels."
    ]
-  },
-  {
-   "source": "POR 公式（nba.com）",
-   "team": "POR",
-   "team_ja": "トレイルブレイザーズ",
-   "team_id": 1610612757,
-   "kind": "feature",
-   "key": "https://www.nba.com/blazers/news/portland-trail-blazers-to-play-two-2027-preseason-games-in-macao-vs-indiana-pacers",
-   "url": "https://www.nba.com/blazers/news/portland-trail-blazers-to-play-two-2027-preseason-games-in-macao-vs-indiana-pacers",
-   "canonical_url": "https://blazers.com/news/portland-trail-blazers-to-play-two-2027-preseason-games-in-macao-vs-indiana-pacers",
-   "title": "Portland Trail Blazers to Play Two 2027 Preseason Games in Macao vs. Indiana Pacers",
-   "author": "Portland Trail Blazers",
-   "published_utc": "2026-12-18T00:17:02Z",
-   "tags": [
-    "2027 China Games",
-    "Joe Cronin",
-    "StartingFive"
-   ],
-   "summary": "PORTLAND, Ore. (Dec.17, 2026) –The Portland Trail Blazers will face the Indiana Pacers for two matchups in Macao for The NBA China Games 2027 on Saturday, October 9 and Monday, October 11, it was announced today by the NBA and Sands China Ltd. (Sands).",
-   "facts": [
-    "PORTLAND, Ore. (Dec.17, 2026) –The Portland Trail Blazers will face the Indiana Pacers for two matchups in Macao for The NBA China Games 2027 on Saturday, October 9 and Monday, October 11, it was announced today by the N…"
-   ],
-   "quotes": [
-    "We are proud to bring Trail Blazers basketball to Macao for The NBA China Games 2027 and be part of this global preseason experience,",
-    "Basketball connects communities across cultures, and opportunities like this allow us to share the spirit of our team with fans around the world. We are very excited to experience the high energy of t…"
-   ]
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/indiana-pacers-and-portland-trail-blazers-to-play-two-preseason-games-in-macao-in-october",
-   "url": "https://www.nba.com/pacers/news/indiana-pacers-and-portland-trail-blazers-to-play-two-preseason-games-in-macao-in-october",
-   "canonical_url": "https://pacers.com/news/indiana-pacers-and-portland-trail-blazers-to-play-two-preseason-games-in-macao-in-october",
-   "title": "Indiana Pacers and Portland Trail Blazers to Play Two Preseason Games in Macao in October",
-   "author": "Wheat Hotchkiss",
-   "published_utc": "2026-12-18T00:16:13Z",
-   "tags": [
-    "Macao",
-    "NBA China Games"
-   ],
-   "summary": "– The NBA China Games 2027 Presented By Taobao 88VIP Will Feature the Pacers and Trail Blazers Playing Preseason Games on Oct. 9 and 11 at The Venetian Arena –",
-   "facts": [
-    "– The NBA China Games 2027 Presented By Taobao 88VIP Will Feature the Pacers and Trail Blazers Playing Preseason Games on Oct. 9 and 11 at The Venetian Arena – MACAO, CHINA, Dec. 18, 2026 – The National Basketball Associ…",
-    "The NBA China Games 2027 will reach fans in more than 200 countries and territories on television, digital media and social media.",
-    "In addition to Presenting Partner Taobao 88VIP, the games and surrounding events will be supported by a roster of marketing partners, including Alibaba Cloud, Luzhou Laojiao, Alipay+, Amazon Web Services, Ant Bank (Macao…",
-    "We’re excited to build on that momentum by bringing the Pacers and Trail Blazers to Macao in 2027 and, together with Sands, creating more opportunities for fans to connect with our teams and players while celebrating the…"
-   ],
-   "quotes": [
-    "The response to our games in Macao over the past two seasons has underscored the tremendous passion for basketball throughout the region. We’re excited to build on that momentum by bringing the Pacers…",
-    "We are excited to represent the state of Indiana, the city of Indianapolis, and the NBA in the upcoming China Games. This is a unique opportunity for Pacers Sports & Entertainment and the Indiana Pace…",
-    "We are proud to bring Trail Blazers basketball to Macao for The NBA China Games 2027 and be part of this global preseason experience. Basketball connects communities across cultures, and opportunities…"
-   ]
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "injury",
-   "key": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-12-18-2026",
-   "url": "https://www.nba.com/pelicans/news/pelicans-vs-kings-injury-report-game-preview-12-18-2026",
-   "canonical_url": "https://pelicans.com/news/pelicans-vs-kings-injury-report-game-preview-12-18-2026",
-   "title": "Pelicans vs. Kings: Injury Report, Game Preview 12/18/2026",
-   "author": "Pelicans.com",
-   "published_utc": "2026-12-17T23:45:00Z",
-   "tags": [],
-   "summary": "The New Orleans Pelicans host the Sacramento Kings at Smoothie King Center on Friday at 7:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-   "facts": [
-    "The New Orleans Pelicans host the Sacramento Kings at Smoothie King Center on Friday at 7:00 pm CT.",
-    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-    "Get the latest Pelicans-Kings injury report, team news, tune in details, and gameday information: PELICANS VS KINGS INJURY UPDATE PELICANS INJURY REPORT Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assign…",
-    "OUT (G League two-way) Julian Reese OUT (G League two-way) Bryce McGowens QUESTIONABLE (Flu-Like Symptoms) KINGS INJURY REPORT Alex Karaban OUT (G League on assignment) Jonathan Mogbo OUT (G League two-way) Keegan Murray…",
-    "NEW ORLEANS PELICANS (8-20) Previous Game Lineup: December 16 loss vs New York Knicks Michael Porter Jr., Zion Williamson, Yves Missi, Jalen Green, Jeremiah Fears PELICANS VS KINGS HOW TO WATCH & LISTEN Where to Watch Pe…",
-    "Kings | Game Time, TV Channel, Radio & Location 📅 Game Time: Friday, Dec. 18 at 7:00 pm CT🏟️ Location: Smoothie King Center in New Orleans, LA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Pelicans TV: Gulf Coast …"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261218",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261218",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261218",
-   "title": "Game Preview: Warriors at Toronto Raptors - 12/18/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-17T22:48:41Z",
-   "tags": [],
-   "summary": "WARRIORS VISIT RAPTORS ON FRIDAY The Warriors head north to face the Toronto Raptors at Scotiabank Arena on Friday. The Dubs are just 4-10 on the road compared to 10-2 at home and enter Friday’s matchup on a two-game road losing streak.",
-   "facts": [
-    "The Dubs are just 4-10 on the road compared to 10-2 at home and enter Friday’s matchup on a two-game road losing streak.",
-    "LAST TIME OUT Brandin Podziemski scored a season-high 26 points in the Warriors’ 129-106 loss to the Indiana Pacers at Gainbridge Fieldhouse on Wednesday.",
-    "Podziemski went 7-for-11 from the field and 10-for-11 from the foul line, a bright spot in the sizeable defeat.",
-    "The Warriors trailed by as many as 29 points, and their second unit was outscored by 29, 74-45, as former Warrior Kelly Oubre Jr. led all scorers with 33 points and eight 3-pointers off the bench.",
-    "The Pacers decisively out-shot the Dubs, going 18-for-33 from deep (54.5 3PT%) compared to 10-for-40 (25.0 3PT%) for Golden State. »Full Story INJURY & ROSTER NOTES GSW: Stephen Curry (Right Elbow Inflammation/Soreness) …",
-    "Draymond Green (Left Abdominal Injury Management), Jimmy Butler III (Right ACL Repair/Surgery), Moses Moody (Left Patellar Tendon Repair/Surgery) and Kristaps Porzingis (Not With Team) are OUT.",
-    "Team Notes TOR: Scottie Barnes (Right Knee Contusion/Bone Bruise), Kawhi Leonard (Left Knee Surgery) Trayce Jackson-Davis (Left Ankle Sprain) are OUT.",
-    "Team Notes Check out the Betway Insider for NBA news, picks and opinions across the 2026-27 season."
-   ],
-   "quotes": []
   }
  ]
 }
