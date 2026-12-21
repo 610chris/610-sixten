@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1597-nike-air-force-1-valentines-day-black-patent.html",
+    cat: "KICKS",
+    title: "Nike Air Force 1 Low「Valentine's Day」が2027年1月下旬〜2月発売 —— 定番のピンクから一転、黒のパテントレザーにハートモチーフ",
+    excerpt: "ナイキは「Air Force 1 Low」のバレンタインデー向け新色「Valentine's Day」を公開した。品番JA7843-010、黒のパテントレザー仕立てにハートモチーフとレッドのヒールタブを合わせ、2027年1月下旬〜2月の発売が見込まれる。価格は未定。米Hypebeastと日本版HYPEBEAST JPが伝えた。",
+    date: "2026.12.21",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1596-max-strus-25points-pacers.html",
     cat: "NBA",
     title: "マックス・ストゥルース、ペイサーズ戦で25得点 —— クリッパーズは124-132で7連敗",
