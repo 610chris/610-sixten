@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:40:55+09:00",
+  "updated": "2026-12-21T09:05:41+09:00",
   "items": [
     {
       "id": "134",
@@ -54528,6 +54528,100 @@
       "ig_media_id": null,
       "error": null,
       "caption": "アンソニー・デイビス、ネッツ戦で23得点9リバウンド\n\n・両チーム最多の23得点\n・リバウンド9・スティール3・ブロック3\n・ウィザーズは102-105で敗戦、10勝19敗に\n\n💬 ウィザーズ、この守備的な数字をどう見る？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Wizards vs. Nets)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1586",
+      "slug": "1586-devin-booker-35points-grizzlies",
+      "category": "NBA",
+      "date": "2026-12-21",
+      "headline": "デビン・ブッカー、グリズリーズ戦で35得点",
+      "excerpt": "フェニックス・サンズのデビン・ブッカーは現地時間12月20日、敵地でのメンフィス・グリズリーズ戦に39分出場し、フィールドゴール24本中11本、フリースロー14本中12本を沈めてリバウンド9・アシスト5・スティール2を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンズは105-96でグリズリーズを下した。",
+      "points": [
+        "35得点・リバウンド9・アシスト5",
+        "FG11/24・FT12/14で得点を量産",
+        "サンズが105-96でグリズリーズを下す"
+      ],
+      "source": "ESPN ボックススコア(Suns vs. Grizzlies)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1586-devin-booker-35points-grizzlies.html",
+      "hero_path": "",
+      "subject": [
+        "Devin Booker"
+      ],
+      "question": "ブッカー35得点、今季サンズは浮上できる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DEVIN BOOKER",
+        "opponent": "vs. GRIZZLIES",
+        "points": 35,
+        "stats": [
+          "9 REB",
+          "5 AST",
+          "2 STL",
+          "11/24 FG",
+          "12/14 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1586-1.jpg",
+        "https://sixten.jp/assets/ig/1586-2.jpg",
+        "https://sixten.jp/assets/ig/1586-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-21T09:05:28+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デビン・ブッカー、グリズリーズ戦で35得点\n\n・35得点・リバウンド9・アシスト5\n・FG11/24・FT12/14で得点を量産\n・サンズが105-96でグリズリーズを下す\n\n💬 ブッカー35得点、今季サンズは浮上できる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Suns vs. Grizzlies)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1587",
+      "slug": "1587-sengun-26points-raptors",
+      "category": "NBA",
+      "date": "2026-12-21",
+      "headline": "アルペラン・シェングン、ラプターズ戦で26得点",
+      "excerpt": "ヒューストン・ロケッツのアルペラン・シェングンは現地時間12月20日、本拠地でのトロント・ラプターズ戦に36分出場し、フィールドゴール14本中8本、フリースロー10本中8本を沈めてリバウンド10・アシスト7・スティール2・ブロック1を記録し、26得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ロケッツは106-108でラプターズに惜敗した。",
+      "points": [
+        "26得点・リバウンド10・アシスト7",
+        "FG8/14・3PT2/2と効率的に得点",
+        "ロケッツは106-108でラプターズに惜敗"
+      ],
+      "source": "ESPN ボックススコア(Rockets vs. Raptors)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1587-sengun-26points-raptors.html",
+      "hero_path": "",
+      "subject": [
+        "Alperen Sengun"
+      ],
+      "question": "シェングンの26得点10リバウンド、評価する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "ALPEREN SENGUN",
+        "opponent": "vs. RAPTORS",
+        "points": 26,
+        "stats": [
+          "10 REB",
+          "7 AST",
+          "2 STL",
+          "8/14 FG",
+          "2/2 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1587-1.jpg",
+        "https://sixten.jp/assets/ig/1587-2.jpg",
+        "https://sixten.jp/assets/ig/1587-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-21T09:05:33+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "アルペラン・シェングン、ラプターズ戦で26得点\n\n・26得点・リバウンド10・アシスト7\n・FG8/14・3PT2/2と効率的に得点\n・ロケッツは106-108でラプターズに惜敗\n\n💬 シェングンの26得点10リバウンド、評価する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Rockets vs. Raptors)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
