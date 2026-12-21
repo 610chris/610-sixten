@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:58:05+09:00",
+  "updated": "2026-12-21T13:06:35+09:00",
   "items": [
     {
       "id": "134",
@@ -54880,6 +54880,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ヴァンブリート、トレント擁護「契約に手を付けたら歯止めが効かない」\n\n・トレントの契約は4年6400万ドル→1年1520万ドルに減額\n・ヴァンブリート『割を食うのはゲイリーの方』とNBA裁定を批判\n・トレントは処分後初出場で23分26得点、来季オフに再びFAへ\n\n💬 この契約減額、妥当だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'」\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1594",
+      "slug": "1594-jayson-tatum-35points-pistons",
+      "category": "NBA",
+      "date": "2026-12-21",
+      "headline": "テイタムがピストンズ戦で35得点",
+      "excerpt": "ボストン・セルティックスのジェイソン・テイタムは現地時間12月20日、本拠地でのデトロイト・ピストンズ戦に36分出場し、フィールドゴール26本中11本・3ポイント10本中4本・フリースロー11本中9本を沈めてリバウンド9・アシスト4を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは118-115でピストンズを下した。",
+      "points": [
+        "セルティックスが118-115で勝利",
+        "テイタムは35得点、ジョージも30得点",
+        "ピストンズは第4Qに迫るも届かず"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1594-jayson-tatum-35points-pistons.html",
+      "hero_path": "",
+      "subject": [
+        "Jayson Tatum"
+      ],
+      "question": "テイタムとジョージ、今季好調なのはどっち？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAYSON TATUM",
+        "opponent": "vs. PISTONS",
+        "points": 35,
+        "stats": [
+          "9 REB",
+          "4 AST",
+          "4/10 3PT",
+          "9/11 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1594-1.jpg",
+        "https://sixten.jp/assets/ig/1594-2.jpg",
+        "https://sixten.jp/assets/ig/1594-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-21T13:06:24+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "テイタムがピストンズ戦で35得点\n\n・セルティックスが118-115で勝利\n・テイタムは35得点、ジョージも30得点\n・ピストンズは第4Qに迫るも届かず\n\n💬 テイタムとジョージ、今季好調なのはどっち？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1595",
+      "slug": "1595-stephen-curry-31points-bucks",
+      "category": "NBA",
+      "date": "2026-12-21",
+      "headline": "カリーがバックス戦で31得点",
+      "excerpt": "ゴールデンステート・ウォリアーズのステフィン・カリーは現地時間12月20日、敵地でのミルウォーキー・バックス戦に31分出場し、フィールドゴール16本中9本・3ポイント11本中6本・フリースロー9本中7本を沈めてアシスト6を記録し、31得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ウォリアーズは116-101でバックスを下した。",
+      "points": [
+        "ウォリアーズが116-101で勝利",
+        "カリーは31得点、レンデボーグも26得点",
+        "バックスはトレントの26得点届かず"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1595-stephen-curry-31points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Stephen Curry"
+      ],
+      "question": "カリーとレンデボーグ、今季のウォリアーズを支えてるのはどっち？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "STEPHEN CURRY",
+        "opponent": "vs. BUCKS",
+        "points": 31,
+        "stats": [
+          "6 AST",
+          "2 REB",
+          "9/16 FG",
+          "6/11 3PT",
+          "7/9 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1595-1.jpg",
+        "https://sixten.jp/assets/ig/1595-2.jpg",
+        "https://sixten.jp/assets/ig/1595-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-21T13:06:31+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "カリーがバックス戦で31得点\n\n・ウォリアーズが116-101で勝利\n・カリーは31得点、レンデボーグも26得点\n・バックスはトレントの26得点届かず\n\n💬 カリーとレンデボーグ、今季のウォリアーズを支えてるのはどっち？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
