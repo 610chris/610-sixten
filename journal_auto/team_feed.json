@@ -1,8 +1,321 @@
 {
- "updated_utc": "2026-12-21 09:35 UTC",
+ "updated_utc": "2026-12-21 19:24 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/roundball-roundup-keys-to-the-possession-battle",
+   "url": "https://www.nba.com/jazz/news/roundball-roundup-keys-to-the-possession-battle",
+   "canonical_url": "https://utahjazz.com/news/roundball-roundup-keys-to-the-possession-battle",
+   "title": "Roundball Roundup: Keys to the Possession Battle",
+   "author": "JP Chunga",
+   "published_utc": "2026-12-21T18:56:05Z",
+   "tags": [
+    "podcast",
+    "Roundball Roundup",
+    "Utah Jazz Podcast Network"
+   ],
+   "summary": "UtahJazz.com’s JP Chunga and Eric Spyropoulos discussed Ace Bailey and Keyonte George setting the tone, the always evolving possession battle, and the team’s defensive rating over the last 10 games.",
+   "facts": [
+    "UtahJazz.com’s JP Chunga and Eric Spyropoulos discussed Ace Bailey and Keyonte George setting the tone, the always evolving possession battle, and the team’s defensive rating over the last 10 games."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "injury",
+   "key": "https://www.nba.com/pelicans/news/pelicans-vs-grizzlies-injury-report-game-preview-12-21-2026",
+   "url": "https://www.nba.com/pelicans/news/pelicans-vs-grizzlies-injury-report-game-preview-12-21-2026",
+   "canonical_url": "https://pelicans.com/news/pelicans-vs-grizzlies-injury-report-game-preview-12-21-2026",
+   "title": "Pelicans vs. Grizzlies: Injury Report, Game Preview 12/21/2026",
+   "author": "Pelicans.com",
+   "published_utc": "2026-12-21T18:15:01Z",
+   "tags": [],
+   "summary": "The New Orleans Pelicans host the Memphis Grizzlies at Smoothie King Center on Monday at 7:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+   "facts": [
+    "The New Orleans Pelicans host the Memphis Grizzlies at Smoothie King Center on Monday at 7:00 pm CT.",
+    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+    "Get the latest Pelicans-Grizzlies injury report, team news, tune in details, and gameday information: PELICANS VS GRIZZLIES INJURY UPDATE PELICANS INJURY REPORT Michael Porter Jr.",
+    "QUESTIONABLE (illness) Trendon Watford QUESTIONABLE (right ankle sprain) Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assignment) Bennedict Mathurin OUT (left plantar fasciitis) Karlo Matkovic OUT (left A…",
+    "OUT (G League two-way) Julian Reese OUT (G League two-way) GRIZZLIES INJURY REPORT TBA PELICANS VS GRIZZLIES: HEAD-TO-HEAD STATS 2026-2027 NBA Season Opponent Matchup Stats PELICANS VS GRIZZLIES STARTING LINEUPS MEMPHIS …",
+    "Phoenix Suns Jaylen Wells, Kris Murray, Zach Edey, Cedric Coward, Cam Spencer NEW ORLEANS PELICANS (8-22) Previous Game Lineup: December 20 loss vs.",
+    "Grizzlies | Game Time, TV Channel, Radio & Location 📅 Game Time: Monday, Dec. 21 at 7:00 pm CT🏟️ Location: Smoothie King Center in New Orleans, LA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Pelicans TV: Gulf Co…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-sacramento-kings-game-preview-injury-report-20261221",
+   "url": "https://www.nba.com/magic/news/orlando-magic-sacramento-kings-game-preview-injury-report-20261221",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-sacramento-kings-game-preview-injury-report-20261221",
+   "title": "Orlando Magic vs. Sacramento Kings: Game Preview",
+   "author": "Dan Savage",
+   "published_utc": "2026-12-21T17:52:48Z",
+   "tags": [
+    "Game Day",
+    "Game Preview",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "ORLANDO – The Orlando Magic’s resilience has been tested early in their 2026-27 campaign.",
+   "facts": [
+    "ORLANDO – The Orlando Magic’s resilience has been tested early in their 2026-27 campaign.",
+    "They’ve had to play 25 games without star forward Paolo Banchero and the last four without their other cornerstone, Franz Wagner.",
+    "The Magic (14-13) will have to battle through that adversity when they host the Sacramento Kings (4-23) on Monday at 7 p.m.",
+    "The Kings have the second-worst defensive rating (117.9) in the NBA and are allowing the fourth-most points (118.1) per game.",
+    "Rookie Darius Acuff Jr. is currently leading all first-year players in scoring and assists, tallying 24.7 points and 7.2 dimes per game.",
+    "The three-time All-Star is pouring in 14.3 points per outing, and his 13.1 rebounds per contest are the second most in the league.",
+    "He’s putting up 20.1 points per tilt, while shooting 41.3 percent from 3-point range.",
+    "IN AND OUT: Banchero (right high ankle sprain), Bitadze (left ruptured pectoral tendon), Jonathan Isaac (left knee injury management), Izaiyah Nelson (left ankle injury recovery), Noah Penda (right partially torn hamstri…"
+   ],
+   "quotes": [
+    "We want to make sure with whoever is going out there that we’re ready to play and we do as good of a job as we can,",
+    "It always sucks when guys are injured, but for us, we want to make sure we’re prepared and we do a good job of playing to our identity. (Players) doing a good job of whatever role they have. However y…",
+    "We did a really good job (last time we played them) in the paint on both ends, but especially the offensive end in that game,",
+    "We want to do a great job of getting the ball up the floor and really looking to attack."
+   ]
+  },
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-play-clippers-on-the-road-2",
+   "url": "https://www.nba.com/nuggets/news/nuggets-play-clippers-on-the-road-2",
+   "canonical_url": "https://nuggets.com/news/nuggets-play-clippers-on-the-road-2",
+   "title": "Nuggets play Clippers on the road",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-21T17:30:46Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets face the LA Clippers in the first stop of a three-game road trip.",
+   "facts": [
+    "INJURY REPORT Denver: Trevon Brazile — OUT (Right Thumb Sprain) DaRon Holmes II — OUT (G League Assignment) Bryce Hopkins — OUT (G League Assignment) Cam Whitmore — OUT (G League Two-Way Assignment) The Nuggets take on t…",
+    "This will be Rui Hachimura, Kris Dunn, and Derrick Jones Jr.'s first game versus the Clippers since the big trade.",
+    "It will also likely be Aaron Gordon's debut as a Clipper; he missed LA's game against the Indiana Pacers with \"return to conditioning.\" The Clippers have not had a good start to the season, going just 5-22 in their first…",
+    "They're currently the second-worst team in the Western Conference, ahead of only the Sacramento Kings (4-23).",
+    "Denver, meanwhile, is 14-12 this season, eighth-best in the West.",
+    "They're coming off a 114-106 home loss to the Los Angeles Lakers.",
+    "Jamal Murray has continued to be a bright spot for the Nuggets this season, averaging career highs in points (26.0), field goal percentage (43.6 percent), two-point percentage (54.5 percent), and three-point percentage (…",
+    "TUNE-IN: Thursday, December 17, 7:00 p.m."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "LAC 公式（nba.com）",
+   "team": "LAC",
+   "team_ja": "クリッパーズ",
+   "team_id": 1610612746,
+   "kind": "feature",
+   "key": "https://www.nba.com/clippers/news/clippers-vs-nuggets-preview-2026-12-21",
+   "url": "https://www.nba.com/clippers/news/clippers-vs-nuggets-preview-2026-12-21",
+   "canonical_url": "https://clippers.com/news/clippers-vs-nuggets-preview-2026-12-21",
+   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Nuggets",
+   "author": "LAClippers",
+   "published_utc": "2026-12-21T17:30:00Z",
+   "tags": [
+    "2026-27 Season",
+    "Aaron Gordon",
+    "Broadcast Information",
+    "Brook Lopez",
+    "Clippers Basketball",
+    "Darius Garland",
+    "Denver Nuggets",
+    "Five Things to Know"
+   ],
+   "summary": "The LA Clippers host the Denver Nuggets on Monday, December 21, with a new storyline developing after the teams completed a 5-player trade last week. Los Angeles also enters the matchup with a 10-game home scoring streak and several notable performances to watch.",
+   "facts": [
+    "The LA Clippers host the Denver Nuggets on Monday, December 21, with a new storyline developing after the teams completed a 5-player trade last week.",
+    "Los Angeles also enters the matchup with a 10-game home scoring streak and several notable performances to watch.",
+    "FIVE THINGS TO KNOW 1.",
+    "Clippers Edged Nuggets in Their Last Meeting The Clippers defeated the Nuggets, 115-114, on February 19, 2026.",
+    "The 1-point result set the stage for another closely contested matchup between the teams. 2.",
+    "Aaron Gordon and Zeke Nnaji Face Their Former Team The Clippers and Nuggets completed a trade last week that sent Aaron Gordon and Zeke Nnaji to Los Angeles in exchange for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
+    "It was the 11th trade between the franchises and the first to directly involve at least 5 players. 3.",
+    "Clippers’ Home Scoring Streak Reaches 10 Games The Clippers have scored at least 100 points in each of its last 10 home games."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/behind-the-numbers-grizzlies-at-pelicans-12-21-2026",
+   "url": "https://www.nba.com/pelicans/news/behind-the-numbers-grizzlies-at-pelicans-12-21-2026",
+   "canonical_url": "https://pelicans.com/news/behind-the-numbers-grizzlies-at-pelicans-12-21-2026",
+   "title": "Behind the Numbers: Grizzlies at Pelicans (12/21/2026)",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2026-12-21T16:44:36Z",
+   "tags": [],
+   "summary": "A look at three key numbers related to Monday’s game in the Smoothie King Center between Memphis and New Orleans (7 p.m. Central, GCSEN on TV; WWL on radio):",
+   "facts": [
+    "A look at three key numbers related to Monday’s game in the Smoothie King Center between Memphis and New Orleans (7 p.m.",
+    "Central, GCSEN on TV; WWL on radio): 135, 111: New Orleans points scored in two previous head-to-head meetings with Southwest Division counterpart Memphis in November, with the difference in offensive production leading …",
+    "On Nov. 2 in FedEx Forum, New Orleans’ 135-134 overtime victory was highlighted by the visitors draining 14 three-pointers (in 37 attempts), the fourth-most made triples in any game by the Pelicans this season.",
+    "Eleven days later on its home floor, New Orleans faltered from beyond the arc, sinking just seven of its 31 three-point attempts (22.6 percent, the squad’s lowest single-game percentage from long distance in 2026-27).",
+    "With shots not falling, Memphis pulled away in the second half for a 142-111 win.",
+    "The 142-point eruption by the Grizzlies against the Pelicans represents the most points Memphis has scored in any game this season, but the 134-point outing is the only time it has tallied over 120 points and still lost …",
+    "Memphis, including his season high of 30 points in the Nov. 13 game.",
+    "Bey leads the Pelicans when facing the Grizzlies in scoring average (Zion Williamson is next at 23.5), highlighted by Bey’s excellent shooting splits of 50/47/80."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "DET 公式（nba.com）",
+   "team": "DET",
+   "team_ja": "ピストンズ",
+   "team_id": 1610612765,
+   "kind": "feature",
+   "key": "https://www.nba.com/pistons/news/late-tatum-3s-finish-off-a-short-handed-pistons-team-in-boston",
+   "url": "https://www.nba.com/pistons/news/late-tatum-3s-finish-off-a-short-handed-pistons-team-in-boston",
+   "canonical_url": "https://pistons.com/news/late-tatum-3s-finish-off-a-short-handed-pistons-team-in-boston",
+   "title": "Late Tatum 3s finish off a short-handed Pistons team in Boston",
+   "author": "Pistons.com",
+   "published_utc": "2026-12-21T15:28:10Z",
+   "tags": [
+    "game reacp"
+   ],
+   "summary": "BOSTON – The Pistons came into TD Garden without Cade Cunningham and Jalen Duren. For 47 minutes they played like a team that didn't care. In the end, Jayson Tatum made the difference.",
+   "facts": [
+    "For 47 minutes they played like a team that didn't care.",
+    "Tatum scored 14 of his 35 points in the fourth quarter.",
+    "His pull-up 3-pointer with 13.3 seconds left was the last big shot of a game with 16 lead changes and 13 ties, and Boston beat Detroit 118-115 Sunday night in front of a sellout crowd.",
+    "The loss drops the Pistons to 16-12 while Boston improved to 21-8.",
+    "Kevin Huerter hit a 23-foot 3 to tie it 110-110 with 1:44 to play, then stole a Derrick White pass on the next trip.",
+    "Ausar Thompson missed both free throws, and Tatum answered with a 25-foot pull-up for a 113-110 lead.",
+    "Huerter then picked Tatum's pocket and finished a layup in transition to make it 113-112 with 30 seconds left.",
+    "Tatum walked into another 26-footer on the next possession, and Detroit never got level again."
+   ],
+   "quotes": [
+    "We had opportunities and put ourselves in position in that 4th quarter,",
+    "We turned it over a few times in critical moments. But again, our effort was tremendous.",
+    "I used to watch Celtics games all the time, and now, fast forward a couple years, I'm here playing in TD Garden ... you can't script it,",
+    "I was super excited to get back,"
+   ]
+  },
+  {
+   "source": "DET 公式（nba.com）",
+   "team": "DET",
+   "team_ja": "ピストンズ",
+   "team_id": 1610612765,
+   "kind": "feature",
+   "key": "https://www.nba.com/pistons/news/tom-and-holly-gores-mark-20-years-of-holiday-giving-with-more-than-185000-gifts",
+   "url": "https://www.nba.com/pistons/news/tom-and-holly-gores-mark-20-years-of-holiday-giving-with-more-than-185000-gifts",
+   "canonical_url": "https://pistons.com/news/tom-and-holly-gores-mark-20-years-of-holiday-giving-with-more-than-185000-gifts",
+   "title": "Tom and Holly Gores mark 20 years of holiday giving with more than 185,000 gifts",
+   "author": "Grace Reyes",
+   "published_utc": "2026-12-21T15:25:31Z",
+   "tags": [
+    "community",
+    "community relations",
+    "Tom Gores"
+   ],
+   "summary": "FLINT — Alexandria Dumas breathed a little easier this holiday season knowing her children would have presents to open.",
+   "facts": [
+    "The effort expanded in 2009 through a partnership with Toys for Tots, and Gores revealed his identity as Secret Santa in 2013.",
+    "The initiative has provided more than 185,000 gifts to families over the past two decades.",
+    "Dumas’ son, Ryker, was among 140 children served by the center who received gifts from their wish lists this year.",
+    "For 20 years, Holly and I have been fortunate to share these moments with families in the communities where we grew up.",
+    "The holiday effort also extended to the Downriver community, where the couple partnered with The Salvation Army to provide toys, clothing and food to a record 800 families.",
+    "Their $50,000 donation marked the fifth consecutive year of support for the program."
+   ],
+   "quotes": [
+    "This is just a blessing; we’ve been looking forward to being a part of something and helping out my son as a family,",
+    "I get emotional, but this is just amazing and it’s a breath of fresh air that we don’t have to worry about the holiday season.",
+    "There’s nothing better than seeing kids light up with joy during the holidays,",
+    "Every child deserves to experience that special feeling. For 20 years, Holly and I have been fortunate to share these moments with families in the communities where we grew up. We’re grateful to Toys …"
+   ]
+  },
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "injury",
+   "key": "https://www.nba.com/mavs/news/dereck-lively-ii-injury-update-2",
+   "url": "https://www.nba.com/mavs/news/dereck-lively-ii-injury-update-2",
+   "canonical_url": "https://mavs.com/mavs/news/dereck-lively-ii-injury-update-2",
+   "title": "Dereck Lively II Injury Update",
+   "author": "Dallas Mavericks",
+   "published_utc": "2026-12-21T14:50:00Z",
+   "tags": [
+    "dallas mavericks",
+    "Dereck Lively II"
+   ],
+   "summary": "DALLAS (Dec. 21, 2026) – Mavericks center Dereck Lively II continues to progress and has been cleared for full-contact practices and scrimmages. Lively will continue to advance through his return-to-play protocol and further updates will be provided as appropriate.",
+   "facts": [
+    "DALLAS (Dec. 21, 2026) – Mavericks center Dereck Lively II continues to progress and has been cleared for full-contact practices and scrimmages.",
+    "Lively will continue to advance through his return-to-play protocol and further updates will be provided as appropriate."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "CLE 公式（nba.com）",
+   "team": "CLE",
+   "team_ja": "キャバリアーズ",
+   "team_id": 1610612739,
+   "kind": "feature",
+   "key": "https://www.nba.com/cavaliers/news/preview-nykcle-261221",
+   "url": "https://www.nba.com/cavaliers/news/preview-nykcle-261221",
+   "canonical_url": "https://cavs.com/news/preview-nykcle-261221",
+   "title": "Cavs vs Knicks | Rocket Game Preview",
+   "author": "Cavaliers",
+   "published_utc": "2026-12-21T13:21:46Z",
+   "tags": [
+    "2026-27 Season"
+   ],
+   "summary": "The Cavs wrap-up this back-to-back to start the week tonight against the New York Knicks. This is the fourth and final meeting between the two this season, with the Knicks leading the season series 2-1.",
+   "facts": [
+    "This is the fourth and final meeting between the two this season, with the Knicks leading the season series 2-1.",
+    "GAME INFORMATION LAST TIME OUT The Cavs staged a comeback last night against the Jazz and got right back in the win column, taking the 119-115 win.",
+    "Donovan Mitchell led the way with 28 while Craig Porter Jr. (6 PTS, 7 REB, 8 AST), Peyton Watson (16 PTS, 7-10 FG), and Thomas Bryant. (12 PTS, 4-5 3PT) all provided a spark off the bench.",
+    "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -TBD - Back-to-Back Knicks: -Jalen Brunson - Wrist - OUT -Landry Shamet - Calf - OUT -Mohamed Diawara - Calf - OUT -Miles McBride - Groin - OUT -Jordan Clarkson…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "injury",
+   "key": "https://www.nba.com/sixers/news/sixers-at-hornets-game-preview-injury-report-and-how-to-watch-12-21-2026",
+   "url": "https://www.nba.com/sixers/news/sixers-at-hornets-game-preview-injury-report-and-how-to-watch-12-21-2026",
+   "canonical_url": "https://sixers.com/news/sixers-at-hornets-game-preview-injury-report-and-how-to-watch-12-21-2026",
+   "title": "Sixers at Hornets: Game Preview, Injury Report and How to Watch 12/21/2026",
+   "author": "Matt Murphy",
+   "published_utc": "2026-12-21T13:13:39Z",
+   "tags": [],
+   "summary": "The Philadelphia 76ers (19-9) return to action Monday on the road against the Charlotte Hornets (9-18), who recently had a four-game winning streak snapped. Tipoff is scheduled for 7 p.m. ET in Charlotte.",
+   "facts": [
+    "The Philadelphia 76ers (19-9) return to action Monday on the road against the Charlotte Hornets (9-18), who recently had a four-game winning streak snapped.",
+    "Tipoff is scheduled for 7 p.m.",
+    "Philadelphia won the first meeting between the teams, 109-104, on Oct. 31 in Charlotte.",
+    "Behind a season-high 38 points from Tyrese Maxey, the Sixers improved to 6-1 despite playing without Joel Embiid, LeBron James and Dominick Barlow on the second night of a back-to-back and trailing 83-77 entering the fou…",
+    "Maxey scored 15 of his 38 points in the final frame.",
+    "The Sixers most recently defeated the Dallas Mavericks 111-108 on Thursday in Philadelphia.",
+    "Maxey led all scorers with 31 points, including five 3-pointers.",
+    "Embiid finished with 30 points, while James added 21 points, seven rebounds and six assists."
+   ],
+   "quotes": []
+  },
   {
    "source": "IND 公式（nba.com）",
    "team": "IND",
@@ -399,7 +712,12 @@
    "title": "As Flagg evolves, he acknowledges that 'you won't learn without failure'",
    "author": "Eddie Sefko",
    "published_utc": "2026-12-20T20:00:00Z",
-   "tags": [],
+   "tags": [
+    "Cooper Flagg",
+    "dallas mavericks",
+    "nba",
+    "Sergio De Larrea"
+   ],
    "summary": "As he celebrates his 20th birthday on Monday, isn’t it crazy that Cooper Flagg is the one giving out the gifts, not receiving them.",
    "facts": [
     "As he celebrates his 20th birthday on Monday, isn’t it crazy that Cooper Flagg is the one giving out the gifts, not receiving them.",
@@ -607,7 +925,9 @@
    "published_utc": "2026-12-20T04:45:29Z",
    "tags": [
     "dallas mavericks",
-    "nba"
+    "Morez Johnson Jr.",
+    "nba",
+    "Sergio De Larrea"
    ],
    "summary": "With Saturday’s game against the Chicago Bulls, Dusty May reached the one-third mark of the 82-game NBA season. And 27 games into his first season leading the Dallas Mavericks, May is just as enthusiastic as he was about coaching the Michigan Wolverines that he led to the NCAA national championship last spring.",
    "facts": [
@@ -639,7 +959,11 @@
    "title": "Flagg's final game as a teenager is one to remember as Mavs smash Bulls",
    "author": "Eddie Sefko",
    "published_utc": "2026-12-20T03:25:19Z",
-   "tags": [],
+   "tags": [
+    "Cooper Flagg",
+    "dallas mavericks",
+    "nba"
+   ],
    "summary": "The next time Cooper Flagg steps on the court for an NBA game, his teenage years will be behind him.",
    "facts": [
     "Can it really get much better in his 20s?",
@@ -1478,7 +1802,8 @@
    "published_utc": "2026-12-18T23:11:56Z",
    "tags": [
     "Cooper Flagg",
-    "dallas mavericks"
+    "dallas mavericks",
+    "nba"
    ],
    "summary": "After he put in 38 minutes of work to help beat the Mavericks 111-108 on Thursday in Philadelphia, LeBron James was asked what he was going to do with three off days upcoming.",
    "facts": [
@@ -1493,7 +1818,7 @@
    ],
    "quotes": [
     "I’m going to rest, for sure,",
-    "I don’t know what these young boys are going to do. But I’m going to rest. How many minutes did I play? 38? Oh yeah, Definitely. I’m going to rest.",
+    "I don’t know what these young boys are going to do. But I’m going to rest. How many minutes did I play? 38? Oh yeah, definitely. I’m going to rest.",
     "Yeah, I’m a big fan of his. I love everything about him. And any of the young guys coming along that continue to keep the game going in the right direction. Coop is one of those guys and it’s great to…",
     "These are becoming incredibly normal for him to do this,"
    ]
@@ -1530,336 +1855,6 @@
     "Keaton Wagler Continues Historic Production Off the Bench Through the first 25 games of his career, Keaton Wagler has recorded 278 points and 63 assists off the bench.",
     "He is 1 of 6 players over the last 40 seasons to record at least 250 points and 50 assists as a reserve through the first 25 games of his career. 3.",
     "Clippers Continue to Shoot Well From the Free-Throw Line Los Angeles is shooting 81.1% from the free-throw line in road games this season, the third-best mark in the NBA."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHI 公式（nba.com）",
-   "team": "CHI",
-   "team_ja": "ブルズ",
-   "team_id": 1610612741,
-   "kind": "quotes",
-   "key": "https://www.nba.com/bulls/news/ask-sam-mailbag-how-does-the-bulls-bench-depth-set-the-team-apart",
-   "url": "https://www.nba.com/bulls/news/ask-sam-mailbag-how-does-the-bulls-bench-depth-set-the-team-apart",
-   "canonical_url": "https://bulls.com/news/ask-sam-mailbag-how-does-the-bulls-bench-depth-set-the-team-apart",
-   "title": "Ask Sam Mailbag: How does the Bulls bench depth set the team apart?",
-   "author": "Sam Smith",
-   "published_utc": "2026-12-18T19:11:31Z",
-   "tags": [
-    "Ask Sam mailbag",
-    "Sam Smith"
-   ],
-   "summary": "Harry Selent: What I like about these Bulls is that theres no one star that everyone else looks to to carry the whole team. Everyone pitches in and plays their part. Look at the Jazz game 8 players scoring 9 points and above and no one over 20 points - thats a lot of depth? Any other teams like this?",
-   "facts": [
-    "Look at the Jazz game 8 players scoring 9 points and above and no one over 20 points - thats a lot of depth?",
-    "Sam: Tiago Splitter actually was on one of the best ever, the 2014 Spurs who won a title without a 20-point scorer.",
-    "The best teams recently that had depth and varied scoring were those Spurs and the 2008 champion Celtics.",
-    "Also like my favorite team growing up, the Knicks of the 1960s who grew into champions with five guys who could pass and shoot and move the ball.",
-    "Walt Frazier usually averaged about 20 points, but just barely.",
-    "There was the late 1980s champion Detroit Pistons who were the Bulls nemesis.",
-    "They didn’t have a 20-point scorer, though Isiah Thomas could have been; thirty if he wanted.",
-    "And going forward once players coming off the bench show a higher level of excellence they earn larger contracts, and then you can’t pay that many good players."
-   ],
-   "quotes": [
-    "two years away from being two years away"
-   ]
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "feature",
-   "key": "https://www.nba.com/celtics/news/gamepreview-20261218-utabos",
-   "url": "https://www.nba.com/celtics/news/gamepreview-20261218-utabos",
-   "canonical_url": "https://celtics.com/news/gamepreview-20261218-utabos",
-   "title": "12/18 Game Preview: Jazz at Celtics",
-   "author": "Vidhyut Gurrala",
-   "published_utc": "2026-12-18T18:30:42Z",
-   "tags": [
-    "Game Preview",
-    "Pregame",
-    "Regular Season"
-   ],
-   "summary": "Momentum will favor the Boston Celtics when they face the visiting Utah Jazz on Friday night.",
-   "facts": [
-    "Utah, meanwhile, has lost three in a row and is coming off Wednesday's 131-96 loss to Chicago.",
-    "Peterson, the second pick in the 2026 NBA Draft, sustained a right adductor injury during Monday's loss to Minnesota, and the team said he will be re-evaluated in just over a week.",
-    "Peterson started in Utah's first 27 games and is averaging 15.6 points, 4.0 rebounds and 3.9 assists in 30.6 minutes per game.",
-    "Boston had to overcome plenty of adversity in its latest win, a 119-114 victory over Washington on Wednesday.",
-    "The hometown fans expressed their displeasure after the Celtics squandered a 12-point lead and fell behind in the final minute, but Jayson Tatum tossed in a game-high 36 points, including a 3-pointer that gave Boston a 1…",
-    "Tatum is averaging a team-high 27.1 points per game."
-   ],
-   "quotes": [
-    "The great news about the NBA is the games keep coming,",
-    "We have another opportunity (Friday) to put our best foot forward. ",
-    "There was about an eight-possession stretch where we deserved to get booed,",
-    "So I think that has to make you better -- by saying 'Hey, you're right. We gotta be better.' To me, that's constructive criticism, and I thought that's how we took it. "
-   ]
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "roster",
-   "key": "https://www.nba.com/jazz/news/roundball-roundup-early-season-impressions-clips-nuggets-trade-eastern-conference-with-lauren-green",
-   "url": "https://www.nba.com/jazz/news/roundball-roundup-early-season-impressions-clips-nuggets-trade-eastern-conference-with-lauren-green",
-   "canonical_url": "https://utahjazz.com/news/roundball-roundup-early-season-impressions-clips-nuggets-trade-eastern-conference-with-lauren-green",
-   "title": "Roundball Roundup: Early Season Impressions, Clips-Nuggets Trade, Eastern Conference with Lauren Green",
-   "author": "JP Chunga",
-   "published_utc": "2026-12-18T18:22:48Z",
-   "tags": [
-    "podcast",
-    "Roundball Roundup",
-    "Utah Jazz Podcast Network"
-   ],
-   "summary": "UtahJazz.com’s JP Chunga and Eric Spyropoulos caught up with Lauren Green (Jazz TV Sideline Reporter) to discuss their early impressions roughly 33% through the season, players returning from injury, Ace Bailey, Keyonte George, the Aaron Gordon trade, and Eastern Conference opponents.",
-   "facts": [
-    "UtahJazz.com’s JP Chunga and Eric Spyropoulos caught up with Lauren Green (Jazz TV Sideline Reporter) to discuss their early impressions roughly 33% through the season, players returning from injury, Ace Bailey, Keyonte …"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "feature",
-   "key": "https://www.nba.com/pelicans/news/pelicans-shootaround-update-new-orleans-first-unit-trying-to-build-on-positive-start",
-   "url": "https://www.nba.com/pelicans/news/pelicans-shootaround-update-new-orleans-first-unit-trying-to-build-on-positive-start",
-   "canonical_url": "https://pelicans.com/news/pelicans-shootaround-update-new-orleans-first-unit-trying-to-build-on-positive-start",
-   "title": "Pelicans shootaround update: New Orleans first unit trying to build on positive start",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-12-18T18:11:34Z",
-   "tags": [],
-   "summary": "It’s still extremely early, but the returns through three games on New Orleans’ brand-new starting combination – featuring recent trade additions Michael Porter Jr. and Jalen Green, plus Jeremiah Fears, Zion Williamson and Yves Missi – are encouraging. The lineup boasts a net rating of plus-6.3 points per 100 possessions, albeit in only 40 total minutes. Its best stretch occurred during Wednesday’…",
-   "facts": [
-    "It’s still extremely early, but the returns through three games on New Orleans’ brand-new starting combination – featuring recent trade additions Michael Porter Jr. and Jalen Green, plus Jeremiah Fears, Zion Williamson a…",
-    "The lineup boasts a net rating of plus-6.3 points per 100 possessions, albeit in only 40 total minutes.",
-    "New York, when it quickly erased a halftime deficit with a surge that led to a 44-31 edge in the period.",
-    "The quintet debuted Sunday at Sacramento, a 122-110 victory, and will tip off Friday at 7 p.m. (GCSEN on TV; WWL on radio) against the same squad.",
-    "New Orleans will try to become the first NBA team this season to register a 4-0 sweep over an opponent, having already beaten the Kings three times.",
-    "Porter’s first game in a Pelicans uniform at Golden 1 Center five nights ago consisted of 28 points, the most ever by a player in his New Orleans debut.",
-    "Williamson added 23 points on 11/19 shooting.",
-    "The Pelicans have outscored the Kings by 42 points in Herb Jones’ minutes."
-   ],
-   "quotes": [
-    "I see the glimpses in the (first three quarters),",
-    "Obviously late in the game we’ve been struggling a little bit. But I think once we put it all together and play a really good 48 minutes of basketball, I think it’s going to be tough for teams to beat…",
-    "Just trying to figure out their position on the floor, where they like the ball,",
-    "The more you build that relationship with them, the easier it is to talk basketball with them."
-   ]
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-brooklyn-nets-game-preview-injury-report-20261218",
-   "url": "https://www.nba.com/magic/news/orlando-magic-brooklyn-nets-game-preview-injury-report-20261218",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-brooklyn-nets-game-preview-injury-report-20261218",
-   "title": "Orlando Magic at Brooklyn Nets: Game Preview",
-   "author": "Dan Savage",
-   "published_utc": "2026-12-18T18:03:37Z",
-   "tags": [
-    "Game Day",
-    "Game Preview",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "No team in the Eastern Conference has been better on the road this season than the Orlando Magic.",
-   "facts": [
-    "Their 11 triumphs and .733 winning percentage away from home are both tops in the East, and only the San Antonio Spurs have more road victories than Orlando.",
-    "The Magic (13-12) will look to add to that total and attempt to notch their sixth straight road win when they square off with the Brooklyn Nets (9-17) on Friday at 7:30 p.m.",
-    "While both of those elements have been their calling cards during their recent 11-5 stretch, they failed to live up to their standard in those areas against the Cavs.",
-    "Orlando is 6-1 this season when holding its opponent to 35 or fewer points in the paint.",
-    "Brooklyn has eclipsed that mark just 19 times this season, tied for the second fewest in the association (per Sportradar).",
-    "Last week, Brooklyn acquired Trey Murphy III and Jordan Poole from the New Orleans Pelicans in exchange for Michael Porter Jr., Terance Mann and draft picks.",
-    "Still, the Nets' offensive formula remains the same: take and make a lot of 3-pointers.",
-    "Brooklyn is averaging 15.1 made triples per outing, the fifth-highest total in the NBA."
-   ],
-   "quotes": [
-    "We’re focused on the things that win,",
-    "It starts with our preparation in the morning. Game plan discipline, tonight, will be very important with the type of players they’ve got and the personnel they’ve got. Really just want to be engaged …",
-    "In the NBA, everything has to be short-lived in your mind, (whether) that’s losses or wins,",
-    "We just have to continue to move on. We had a tough loss, but it’s another opportunity tonight."
-   ]
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-create-holiday-memories-for-underserved-children-with-star-tree-holiday-party-and-gift-delivery-at-kia-center-20261218",
-   "url": "https://www.nba.com/magic/news/orlando-magic-create-holiday-memories-for-underserved-children-with-star-tree-holiday-party-and-gift-delivery-at-kia-center-20261218",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-create-holiday-memories-for-underserved-children-with-star-tree-holiday-party-and-gift-delivery-at-kia-center-20261218",
-   "title": "Orlando Magic Create Holiday Memories for Underserved Children with Star Tree Holiday Party and Gift Delivery at Kia Center",
-   "author": "Dan Savage",
-   "published_utc": "2026-12-18T18:00:28Z",
-   "tags": [
-    "CommunityNews",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "ORLANDO – Getting a special holiday gift can create a memory that lasts a lifetime.",
-   "facts": [
-    "Orlando Magic star forward Paolo Banchero vividly recalls getting a Nintendo DS system when he was around 7 years old and playing it for three days straight with his sister and his cousin.",
-    "The team hosted over 100 children from Eatonville, Pine Hills, and Sanford Community Centers at Kia Center and provided them with gifts from their holiday wish lists.",
-    "For the 23rd year, Magic staff members, including Managing Director Ryan DeVos, his wife Michelle, Business Management Associate Cole DeVos, his wife Lexi, President of Business Operations Charlie Freeman, his wife Pam, …",
-    "On Wednesday, Magic guard Jevon Carter and his foundation, the Treadmill Mentality Foundation, provided 140 local youth from the James R."
-   ],
-   "quotes": [
-    "It truly is what it's all about,",
-    "It's incredible that the organization all comes around and is able to do it together. It takes a village to uplift this community, and we have an amazing group that sees the value in that and wants to…",
-    "It's so great to see players helping to carry that mantle,",
-    "They can (make) unique connections and really help continue to extend what we're able to do as an organization in their own unique ways ... We have a great group of players who know and understand tha…"
-   ]
-  },
-  {
-   "source": "PHX 公式（nba.com）",
-   "team": "PHX",
-   "team_ja": "サンズ",
-   "team_id": 1610612756,
-   "kind": "feature",
-   "key": "https://www.nba.com/suns/news/12-18-2026-suns-vs-bucks-game-preview",
-   "url": "https://www.nba.com/suns/news/12-18-2026-suns-vs-bucks-game-preview",
-   "canonical_url": "https://suns.com/news/12-18-2026-suns-vs-bucks-game-preview",
-   "title": "12/18/2026 Suns vs Bucks Game Preview",
-   "author": "Phoenix Suns",
-   "published_utc": "2026-12-18T17:29:16Z",
-   "tags": [
-    "2026-27"
-   ],
-   "summary": "Date: Friday, December 18, 2026Time: 6:00 p.m. MSTLocation: Fiserv ForumTV: 3TV, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Association Edition (White) | Bucks: Icon Edition (Green)",
-   "facts": [
-    "Game Info Date: Friday, December 18, 2026Time: 6:00 p.m.",
-    "MSTLocation: Fiserv ForumTV: 3TV, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Association Edition (White) | Bucks: Icon Edition (Green) Series Notes This will be the fi…",
-    "The Suns have won the first meeting against Milwaukee in three straight seasons, last falling in the serie opener in 2023-24.Phoenix is looking for two straight wins in Milwaukee, last accomplished in 2014-15.These teams…",
-    "Key Connections Suns guard Jamaree Bouyea played one season for the Bucks in 2024-25, averaging 3.4 PPG and 2.0 APG across five games (one start).Suns forward/center Oso Ighodaro played collegiately at Marquette, located…",
-    "He played all four seasons at Marquette, holding caree averages of 9.9 PPG (62.4 FG%), 5.3 RPG, 2.3 APG and 1.2 BPG in 109 games (72 starts).",
-    "He was named to the All-BIG East Team twice, picking up Firs Team honors in 2024 and Second Team honors in 2023.",
-    "Ighodaro was teammates with Bucks guard Kam Jones for three seasons from 2021-24, goin 75-30 (.714) together.Suns forward Koa Peat and Bucks guard Brayden Burries were just teammates at the University of Arizona in 2025-…",
-    "They were the top two scorer on the Wildcats, with Burries averaging 16.1 PPG and Peat at 14.1 PPG.Suns assistant coach DeMarre Carroll was an assistant coach for Milwaukee in 2022-23, helping the Bucks to a 58-24 record…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ATL 公式（nba.com）",
-   "team": "ATL",
-   "team_ja": "ホークス",
-   "team_id": 1610612737,
-   "kind": "feature",
-   "key": "https://www.nba.com/hawks/news/hawks-tap-local-music-groups-travis-porter-and-rich-kidz-for-halftime-battle-presented-by-jack-daniels-tennessee-whiskey-on-saturday-jan-2-2027",
-   "url": "https://www.nba.com/hawks/news/hawks-tap-local-music-groups-travis-porter-and-rich-kidz-for-halftime-battle-presented-by-jack-daniels-tennessee-whiskey-on-saturday-jan-2-2027",
-   "canonical_url": "https://hawks.com/news/hawks-tap-local-music-groups-travis-porter-and-rich-kidz-for-halftime-battle-presented-by-jack-daniels-tennessee-whiskey-on-saturday-jan-2-2027",
-   "title": "Hawks Tap Local Music Groups Travis Porter and Rich Kidz for Halftime Battle Presented by Jack Daniel’s Tennessee Whiskey on Saturday, Jan. 2, 2027",
-   "author": "Atlanta Hawks",
-   "published_utc": "2026-12-18T16:19:33Z",
-   "tags": [
-    "Atlanta Hawks",
-    "rich kidz",
-    "travis porter"
-   ],
-   "summary": "Atlanta Hip-Hop Groups to Ignite the Crowd for First Home Game of the New Year; Tickets at Hawks.com/tickets",
-   "facts": [
-    "Atlanta Hip-Hop Groups to Ignite the Crowd for First Home Game of the New Year; Tickets at Hawks.com/tickets The Atlanta Hawks announced today that Atlanta hip-hop groups Travis Porter and Rich Kidz will perform at halft…",
-    "Through projects such as ‘Money Swag,’ ‘Straight Like That 3’ and ‘A West Side Story,’ the group developed a loyal following and a distinctive musical identity, signing with Columbia Records in 2012."
-   ],
-   "quotes": [
-    "Every time we touch the floor at a Hawks game, the energy is completely unmatched,",
-    "We’ve had the opportunity to rock a performance for Hawks fans before, but running it back alongside Rich Kidz in front of the hometown crowd makes it that much more special.",
-    "Hawks games are pure Atlanta culture, and taking the court for our first halftime performance in our hometown is going to be unreal,",
-    "Sharing the stage with Travis Porter is a full-circle moment, and we’re ready to celebrate the sound we built in this city with a classic show."
-   ]
-  },
-  {
-   "source": "NYK 公式（nba.com）",
-   "team": "NYK",
-   "team_ja": "ニックス",
-   "team_id": 1610612752,
-   "kind": "feature",
-   "key": "https://www.nba.com/knicks/news/knicks-vs-wizards-game-notes-december-18-2026",
-   "url": "https://www.nba.com/knicks/news/knicks-vs-wizards-game-notes-december-18-2026",
-   "canonical_url": "https://knicks.com/news/knicks-vs-wizards-game-notes-december-18-2026",
-   "title": "Knicks vs Wizards Game Notes | December 18, 2026",
-   "author": "nykcmulqueen",
-   "published_utc": "2026-12-18T16:03:44Z",
-   "tags": [
-    "Charlotte Hornets",
-    "Game Notes"
-   ],
-   "summary": "December 18, 2026 7:00 PM ET | Capital One Arena (Washington, DC) | Game 28; Away Game 15",
-   "facts": [
-    "December 18, 2026 7:00 PM ET | Capital One Arena (Washington, DC) | Game 28; Away Game 15 TV: MSG Networks | Radio: SiriusXM This Day in Knicks History December 18, 2006: Stephon Marbury hits a driving, buzzer-beating la…",
-    "WAS: New York (12/6/26) – The Washington Wizards defeated the New York Knicks, 115-112.",
-    "Jalen Brunson led New York with 37 points on 57.7-percent shooting, seven assists, three rebounds and one steal.",
-    "Karl-Anthony Towns added 20 points on 60-percent shooting, 13 rebounds and two assists.",
-    "Josh Hart registered 15 points, eight rebounds and four assists.",
-    "Anthony Davis led Washington with 37 points on 60.9-percent shooting, 16 rebounds, four assists, one steal and one block.",
-    "AJ Dybantsa contributed 22 points on 53.8-percent shooting, eight rebounds, two assists, two blocks and one steal.",
-    "Trae Young produced 15 points, 12 assists and two rebounds."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "feature",
-   "key": "https://www.nba.com/sixers/news/inside-the-shot-clock-the-moments-that-made-tyrese-maxeys-buzzer-beating-logo-3-pointer-possible",
-   "url": "https://www.nba.com/sixers/news/inside-the-shot-clock-the-moments-that-made-tyrese-maxeys-buzzer-beating-logo-3-pointer-possible",
-   "canonical_url": "https://sixers.com/news/inside-the-shot-clock-the-moments-that-made-tyrese-maxeys-buzzer-beating-logo-3-pointer-possible",
-   "title": "Inside the Shot Clock: The Moments that Made Tyrese Maxey’s Buzzer-Beating Logo 3-Pointer Possible",
-   "author": "Owen Boyle",
-   "published_utc": "2026-12-18T14:37:40Z",
-   "tags": [
-    "Tyrese Maxey"
-   ],
-   "summary": "Tyrese Maxey has the ultimate green light.",
-   "facts": [
-    "That’s how Philadelphia 76ers head coach Nick Nurse described his starting point guard’s role in the offense following his 31-point performance in a 111-108 win over the Dallas Mavericks.",
-    "There was no better example of that than Maxey’s buzzer-beating logo 3-pointer in crunch time.",
-    "The sequence that led to that shot was exactly the type of effort that has the Sixers 10 games over .500.",
-    "In a back-and-forth affair against the streaking Mavericks (15-11), the Sixers were looking to close out a tight win and snap a four-game losing streak.",
-    "The basket that cut the deficit to 105-104 was ruled a goaltend on Adem Bona and quickly upheld upon review.",
-    "He finished with 30 points on 58% shooting from the field and would play a pivotal role in the game's biggest sequence.",
-    "Edgecombe dribbled across half court with 18 seconds remaining on the shot clock.",
-    "James quickly set another screen in nearly the same spot, allowing Maxey to switch defenders from Martin to 7-foot forward Santi Aldama."
-   ],
-   "quotes": [
-    "I thought Joel played a good game,",
-    "He was much more active defensively. We had a game plan for [Cooper] Flagg and he was a big part of that, and he did a good job of executing. I think that got him going. He fought hard on that end and…",
-    "Big-time play from VJ. He’s been one of our better rebounders all year, and for us to get an extra possession to put us up four in a critical point in time, we needed it.",
-    "I got it and was like, ‘Just throw it to somebody that’s open,’"
-   ]
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "feature",
-   "key": "https://www.nba.com/sixers/news/sixers-snap-skid-beat-mavs-111-108",
-   "url": "https://www.nba.com/sixers/news/sixers-snap-skid-beat-mavs-111-108",
-   "canonical_url": "https://sixers.com/news/sixers-snap-skid-beat-mavs-111-108",
-   "title": "Sixers Snap Skid, Beat Mavs 111-108",
-   "author": "76ers PR",
-   "published_utc": "2026-12-18T13:53:12Z",
-   "tags": [],
-   "summary": "The Philadelphia 76ers defeated the Dallas Mavericks, 111-108, in the first regular season contest between the two teams, snapping a four-game losing streak. The 76ers improved to a 14-1 record in \"clutch games\" after tonight's win over the Mavericks.",
-   "facts": [
-    "The Philadelphia 76ers defeated the Dallas Mavericks, 111-108, in the first regular season contest between the two teams, snapping a four-game losing streak.",
-    "The 76ers improved to a 14-1 record in \"clutch games\" after tonight's win over the Mavericks.",
-    "TYRESE MAXEY led all scorers with 31 points (9-16 FG) on 5-of-8 shooting from beyond the arc (tied season high).",
-    "Maxey's performance marked his fourth game with at least 30 points, which is the most by a 76er this season.",
-    "JOEL EMBIID posted 30 points on 11-of-19 shooting from the field, while he tied a season-high three steals and grabbed three rebounds.",
-    "LEBRON JAMES tallied 21 points (7-11 FG) on 75.0-percent shooting from three, to go along with seven rebounds, six assists, one steal, and a blocked shot.",
-    "To hear Nick Nurse’s postgame press conference and game highlights as called by Tom McGinnis, check out the 76ers Insiders podcast: SPOTIFY LINK | APPLE PODCASTS LINK VJ EDGECOMBE recorded 16 points (6-13 FG), including …",
-    "NEXT UP: The Philadelphia 76ers will head to Charlotte to face off against the Hornets at Spectrum Center on Monday, Dec. 21."
    ],
    "quotes": []
   }
