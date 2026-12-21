@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1598-espn-seven-players-trade-deadline.html",
+    cat: "NBA",
+    title: "トレード期限まで2カ月、ESPNが挙げる「注目の7人」—— デイビスは来季6270万ドルのオプション持ち、エドワーズは右膝手術から復帰時期未定",
+    excerpt: "ESPNのヴィンセント・グッドウィル記者は、2月11日のトレード期限とプレーオフに向けて「カギを握る7人」として、エドワーズ・アービング・デイビス・トンプソン・エンビード・ダニエルズ・ハーパーを挙げた。複数の球団幹部の証言とともに、各選手の成績・契約状況・チーム事情を分析している。",
+    date: "2026.12.21",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1597-nike-air-force-1-valentines-day-black-patent.html",
     cat: "KICKS",
     title: "Nike Air Force 1 Low「Valentine's Day」が2027年1月下旬〜2月発売 —— 定番のピンクから一転、黒のパテントレザーにハートモチーフ",
