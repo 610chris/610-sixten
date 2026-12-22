@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1619-aaron-gordon-kill-denver-clippers-debut.html",
+    cat: "NBA",
+    title: "アーロン・ゴードン「対戦するたびにデンバーを叩きのめしたい」—— クリッパーズ移籍後初の古巣戦は88-126で大敗",
+    excerpt: "ロサンゼルス・クリッパーズのアーロン・ゴードンは現地時間12月21日、古巣デンバー・ナゲッツとの移籍後初対戦で13得点7リバウンドを記録したが、チームは88-126で大敗した。「感情が絡むのは避けられない。対戦するたびにデンバーを叩きのめしたい」とトレードへの心境を語った。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1618-espn-all-value-team.html",
     cat: "NBA",
     title: "ESPN「NBA All-Value Team」、ファーストチームはドンチッチ・レブロンら5人 —— 契約を上回る活躍を独自モデルで査定",
