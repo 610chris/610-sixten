@@ -1,8 +1,72 @@
 {
- "updated_utc": "2026-12-22 17:10 UTC",
+ "updated_utc": "2026-12-22 22:24 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "DAL 公式（nba.com）",
+   "team": "DAL",
+   "team_ja": "マーベリックス",
+   "team_id": 1610612742,
+   "kind": "feature",
+   "key": "https://www.nba.com/mavs/news/through-all-the-highs-and-lows-lively-eager-to-become-an-anchor-for-mavericks",
+   "url": "https://www.nba.com/mavs/news/through-all-the-highs-and-lows-lively-eager-to-become-an-anchor-for-mavericks",
+   "canonical_url": "https://mavs.com/mavs/news/through-all-the-highs-and-lows-lively-eager-to-become-an-anchor-for-mavericks",
+   "title": "Through all the highs and lows, Lively eager to become an anchor for Mavericks",
+   "author": "Eddie Sefko",
+   "published_utc": "2026-12-22T21:47:02Z",
+   "tags": [],
+   "summary": "SAN FRANCISCO – As a flock of reporters encircled Dereck Lively II, the Mavericks’ center quickly asked: “Did y’all miss me?”",
+   "facts": [
+    "Lively spent several minutes chatting with media members after the Tuesday morning shootaround at Chase Center and said he’s been “grateful” for the many ups and downs that have made up his recuperation from surgery on h…",
+    "Then the reins were loosened a bit more and, finally, he was able to return to practice Monday when he was cleared for contact work.",
+    "There still is no timeline for a return to game action.",
+    "The 7-1 Lively has been reduced to a moral-support pillar of emotional strength for the Mavericks.",
+    "He had major surgery in London in early December to fix the problems in his foot.",
+    "Lively, 22, said he has leaned heavily on a tripod of support personnel.",
+    "And he no doubt had memories of his mother helping him fight through tough times, which was a common theme they shared together before she passed in April, 2024.",
+    "Chandler also battled an assortment injuries early in his career but went on to win a defensive player of the year award in 2012."
+   ],
+   "quotes": [
+    "A lot of highs and a whole lot of lows,",
+    "I’m just kind of grateful for the time that I’ve had. I’m thankful for every high day and every low day. I spent a lot of time with my daughter, a lot of time with my family and leaned on my teammates…",
+    "They made sure that my foot is at the point where I don’t need to worry about it no more,",
+    "I’m at a point where I now need to focus on making sure every other part of my body is good and I don’t ever have to worry about that (foot) ever again."
+   ]
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-end-road-trip-against-knicks",
+   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-end-road-trip-against-knicks",
+   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-end-road-trip-against-knicks",
+   "title": "Preview: Utah Jazz End Road Trip Against Knicks",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-12-22T19:05:45Z",
+   "tags": [
+    "Jaren Jackson Jr.",
+    "Lauri Markkanen",
+    "Utah Jazz",
+    "Will Hardy"
+   ],
+   "summary": "The Utah Jazz are looking to head home on a high note.",
+   "facts": [
+    "Utah fought until the final seconds Sunday night against the Cleveland Cavaliers before falling 119-115.",
+    "The Jazz were led by a trio of 20-point scorers (Ace Bailey, Keyonte George, and Lauri Markkanen), but Cleveland’s edge from deep (17 made threes to 13 for Utah) and at the line (24-of-30) proved to be the difference.",
+    "The defending champions are 15-14 on the season and have lost seven of their last 10 contests.",
+    "Injuries have hurt New York throughout the beginning of the season, but it’s the team’s fall on the offensive end (15th in offensive rating as compared to fourth last season) that has hurt Mike Brown’s squad.",
+    "Utah only turned it over four times in the first half, but then coughed it up 11 times over the final two quarters.",
+    "The Knicks rank 25th in opponent turnover percentage, which may help Utah’s offense.",
+    "Defending the 3-point line As mentioned earlier, New York’s offense has taken a significant dip from last season.",
+    "The Knicks emphasize the 3-point line in their attack, ranking seventh in the league in 3-point attempt frequency (43.3 percent of their overall shots)."
+   ],
+   "quotes": [
+    "48 minutes is a long time… as we continue to sub and integrate guys we need to execute better on that side of the ball,"
+   ]
+  },
   {
    "source": "CHA 公式（nba.com）",
    "team": "CHA",
@@ -217,6 +281,35 @@
    ]
   },
   {
+   "source": "MEM 公式（nba.com）",
+   "team": "MEM",
+   "team_ja": "グリズリーズ",
+   "team_id": 1610612763,
+   "kind": "feature",
+   "key": "https://www.nba.com/grizzlies/news/grizzlies-defeat-pelicans-10290",
+   "url": "https://www.nba.com/grizzlies/news/grizzlies-defeat-pelicans-10290",
+   "canonical_url": "https://grizzlies.com/news/grizzlies-defeat-pelicans-10290",
+   "title": "Grizzlies Defeat Pelicans 102–90",
+   "author": "Memphis Grizzlies",
+   "published_utc": "2026-12-22T05:55:00Z",
+   "tags": [
+    "Postgame Report",
+    "Pressroom"
+   ],
+   "summary": "NEW ORLEANS, La. - The Memphis Grizzlies (20-11) defeated the New Orleans Pelicans (8-23) 102-90 on Monday at Smoothie King Center. The Grizzlies improved to 12-3 on the road this season.",
+   "facts": [
+    "NEW ORLEANS, La. - The Memphis Grizzlies (20-11) defeated the New Orleans Pelicans (8-23) 102-90 on Monday at Smoothie King Center.",
+    "The Grizzlies improved to 12-3 on the road this season.",
+    "Cedric Coward led the Grizzlies in scoring with 18 points on 4-of-7 shooting from 3-point range.",
+    "Cam Spencer added 14 points, seven assists and three steals in 33 minutes.",
+    "Cameron Boozer finished with 11 points in 20 minutes off the bench in his return from a right medial ankle sprain.",
+    "Three other Grizzlies players accumulated double-digit points: Isaiah Stewart (12), Zach Edey (11) and Javon Small (10).",
+    "Jeremiah Fears scored 16 points on 8-of-16 shooting from the field and tallied a season-high tying six steals.",
+    "Jalen Green finished with 16 points and Michael Porter Jr. double-doubled with 11 points and 10 rebounds."
+   ],
+   "quotes": []
+  },
+  {
    "source": "MIA 公式（nba.com）",
    "team": "MIA",
    "team_ja": "ヒート",
@@ -383,6 +476,7 @@
    "author": "Dwain Price",
    "published_utc": "2026-12-22T01:28:59Z",
    "tags": [
+    "Cooper Flagg",
     "dallas mavericks",
     "nba"
    ],
@@ -448,6 +542,7 @@
    "published_utc": "2026-12-21T21:45:32Z",
    "tags": [
     "dallas mavericks",
+    "Dereck Lively II",
     "nba"
    ],
    "summary": "Dereck Lively II made another giant step towards playing in his first game in over a year when on Monday the Dallas Mavericks cleared the fourth-year center to participate in full contact practices and scrimmages.",
@@ -888,6 +983,35 @@
     "They won a pair of games in Minnesota, with Doncic dropping 42 points in each victory.",
     "The All-NBA guard then sat out the second half of a back-to-back in Denver, but the Lakers still managed to come away with a 114-106 win on Saturday night, with Austin Reaves and Quentin Grimes combining for 52 points an…",
     "Doncic is not on the Lakers' injury report for Monday."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "MEM 公式（nba.com）",
+   "team": "MEM",
+   "team_ja": "グリズリーズ",
+   "team_id": 1610612763,
+   "kind": "feature",
+   "key": "https://www.nba.com/grizzlies/news/grizzlies-fall-to-suns-10596",
+   "url": "https://www.nba.com/grizzlies/news/grizzlies-fall-to-suns-10596",
+   "canonical_url": "https://grizzlies.com/news/grizzlies-fall-to-suns-10596",
+   "title": "Grizzlies Fall to Suns 105–96",
+   "author": "Memphis Grizzlies",
+   "published_utc": "2026-12-21T05:55:00Z",
+   "tags": [
+    "Postgame Report",
+    "Pressroom"
+   ],
+   "summary": "MEMPHIS, Tenn - The Memphis Grizzlies (19-11) were defeated by the Phoenix Suns (14-14) 105-96 on Sunday at FedExForum. Memphis went 3-3 during its six-game home stand.",
+   "facts": [
+    "MEMPHIS, Tenn - The Memphis Grizzlies (19-11) were defeated by the Phoenix Suns (14-14) 105-96 on Sunday at FedExForum.",
+    "Memphis went 3-3 during its six-game home stand.",
+    "Cedric Coward scored 28 of his 31 points in the second half to record his second career 30point performance.",
+    "Coward, who scored a career-high 44 points on Dec. 14 vs.",
+    "Golden State, averaged 28.3 points, 6.8 rebounds and 3.3 assists in 32.3 minutes in four games this week.",
+    "Coward set a career high by making seven 3-pointers and scored a single-quarter career-high 18 points in the third quarter, the most by any Grizzlies player in a single quarter this season.",
+    "Isaiah Stewart scored 10 of his 14 points off the bench in the first quarter.",
+    "Devin Booker led Phoenix with 35 points."
    ],
    "quotes": []
   },
@@ -1616,288 +1740,6 @@
     "Last Game's Starters #3 – Dillon BrooksLAST GAME: Had 6 points (3-3 FG), 2 assists and 2 steals in 8 minutes before exiting with an injury Friday at MilwaukeeTotaled 28 points (8-8 FT) at Detroit on Wednesday, his sixth …",
     "Oklahoma CityHas upped his career-high shooting numbers to .490 FG% (single-season best is .440 in 2017-18 with Memphis) and .430 3P% (single-season best is .397 in 2024-25 with Houston)#22 – Miles BridgesLAST GAME: Tota…",
     "Minnesota) and marked his fourth 20+ point game of the seasonStarted the Dec. 12 game 9-for-9 shooting (2-2 3PT), and became the first Suns player with a 90+ FG% on 11+ FGA in a game since Deandre Ayton went 10-for-11 vs…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-bounce-back-against-cavaliers",
-   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-bounce-back-against-cavaliers",
-   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-look-to-bounce-back-against-cavaliers",
-   "title": "Preview: Utah Jazz Look to Bounce Back Against Cavaliers",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-19T22:05:41Z",
-   "tags": [
-    "Utah Jazz"
-   ],
-   "summary": "The Utah Jazz are looking to right the ship and get back in the win column while spending time away from home.",
-   "facts": [
-    "The latest game came Friday night against a red-hot Boston Celtics squad, with the home team knocking down 28 threes and forcing 20 Jazz turnovers to pull away for a 144-129 victory.",
-    "Utah enjoyed an efficient night offensively when it wasn’t turning the ball over (55-percent from the field and 19-of-42 from three), but a disadvantage in the possession game only created a deeper hole against Boston’s …",
-    "Cleveland (11-17) has lost eight of its last 10 games and fallen to 11th in the conference.",
-    "Although the Cavaliers have thrived offensively (seventh in the league), a porous defense (27th in defensive rating) has sunk Kenny Atkinson’s squad for most of the season.",
-    "Evan Mobley recently returned from a month-long absence to try and help shore up Cleveland’s attack on that end of the floor.",
-    "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Kobe Bufkin (G League - Two-Way), Josh Green (Right Ankle; Sprain), Harrison Ingram (G League - Two-Way), Darryn Peterson (Right Adductor; Strain) Cavaliers inj…",
-    "Cleveland is 27th in opponent turnover percentage, which should help Utah’s ball security.",
-    "If the Jazz can take care of the ball and have an advantage on the boards (Cleveland doesn’t generate many second-chance opportunities, ranking 20th in offensive rebound percentage), the visitors will have a chance to ke…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "injury",
-   "key": "https://www.nba.com/pelicans/news/pelicans-vs-spurs-injury-report-game-preview-12-20-2026",
-   "url": "https://www.nba.com/pelicans/news/pelicans-vs-spurs-injury-report-game-preview-12-20-2026",
-   "canonical_url": "https://pelicans.com/news/pelicans-vs-spurs-injury-report-game-preview-12-20-2026",
-   "title": "Pelicans vs. Spurs: Injury Report, Game Preview 12/20/2026",
-   "author": "Pelicans.com",
-   "published_utc": "2026-12-19T21:54:01Z",
-   "tags": [],
-   "summary": "The New Orleans Pelicans host the San Antonio Spurs at Smoothie King Center on Sunday at 6:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-   "facts": [
-    "The New Orleans Pelicans host the San Antonio Spurs at Smoothie King Center on Sunday at 6:00 pm CT.",
-    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
-    "Get the latest Pelicans-Spurs injury report, team news, tune in details, and gameday information: PELICANS VS SPURS INJURY UPDATE PELICANS INJURY REPORT Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assign…",
-    "OUT (G League two-way) Julian Reese OUT (G League two-way) Bryce McGowens PROBABLE (flu-like symptoms)| Trendon Watford QUESTIONABLE (right ankle sprain) SPURS INJURY REPORT De'Aaron Fox OUT (right hamstring strain) Tobi…",
-    "Chicago Bulls Julian Champagnie, Devin Vassell, Victor Wembanyama, Dylan Harper, Stephon Castle NEW ORLEANS PELICANS (8-21) Previous Game Lineup: December 18 loss vs.",
-    "Spurs | Game Time, TV Channel, Radio & Location 📅 Game Time: Sunday, Dec. 20 at 6:00 pm CT🏟️ Location: Smoothie King Center in New Orleans, LA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Pelicans TV: Gulf Coast …"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "OKC 公式（nba.com）",
-   "team": "OKC",
-   "team_ja": "サンダー",
-   "team_id": 1610612760,
-   "kind": "injury",
-   "key": "https://www.nba.com/thunder/news/medical-update-261219",
-   "url": "https://www.nba.com/thunder/news/medical-update-261219",
-   "canonical_url": "https://okcthunder.com/news/medical-update-261219",
-   "title": "Thunder Medical Update",
-   "author": "okcthunder",
-   "published_utc": "2026-12-19T19:55:40Z",
-   "tags": [],
-   "summary": "OKLAHOMA CITY, Dec. 19, 2026 – The Oklahoma City Thunder announced today that guard Ajay Mitchell tore his anterior cruciate ligament (ACL) and medial collateral ligament (MCL) in his left knee during the second quarter of last night’s contest against the Charlotte Hornets.",
-   "facts": [
-    "OKLAHOMA CITY, Dec. 19, 2026 – The Oklahoma City Thunder announced today that guard Ajay Mitchell tore his anterior cruciate ligament (ACL) and medial collateral ligament (MCL) in his left knee during the second quarter …",
-    "Mitchell will miss the remainder of the 2026-27 season, and an update will be provided following surgery, which has yet to be scheduled."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/new-nuggets-rui-hachimura",
-   "url": "https://www.nba.com/nuggets/news/new-nuggets-rui-hachimura",
-   "canonical_url": "https://nuggets.com/news/new-nuggets-rui-hachimura",
-   "title": "New Nuggets: Rui Hachimura",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-19T19:34:58Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets",
-    "Rui Hachimura"
-   ],
-   "summary": "The Denver Nuggets reshaped their roster to prepare for the final two-thirds of the season, sending Aaron Gordon, Zeke Nnaji, and a draft pick to the LA Clippers for Kris Dunn, Rui Hachimura, and Derrick Jones Jr.",
-   "facts": [
-    "Hachimura is also a two-way player, with head coach David Adelman recently calling him an \"underrated defender,\" but his calling card is on offense.",
-    "Hachimura was drafted ninth overall by the Washington Wizards in the 2019 Draft, becoming just the second Japanese-born player to get drafted to the NBA.",
-    "He immediately established himself as a comfortable offensive threat, averaging north of 11.0 points per game in each of his first four seasons with the Wizards.",
-    "Rui mostly flourished as a mid-range artist, finishing in the 71st percentile or better from the mid-range in all but one of his seasons with Washington.",
-    "Hachimura changed teams for the first time in his career in 2023, getting traded to the Los Angeles Lakers for Kendrick Nunn and three second-round picks.",
-    "Rui blossomed as a three-point shooter in his first set of games with the Purple and Gold, knocking down a staggering 47.0 percent of his long-range looks in the 2023 postseason.",
-    "Hachimura knocked down an impressive 42.0 percent of his three-point looks in his follow-up season with the Lakers in 2023-24.",
-    "He's continued to knock it down at an impressive clip, never falling below 41.0 percent in four seasons since his deep 2023 playoff run."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/new-nuggets-derrick-jones-jr",
-   "url": "https://www.nba.com/nuggets/news/new-nuggets-derrick-jones-jr",
-   "canonical_url": "https://nuggets.com/news/new-nuggets-derrick-jones-jr",
-   "title": "New Nuggets: Derrick Jones Jr.",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-19T19:14:39Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets",
-    "Derrick Jones Jr."
-   ],
-   "summary": "The Denver Nuggets made a big move on Wednesday evening, sending Aaron Gordon, Zeke Nnaji, and a draft pick to the LA Clippers for Kris Dunn, Rui Hachimura, and Derrick Jones Jr.",
-   "facts": [
-    "Collectively, a trade of this magnitude only makes this championship core more well-rounded.",
-    "Nicknamed \"Airplane Mode,\" Jones Jr. is a ridiculous high-flyer who first established himself as one of the league's flashiest dunkers, winning the NBA Slam Dunk Contest in 2020.",
-    "The 29-year-old forward arrives in Denver averaging career highs in points (10.8 per game) and rebounds (4.4 per game).",
-    "He's also having his best season as a three-point shooter, knocking down a scintillating 43.3 percent of his long-range looks.",
-    "Even better for Denver—Jones Jr. is also attempting a career-high 3.5 threes per game.",
-    "He's a strong off-ball cutter (64th percentile) who regularly catches defenses by surprise by sneaking along that baseline for jaw-dropping lob dunks.",
-    "Synergy Statistics graded him as a 77th percentile transition player this season.",
-    "Denver currently ranks 15th in pace."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "TOR 公式（nba.com）",
-   "team": "TOR",
-   "team_ja": "ラプターズ",
-   "team_id": 1610612761,
-   "kind": "roster",
-   "key": "https://www.nba.com/raptors/news/raptors-sign-key-to-two-way-contract",
-   "url": "https://www.nba.com/raptors/news/raptors-sign-key-to-two-way-contract",
-   "canonical_url": "https://raptors.com/news/raptors-sign-key-to-two-way-contract",
-   "title": "RAPTORS SIGN KEY TO TWO-WAY CONTRACT",
-   "author": "tormbeloso",
-   "published_utc": "2026-12-19T18:11:29Z",
-   "tags": [
-    "News",
-    "Press Releases"
-   ],
-   "summary": "The Toronto Raptors announced Saturday they have signed guard Tyreke Key to a two-way contract. Per team policy, financial terms of the deal were not disclosed. In a corresponding move, the Raptors have waived guard Kevin McCullar Jr.",
-   "facts": [
-    "The Toronto Raptors announced Saturday they have signed guard Tyreke Key to a two-way contract.",
-    "In a corresponding move, the Raptors have waived guard Kevin McCullar Jr.",
-    "Key, 6-foot-2, 207 pounds, is averaging 26.5 points, 4.8 rebounds, 3.1 assists, 1.4 steals and 35.9 minutes in 12 games (all starts) with Raptors 905 this season.",
-    "He is shooting .531 (104-196) from the field, .317 (19-60) from three-point range and .829 (58-70) at the free throw line.",
-    "Key has scored at least 15 points in every game this season, including eight performances with 20 or more.",
-    "He was named NBA G League Player of the Week for games played Nov. 23-29 after posting back-to-back 30-point performances, scoring 34 points in a win Nov. 27 at Delaware before recording 35 points in another victory over…",
-    "A native of Celina, Tennessee, Key joined the 905 prior to the start of the 2024-25 season following one year overseas playing in Belgium (2023-24).",
-    "He played collegiately at Indiana State (2017-21) where he was a two-time All-MVC First Team selection before transferring to Tennessee as a fifth-year senior (2022-23)."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-atlanta-hawks-game-preview-injury-report-20261219",
-   "url": "https://www.nba.com/magic/news/orlando-magic-atlanta-hawks-game-preview-injury-report-20261219",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-atlanta-hawks-game-preview-injury-report-20261219",
-   "title": "Orlando Magic at Atlanta Hawks: Game Preview",
-   "author": "Dan Savage",
-   "published_utc": "2026-12-19T17:48:13Z",
-   "tags": [
-    "Game Day",
-    "Game Preview",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "The Orlando Magic’s reputation as one of the best road teams in the NBA continues to build.",
-   "facts": [
-    "Their 12 road wins are tied for the most in the league, their .750 winning percentage away from home is the best in the East, and the quality and context of some of those victories are immensely impressive.",
-    "Orlando has gone into the dens of two beasts of the East, the Boston Celtics and Philadelphia 76ers, and come away with triumphs.",
-    "Now, the Magic (14-12) will look to add another eye-opening win to their resume, when they visit the Southeast Division rival Atlanta Hawks (16-10) on Saturday at 7 p.m.",
-    "While starters Jalen Johnson and CJ McCollum will miss the contest, the Hawks still have a number of offensive threats.",
-    "As a starter, NAW is putting up 25.6 points per game in his career against the Magic, which is his highest average versus any squad (per Sportradar).",
-    "Atlanta scores the second most fast break points (17.8) per outing in the league.",
-    "Its 9.7 steals per game are the third most, and its 20.5 points per contest off those takeaways are also the third highest in the NBA.",
-    "IN AND OUT: Orlando’s injury report is not yet submitted."
-   ],
-   "quotes": [
-    "(It will take) attention to detail, grittiness and sustaining it throughout four quarters,",
-    "I think we’ve done a very good job of that on the road. So, we got another one (tonight). Go fight. And then, go back home and hold down the crib."
-   ]
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/new-denver-nuggets-kris-dunn",
-   "url": "https://www.nba.com/nuggets/news/new-denver-nuggets-kris-dunn",
-   "canonical_url": "https://nuggets.com/news/new-denver-nuggets-kris-dunn",
-   "title": "New Nuggets: Kris Dunn",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-19T17:30:00Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets",
-    "Kris Dunn"
-   ],
-   "summary": "The Denver Nuggets became one of the first teams to swing a blockbuster mid-season trade, sending Aaron Gordon, Zeke Nnaji, and a draft pick to the LA Clippers for Kris Dunn, Rui Hachimura, and Derrick Jones Jr.",
-   "facts": [
-    "The Denver Nuggets became one of the first teams to swing a blockbuster mid-season trade, sending Aaron Gordon, Zeke Nnaji, and a draft pick to the LA Clippers for Kris Dunn, Rui Hachimura, and Derrick Jones Jr.",
-    "The 32-year-old point guard has had a long and winding NBA career.",
-    "He was a decorated college player, earning Big East Player of the Year and Big East Defensive Player of the Year honors in 2015 and 2016 as a member of the Providence Friars.",
-    "The Minnesota Timberwolves loved what they saw from the defense-minded point guard, selecting him fifth overall in the 2016 NBA Draft.",
-    "Dunn would last just 78 games in Minnesota.",
-    "He was then re-routed to the Chicago Bulls as a centerpiece in the Jimmy Butler blockbuster trade.",
-    "Kris spent three seasons in Chicago before bouncing around a little bit, having cups of coffee in Atlanta and Portland in 2020-21 and 2021-22, respectively.",
-    "There, he averaged an impressive 13.2 points per game on a career-high 53.7 percent from the field and a career-best 47.2 percent from three-point land."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone",
-   "url": "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone",
-   "canonical_url": "https://nuggets.com/news/nuggets-face-lakers-at-hone",
-   "title": "Nuggets face Lakers at hone",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-19T17:27:24Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets play the Los Angeles Lakers at home.",
-   "facts": [
-    "INJURY REPORT Denver: Trevon Brazile — OUT (Right Thumb Sprain) Kris Dunn — QUESTIONABLE (Trade Pending) Derrick Jones Jr. — QUESTIONABLE (Trade Pending) Rui Hachimura — QUESTIONABLE (Trade Pending) The Nuggets face the …",
-    "Denver is the heels of making a massive trade, sending Aaron Gordon, Zeke Nnaji, and a first-round pick to the LA Clippers for Rui Hachimura, Kris Dunn, and Derrick Jones Jr.",
-    "Los Angeles is coming off an impressive 131-116 win over the Minnesota Timberwolves on Friday.",
-    "Luka Dončić and Austin Reaves combined for absurd 77 points and 19 assists.",
-    "The former of the two, Dončić, leads the league in scoring with 36.4 points per game on 45.7 percent shooting from the field and 36.1 percent from the field.",
-    "If the season ended today, it would be the most points a player has averaged since Michael Jordan in 1986-1987.",
-    "Luka's absurd scoring season has led the Lakers to a 21-6 record, second best in the Western Conference.",
-    "The Nuggets, meanwhile, are 14-11 this season."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/preview-pacers-clippers-261220",
-   "url": "https://www.nba.com/pacers/news/preview-pacers-clippers-261220",
-   "canonical_url": "https://pacers.com/news/preview-pacers-clippers-261220",
-   "title": "Game Preview: Pacers at Clippers",
-   "author": "Madie Chandler-Donahue",
-   "published_utc": "2026-12-19T17:15:00Z",
-   "tags": [
-    "2026-27 Game Preview"
-   ],
-   "summary": "Sunday, Dec. 20 at 10:00 PM ET at Intuit Dome",
-   "facts": [
-    "Sunday, Dec. 20 at 10:00 PM ET at Intuit Dome Game Preview The Indiana Pacers (11-16) are back on the road Sunday as they visit the Los Angeles Clippers (5-21) on the first night of a back-to-back.",
-    "Sunday’s game is the first of a five-game road trip for the Pacers, who won’t return to Gainbridge Fieldhouse until Dec. 29.",
-    "Sunday’s game also marks the first time Ivica Zubac will play in Los Angeles since being traded to Indiana in February of last season.",
-    "He returned to the Intuit Dome with Indiana last season, but was sidelined for the game with an injury.",
-    "The Clippers will enter the game on a six-game losing streak after falling to Miami on Friday, 117-106.",
-    "Keaton Wagler, the No. 5 overall pick in the draft, led Los Angeles with 20 points off the bench.",
-    "The Clippers selected Wagler with one of the draft picks that Indiana sent to Los Angeles in the Zubac trade.",
-    "Los Angeles made another sizable trade with the Denver Nuggets last week as the Clippers acquired Aaron Gordon and Zeke Nnaji from Denver in exchange for Rui Hachimura, Derrick Jones Jr., and Kris Dunn."
    ],
    "quotes": []
   }
