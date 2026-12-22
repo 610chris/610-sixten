@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1618-espn-all-value-team.html",
+    cat: "NBA",
+    title: "ESPN「NBA All-Value Team」、ファーストチームはドンチッチ・レブロンら5人 —— 契約を上回る活躍を独自モデルで査定",
+    excerpt: "ESPNは契約額に対して実際の活躍が大きく上回る選手を選ぶ「NBA All-Value Team」を発表した。ファーストチームはルカ・ドンチッチ、キャム・スペンサー、デニ・アヴディア、レブロン・ジェームズ、ジェイレン・スミスの5人。独自の査定モデルでドンチッチは年俸4950万ドルに対し6030万ドル相当、レブロンは年俸390万ドルに対し3460万ドル相当と算出された。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1617-wembanyama-self-alley-oop.html",
+    cat: "NBA",
+    title: "ウェンバンヤマの「セルフ・アリウープ」が止まらない —— ダンク数リーグ最多、PER・ウィンシェアも首位",
+    excerpt: "サンアントニオ・スパーズのビクター・ウェンバンヤマは今季、自分でボールをバックボードに当てて拾い直す「セルフ・アリウープ」を武器にリーグ最多115本・1試合平均4.1本のダンクを量産している。PERとウィンシェアでリーグ首位、得点2位・ブロック1位につけ、スパーズは12月25日にニックスとファイナルの再戦を控える。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-1617-hero.jpg?v=07e5cd987a"
+  },
+  {
     href: "1616-af1-01-few-good-kids-gorge-green.html",
     cat: "KICKS",
     title: "A Few Good Kids x Nike Air Force 1 '01「Gorge Green」が12月26日発売 —— 中国発ストリートブランドのナイキ初コラボ",
