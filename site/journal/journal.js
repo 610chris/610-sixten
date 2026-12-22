@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1601-lakers-spectrum-litigation-hold.html",
+    cat: "NBA",
+    title: "レイカーズ、スペクトラムに証拠保全通知 —— 閉鎖・放映権料停止の構えに提訴も視野、買収失敗なら10億ドル超の補填提示",
+    excerpt: "レイカーズの代理人弁護士は、放映権を持つSpectrum SportsNetの親会社チャーター・コミュニケーションズや売却交渉の仲介を担ったRaine Group、交渉に関わった投資会社2社に対し、訴訟に備えて証拠保全を求める通知(litigation hold)を送付した。チャーターは先週、同局の閉鎖と12月31日期限の年間2億ドルの放映権料支払い停止をレイカーズに伝えており、レイカーズ側は「契約の不履行は窃取に等しい」と猛反発している。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1600-nike-terminates-durant-futures-league.html",
     cat: "NBA",
     title: "ナイキ、デュラントとの契約を即時打ち切り —— レブロンが興す新育成リーグ「Futures League」との対立が発端",
