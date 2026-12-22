@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1621-lively-mavericks-foot-surgery-recovery.html",
+    cat: "NBA",
+    title: "デレック・ライブリー2世「多くの浮き沈みがあった」—— 右足の手術から回復、コンタクト練習は解禁も実戦復帰は未定",
+    excerpt: "ダラス・マーベリックスのセンター、デレック・ライブリー2世(22)は12月22日、サンフランシスコでの取材に応じ、12月上旬にロンドンで受けた右足の手術からの回復について「多くの浮き沈みがあった」と語った。21日の練習でコンタクトを伴うプレーが解禁されたが、実戦復帰の時期は依然未定。同じ右足への手術はこれで3度目となる。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1620-james-banchero-futures-league-nike.html",
     cat: "NBA",
     title: "レブロンとバンケロ、新育成リーグ「Futures League」から出資撤退へ —— ナイキとの関係は維持",
