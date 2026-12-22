@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:57:15+09:00",
+  "updated": "2026-12-22T13:02:37+09:00",
   "items": [
     {
       "id": "134",
@@ -55365,6 +55365,272 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ジェイレン・ブラウン、ホーネッツ戦で25得点\n\n・フリースロー11本を獲得しチーム最多の25得点\n・両チーム通じてこの日の試合最多得点者に\n・セブンティシクサーズは96-107で敗戦、19勝10敗に\n\n💬 セブンティシクサーズ、このまま上位をキープできる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Hornets vs. 76ers・2026年12月21日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1606",
+      "slug": "1606-klay-thompson-3000-career-threes",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "クレイ・トンプソン、通算3,000本目の3Pを達成",
+      "excerpt": "マイアミ・ヒートのクレイ・トンプソンは現地時間12月21日、本拠地でのシカゴ・ブルズ戦でNBA通算3,000本目の3ポイントシュートを沈め、ステフィン・カリー、ジェームズ・ハーデンに次いで史上3人目の到達者となった。ヒートは128-122でブルズを下した。",
+      "points": [
+        "史上3人目のNBA通算3,000本3P到達",
+        "カリー、ハーデンに次ぐ偉業",
+        "ヒートは128-122でブルズを撃破、20勝9敗に"
+      ],
+      "source": "ESPN「Klay 3rd to reach 3,000 career 3s, joining Splash Brother Curry and Harden」",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1606-klay-thompson-3000-career-threes.html",
+      "hero_path": "",
+      "subject": [
+        "Klay Thompson"
+      ],
+      "question": "この3人の中で一番のシューター、誰だと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": null,
+      "images": [
+        "https://sixten.jp/assets/ig/1606-1.jpg",
+        "https://sixten.jp/assets/ig/1606-2.jpg",
+        "https://sixten.jp/assets/ig/1606-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T13:02:08+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "クレイ・トンプソン、通算3,000本目の3Pを達成\n\n・史上3人目のNBA通算3,000本3P到達\n・カリー、ハーデンに次ぐ偉業\n・ヒートは128-122でブルズを撃破、20勝9敗に\n\n💬 この3人の中で一番のシューター、誰だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Klay 3rd to reach 3,000 career 3s, joining Splash Brother Curry and Harden」\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1607",
+      "slug": "1607-norman-powell-40points-heat",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "ノーマン・パウエル、ヒート戦で40得点",
+      "excerpt": "シカゴ・ブルズのノーマン・パウエルは現地時間12月21日、敵地でのマイアミ・ヒート戦に36分出場し、フィールドゴール24本中10本・フリースロー19本中17本を沈めて40得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、ブルズは122-128でヒートに敗れた。",
+      "points": [
+        "フリースロー19本中17本を含め40得点",
+        "両チーム通じてこの日の試合最多得点者に",
+        "ブルズは122-128で敗戦、12勝17敗に"
+      ],
+      "source": "ESPN ボックススコア(Bulls vs. Heat・2026年12月21日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1607-norman-powell-40points-heat.html",
+      "hero_path": "",
+      "subject": [
+        "Norman Powell"
+      ],
+      "question": "パウエル、今季このままキャリアハイ級が続く？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "NORMAN POWELL",
+        "opponent": "vs. HEAT",
+        "points": 40,
+        "stats": [
+          "3 AST",
+          "2 REB",
+          "2 STL",
+          "10/24 FG",
+          "17/19 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1607-1.jpg",
+        "https://sixten.jp/assets/ig/1607-2.jpg",
+        "https://sixten.jp/assets/ig/1607-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T13:02:13+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ノーマン・パウエル、ヒート戦で40得点\n\n・フリースロー19本中17本を含め40得点\n・両チーム通じてこの日の試合最多得点者に\n・ブルズは122-128で敗戦、12勝17敗に\n\n💬 パウエル、今季このままキャリアハイ級が続く？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Bulls vs. Heat・2026年12月21日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1608",
+      "slug": "1608-devin-booker-40points-timberwolves",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "デビン・ブッカー、ティンバーウルブズ戦で40得点",
+      "excerpt": "フェニックス・サンズのデビン・ブッカーは現地時間12月21日、敵地でのミネソタ・ティンバーウルブズ戦に37分出場し、フィールドゴール29本中10本・フリースロー18本中17本を沈めて40得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンズは119-113でティンバーウルブズを下した。",
+      "points": [
+        "フリースロー18本中17本を沈め40得点",
+        "両チーム通じてこの日の試合最多得点者に",
+        "サンズは119-113で勝利、15勝14敗に"
+      ],
+      "source": "ESPN ボックススコア(Suns vs. Timberwolves・2026年12月21日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1608-devin-booker-40points-timberwolves.html",
+      "hero_path": "",
+      "subject": [
+        "Devin Booker"
+      ],
+      "question": "ブッカーのこの40得点、今季ベストゲームだと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DEVIN BOOKER",
+        "opponent": "vs. TIMBERWOLVES",
+        "points": 40,
+        "stats": [
+          "7 AST",
+          "4 REB",
+          "10/29 FG",
+          "17/18 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1608-1.jpg",
+        "https://sixten.jp/assets/ig/1608-2.jpg",
+        "https://sixten.jp/assets/ig/1608-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T13:02:17+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デビン・ブッカー、ティンバーウルブズ戦で40得点\n\n・フリースロー18本中17本を沈め40得点\n・両チーム通じてこの日の試合最多得点者に\n・サンズは119-113で勝利、15勝14敗に\n\n💬 ブッカーのこの40得点、今季ベストゲームだと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Suns vs. Timberwolves・2026年12月21日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1609",
+      "slug": "1609-dylan-harper-30points-bucks",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "ディラン・ハーパー、バックス戦で30得点",
+      "excerpt": "サンアントニオ・スパーズのディラン・ハーパーは現地時間12月21日、本拠地でのミルウォーキー・バックス戦に32分出場し、フィールドゴール21本中11本を沈めて30得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは118-103でバックスを下した。",
+      "points": [
+        "フリースロー6本全てを沈め30得点",
+        "両チーム通じてこの日の試合最多得点者に",
+        "スパーズは118-103で快勝、25勝6敗に"
+      ],
+      "source": "ESPN ボックススコア(Bucks vs. Spurs・2026年12月21日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1609-dylan-harper-30points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Dylan Harper"
+      ],
+      "question": "ハーパー、新人王レースどこまで上がる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DYLAN HARPER",
+        "opponent": "vs. BUCKS",
+        "points": 30,
+        "stats": [
+          "7 AST",
+          "5 REB",
+          "11/21 FG",
+          "2/4 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1609-1.jpg",
+        "https://sixten.jp/assets/ig/1609-2.jpg",
+        "https://sixten.jp/assets/ig/1609-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T13:02:21+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ディラン・ハーパー、バックス戦で30得点\n\n・フリースロー6本全てを沈め30得点\n・両チーム通じてこの日の試合最多得点者に\n・スパーズは118-103で快勝、25勝6敗に\n\n💬 ハーパー、新人王レースどこまで上がる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Bucks vs. Spurs・2026年12月21日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1610",
+      "slug": "1610-egor-demin-19points-blazers",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "イゴール・デミン、トレイルブレイザーズ戦で19得点",
+      "excerpt": "ブルックリン・ネッツのイゴール・デミンは現地時間12月21日、本拠地でのポートランド・トレイルブレイザーズ戦に30分出場し、19得点を挙げた。チームメートのタイラー・ビロドウと並び両チーム通じてこの日の試合最多得点となり、ネッツは112-95でトレイルブレイザーズを下した。",
+      "points": [
+        "チームメートのビロドウと並び19得点",
+        "両チーム通じてこの日の試合最多得点に",
+        "ネッツは112-95で勝利、11勝18敗に"
+      ],
+      "source": "ESPN ボックススコア(Trail Blazers vs. Nets・2026年12月21日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1610-egor-demin-19points-blazers.html",
+      "hero_path": "",
+      "subject": [
+        "Egor Demin"
+      ],
+      "question": "ネッツのこの若手コンビ、今後も楽しみ？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "EGOR DEMIN",
+        "opponent": "vs. TRAIL BLAZERS",
+        "points": 19,
+        "stats": [
+          "2 AST",
+          "2 BLK",
+          "6/15 FG",
+          "3/9 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1610-1.jpg",
+        "https://sixten.jp/assets/ig/1610-2.jpg",
+        "https://sixten.jp/assets/ig/1610-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T13:02:26+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "イゴール・デミン、トレイルブレイザーズ戦で19得点\n\n・チームメートのビロドウと並び19得点\n・両チーム通じてこの日の試合最多得点に\n・ネッツは112-95で勝利、11勝18敗に\n\n💬 ネッツのこの若手コンビ、今後も楽しみ？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Trail Blazers vs. Nets・2026年12月21日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1611",
+      "slug": "1611-tyler-bilodeau-19points-blazers",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "タイラー・ビロドウ、トレイルブレイザーズ戦で19得点",
+      "excerpt": "ブルックリン・ネッツのタイラー・ビロドウは現地時間12月21日、本拠地でのポートランド・トレイルブレイザーズ戦に32分出場し、フィールドゴール6本中5本を沈めて19得点を挙げた。チームメートのイゴール・デミンと並び両チーム通じてこの日の試合最多得点となり、ネッツは112-95でトレイルブレイザーズを下した。",
+      "points": [
+        "フィールドゴール6本中5本の高確率で19得点",
+        "チームメートのデミンと並び両チーム最多得点に",
+        "ネッツは112-95で勝利、11勝18敗に"
+      ],
+      "source": "ESPN ボックススコア(Trail Blazers vs. Nets・2026年12月21日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1611-tyler-bilodeau-19points-blazers.html",
+      "hero_path": "",
+      "subject": [
+        "Tyler Bilodeau"
+      ],
+      "question": "ビロドウのこの効率、今後も続く？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "TYLER BILODEAU",
+        "opponent": "vs. TRAIL BLAZERS",
+        "points": 19,
+        "stats": [
+          "6 REB",
+          "2 BLK",
+          "5/6 FG",
+          "4/5 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1611-1.jpg",
+        "https://sixten.jp/assets/ig/1611-2.jpg",
+        "https://sixten.jp/assets/ig/1611-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T13:02:30+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "タイラー・ビロドウ、トレイルブレイザーズ戦で19得点\n\n・フィールドゴール6本中5本の高確率で19得点\n・チームメートのデミンと並び両チーム最多得点に\n・ネッツは112-95で勝利、11勝18敗に\n\n💬 ビロドウのこの効率、今後も続く？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Trail Blazers vs. Nets・2026年12月21日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
