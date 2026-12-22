@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:11:41+09:00",
+  "updated": "2026-12-22T14:57:17+09:00",
   "items": [
     {
       "id": "134",
@@ -55666,6 +55666,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "カワード、ペリカンズ戦で18得点\n\n・フィールドゴール13本中5本・3P7本中4本で18得点\n・リバウンド9・アシスト6も記録\n・グリズリーズが102-90で勝利\n\n💬 この試合、MVPはカワードで決まり？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Grizzlies vs. Pelicans・2026年12月21日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1613",
+      "slug": "1613-luka-doncic-39points-pacers",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "ルカ・ドンチッチが39得点 —— レイカーズ、ペイサーズに109-108で勝利",
+      "excerpt": "ロサンゼルス・レイカーズのルカ・ドンチッチは現地時間12月21日、本拠地でのインディアナ・ペイサーズ戦に36分出場し、フィールドゴール31本中14本を沈めて39得点を挙げた。両チーム通じてこの日の試合最多得点者となり、レイカーズは109-108の1点差でペイサーズを下した。",
+      "points": [
+        "31本中14本・3P17本中5本で39得点",
+        "アシスト7、リバウンド6も記録",
+        "レイカーズは1点差で逃げ切り"
+      ],
+      "source": "ESPN ボックススコア(Lakers vs. Pacers)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1613-luka-doncic-39points-pacers.html",
+      "hero_path": "",
+      "subject": [
+        "Luka Doncic"
+      ],
+      "question": "ドンチッチの39得点、MVPレース上位と言える？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "LUKA DONCIC",
+        "opponent": "vs. PACERS",
+        "points": 39,
+        "stats": [
+          "7 AST",
+          "6 REB",
+          "14/31 FG",
+          "5/17 3PT",
+          "6/8 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1613-1.jpg",
+        "https://sixten.jp/assets/ig/1613-2.jpg",
+        "https://sixten.jp/assets/ig/1613-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T14:57:08+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ルカ・ドンチッチが39得点 —— レイカーズ、ペイサーズに109-108で勝利\n\n・31本中14本・3P17本中5本で39得点\n・アシスト7、リバウンド6も記録\n・レイカーズは1点差で逃げ切り\n\n💬 ドンチッチの39得点、MVPレース上位と言える？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Lakers vs. Pacers)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1614",
+      "slug": "1614-rui-hachimura-23points-clippers",
+      "category": "NBA",
+      "date": "2026-12-22",
+      "headline": "八村塁が23得点 —— ナゲッツ、クリッパーズに126-88で快勝",
+      "excerpt": "デンバー・ナゲッツの八村塁は現地時間12月21日、敵地でのロサンゼルス・クリッパーズ戦に22分出場し、フィールドゴール13本中8本を沈めて23得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ナゲッツは126-88でクリッパーズを下した。",
+      "points": [
+        "13本中8本・3P7本中4本で23得点",
+        "チーム最高の+26を記録",
+        "ナゲッツは38点差の大勝"
+      ],
+      "source": "ESPN ボックススコア(Nuggets vs. Clippers)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1614-rui-hachimura-23points-clippers.html",
+      "hero_path": "",
+      "subject": [
+        "Rui Hachimura"
+      ],
+      "question": "八村塁、今季ベストゲームはこの試合？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RUI HACHIMURA",
+        "opponent": "vs. CLIPPERS",
+        "points": 23,
+        "stats": [
+          "4 REB",
+          "2 AST",
+          "8/13 FG",
+          "4/7 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1614-1.jpg",
+        "https://sixten.jp/assets/ig/1614-2.jpg",
+        "https://sixten.jp/assets/ig/1614-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-22T14:57:12+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "八村塁が23得点 —— ナゲッツ、クリッパーズに126-88で快勝\n\n・13本中8本・3P7本中4本で23得点\n・チーム最高の+26を記録\n・ナゲッツは38点差の大勝\n\n💬 八村塁、今季ベストゲームはこの試合？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Nuggets vs. Clippers)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
