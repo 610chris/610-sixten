@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1616-af1-01-few-good-kids-gorge-green.html",
+    cat: "KICKS",
+    title: "A Few Good Kids x Nike Air Force 1 '01「Gorge Green」が12月26日発売 —— 中国発ストリートブランドのナイキ初コラボ",
+    excerpt: "中国のストリートブランド「A Few Good Kids」とナイキ初のコラボレーション「Air Force 1 '01」新色「Gorge Green」が12月26日に発売される。品番JJ9852-300、価格150ドル。米Hypebeast・Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1615-josh-hart-trades-will-be-made.html",
     cat: "NBA",
     title: "ジョシュ・ハート「成果が出なければトレードは起きる」—— ニックス、直近11戦で8敗の低迷",
