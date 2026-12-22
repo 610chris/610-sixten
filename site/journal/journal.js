@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1620-james-banchero-futures-league-nike.html",
+    cat: "NBA",
+    title: "レブロンとバンケロ、新育成リーグ「Futures League」から出資撤退へ —— ナイキとの関係は維持",
+    excerpt: "レブロン・ジェームズとパオロ・バンケロは、11月に立ち上げを発表した育成バスケットボールリーグ「Futures League」への出資を手放し、ナイキとの関係を続ける見通しだとESPNが関係者の話として伝えた。デュラントのナイキ契約打ち切りを受けた動きで、バンケロはジョーダン ブランドと契約。デュラントは自身のEYBLプログラム「Team Durant」への支援は続ける意向という。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1619-aaron-gordon-kill-denver-clippers-debut.html",
     cat: "NBA",
     title: "アーロン・ゴードン「対戦するたびにデンバーを叩きのめしたい」—— クリッパーズ移籍後初の古巣戦は88-126で大敗",
