@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1632-nike-air-bakin-high-phoenix-suns.html",
+    cat: "KICKS",
+    title: "Nike Air Bakin High「Phoenix Suns」が2027年2月18日発売 —— 品番JJ6660-500、オールスター開催地フェニックスにちなむ新色",
+    excerpt: "ナイキは90年代バスケアーカイブ「Air Bakin High」の新色「Phoenix Suns」を発表した。2027年NBAオールスター開催地フェニックスにちなむ配色で、2027年2月18日発売。品番JJ6660-500、価格170ドル。米Hypebeastが伝えた。",
+    date: "2026.12.23",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1633-nike-lebron-24-year-of-the-goat.html",
+    cat: "KICKS",
+    title: "Nike LeBron 24「Year of the Goat」が中国で12月31日・米国で2027年2月5日発売 —— 品番IX0391-500、春節テーマの新色",
+    excerpt: "ナイキはレブロン・ジェームズのシグネチャーモデル「LeBron 24」の新色「Year of the Goat」を発表した。2027年の干支にちなんだ春節テーマで、中国では12月31日、米国では2027年2月5日に発売。品番IX0391-500、価格215ドル(米国)。米Hypebeastが伝えた。",
+    date: "2026.12.23",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1631-podziemski-29-points-mavericks.html",
     cat: "NBA",
     title: "ブランディン・ポジェムスキー、マーベリックス戦で29得点 —— ウォリアーズは118-128で敗戦",
