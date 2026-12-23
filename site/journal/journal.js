@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1636-jordan-luka-6-rojo.html",
+    cat: "KICKS",
+    title: "Jordan Luka 6「Rojo」が2027年1月1日発売 —— 品番IR1111-600、ドンチッチ自ら\"そぎ落とした\"6代目シグネチャー",
+    excerpt: "ジョーダン ブランドはルカ・ドンチッチの6代目シグネチャーモデル「Jordan Luka 6」の新色「Rojo」を発表した。カラーはInfrared 23/Picante Red/Black、品番IR1111-600、価格140ドル。中国で2027年1月1日発売、グローバル展開も控える。米Hypebeastが伝えた。",
+    date: "2026.12.23",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1635-lebron-philadelphia-embrace.html",
     cat: "NBA",
     title: "レブロン、76ers加入1年目で異例の歓迎 —— 8年前に袖にしたフィラデルフィア、ロサンゼルス以上の「無条件の愛」",
