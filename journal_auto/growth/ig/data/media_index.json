@@ -289,6 +289,33 @@
   "product": "REELS",
   "timestamp": "2021-09-26T12:34:00+0000"
  },
+ "17881135530636151": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1618",
+  "auto": true,
+  "caption_len": 412,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ESPN「NBA All-Value Team」—— 契約超えの活躍15人",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhQIwWFuE96/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「NBA All-Value Team: Why Luka and LeBron headline our 15-player roster」",
+  "subject": [
+   "Luka Doncic",
+   "LeBron James"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T13:15:33+0000"
+ },
  "17881913514529734": {
   "article": "297",
   "auto": true,
@@ -1591,6 +1618,19 @@
   "template": "score",
   "timestamp": "2026-11-09T05:07:27+0000"
  },
+ "17912932671671202": {
+  "auto": false,
+  "caption_len": 83,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 佐藤凰臥 vs 鈴木勇功(東山)",
+  "permalink": "https://www.instagram.com/reel/DhPrm6Ch2CD/",
+  "product": "REELS",
+  "timestamp": "2026-12-22T09:00:06+0000"
+ },
  "17913035265570893": {
   "article": "1139",
   "auto": true,
@@ -1716,6 +1756,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-18T00:00:00+0000"
+ },
+ "17914014171606188": {
+  "auto": false,
+  "caption_len": 83,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 佐藤久遠(東山) vs 竹内楓翔",
+  "permalink": "https://www.instagram.com/reel/DhP5YlqhX8-/",
+  "product": "REELS",
+  "timestamp": "2026-12-22T11:00:06+0000"
  },
  "17914176483594041": {
   "article": "1033",
@@ -2464,6 +2517,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-28T00:01:45+0000"
+ },
+ "17921612001556053": {
+  "auto": false,
+  "caption_len": 460,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "太田莉央「まじ悔しいです」12-2からの逆転負けを振り返る",
+  "permalink": "https://www.instagram.com/reel/DhQDsY-BZvU/",
+  "product": "REELS",
+  "timestamp": "2026-12-22T12:30:06+0000"
  },
  "17921705013463201": {
   "auto": false,
@@ -6350,6 +6416,19 @@
   "permalink": "https://www.instagram.com/reel/Dg8h6CuxK9b/",
   "product": "REELS",
   "timestamp": "2026-12-14T22:30:28+0000"
+ },
+ "18001465446109754": {
+  "auto": false,
+  "caption_len": 446,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "太田莉央が2日間で学んだこと",
+  "permalink": "https://www.instagram.com/reel/DhQKeVkhac3/",
+  "product": "REELS",
+  "timestamp": "2026-12-22T13:30:06+0000"
  },
  "18001891719024523": {
   "arms": {
@@ -11983,6 +12062,32 @@
   "template": "news",
   "timestamp": "2026-10-18T23:01:08+0000"
  },
+ "18110771492637912": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1612",
+  "auto": true,
+  "caption_len": 336,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "カワード、ペリカンズ戦で18得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhPLAeDsRTU/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(Grizzlies vs. Pelicans・2026年12月21日)",
+  "subject": [
+   "Cedric Coward"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T04:16:20+0000"
+ },
  "18110779115194258": {
   "article": "1070",
   "auto": true,
@@ -12481,6 +12586,32 @@
   "template": "score",
   "timestamp": "2026-11-23T00:01:38+0000"
  },
+ "18113313857206305": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1619",
+  "auto": true,
+  "caption_len": 369,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ゴードン「対戦するたびにデンバーを叩きのめしたい」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhQV6ChhyHR/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「Aaron Gordon 'caught off-guard' by trade to Clippers」",
+  "subject": [
+   "Aaron Gordon"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T15:10:33+0000"
+ },
  "18113385668014087": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -12767,6 +12898,32 @@
   ],
   "template": "score",
   "timestamp": "2026-10-27T04:58:06+0000"
+ },
+ "18114703616304807": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1627",
+  "auto": true,
+  "caption_len": 381,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "デュラント代理人がナイキを批判「看板選手を不当に切った」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhRkuI3hRXB/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Kevin Durant's attorney rips Nike for improper termination」",
+  "subject": [
+   "Kevin Durant"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-23T02:39:08+0000"
  },
  "18114922202160396": {
   "article": "943",
@@ -13382,6 +13539,19 @@
   "product": "REELS",
   "timestamp": "2026-12-19T07:30:06+0000"
  },
+ "18117551975617231": {
+  "auto": false,
+  "caption_len": 326,
+  "caption_lines": 14,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "【リバウンド王争い推移】12/21時点の1位はカール＝アンソニー・タウンズ（13.4本）",
+  "permalink": "https://www.instagram.com/reel/DhRmeOapprs/",
+  "product": "REELS",
+  "timestamp": "2026-12-23T02:54:47+0000"
+ },
  "18117635840276389": {
   "article": "1036",
   "auto": true,
@@ -13558,6 +13728,19 @@
   ],
   "template": "score",
   "timestamp": "2026-10-29T02:19:08+0000"
+ },
+ "18118079825177521": {
+  "auto": false,
+  "caption_len": 89,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "1回戦 加藤ヒロジャベーズ vs 太田善(福大大濠)",
+  "permalink": "https://www.instagram.com/reel/DhQHEp1Bq2u/",
+  "product": "REELS",
+  "timestamp": "2026-12-22T13:00:06+0000"
  },
  "18118364101999607": {
   "arms": {
@@ -15049,6 +15232,32 @@
   ],
   "template": "score",
   "timestamp": "2026-10-22T02:52:05+0000"
+ },
+ "18125515474971946": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1621",
+  "auto": true,
+  "caption_len": 271,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ライブリー「多くの浮き沈みがあった」—— 右足手術から回復",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhRJoS_x4W7/",
+  "product": "REELS",
+  "route": "library",
+  "source": "マーベリックス公式サイト（Mavs.com）",
+  "subject": [
+   "Dereck Lively II"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T22:42:26+0000"
  },
  "18125633671921540": {
   "article": "1106",
@@ -17442,6 +17651,33 @@
   "template": "score",
   "timestamp": "2026-10-24T02:11:39+0000"
  },
+ "18142710313657541": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1620",
+  "auto": true,
+  "caption_len": 342,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "レブロンとバンケロ、Futures Leagueから出資撤退へ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhQik9MotyI/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN（シャムズ・チャラニア記者ほか）",
+  "subject": [
+   "LeBron James",
+   "Paolo Banchero"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T17:01:29+0000"
+ },
  "18142927363626758": {
   "article": "1052",
   "auto": true,
@@ -18141,6 +18377,32 @@
   "template": "score",
   "timestamp": "2026-11-01T02:52:16+0000"
  },
+ "18153067135561197": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1617",
+  "auto": true,
+  "caption_len": 389,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウェンバンヤマの「セルフ・アリウープ」が止まらない",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhQIk_cKMg8/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「The NBA's most fearsome duo? It might be Wemby and the backboard」",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T13:13:49+0000"
+ },
  "18154072321509149": {
   "article": "897",
   "auto": true,
@@ -18363,6 +18625,32 @@
   "permalink": "https://www.instagram.com/reel/CcPONzxge_7/",
   "product": "REELS",
   "timestamp": "2022-04-12T04:37:27+0000"
+ },
+ "18160801945526192": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1606",
+  "auto": true,
+  "caption_len": 364,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "クレイ・トンプソン、通算3,000本目の3Pを達成",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhPKFfHgcDW/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Klay 3rd to reach 3,000 career 3s, joining Splash Brother Curry and Harden」",
+  "subject": [
+   "Klay Thompson"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T04:08:06+0000"
  },
  "18161476801499965": {
   "arms": {
@@ -18956,6 +19244,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-30T04:04:24+0000"
+ },
+ "18184744528447380": {
+  "auto": false,
+  "caption_len": 449,
+  "caption_lines": 22,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子決勝を終えて、八村塁の感想",
+  "permalink": "https://www.instagram.com/reel/DhPd8erBgLk/",
+  "product": "REELS",
+  "timestamp": "2026-12-22T07:00:06+0000"
  },
  "18185057356440635": {
   "auto": false,
@@ -20036,6 +20337,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-26T01:06:59+0000"
+ },
+ "18254032981313017": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1624",
+  "auto": true,
+  "caption_len": 292,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウォリアーズ、バイアウト市場で動けず",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhRMu-ThN0d/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（アンソニー・スレーター記者）",
+  "subject": [
+   "Draymond Green"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T23:09:33+0000"
  },
  "18271329391067790": {
   "auto": false,
@@ -22475,6 +22802,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-14T04:04:20+0000"
+ },
+ "18665450461037076": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1615",
+  "auto": true,
+  "caption_len": 349,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ハート「成果が出なければトレードは起きる」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhPXdGxS5Lm/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Hart warns 'trades will be made' if struggling Knicks don't improve」",
+  "subject": [
+   "Josh Hart"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-22T06:04:55+0000"
  },
  "18666048418039892": {
   "article": "1109",
