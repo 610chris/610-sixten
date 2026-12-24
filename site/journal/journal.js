@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1664-divincenzo-return-christmas.html",
+    cat: "NBA",
+    title: "ウルブズのディビンチェンゾ、クリスマスに実戦復帰へ —— 右アキレス腱断裂から244日、サンダー戦で今季初出場",
+    excerpt: "ミネソタ・ティンバーウルブズのドンテ・ディビンチェンゾが、12月25日のオクラホマシティ・サンダー戦で今季初出場を果たすことが分かった。4月に右アキレス腱を断裂してから244日ぶりの実戦復帰で、アキレス腱断裂からの復帰としては球界屈指の速さになる。2025-26シーズンは開幕82試合に全て先発し、3ポイント成功数でチーム1位を記録していた。ESPNが伝えた。",
+    date: "2026.12.24",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1663-air-jordan-1-mid-se-black-croc-swoosh.html",
+    cat: "KICKS",
+    title: "Air Jordan 1 Mid SE「Black Croc Swoosh」発売 —— クロコ型押しのスウッシュをあしらった女性向け新色、品番IX3514-001",
+    excerpt: "Jordan Brandは、女性向けラインのAir Jordan 1 Mid SEに新色「Black Croc Swoosh」(品番IX3514-001)を追加し、12月22日に発売した。カラーはPhantom/White/Metallic Silverで、価格は140ドル。アッパーはスムースレザーに、黒いスウッシュ・トゥボックス・アンクルカラーへクロコダイル型押しの加工を施している。米Hypebeastが伝えた。",
+    date: "2026.12.24",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1662-jordan-luka-6.html",
+    cat: "KICKS",
+    title: "Jordan Brand「ルカ 6」登場 —— ドンチッチ6代目シグネチャー、素材を削ぎ落とした新デザイン",
+    excerpt: "Jordan Brandは、ルカ・ドンチッチの6作目となるシグネチャーシューズ「ルカ 6」を発表した。緩急をつけたスピードやスペースの使い方、ディフェンダーのバランスを崩す動きといったドンチッチならではのプレースタイルから着想を得た一足で、反発性のあるクッショニングと接地感、的確なホールド感を備える。シリーズとして素材を減らしつつ大胆なシルエットを狙う新しいデザインの方向性も取り入れた。FLY BASKETBALL CULTURE MAGAZINEが伝えた。",
+    date: "2026.12.24",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1661-jordan-2300-jst-tokyo-pack.html",
     cat: "KICKS",
     title: "Jordan Brand「23:00 JST」コレクション発売へ —— 東京の夜とカーカルチャーに着想、AJ12とAJ1 LOW OGの2型",
