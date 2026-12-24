@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1666-edwards-mid-to-late-january-return.html",
+    cat: "NBA",
+    title: "アンソニー・エドワーズ、1月中旬〜下旬の復帰目標に —— 右膝手術から2カ月、コート上での練習を開始",
+    excerpt: "ミネソタ・ティンバーウルブズのアンソニー・エドワーズが、右膝の処置からの復帰に向けコート上での練習を始め、1月中旬から下旬の復帰を目標にしていることが分かった。ESPNのシャムス・シャラニア記者が伝えた。",
+    date: "2026.12.25",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1665-jaylen-brown-anta-741-performance.html",
     cat: "NBA",
     title: "ジェイレン・ブラウン、ANTAと複数年提携 —— 自身ブランド「741 Performance」を世界展開、ANTAバスケの最高技術責任者に",
