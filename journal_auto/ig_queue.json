@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:05:09+09:00",
+  "updated": "2026-12-24T12:12:31+09:00",
   "items": [
     {
       "id": "134",
@@ -56865,6 +56865,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ヤニス・アデトクンボ、ブルズ戦で28得点\n\n・25分出場でFG18本中12本・28得点\n・リバウンド9を記録\n・ヒートは110-143でブルズに大敗\n\n💬 この大敗、守備の立て直しはできる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1644",
+      "slug": "1644-markkanen-30-points-knicks",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "ラウリ・マルカネン、ニックス戦で30得点",
+      "excerpt": "ユタ・ジャズのラウリ・マルカネンは現地時間12月23日、敵地でのニューヨーク・ニックス戦に40分出場し、フィールドゴール15本中9本・3ポイント12本中7本・フリースロー6本中5本を沈めてリバウンド5・アシスト1・スティール1・ブロック1を記録し、30得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ジャズは127-114でニックスを下した。",
+      "points": [
+        "3ポイント12本中7本(58.3%)の高確率",
+        "フィールドゴール15本中9本",
+        "ジャズが127-114で勝利"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1644-markkanen-30-points-knicks.html",
+      "hero_path": "",
+      "subject": [
+        "Lauri Markkanen"
+      ],
+      "question": "苦しいシーズンのジャズ、マルカネンの一人舞台は続く？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "LAURI MARKKANEN",
+        "opponent": "vs. KNICKS",
+        "points": 30,
+        "stats": [
+          "5 REB",
+          "1 AST",
+          "9/15 FG",
+          "7/12 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1644-1.jpg",
+        "https://sixten.jp/assets/ig/1644-2.jpg",
+        "https://sixten.jp/assets/ig/1644-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T12:12:30+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ラウリ・マルカネン、ニックス戦で30得点\n\n・3ポイント12本中7本(58.3%)の高確率\n・フィールドゴール15本中9本\n・ジャズが127-114で勝利\n\n💬 苦しいシーズンのジャズ、マルカネンの一人舞台は続く？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1645",
+      "slug": "1645-wembanyama-25-points-nets",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "ウェンバンヤマ、ネッツ戦で25得点16リバウンド",
+      "excerpt": "サンアントニオ・スパーズのビクター・ウェンバンヤマは現地時間12月23日、敵地でのブルックリン・ネッツ戦に34分出場し、フィールドゴール19本中7本・フリースロー13本中10本を沈めてリバウンド16・スティール2・ブロック2を記録し、25得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは94-90でネッツを下した。",
+      "points": [
+        "リバウンド16(オフェンス6含む)",
+        "スティール2・ブロック2",
+        "スパーズが94-90で勝利、26勝6敗"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1645-wembanyama-25-points-nets.html",
+      "hero_path": "",
+      "subject": [
+        "Victor Wembanyama"
+      ],
+      "question": "26勝6敗のスパーズ、今季の本命はどこまで行く？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "VICTOR WEMBANYAMA",
+        "opponent": "vs. NETS",
+        "points": 25,
+        "stats": [
+          "16 REB",
+          "2 STL",
+          "2 BLK",
+          "7/19 FG",
+          "10/13 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1645-1.jpg",
+        "https://sixten.jp/assets/ig/1645-2.jpg",
+        "https://sixten.jp/assets/ig/1645-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T12:12:31+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ウェンバンヤマ、ネッツ戦で25得点16リバウンド\n\n・リバウンド16(オフェンス6含む)\n・スティール2・ブロック2\n・スパーズが94-90で勝利、26勝6敗\n\n💬 26勝6敗のスパーズ、今季の本命はどこまで行く？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
