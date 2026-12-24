@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1654-booker-26-points-pacers.html",
+    cat: "NBA",
+    title: "デビン・ブッカー、ペイサーズ戦で26得点 —— サンズは82-111で大敗",
+    excerpt: "フェニックス・サンズのデビン・ブッカーは現地時間12月23日、本拠地でのインディアナ・ペイサーズ戦に28分出場し、フィールドゴール20本中7本・フリースロー11本中10本を沈めて26得点を記録した。両チーム通じてこの日の試合最多得点者となったが、サンズは82-111でペイサーズに大敗した。",
+    date: "2026.12.24",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1653-nike-lebron-lifetime-athlete-durant-reconciliation.html",
     cat: "NBA",
     title: "ナイキ「レブロンは生涯のナイキアスリート」—— Futures League出資撤退を正式表明、デュラントは和解に含み",
