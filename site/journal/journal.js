@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1665-jaylen-brown-anta-741-performance.html",
+    cat: "NBA",
+    title: "ジェイレン・ブラウン、ANTAと複数年提携 —— 自身ブランド「741 Performance」を世界展開、ANTAバスケの最高技術責任者に",
+    excerpt: "フィラデルフィア・76ersのジェイレン・ブラウンが、中国のスポーツブランドANTAと複数年契約を結び、自身が100%所有するシューズブランド「741 Performance」を世界展開することが分かった。ブラウン自身はANTAバスケットボールのチーフ・イノベーション・オフィサーにも就任する。2021年以来シューズ契約を持たないフリーエージェント状態が続いていたブラウンは、12月17日のマーベリックス戦復帰時に早くも黒一色のANTA製シューズを着用していた。ESPNが伝えた。",
+    date: "2026.12.24",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1664-divincenzo-return-christmas.html",
     cat: "NBA",
     title: "ウルブズのディビンチェンゾ、クリスマスに実戦復帰へ —— 右アキレス腱断裂から244日、サンダー戦で今季初出場",
