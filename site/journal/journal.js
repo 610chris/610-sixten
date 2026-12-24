@@ -123,6 +123,14 @@ const ARTICLES = [
     thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
   },
   {
+    href: "1637-knicks-active-trade-search.html",
+    cat: "NBA",
+    title: "ウィンドホースト「ニックスは選手の市場価値を積極的に調べている」—— 直近11戦8敗で東地区7位に後退",
+    excerpt: "ニューヨーク・ニックスは、ここ数週間にわたって主力選手の市場価値を内密に調べてきた。ESPNのブライアン・ウィンドホースト記者が現地時間12月22日放送の「ファースト・テイク」で明らかにした。ニックスは直近11試合で8敗を喫し、東地区7位に後退している。",
+    date: "2026.12.22",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1621-lively-mavericks-foot-surgery-recovery.html",
     cat: "NBA",
     title: "デレック・ライブリー2世「多くの浮き沈みがあった」—— 右足の手術から回復、コンタクト練習は解禁も実戦復帰は未定",
