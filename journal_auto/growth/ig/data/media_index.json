@@ -3627,6 +3627,32 @@
   "product": "REELS",
   "timestamp": "2022-10-23T02:19:42+0000"
  },
+ "17943113172127754": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1634",
+  "auto": true,
+  "caption_len": 307,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "NBAパワーランキング最新版、1位はスパーズ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhSuETmlYFY/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「NBA Power Rankings」",
+  "subject": [
+   "Rui Hachimura"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-23T13:20:04+0000"
+ },
  "17943233105223051": {
   "auto": false,
   "caption_len": 85,
@@ -15233,6 +15259,32 @@
   "template": "score",
   "timestamp": "2026-10-22T02:52:05+0000"
  },
+ "18125430422519216": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1630",
+  "auto": true,
+  "caption_len": 387,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "クーパー・フラッグ、ウォリアーズ戦で29得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhTsIJHoBrc/",
+  "product": "REELS",
+  "route": "clip",
+  "source": "ESPN ボックススコア（Warriors vs. Mavericks・2026年12月22日）",
+  "subject": [
+   "Cooper Flagg"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-23T22:22:29+0000"
+ },
  "18125515474971946": {
   "arms": {
    "ig-2026-12-t3-score-weekly": "na"
@@ -18439,6 +18491,19 @@
   "product": "REELS",
   "timestamp": "2026-11-21T10:47:05+0000"
  },
+ "18155539501598701": {
+  "auto": false,
+  "caption_len": 87,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子1回戦 庄司希望 vs 太田莉央(桜花学園)",
+  "permalink": "https://www.instagram.com/reel/DhSr475h4j4/",
+  "product": "REELS",
+  "timestamp": "2026-12-23T13:00:06+0000"
+ },
  "18155710015553894": {
   "auto": false,
   "caption_len": 97,
@@ -20364,6 +20429,19 @@
   "template": "news",
   "timestamp": "2026-12-22T23:09:33+0000"
  },
+ "18265959865307992": {
+  "auto": false,
+  "caption_len": 95,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子1回戦 速水純里(京都精華学園) vs 佐藤悠花(聖和学院)",
+  "permalink": "https://www.instagram.com/reel/DhSeJ0jB7pv/",
+  "product": "REELS",
+  "timestamp": "2026-12-23T11:00:07+0000"
+ },
  "18271329391067790": {
   "auto": false,
   "caption_len": 7,
@@ -21940,6 +22018,43 @@
   ],
   "template": "score",
   "timestamp": "2026-11-03T03:36:08+0000"
+ },
+ "18452436478183984": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1642",
+  "auto": true,
+  "caption_len": 308,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ESPN選出オールバリューチーム15人 —— ドンチッチが契約超えの筆頭",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhUL5bcvfRv/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN（Bobby Marks）",
+  "subject": [],
+  "template": "news",
+  "timestamp": "2026-12-24T03:00:07+0000"
+ },
+ "18454752859130427": {
+  "auto": false,
+  "caption_len": 93,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子1回戦 小玉愛莉(桜花学園) vs 吉田凜花(明星学園)",
+  "permalink": "https://www.instagram.com/reel/DhSQas8hJHp/",
+  "product": "REELS",
+  "timestamp": "2026-12-23T09:00:08+0000"
  },
  "18454907764123239": {
   "article": "881",
