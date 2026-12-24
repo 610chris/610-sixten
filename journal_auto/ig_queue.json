@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:14:28+09:00",
+  "updated": "2026-12-24T12:48:21+09:00",
   "items": [
     {
       "id": "134",
@@ -57004,6 +57004,236 @@
       "ig_media_id": null,
       "error": null,
       "caption": "アルペラン・シェングン、セブンティシクサーズ戦で27得点\n\n・リバウンド11・アシスト7の万能スタッツ\n・フィールドゴール20本中10本\n・ロケッツが124-97で快勝、22勝8敗\n\n💬 シェングンのオールラウンドぶり、MVP争いに食い込める？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1647",
+      "slug": "1647-avdija-27-points-celtics",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "デニ・アヴディア、セルティックス戦で27得点",
+      "excerpt": "ポートランド・トレイルブレイザーズのデニ・アヴディアは現地時間12月23日、敵地でのボストン・セルティックス戦に44分出場し、フィールドゴール21本中9本・フリースロー8本中8本を沈めてリバウンド12・アシスト9を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、トレイルブレイザーズは104-107でセルティックスに惜敗した。",
+      "points": [
+        "セルティックス戦で27得点12リバウンド9アシスト",
+        "両チーム最多得点もトレイルブレイザーズは延長で惜敗",
+        "テイタムが26得点でセルティックスを勝利に導く"
+      ],
+      "source": "ESPN ボックススコア(Trail Blazers vs. Celtics)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1647-avdija-27-points-celtics.html",
+      "hero_path": "",
+      "subject": [
+        "Deni Avdija"
+      ],
+      "question": "この試合、アヴディアのスタッツ的には足りてた?",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DENI AVDIJA",
+        "opponent": "vs. CELTICS",
+        "points": 27,
+        "stats": [
+          "12 REB",
+          "9 AST",
+          "2 STL",
+          "9/21 FG",
+          "8/8 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1647-1.jpg",
+        "https://sixten.jp/assets/ig/1647-2.jpg",
+        "https://sixten.jp/assets/ig/1647-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T12:48:02+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デニ・アヴディア、セルティックス戦で27得点\n\n・セルティックス戦で27得点12リバウンド9アシスト\n・両チーム最多得点もトレイルブレイザーズは延長で惜敗\n・テイタムが26得点でセルティックスを勝利に導く\n\n💬 この試合、アヴディアのスタッツ的には足りてた?\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Trail Blazers vs. Celtics)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1648",
+      "slug": "1648-aday-mara-25-points-pelicans",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "アデイ・マーラ、ペリカンズ戦で25得点",
+      "excerpt": "オクラホマシティ・サンダーのアデイ・マーラは現地時間12月23日、敵地でのニューオーリンズ・ペリカンズ戦に31分出場し、フィールドゴール15本中11本を沈めてリバウンド7・アシスト7・ブロック3を記録し、25得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンダーは108-98でペリカンズを下した。",
+      "points": [
+        "ペリカンズ戦で25得点7リバウンド7アシスト3ブロック",
+        "フィールドゴール15本中11本と高確率",
+        "サンダーが108-98で勝利、16勝14敗に"
+      ],
+      "source": "ESPN ボックススコア(Thunder vs. Pelicans)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1648-aday-mara-25-points-pelicans.html",
+      "hero_path": "",
+      "subject": [
+        "Aday Mara"
+      ],
+      "question": "マーラのこのスタッツ、予想してた?",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "ADAY MARA",
+        "opponent": "vs. PELICANS",
+        "points": 25,
+        "stats": [
+          "7 REB",
+          "7 AST",
+          "3 BLK",
+          "11/15 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1648-1.jpg",
+        "https://sixten.jp/assets/ig/1648-2.jpg",
+        "https://sixten.jp/assets/ig/1648-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T12:48:07+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "アデイ・マーラ、ペリカンズ戦で25得点\n\n・ペリカンズ戦で25得点7リバウンド7アシスト3ブロック\n・フィールドゴール15本中11本と高確率\n・サンダーが108-98で勝利、16勝14敗に\n\n💬 マーラのこのスタッツ、予想してた?\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Thunder vs. Pelicans)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1649",
+      "slug": "1649-coward-24-points-raptors",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "セドリック・カワード、ラプターズ戦で24得点",
+      "excerpt": "メンフィス・グリズリーズのセドリック・カワードは現地時間12月23日、本拠地でのトロント・ラプターズ戦に25分出場し、フィールドゴール11本中7本・3ポイント8本中5本・フリースロー6本中5本を沈めて24得点を挙げた。両チーム通じてこの日の試合最多得点者となり、グリズリーズは141-104でラプターズに大勝した。",
+      "points": [
+        "ラプターズ戦で25分出場、24得点",
+        "FG11本中7本・3P8本中5本の高確率",
+        "グリズリーズが141-104で大勝、6選手が2桁得点"
+      ],
+      "source": "ESPN ボックススコア(Grizzlies vs. Raptors)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1649-coward-24-points-raptors.html",
+      "hero_path": "",
+      "subject": [
+        "Cedric Coward"
+      ],
+      "question": "このグリズリーズの攻撃力、今季一番?",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "CEDRIC COWARD",
+        "opponent": "vs. RAPTORS",
+        "points": 24,
+        "stats": [
+          "5/8 3PT",
+          "5/6 FT",
+          "3 REB",
+          "2 AST"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1649-1.jpg",
+        "https://sixten.jp/assets/ig/1649-2.jpg",
+        "https://sixten.jp/assets/ig/1649-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T12:48:11+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "セドリック・カワード、ラプターズ戦で24得点\n\n・ラプターズ戦で25分出場、24得点\n・FG11本中7本・3P8本中5本の高確率\n・グリズリーズが141-104で大勝、6選手が2桁得点\n\n💬 このグリズリーズの攻撃力、今季一番?\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Grizzlies vs. Raptors)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1650",
+      "slug": "1650-kuminga-23-points-bucks",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "ジョナサン・クミンガ、バックス戦で23得点",
+      "excerpt": "ミネソタ・ティンバーウルブズのジョナサン・クミンガは現地時間12月23日、敵地でのミルウォーキー・バックス戦に37分出場し、フィールドゴール14本中9本・3ポイント4本中2本を沈めてリバウンド8を記録し、23得点を挙げた。両チーム通じてこの日の試合最多得点者の1人となり、ティンバーウルブズは104-96でバックスを下した。",
+      "points": [
+        "バックス戦で23得点8リバウンド",
+        "ゴベアと並ぶチーム最多得点",
+        "ティンバーウルブズが104-96で勝利、21勝10敗に"
+      ],
+      "source": "ESPN ボックススコア(Bucks vs. Timberwolves)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1650-kuminga-23-points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Jonathan Kuminga"
+      ],
+      "question": "クミンガとゴベア、どっちのスタッツが上?",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JONATHAN KUMINGA",
+        "opponent": "vs. BUCKS",
+        "points": 23,
+        "stats": [
+          "8 REB",
+          "2/4 3PT",
+          "9/14 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1650-1.jpg",
+        "https://sixten.jp/assets/ig/1650-2.jpg",
+        "https://sixten.jp/assets/ig/1650-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T12:48:16+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジョナサン・クミンガ、バックス戦で23得点\n\n・バックス戦で23得点8リバウンド\n・ゴベアと並ぶチーム最多得点\n・ティンバーウルブズが104-96で勝利、21勝10敗に\n\n💬 クミンガとゴベア、どっちのスタッツが上?\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Bucks vs. Timberwolves)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1651",
+      "slug": "1651-gobert-23-points-bucks",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "ルディ・ゴベア、バックス戦で23得点18リバウンド",
+      "excerpt": "ミネソタ・ティンバーウルブズのルディ・ゴベアは現地時間12月23日、敵地でのミルウォーキー・バックス戦に40分出場し、フィールドゴール10本中9本を沈めてリバウンド18・ブロック2を記録し、23得点を挙げた。この日の試合最多得点の23点で並んだ3人の1人となり、ティンバーウルブズは104-96でバックスを下した。",
+      "points": [
+        "バックス戦で23得点18リバウンド",
+        "フリースロー18本試投、5本成功",
+        "ティンバーウルブズが104-96で勝利"
+      ],
+      "source": "ESPN ボックススコア(Bucks vs. Timberwolves)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1651-gobert-23-points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Rudy Gobert"
+      ],
+      "question": "FT18本試投は多すぎ?ハック・ア・ゴベアだと思う?",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RUDY GOBERT",
+        "opponent": "vs. BUCKS",
+        "points": 23,
+        "stats": [
+          "18 REB",
+          "2 BLK",
+          "9/10 FG",
+          "5/18 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1651-1.jpg",
+        "https://sixten.jp/assets/ig/1651-2.jpg",
+        "https://sixten.jp/assets/ig/1651-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T12:48:21+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ルディ・ゴベア、バックス戦で23得点18リバウンド\n\n・バックス戦で23得点18リバウンド\n・フリースロー18本試投、5本成功\n・ティンバーウルブズが104-96で勝利\n\n💬 FT18本試投は多すぎ?ハック・ア・ゴベアだと思う?\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Bucks vs. Timberwolves)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
