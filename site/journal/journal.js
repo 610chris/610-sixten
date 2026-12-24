@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1653-nike-lebron-lifetime-athlete-durant-reconciliation.html",
+    cat: "NBA",
+    title: "ナイキ「レブロンは生涯のナイキアスリート」—— Futures League出資撤退を正式表明、デュラントは和解に含み",
+    excerpt: "ナイキは現地時間12月24日、レブロン・ジェームズが育成リーグ「Futures League」への出資を正式に手放したと発表し「レブロンは生涯のナイキアスリートであり続ける」との声明を出した。契約を打ち切られたケビン・デュラントは前日夜、76ers戦後の取材に自身の出資継続の有無を明言せず「ナイキを愛している」「関係を続けたい」と語った。",
+    date: "2026.12.24",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1652-kuzma-23-points-timberwolves.html",
     cat: "NBA",
     title: "カイル・クーズマ、ティンバーウルブズ戦で23得点 —— バックスは96-104で敗戦",
