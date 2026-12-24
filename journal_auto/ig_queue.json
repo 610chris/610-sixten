@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:04:14+09:00",
+  "updated": "2026-12-24T15:11:09+09:00",
   "items": [
     {
       "id": "134",
@@ -57537,6 +57537,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "八村塁、レイカーズ戦で12得点6リバウンド\n\n・12得点・リバウンド6・スティール2\n・オフェンスリバウンド3、プラスマイナス+21\n・ナゲッツが132-110でレイカーズに快勝\n\n💬 八村のこの試合の守備、評価する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Nuggets vs. Lakers)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1659",
+      "slug": "1659-curry-32-points-clippers",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "ステフィン・カリー、クリッパーズ戦で32得点",
+      "excerpt": "ゴールデンステート・ウォリアーズのステフィン・カリーは現地時間12月23日、敵地でのLAクリッパーズ戦に31分出場し、フィールドゴール22本中8本・3ポイント17本中5本・フリースロー11本中11本を沈めて32得点・リバウンド10を記録した。両チーム通じてこの日の試合最多得点者となったが、ウォリアーズは109-114でクリッパーズに敗れた。",
+      "points": [
+        "32得点・リバウンド10・FT11/11完璧",
+        "3P5/17・FG8/22で効率はやや低め",
+        "ウォリアーズは109-114で敗戦"
+      ],
+      "source": "ESPN ボックススコア(Warriors vs. Clippers・2026年12月23日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1659-curry-32-points-clippers.html",
+      "hero_path": "",
+      "subject": [
+        "Stephen Curry"
+      ],
+      "question": "カリーのこの32得点、評価する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "STEPHEN CURRY",
+        "opponent": "vs. CLIPPERS",
+        "points": 32,
+        "stats": [
+          "10 REB",
+          "3 AST",
+          "2 STL",
+          "8/22 FG",
+          "5/17 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1659-1.jpg",
+        "https://sixten.jp/assets/ig/1659-2.jpg",
+        "https://sixten.jp/assets/ig/1659-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T15:11:05+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ステフィン・カリー、クリッパーズ戦で32得点\n\n・32得点・リバウンド10・FT11/11完璧\n・3P5/17・FG8/22で効率はやや低め\n・ウォリアーズは109-114で敗戦\n\n💬 カリーのこの32得点、評価する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Warriors vs. Clippers・2026年12月23日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
