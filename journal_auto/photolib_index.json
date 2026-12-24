@@ -761811,6 +761811,18 @@
    "oc": 0.998,
    "oc_top": "a basketball player in his team jersey playing in an NBA gam",
    "gr": 0.0409
+  },
+  "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.4087,
+   "oc_top": "a sports graphic poster with large text and numbers",
+   "gr": 0.0063
+  },
+  "https://a.espncdn.com/photo/2026/1221/r1762912_2.jpg": {
+   "v": "oc1-gr1-20261209",
+   "oc": 0.9816,
+   "oc_top": "a basketball player in a sleeveless game jersey reacting on ",
+   "gr": 0.1735
   }
  },
  "photo_score": {
@@ -761819,7 +761831,7 @@
   "oncourt_min": 0.75,
   "graphic_max": 0.3,
   "days": 21,
-  "updated": "2026-12-23T22:01:34+00:00",
+  "updated": "2026-12-24T22:02:25+00:00",
   "about": "journal_auto/photo_score.py（Mac 側）が付けた写真の判定点数。本番は読むだけ"
  }
 }
