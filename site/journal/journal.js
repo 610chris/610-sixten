@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1661-jordan-2300-jst-tokyo-pack.html",
+    cat: "KICKS",
+    title: "Jordan Brand「23:00 JST」コレクション発売へ —— 東京の夜とカーカルチャーに着想、AJ12とAJ1 LOW OGの2型",
+    excerpt: "Jordan Brandは、東京の夜とカーカルチャーから着想を得た「23:00 JST」コレクションを発表した。フットウェアはAIR JORDAN 12「23:00 JST」(34,100円・税込)とAIR JORDAN 1 LOW OG「23:00 JST」(23,650円・税込)の2型。品番はそれぞれJA8562-010・JA8559-010で、2027年1月9日にNike SNKRSなどで発売予定。FLY BASKETBALL CULTURE MAGAZINEと米Hypebeastが伝えた。",
+    date: "2026.12.24",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1660-hart-knicks-reflect-500.html",
     cat: "NBA",
     title: "ジョシュ・ハート「全員で鏡を見るべき」—— ニックスはジャズに114-127で敗れ15勝15敗、25日はスパーズとファイナル再戦",
