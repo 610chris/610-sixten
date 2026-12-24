@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:02:29+09:00",
+  "updated": "2026-12-24T15:04:14+09:00",
   "items": [
     {
       "id": "134",
@@ -57362,6 +57362,181 @@
       "ig_media_id": null,
       "error": null,
       "caption": "デビン・ブッカー、ペイサーズ戦で26得点\n\n・サンズ本拠地でペイサーズと対戦、ブッカーが両チーム最多の26得点\n・フリースロー11本中10本・3P4本中2本で効率よく加点\n・サンズは1Qの貯金を失い82-111で大敗、15勝15敗に\n\n💬 サンズのこの大敗、どこに一番問題があると思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1655",
+      "slug": "1655-doncic-quad-contusion-nuggets",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "ドンチッチ、右太もも打撲でナゲッツ戦を途中退場",
+      "excerpt": "ロサンゼルス・レイカーズのルカ・ドンチッチは現地時間12月23日、敵地デンバー・ナゲッツ戦の第3クオーター、ドライブ中に八村塁の右ひざが脚に当たって右太もも(大腿四頭筋)を打撲し、途中退場した。離脱期間は発表されておらず、25日に控えるレブロン・ジェームズ擁する76ersとのクリスマスゲームに出場できるかは不透明だ。",
+      "points": [
+        "右太もも(大腿四頭筋)の打撲",
+        "八村塁との接触プレーで負傷、第3Q途中に退場",
+        "離脱期間は未発表、25日の76ers戦の出欠は不透明"
+      ],
+      "source": "ESPN「Lakers' Luka Doncic injures right quad against Nuggets」",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1655-doncic-quad-contusion-nuggets.html",
+      "hero_path": "",
+      "subject": [
+        "Luka Doncic"
+      ],
+      "question": "",
+      "no_question": true,
+      "caption_manual": false,
+      "video": null,
+      "images": [
+        "https://sixten.jp/assets/ig/1655-1.jpg",
+        "https://sixten.jp/assets/ig/1655-2.jpg",
+        "https://sixten.jp/assets/ig/1655-3.jpg"
+      ],
+      "state": "skipped",
+      "created": "2026-12-24T15:03:31+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": "gate: 同じ選手の怪我の続報が直近21日で2本続いていて、見出しに節目（手術・診断・復帰など）が無い（1370 1501）",
+      "caption": "ドンチッチ、右太もも打撲でナゲッツ戦を途中退場\n\n・右太もも(大腿四頭筋)の打撲\n・八村塁との接触プレーで負傷、第3Q途中に退場\n・離脱期間は未発表、25日の76ers戦の出欠は不透明\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Lakers' Luka Doncic injures right quad against Nuggets」\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1656",
+      "slug": "1656-jamal-murray-39-points-lakers",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "ジャマール・マレー、レイカーズ戦で39得点",
+      "excerpt": "デンバー・ナゲッツのジャマール・マレーは現地時間12月23日、本拠地でのロサンゼルス・レイカーズ戦に30分出場し、フィールドゴール16本中12本・3ポイント12本中8本・フリースロー7本中7本を沈めて39得点・リバウンド7・アシスト7を記録した。両チーム通じてこの日の試合最多得点者となり、ナゲッツは132-110でレイカーズを下した。",
+      "points": [
+        "39得点(FG16本中12本・3P12本中8本)",
+        "リバウンド7・アシスト7も記録",
+        "ナゲッツが132-110でレイカーズに快勝"
+      ],
+      "source": "ESPN ボックススコア(Nuggets vs. Lakers)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1656-jamal-murray-39-points-lakers.html",
+      "hero_path": "",
+      "subject": [
+        "Jamal Murray"
+      ],
+      "question": "マレーのこの夜の39得点、今季ベストゲームだと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAMAL MURRAY",
+        "opponent": "vs. LAKERS",
+        "points": 39,
+        "stats": [
+          "7 REB",
+          "7 AST",
+          "12/16 FG",
+          "8/12 3PT",
+          "7/7 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1656-1.jpg",
+        "https://sixten.jp/assets/ig/1656-2.jpg",
+        "https://sixten.jp/assets/ig/1656-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T15:04:07+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジャマール・マレー、レイカーズ戦で39得点\n\n・39得点(FG16本中12本・3P12本中8本)\n・リバウンド7・アシスト7も記録\n・ナゲッツが132-110でレイカーズに快勝\n\n💬 マレーのこの夜の39得点、今季ベストゲームだと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Nuggets vs. Lakers)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1657",
+      "slug": "1657-cooper-flagg-39-points-kings",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "クーパー・フラッグ、キングス戦で39得点15アシスト",
+      "excerpt": "ダラス・マーベリックスのクーパー・フラッグは現地時間12月23日、本拠地でのサクラメント・キングス戦に38分出場し、フィールドゴール18本中9本・フリースロー23本中19本を沈めて39得点・アシスト15・リバウンド7を記録した。両チーム通じてこの日の試合最多得点者となり、マーベリックスは117-111でキングスを下した。",
+      "points": [
+        "39得点・15アシスト・リバウンド7",
+        "フリースロー23本中19本を獲得・成功",
+        "マーベリックスが117-111でキングスに勝利"
+      ],
+      "source": "ESPN ボックススコア(Mavericks vs. Kings)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1657-cooper-flagg-39-points-kings.html",
+      "hero_path": "",
+      "subject": [
+        "Cooper Flagg"
+      ],
+      "question": "フラッグのルーキーシーズン、MVP投票に食い込むと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "COOPER FLAGG",
+        "opponent": "vs. KINGS",
+        "points": 39,
+        "stats": [
+          "15 AST",
+          "7 REB",
+          "9/18 FG",
+          "2/6 3PT",
+          "19/23 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1657-1.jpg",
+        "https://sixten.jp/assets/ig/1657-2.jpg",
+        "https://sixten.jp/assets/ig/1657-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T15:04:08+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "クーパー・フラッグ、キングス戦で39得点15アシスト\n\n・39得点・15アシスト・リバウンド7\n・フリースロー23本中19本を獲得・成功\n・マーベリックスが117-111でキングスに勝利\n\n💬 フラッグのルーキーシーズン、MVP投票に食い込むと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Mavericks vs. Kings)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1658",
+      "slug": "1658-rui-hachimura-12-points-lakers",
+      "category": "NBA",
+      "date": "2026-12-24",
+      "headline": "八村塁、レイカーズ戦で12得点6リバウンド",
+      "excerpt": "デンバー・ナゲッツの八村塁は現地時間12月23日、本拠地でのロサンゼルス・レイカーズ戦に30分出場し、フィールドゴール13本中5本・3ポイント7本中2本を沈めて12得点・リバウンド6・スティール2を記録した。ナゲッツは132-110でレイカーズを下した。",
+      "points": [
+        "12得点・リバウンド6・スティール2",
+        "オフェンスリバウンド3、プラスマイナス+21",
+        "ナゲッツが132-110でレイカーズに快勝"
+      ],
+      "source": "ESPN ボックススコア(Nuggets vs. Lakers)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1658-rui-hachimura-12-points-lakers.html",
+      "hero_path": "",
+      "subject": [
+        "Rui Hachimura"
+      ],
+      "question": "八村のこの試合の守備、評価する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RUI HACHIMURA",
+        "opponent": "vs. LAKERS",
+        "points": 12,
+        "stats": [
+          "6 REB",
+          "2 STL",
+          "5/13 FG",
+          "2/7 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1658-1.jpg",
+        "https://sixten.jp/assets/ig/1658-2.jpg",
+        "https://sixten.jp/assets/ig/1658-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-24T15:04:08+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "八村塁、レイカーズ戦で12得点6リバウンド\n\n・12得点・リバウンド6・スティール2\n・オフェンスリバウンド3、プラスマイナス+21\n・ナゲッツが132-110でレイカーズに快勝\n\n💬 八村のこの試合の守備、評価する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Nuggets vs. Lakers)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
