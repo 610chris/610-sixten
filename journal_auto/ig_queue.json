@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:57:04+09:00",
+  "updated": "2026-12-26T07:09:59+09:00",
   "items": [
     {
       "id": "134",
@@ -58070,6 +58070,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "トレントJr.がバックス退団、ブレイザーズと契約へ\n\n・リラード不在のチームに3P39%のシューター補強\n\n💬 ブレイザーズ、この補強でプレーオフ争いに浮上する?\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1674",
+      "slug": "1674-tatum-30points-heat-christmas",
+      "category": "NBA",
+      "date": "2026-12-26",
+      "headline": "テイタム、クリスマスのヒート戦で30得点9アシスト",
+      "excerpt": "ボストン・セルティックスのジェイソン・テイタムは現地時間12月25日、本拠地TDガーデンでのクリスマス・デーのマイアミ・ヒート戦に30分出場し、フィールドゴール22本中12本・3ポイント11本中5本を沈めてアシスト9・スティール4・ブロック2を記録し、30得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは131-85でヒートを下した。",
+      "points": [
+        "セルティックスが131-85で大勝",
+        "テイタムはFG12/22・9AST・4STL・2BLK",
+        "ホワイト20得点・ケタ15得点9REBも援護"
+      ],
+      "source": "ESPN ボックススコア(Celtics vs. Heat・2026年12月25日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1674-tatum-30points-heat-christmas.html",
+      "hero_path": "",
+      "subject": [
+        "Jayson Tatum"
+      ],
+      "question": "クリスマスの好カード、一番良かったのはテイタムの何プレー？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAYSON TATUM",
+        "opponent": "vs. HEAT",
+        "points": 30,
+        "stats": [
+          "9 AST",
+          "4 STL",
+          "2 BLK",
+          "12/22 FG",
+          "5/11 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1674-1.jpg",
+        "https://sixten.jp/assets/ig/1674-2.jpg",
+        "https://sixten.jp/assets/ig/1674-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-26T07:09:55+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "テイタム、クリスマスのヒート戦で30得点9アシスト\n\n・セルティックスが131-85で大勝\n・テイタムはFG12/22・9AST・4STL・2BLK\n・ホワイト20得点・ケタ15得点9REBも援護\n\n💬 クリスマスの好カード、一番良かったのはテイタムの何プレー？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Celtics vs. Heat・2026年12月25日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
