@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1669-jordan-brand-luka-6-tokai-university.html",
+    cat: "KICKS",
+    title: "日本一・東海大学が「LUKA 6」を体感 —— Jordan Brandが立川で販売スタッフ向け体験イベント",
+    excerpt: "Jordan Brandは12月15日、東京・アリーナ立川立飛で、ルカ・ドンチッチの6代目シグネチャーシューズ「LUKA 6」をテーマに販売スタッフ向け体験型イベントを開催した。12月13日にインカレで4年ぶり8度目の優勝を飾った東海大学から、入野貴幸監督と4年生の中川知定真・直井隼也、3年生の佐藤友が特別ゲストとして参加し、実際にシューズを履いてプレーしながらその魅力を語った。FLY BASKETBALL CULTURE MAGAZINEが伝えた。",
+    date: "2026.12.25",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1668-air-jordan-3-black-and-fire-red.html",
+    cat: "KICKS",
+    title: "Air Jordan 3に新色「Black and Fire Red」—— 1月2日発売、価格37,950円",
+    excerpt: "Jordan Brandは、1988年デビューの名作バスケットボールシューズAir Jordan 3に新色「Black and Fire Red」を追加し、1月2日午前9時より『SNKRS』で発売する。価格は37,950円。黒を基調にエレファントプリントのオーバーレイとファイヤーレッドの丸紐を組み合わせたカラーリング。Hypebeast.JPが伝えた。",
+    date: "2026.12.25",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1667-towns-knicks-extension-220m.html",
     cat: "NBA",
     title: "ニックス、タウンズと4年2億2000万ドルで契約延長 —— 上限より5600万ドル低く、2030-31シーズンまで",
