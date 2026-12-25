@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1667-towns-knicks-extension-220m.html",
+    cat: "NBA",
+    title: "ニックス、タウンズと4年2億2000万ドルで契約延長 —— 上限より5600万ドル低く、2030-31シーズンまで",
+    excerpt: "ニューヨーク・ニックスがオールスターセンターのカール＝アンソニー・タウンズと4年2億2000万ドルの契約延長で合意したことが分かった。契約は2030-31シーズンまで続く。タウンズの代理人がESPNに明らかにした。",
+    date: "2026.12.25",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1666-edwards-mid-to-late-january-return.html",
     cat: "NBA",
     title: "アンソニー・エドワーズ、1月中旬〜下旬の復帰目標に —— 右膝手術から2カ月、コート上での練習を開始",
