@@ -1,8 +1,36 @@
 {
- "updated_utc": "2026-12-24 23:12 UTC",
+ "updated_utc": "2026-12-25 11:01 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "injury",
+   "key": "https://www.nba.com/sixers/news/sixers-at-lakers-christmas-game-preview-injury-report-and-how-to-watch-12-25-2026",
+   "url": "https://www.nba.com/sixers/news/sixers-at-lakers-christmas-game-preview-injury-report-and-how-to-watch-12-25-2026",
+   "canonical_url": "https://sixers.com/news/sixers-at-lakers-christmas-game-preview-injury-report-and-how-to-watch-12-25-2026",
+   "title": "Sixers at Lakers: Christmas Game Preview, Injury Report and How to Watch 12/25/2026",
+   "author": "Matt Murphy",
+   "published_utc": "2026-12-25T07:55:41Z",
+   "tags": [
+    "NBA Christmas Day"
+   ],
+   "summary": "The Philadelphia 76ers (19-11) will look to improve to 5-2 on Christmas Day since 2017 when they visit the Los Angeles Lakers (23-7) on Friday. Tipoff is set for 5 p.m. ET on ABC, ESPN and 97.5 The Fanatic.",
+   "facts": [
+    "The Philadelphia 76ers (19-11) will look to improve to 5-2 on Christmas Day since 2017 when they visit the Los Angeles Lakers (23-7) on Friday.",
+    "Tipoff is set for 5 p.m.",
+    "ET on ABC, ESPN and 97.5 The Fanatic.",
+    "LeBron James signed with the Sixers in July after appearing in 479 regular-season games and 63 playoff games for the Lakers over eight seasons, earning NBA Finals MVP honors in 2020.",
+    "The Sixers’ most recent Christmas Day game was a 118-114 road win over the Boston Celtics in 2024.",
+    "Tyrese Maxey recorded a game-high 33 points, 12 assists, four rebounds and three steals, bouncing back from an inefficient 12-point performance against Miami the previous year.",
+    "Houston defeated Philadelphia 124-97 with James and Joel Embiid sidelined, while Denver beat Los Angeles 132-110.",
+    "Jamal Murray led the Nuggets with a game-high 39 points, including eight 3-pointers."
+   ],
+   "quotes": []
+  },
   {
    "source": "DAL 公式（nba.com）",
    "team": "DAL",
@@ -1556,286 +1584,6 @@
     "They are averaging the fourth most uncontested corner 3-point shots in the league and have made 42.6 percent of them."
    ],
    "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-get-largest-win-of-season-over-clippers",
-   "url": "https://www.nba.com/nuggets/news/nuggets-get-largest-win-of-season-over-clippers",
-   "canonical_url": "https://nuggets.com/news/nuggets-get-largest-win-of-season-over-clippers",
-   "title": "Nuggets get largest win of season over Clippers",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-22T07:08:33Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets got a monster bounce-back win, defeating the LA Clippers 126-88. The 38-point win was Denver's largest of the season. The Nuggets are now 14-12 and have the eighth-best record in the Western Conference.",
-   "facts": [
-    "The Denver Nuggets got a monster bounce-back win, defeating the LA Clippers 126-88.",
-    "The 38-point win was Denver's largest of the season.",
-    "The Nuggets are now 14-12 and have the eighth-best record in the Western Conference.",
-    "Defense fueled Monday's win, as the Clippers' 88 points were the fewest points the Nuggets have allowed in a game this season.",
-    "Collectively, LA shot just 33.3 percent from the field and 28.2 percent from the three-point line against Denver's revamped defense.",
-    "The Nuggets were able to turn the Clippers over a whopping 19 times, leading to 25 points off turnovers.",
-    "This was Denver's first win since swinging the big trade that brought Kris Dunn, Rui Hachimura, and Derrick Jones Jr. to the Mile High City.",
-    "Jones Jr. recorded a near double-double with 9 points on 3-of-5 shooting and 11 rebounds."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/rewind-pacers-lakers-261221",
-   "url": "https://www.nba.com/pacers/news/rewind-pacers-lakers-261221",
-   "canonical_url": "https://pacers.com/news/rewind-pacers-lakers-261221",
-   "title": "Game Rewind: Pacers 108, Lakers 109",
-   "author": "Wheat Hotchkiss",
-   "published_utc": "2026-12-22T06:02:00Z",
-   "tags": [
-    "2026-27 Game Rewind"
-   ],
-   "summary": "Monday, Dec. 21 at 10:00 PM ET at Crypto.com Arena",
-   "facts": [
-    "Monday, Dec. 21 at 10:00 PM ET at Crypto.com Arena Game Recap The Pacers very nearly pulled off the rare feat of sweeping back-to-back games in Los Angeles on Monday night.",
-    "In the end, however, they came up just short, as the Lakers (23-6) held on to beat the Pacers (12-17), 109-108.",
-    "The Pacers led 103-102 following Aaron Nesmith's 3-pointer with 3:59 remaining, but the Lakers moved back in front following Doncic's three-point play with 3:14 to play.",
-    "Austin Reaves then hit a baseline jumper over Nembhard to put the Lakers up six with 2:42 left.",
-    "A few possessions later, Jake LaRavia fouled Kelly Oubre Jr. with 1:38 remaining.",
-    "After a Reaves turnover, Nembhard and Doncic both missed threes before Siakam missed a 12-foot jumper.",
-    "It failed to hit the rim, giving Indiana the ball with 5.7 seconds to play.",
-    "Nesmith had a team-high 23 points in the loss, going 4-for-10 from 3-point range while also dishing out five assists."
-   ],
-   "quotes": [
-    "Disappointed with the final result, but not dismayed,",
-    "For our team, playing the second night of a back-to-back playing a rested team that's one of the top teams in the league, the effort was tremendous.",
-    "I thought it was a tremendous effort by our team the entire game. We fell down 16 early, battled back. Anybody's game at halftime. The second half had its ups and downs, but our guys kept fighting, st…",
-    "Pascal's a great player. He scores at all four levels, at the rim, those difficult floater-type shots, the mid-range, and long-range. He did everything tonight. He did a little bit of everything."
-   ]
-  },
-  {
-   "source": "MEM 公式（nba.com）",
-   "team": "MEM",
-   "team_ja": "グリズリーズ",
-   "team_id": 1610612763,
-   "kind": "feature",
-   "key": "https://www.nba.com/grizzlies/news/grizzlies-defeat-pelicans-10290",
-   "url": "https://www.nba.com/grizzlies/news/grizzlies-defeat-pelicans-10290",
-   "canonical_url": "https://grizzlies.com/news/grizzlies-defeat-pelicans-10290",
-   "title": "Grizzlies Defeat Pelicans 102–90",
-   "author": "Memphis Grizzlies",
-   "published_utc": "2026-12-22T05:55:00Z",
-   "tags": [
-    "Postgame Report",
-    "Pressroom"
-   ],
-   "summary": "NEW ORLEANS, La. - The Memphis Grizzlies (20-11) defeated the New Orleans Pelicans (8-23) 102-90 on Monday at Smoothie King Center. The Grizzlies improved to 12-3 on the road this season.",
-   "facts": [
-    "NEW ORLEANS, La. - The Memphis Grizzlies (20-11) defeated the New Orleans Pelicans (8-23) 102-90 on Monday at Smoothie King Center.",
-    "The Grizzlies improved to 12-3 on the road this season.",
-    "Cedric Coward led the Grizzlies in scoring with 18 points on 4-of-7 shooting from 3-point range.",
-    "Cam Spencer added 14 points, seven assists and three steals in 33 minutes.",
-    "Cameron Boozer finished with 11 points in 20 minutes off the bench in his return from a right medial ankle sprain.",
-    "Three other Grizzlies players accumulated double-digit points: Isaiah Stewart (12), Zach Edey (11) and Javon Small (10).",
-    "Jeremiah Fears scored 16 points on 8-of-16 shooting from the field and tallied a season-high tying six steals.",
-    "Jalen Green finished with 16 points and Michael Porter Jr. double-doubled with 11 points and 10 rebounds."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "MIA 公式（nba.com）",
-   "team": "MIA",
-   "team_ja": "ヒート",
-   "team_id": 1610612748,
-   "kind": "quotes",
-   "key": "https://www.nba.com/heat/news/coups-takeaways-heat-lose-late-lead-pull-out-clutch-chicago-powell-adebayo-antetokounmpo",
-   "url": "https://www.nba.com/heat/news/coups-takeaways-heat-lose-late-lead-pull-out-clutch-chicago-powell-adebayo-antetokounmpo",
-   "canonical_url": "https://heat.com/news/coups-takeaways-heat-lose-late-lead-pull-out-clutch-chicago-powell-adebayo-antetokounmpo",
-   "title": "Coup’s Takeaways: HEAT Lose Lead Late, Pull Out Clutch Win Against Chicago",
-   "author": "Couper Moorhead",
-   "published_utc": "2026-12-22T04:10:08Z",
-   "tags": [
-    "Coups Takeaways",
-    "News",
-    "Trending"
-   ],
-   "summary": "1. Nobody can complain about an exciting game, but this one may have been more exciting than it needed to be.",
-   "facts": [
-    "Miami up, 65-53 at the break while making over half their threes, again neither pulling away nor looking to be in any particular danger.",
-    "Powell again had in working in the third, approaching 30 points in a hurry to bring in the lead back down to five.",
-    "Instead, Miami’s lead was back to 13 going into the fourth, the lead largely thanks to a difference at the arc.",
-    "A second three from Nikola Jovic, again providing plenty of connective passing, plus an aggressive stretch from Adebayo pushed it to 18 with about 10 to play, and with the way Chicago’s offense was going – below 30 perce…",
-    "Bulls in front on another Williams corner three, neither team able to stop the other with Thompson hitting three No. 3,000 – the third player in league history to hit that mark – to tie things back up before a Mitchell f…",
-    "Chicago had a shot to extend the game, but Powell missed on a drive and Miami takes it, 128-122, to make it 13 in a row at home. 2.",
-    "Game after game it comes time to sort out who was responsible for the bulk of the win, and game after game we just come back to Antetokounmpo and Adebayo – with respect to Larsson’s glue-guy performance (20 points on 13 …",
-    "Antetokounmpo still got up to 29 minutes and 24 points despite all the foul trouble, the Bulls again, like most teams, resorting regularly to wrapping him up with both arms just to have a chance at keeping him from getti…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHA 公式（nba.com）",
-   "team": "CHA",
-   "team_ja": "ホーネッツ",
-   "team_id": 1610612766,
-   "kind": "feature",
-   "key": "https://www.nba.com/hornets/news/coby-whites-4th-quarter-burst-powers-hornets-to-fifth-win-in-six-games",
-   "url": "https://www.nba.com/hornets/news/coby-whites-4th-quarter-burst-powers-hornets-to-fifth-win-in-six-games",
-   "canonical_url": "https://hornets.com/news/coby-whites-4th-quarter-burst-powers-hornets-to-fifth-win-in-six-games",
-   "title": "Coby White’s 4th-Quarter Burst Powers Hornets to Fifth Win in Six Games",
-   "author": "Sam Perley",
-   "published_utc": "2026-12-22T04:05:16Z",
-   "tags": [
-    "Featured",
-    "Press Release"
-   ],
-   "summary": "Sitting in almost an identical spot as they were against the Philadelphia 76ers back on Halloween night at Spectrum Center, the Hornets closed out the rematch this time around in spectacular fashion with a 107-96 home victory on Monday night.",
-   "facts": [
-    "Sitting in almost an identical spot as they were against the Philadelphia 76ers back on Halloween night at Spectrum Center, the Hornets closed out the rematch this time around in spectacular fashion with a 107-96 home vi…",
-    "Top Performers: Grayson Allen, who dropped 27 points and a season-high seven 3-pointers against Philadelphia back on Oct. 31, went for a team-high 22 points on 8-of-13 shooting, five 3-pointers, six rebounds and four ass…",
-    "Coby White, who mustered only three points in the opening three quarters, came alive in the fourth with 15 points on 6-of-7 shooting across nine minutes of action.",
-    "Naz Reid added 17 points on 6-of-18 shooting, a season-high 16 rebounds, three assists and two blocks for his ninth double-double of the campaign.",
-    "Philadelphia got a pair of 20-point performances from former Finals MVPs Jaylen Brown (25 on 9-of-19 shooting) and LeBron James (21 on 8-of-16 shooting), with James also knocking down a season-high-tying five 3-pointers,…",
-    "After running up a season-high 38 points in Charlotte earlier this season, Tyrese Maxey came back to earth with 18 points on 5-of-15 shooting (7-of-9 from the free-throw line) and had a -16 plus-minus.",
-    "Turning Point: Up three in the middle of the third quarter, Charlotte ripped off a 15-2 run to boost its lead to 16 (87-71) with 12 minutes to go, but Philadelphia quickly countered with an 11-0 surge to cut the deficit …",
-    "A step-back 3-pointer soon pushed the Hornets’ cushion back to double figures, and he later canned a pair of mid-range fadeaways before hitting another 18-foot step-back dagger with 1:13 to go."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "feature",
-   "key": "https://www.nba.com/pelicans/news/grizzlies-102-pelicans-90-jalen-green-16-points-postgame-wrap",
-   "url": "https://www.nba.com/pelicans/news/grizzlies-102-pelicans-90-jalen-green-16-points-postgame-wrap",
-   "canonical_url": "https://pelicans.com/news/grizzlies-102-pelicans-90-jalen-green-16-points-postgame-wrap",
-   "title": "Grizzlies 102, Pelicans 90: Jalen Green 16 points | Postgame wrap",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-12-22T03:29:02Z",
-   "tags": [],
-   "summary": "On consecutive nights, New Orleans faced a top-eight defense from the Southwest Division. The Pelicans couldn’t generate enough buckets or consistent offensive production against either foe, dropping low-scoring affairs on their home floor against San Antonio and Memphis, respectively. After San Antonio’s No. 1 defense limited New Orleans to 96 points Sunday, Memphis’ eighth-ranked unit held the P…",
-   "facts": [
-    "After San Antonio’s No. 1 defense limited New Orleans to 96 points Sunday, Memphis’ eighth-ranked unit held the Pelicans to only 90 points and meager 37.4 percent shooting from the field.",
-    "Jalen Green and Jeremiah Fears scored 16 points apiece to lead the Pelicans in scoring, but the host's starting five combined to shoot just 21/62 from the floor, barely clearing making a third of its attempts.",
-    "BY THE NUMBERS 32: New Orleans points in the middle quarters, allowing the visiting club to create significant separation on the scoreboard for the second straight contest. 17: New Orleans steals, led by six from Jeremia…",
-    "The Grizzlies committed a whopping 24 turnovers (leading to 29 Pelicans points), but the Pels had 19 themselves. 54-41: Memphis rebounding advantage.",
-    "Michael Porter Jr. had 10 top top New Orleans but endured a rough shooting night at 3/20 for 11 points.",
-    "NEXT FOR NEW ORLEANS The conclusion of this five-game homestand is Wednesday vs. injury-ravaged Oklahoma City, which lost another significant contributor on the weekend when guard Ajay Mitchell was sidelined for the rema…",
-    "GRIZZLIES On March 6 in FedEx Forum, the Pelicans will have an opportunity to go 2-0 at Memphis within the same regular season for the first time since 2023-24, when New Orleans came within a whisker of winning 50 games,…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHI 公式（nba.com）",
-   "team": "CHI",
-   "team_ja": "ブルズ",
-   "team_id": 1610612741,
-   "kind": "feature",
-   "key": "https://www.nba.com/bulls/news/bulls-narrowly-fall-to-heat-norman-powell-scores-40-in-miami-return",
-   "url": "https://www.nba.com/bulls/news/bulls-narrowly-fall-to-heat-norman-powell-scores-40-in-miami-return",
-   "canonical_url": "https://bulls.com/news/bulls-narrowly-fall-to-heat-norman-powell-scores-40-in-miami-return",
-   "title": "Bulls narrowly fall to Heat, Norman Powell scores 40 in Miami return",
-   "author": "Sam Smith",
-   "published_utc": "2026-12-22T03:23:50Z",
-   "tags": [
-    "Game Recap",
-    "Sam Smith"
-   ],
-   "summary": "On the first day of winter, the Bulls made the Miami Heat sweat.",
-   "facts": [
-    "But in the end — and the very end after the Bulls took a lead after wiping out an 18-point fourth quarter deficit — Giannis Antetokounmpo, Bam, Adebayo and Klay Thompson were just too cool after Norman Powell’s 40 points…",
-    "As they did again on Monday after Patrick Williams’ third three-point bonus of the quarter gave the Bulls an improbable 120-117 lead with 2:20 left in regulation.",
-    "Thomson then disrupted Tre Jones on a drive for a turnover and Davion Mitchell finished the fast break score for a 122-120 Miami lead with 1:06 left.",
-    "Powell in his first game in Miami against his former team after scoring 34 against Miami last week in Chicago then tried a daring reverse layup against the cat-quick Adebayo.",
-    "Antetokounmpo surprisingly made both free throws and then after two more Powell free throws — career tops 17 of 19 for the game — Powell missed another layup attempt with the Heat leading by three with 8.6 seconds left.",
-    "The Heat moved into second in the conference at 20-9 with their 20th win in the last 25 after an 0-4 start when the Bulls at 1-3 were ahead of them in the standings.",
-    "The Bulls, now 12-17, are tied for 10th in the Eastern Conference.",
-    "Splitter went a long way with another eclectic closing lineup with Giddey and Jones, the latter with his 13th straight double-figure game off the bench, Williams, Powell and Noa Essengue."
-   ],
-   "quotes": [
-    "Norm kept us in the game in the first half,",
-    "This is a very difficult team to guard,",
-    "I thought he forced a couple of shots in the first half, but second half he was outstanding (with) catch and shoot threes. Made those shots and put us back in the game. They were collapsing in the pai…",
-    "You could feel the momentum shift, the physicality, the energy,"
-   ]
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magics-all-around-excellence-leads-to-dominant-win-over-sacramento-kings-20261221",
-   "url": "https://www.nba.com/magic/news/orlando-magics-all-around-excellence-leads-to-dominant-win-over-sacramento-kings-20261221",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magics-all-around-excellence-leads-to-dominant-win-over-sacramento-kings-20261221",
-   "title": "Orlando Magic’s All-Around Excellence Leads to Dominant Win Over Sacramento Kings",
-   "author": "Josh Cohen",
-   "published_utc": "2026-12-22T03:22:22Z",
-   "tags": [
-    "Game Recap",
-    "Josh Cohen",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "ORLANDO - What’s been accentuated most about the Orlando Magic this season, particularly when they’ve played well, is their spacing, ball/body movement, and execution on offense, which has led to significantly improved 3-point shooting and an increase in dunks. On defense, they’ve made it tough on opponents with how they pack the paint, shrink the floor, and box out for rebounds.",
-   "facts": [
-    "ORLANDO - What’s been accentuated most about the Orlando Magic this season, particularly when they’ve played well, is their spacing, ball/body movement, and execution on offense, which has led to significantly improved 3…",
-    "Since Nov. 10 this season, only the Hawks are giving up fewer fast break points than the Magic.",
-    "On Monday, in a 136-103 rout of the Sacramento Kings, they gave up just 12 of them and seven before the fourth quarter, which was a big deal considering that’s one of the few categories the Kings do well in.",
-    "It had it going from long distance, making 18 of their 39 3-pointers (46 percent), while also limiting Sacramento to just 8-of-27 (30 percent) shooting from beyond the arc.",
-    "The Magic also turned it over just 12 times, which helped limit the Kings in transition as well.",
-    "Desmond Bane, who is proving this year that he truly is one of the top five shooters in the league, erupted for 30 points and made seven of his nine attempts from 3-point territory.",
-    "Nick Anderson and Dennis Scott each did it five times during the 1995-96 campaign.",
-    "It was his third straight 20-plus point game and fifth in his last six contests."
-   ],
-   "quotes": [
-    "I think that coach (Sean) Sweeney has put a strong emphasis on the way we are going to play from night to night and me being aggressive from three is something that he wants consistently,",
-    "I feel like I’ve been able to do that this season. Just my 3-point ball and type of looks I’m getting is a lot different than it was last year.",
-    "We wanted to have some urgency in what we wanted to do from a scheme standpoint, from a fundamental standpoint and just our approach, we wanted to have an urgent approach to what we were doing tonight…",
-    "I thought we did a great job of coming out of the gates with that and sustaining it throughout."
-   ]
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-warriors-preview-flagg-roaring-into-the-20s-after-being-a-teenage-sensation",
-   "url": "https://www.nba.com/mavs/news/mavericks-warriors-preview-flagg-roaring-into-the-20s-after-being-a-teenage-sensation",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-warriors-preview-flagg-roaring-into-the-20s-after-being-a-teenage-sensation",
-   "title": "Mavericks-Warriors preview: Flagg roaring into the 20s after being a teenage sensation",
-   "author": "Dwain Price",
-   "published_utc": "2026-12-22T01:28:59Z",
-   "tags": [
-    "Cooper Flagg",
-    "dallas mavericks",
-    "nba"
-   ],
-   "summary": "Cooper Flagg is a teenager no more. That ended Monday when Flagg turned 20 years old.",
-   "facts": [
-    "That ended Monday when Flagg turned 20 years old.",
-    "Yet in Flagg’s 96 NBA games as a teenager, the Dallas Mavericks’ second-year forward put the league on notice, letting everyone know he’s going to be a handful to deal with.",
-    "That became apparent – again – Thursday when Flagg registered his first NBA triple-double against LeBron James and the Philadelphia 76ers.",
-    "And it became even more apparent during Saturday’s 128-107 win over Chicago when Flagg scored a whopping 48 points on 18-of-24 shots, but he saw no need to stay in the game with over five minutes left, thus selflessly pr…",
-    "Flagg also joined James as the only teenagers to have 20 games with at least 30 points.",
-    "But he was a standout guard at Eastern Greene High School in rural southern Indiana as a teenager, and at age 19 he served as a student manager at Indiana University under coach Bobby Knight.",
-    "May is anxious he see what the 20s will bring Flagg, saying: “Now that he’s no longer a teenager we expect him to make a drastic improvement in a number of areas.” VIDEO GAMES ASSISTED LENDEBORG: When Dusty May was coach…",
-    "Lendeborg’s grades improved his senior season and he ultimately earned a scholarship at Arizona Western where he played during the 2020-23 seasons before transferring to the University of Alabama at Birmingham, where he …"
-   ],
-   "quotes": [
-    "You talk about character as a human being,",
-    "It’s five-and-a-half minutes left and he wants to come out because he wants to make a statement that his numbers aren’t important to him. He’s about winning. He’s always been about winning.",
-    "The rookies sang Happy Birthday to him after practice,",
-    "It was fun. He’s finally an adult."
-   ]
   }
  ]
 }
