@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1671-derozan-nuggets-split-reduced-role.html",
+    cat: "NBA",
+    title: "デマー・デローザン、ナゲッツと別離へ —— 出場6分で途中退場、トレードか放出かを協議中",
+    excerpt: "デンバー・ナゲッツのデマー・デローザンがチームを離れ、トレードか契約解除による別離に向けた協議が進んでいることが分かった。先週のルイ・八村獲得トレードで出場機会が激減し、23日のレイカーズ戦では出場6分でハーフタイム前に自らベンチを外れていた。ESPNのシャムズ・チャラニア記者が伝えた。",
+    date: "2026.12.25",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1670-doncic-quad-out-christmas-sixers.html",
+    cat: "NBA",
+    title: "ドンチッチ、右太もも打撲でクリスマスの76ers戦を欠場 —— 八村との接触から中2日、木曜に再評価も間に合わず",
+    excerpt: "ロサンゼルス・レイカーズは現地時間12月24日、ルカ・ドンチッチが右太もも(大腿四頭筋)の打撲でクリスマスの76ers戦を欠場すると発表した。23日のナゲッツ戦で負った負傷で、夜通しアイシングと木曜の再評価を経たが間に合わなかった。レブロン・ジェームズとの対戦が注目されていた一戦だった。",
+    date: "2026.12.25",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1669-jordan-brand-luka-6-tokai-university.html",
     cat: "KICKS",
     title: "日本一・東海大学が「LUKA 6」を体感 —— Jordan Brandが立川で販売スタッフ向け体験イベント",
