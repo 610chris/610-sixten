@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1675-air-jordan-1-low-og-chinese-new-year.html",
+    cat: "KICKS",
+    title: "Air Jordan 1 Low OG「Chinese New Year」が2027年2月発売 —— 干支「山羊年」、吉祥文様の祥雲柄で仕上げ",
+    excerpt: "Jordan Brandは、Air Jordan 1 Low OGの新色「Chinese New Year」を2027年2月に発売する。2027年の干支「山羊年」をテーマにした毎年恒例の春節コレクションの一枚で、中国の伝統文様「祥雲」をデザインに取り入れた。品番はJF1951-020。米Sneaker Newsと米Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1674-tatum-30points-heat-christmas.html",
     cat: "NBA",
     title: "ジェイソン・テイタム、クリスマスのヒート戦で30得点9アシスト —— セルティックスが131-85で大勝",
