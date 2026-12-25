@@ -249,6 +249,32 @@
   "template": "news",
   "timestamp": "2026-11-26T06:05:08+0000"
  },
+ "17878554570639994": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1667",
+  "auto": true,
+  "caption_len": 361,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ニックス、タウンズと4年2.2億ドルで契約延長",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhWc2m7vt5B/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Knicks lock up Karl-Anthony Towns with $220 million extension」",
+  "subject": [
+   "Karl-Anthony Towns"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-25T00:06:40+0000"
+ },
  "17880053241593225": {
   "arms": {
    "ig-2026-12-t1-post-time": "A",
@@ -3083,6 +3109,45 @@
   ],
   "template": "news",
   "timestamp": "2026-11-08T12:59:07+0000"
+ },
+ "17930116266452583": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1664",
+  "auto": true,
+  "caption_len": 376,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウルブズのディビンチェンゾ、クリスマスに実戦復帰",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhVR9oiBjMw/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Sources: Wolves' DiVincenzo to make season debut on Christmas」",
+  "subject": [
+   "Donte DiVincenzo"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-24T13:12:03+0000"
+ },
+ "17930892675451196": {
+  "auto": false,
+  "caption_len": 87,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子1回戦 片山 vs 田中鈴音(京都精華学園)",
+  "permalink": "https://www.instagram.com/reel/DhU1OQwBRmh/",
+  "product": "REELS",
+  "timestamp": "2026-12-24T09:00:09+0000"
  },
  "17932063578186599": {
   "article": "1307",
@@ -12690,6 +12755,32 @@
   "template": "news",
   "timestamp": "2026-11-21T08:28:07+0000"
  },
+ "18113621075216906": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1653",
+  "auto": true,
+  "caption_len": 371,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ナイキ、レブロンを「生涯のナイキアスリート」に",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhUZ4-ZJL7h/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN（Kris Rhim記者・Michael C. Wright記者）",
+  "subject": [
+   "LeBron James|Kevin Durant"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-24T05:02:35+0000"
+ },
  "18113664545157730": {
   "article": "364",
   "auto": true,
@@ -15451,6 +15542,32 @@
   "template": "news",
   "timestamp": "2026-11-25T13:41:17+0000"
  },
+ "18126499382322940": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1645",
+  "auto": true,
+  "caption_len": 286,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウェンバンヤマ、ネッツ戦で25得点16リバウンド",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhWbCu6hf0t/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-24T23:51:18+0000"
+ },
  "18126545977850874": {
   "article": "275",
   "auto": true,
@@ -17612,6 +17729,32 @@
   "product": "REELS",
   "timestamp": "2026-12-03T18:03:18+0000"
  },
+ "18141853795656190": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1660",
+  "auto": true,
+  "caption_len": 391,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ハート『全員で鏡を見るべき』—— ニックス15勝15敗に後退",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhU1jLiR6aO/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Josh Hart calls for Knicks to reflect as New York falls to .500」",
+  "subject": [
+   "Josh Hart|Jalen Brunson"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-24T09:03:56+0000"
+ },
  "18142402606607890": {
   "article": "285",
   "auto": true,
@@ -18139,6 +18282,32 @@
   "template": "news",
   "timestamp": "2026-10-15T01:05:59+0000"
  },
+ "18147181066738811": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1665",
+  "auto": true,
+  "caption_len": 338,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ジェイレン・ブラウン、ANTAと複数年提携",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhWbVDhhUIW/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Jaylen Brown"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-24T23:53:02+0000"
+ },
  "18147864313720959": {
   "article": "1232",
   "auto": true,
@@ -18374,6 +18543,32 @@
   ],
   "template": "score2",
   "timestamp": "2026-12-19T22:53:48+0000"
+ },
+ "18151077010719491": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1666",
+  "auto": true,
+  "caption_len": 291,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "アンソニー・エドワーズ、1月中旬〜下旬の復帰目標に",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhWbfyshOPz/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Anthony Edwards"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-24T23:54:56+0000"
  },
  "18151538374553714": {
   "arms": {
@@ -20838,6 +21033,19 @@
   "template": "news",
   "timestamp": "2026-12-19T04:59:21+0000"
  },
+ "18349941685275814": {
+  "auto": false,
+  "caption_len": 86,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "試合後に聞く「結構通用したな」｜1回戦を終えて",
+  "permalink": "https://www.instagram.com/reel/DhVC9z5Bqge/",
+  "product": "REELS",
+  "timestamp": "2026-12-24T11:00:08+0000"
+ },
  "18350291671251373": {
   "article": "1091",
   "auto": true,
@@ -22795,6 +23003,19 @@
   ],
   "template": "news",
   "timestamp": "2026-11-12T05:00:05+0000"
+ },
+ "18654382300027158": {
+  "auto": false,
+  "caption_len": 81,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子準決勝 佐藤凰臥 vs 福元源士",
+  "permalink": "https://www.instagram.com/reel/DhVQsB2hDQs/",
+  "product": "REELS",
+  "timestamp": "2026-12-24T13:00:06+0000"
  },
  "18654553660050594": {
   "arms": {
