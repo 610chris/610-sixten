@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1688-morant-35points-blazers-wizards.html",
+    cat: "NBA",
+    title: "ジャ・モラント、ウィザーズ戦で35得点9アシスト —— トレイルブレイザーズは113-123で敗戦",
+    excerpt: "ポートランド・トレイルブレイザーズのジャ・モラントは現地時間12月26日、敵地でのワシントン・ウィザーズ戦に36分出場し、フィールドゴール26本中12本・3ポイント8本中3本・フリースロー9本中8本を沈めてアシスト9・リバウンド8を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、トレイルブレイザーズは113-123でウィザーズに敗れた。",
+    date: "2026.12.27",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1687-nike-air-foamposite-one-realtree-camo.html",
     cat: "KICKS",
     title: "Nike Air Foamposite One「Realtree Camo」が2027年3月12日発売 —— 品番JF4136-600、モデル初のピンクカモ柄",
