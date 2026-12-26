@@ -1640,3 +1640,5 @@ https://www.nba.com/pelicans/news/pelicans-vs-nets-injury-report-game-preview-12
 https://www.nba.com/blazers/news/trail-blazers-sign-gary-trent-jr	used(ESPN速報(US-EN-50879867)で既に記事1673として公開済み。§1g手順3の既報チェックによりチーム公式の正式発表は原則見送り)
 https://www.nba.com/celtics/news/celtics-put-heat-on-ice-in-christmas-day-blowout	skip(試合レコップ/チーム側の論評中心のfeature記事。ロスター移動・ケガ公式発表・発言の材料に該当せず。同一試合はESPN側も既にskip済み(US-EN-50880221)。score_scan --days 2でも得点リール候補0件)
 https://www.nba.com/celtics/news/keys-to-the-game-celtics-131-heat-85	skip(試合のKeys to the Game形式のゲームノート。対戦記録紹介中心でfeature記事と同じ理由により見送り)
+https://www.nba.com/celtics/news/sidebar-post-20261225-celtics-put-heat-on-ice-in-christmas-day-blowout	skip(同一記事の別URL表記。celtics-put-heat-on-ice-in-christmas-day-blowout として既にskip済み・理由同じ)
+https://www.nba.com/celtics/news/game-recap-keys-20261225-miabos	skip(同一記事の別URL表記。keys-to-the-game-celtics-131-heat-85 として既にskip済み・理由同じ)
