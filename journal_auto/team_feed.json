@@ -1,8 +1,99 @@
 {
- "updated_utc": "2026-12-25 23:10 UTC",
+ "updated_utc": "2026-12-26 03:19 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "POR 公式（nba.com）",
+   "team": "POR",
+   "team_ja": "トレイルブレイザーズ",
+   "team_id": 1610612757,
+   "kind": "roster",
+   "key": "https://www.nba.com/blazers/news/trail-blazers-sign-gary-trent-jr",
+   "url": "https://www.nba.com/blazers/news/trail-blazers-sign-gary-trent-jr",
+   "canonical_url": "https://blazers.com/news/trail-blazers-sign-gary-trent-jr",
+   "title": "TRAIL BLAZERS SIGN GARY TRENT JR.",
+   "author": "portlubanko",
+   "published_utc": "2026-12-26T02:56:54Z",
+   "tags": [
+    "Gary Trent Jr"
+   ],
+   "summary": "PORTLAND, Ore. (December 25, 2026) – The Portland Trail Blazers have signed guard Gary Trent Jr., General Manager Joe Cronin announced today. Per team policy, terms of the deal were not disclosed.",
+   "facts": [
+    "PORTLAND, Ore. (December 25, 2026) – The Portland Trail Blazers have signed guard Gary Trent Jr., General Manager Joe Cronin announced today.",
+    "Competing in his ninth NBA season, Trent Jr. (6-4, 204) has appeared in 14 games this season with Milwaukee, averaging 7.4 points (38.9% FG, 38.6% 3FG) in 14.4 minutes per game.",
+    "Originally selected 37th overall in the 2018 NBA Draft and acquired by Portland in a draft night trade, Trent Jr. spent the first two and half seasons of his NBA career with the Trail Blazers—appearing in 117 games (32 s…",
+    "In total over 494 career games (232 starts) with Portland (2018-21), Toronto (2021-24) and Milwaukee (2024-26), Trent Jr. has averaged 12.8 points (41.9% FG, 38.7% 3FG), 2.1 rebounds, 1.4 assists and 1.4 steals in 26.9 m…"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/sidebar-post-20261225-celtics-put-heat-on-ice-in-christmas-day-blowout",
+   "url": "https://www.nba.com/celtics/news/sidebar-post-20261225-celtics-put-heat-on-ice-in-christmas-day-blowout",
+   "canonical_url": "https://celtics.com/news/sidebar-post-20261225-celtics-put-heat-on-ice-in-christmas-day-blowout",
+   "title": "Celtics Put Heat on Ice in Christmas Day Blowout",
+   "author": "Taylor Snow",
+   "published_utc": "2026-12-26T01:47:33Z",
+   "tags": [
+    "Postgame",
+    "Regular Season",
+    "Sidebar"
+   ],
+   "summary": "BOSTON – The Miami Heat entered Christmas Day as the highest-scoring team in the NBA, averaging 118.5 points per game.",
+   "facts": [
+    "BOSTON – The Miami Heat entered Christmas Day as the highest-scoring team in the NBA, averaging 118.5 points per game.",
+    "The Boston Celtics held them 33.5 points below that average.",
+    "A matchup between the top two teams in the Eastern Conference turned into a sleigh ride for the first-place Celtics (23-8), who glided to a 131-85 win Friday afternoon at TD Garden behind one of their most impressive def…",
+    "Miami (20-11) hadn’t been held below 100 points all season, nor had it been held to 85 points or below in a regular-season game since Feb. 10, 2025, against, who else, but the Celtics.",
+    "That was also the last time an opponent held the Heat below 35 percent shooting, as Boston limited them to a 34.1 percent clip Friday afternoon.",
+    "The 46-point margin of victory represented the fourth-largest defeat in Heat franchise history and their largest since Dec. 29, 2020, when they suffered a 144-97 loss at the hands of Giannis Antetokounmpo and the Milwauk…",
+    "Boston held the two-time MVP to 21 points, seven rebounds and a season-low-tying one assist.",
+    "Most importantly, as Joe Mazzulla pointed out after the game, the Celtics kept him off the free-throw line, limiting the league leader in free-throw attempts to just six trips to the stripe, well below his season average…"
+   ],
+   "quotes": [
+    "I think at the point of attack, Mitch (Robinson), Neemi (Queta), Hugo (Gonzalez), Jordan (Walsh) all did a great job, and everyone else in shifts did a good job of helping, while also paying attention…",
+    "Everybody talks about building a wall and showing bodies. I think it starts with individual defense who’s on them,",
+    "I think J-Walsh did a good job, and then, all of us have to show a crowd, because anytime you see any space, he’s usually at the rim and finishing. Just try to show him as many bodies as you can and t…",
+    "He gets the toughest matchup every night and really loves that opportunity,"
+   ]
+  },
+  {
+   "source": "BOS 公式（nba.com）",
+   "team": "BOS",
+   "team_ja": "セルティックス",
+   "team_id": 1610612738,
+   "kind": "feature",
+   "key": "https://www.nba.com/celtics/news/game-recap-keys-20261225-miabos",
+   "url": "https://www.nba.com/celtics/news/game-recap-keys-20261225-miabos",
+   "canonical_url": "https://celtics.com/news/game-recap-keys-20261225-miabos",
+   "title": "Keys to the Game: Celtics 131, Heat 85",
+   "author": "Taylor Snow",
+   "published_utc": "2026-12-25T23:35:55Z",
+   "tags": [
+    "Keys to the Game",
+    "Postgame",
+    "Regular Season"
+   ],
+   "summary": "The Boston Celtics entered halftime with a 19-point lead over the Miami Heat on Christmas Day. And they were just getting started.",
+   "facts": [
+    "Key Moment The Boston Celtics entered halftime with a 19-point lead over the Miami Heat on Christmas Day.",
+    "Boston opened the second half on a remarkable 22-1 run, transforming a 60-41 lead into an 82-42 advantage.",
+    "The C’s didn’t surrender a field goal until the 4:33 mark of the third quarter, holding Miami without a made shot for more than nine minutes dating back to the second quarter.",
+    "Then came the 3-point barrage.",
+    "Queta and Tatum each scored 10 points during the third quarter, combining to outscore the entire Heat team (18 points) in the frame.",
+    "Boston ultimately outscored Miami 33-18 in the third to take a 93-59 lead into the fourth.",
+    "The C’s piled on another 38 points in the final frame, extending their lead to as many as 50 before walking away with a 131-85 win.",
+    "The 46-point margin of victory marked the second-largest Christmas Day win in NBA history, trailing only the Syracuse Nationals’ 62-point triumph over the New York Knicks in 1960."
+   ],
+   "quotes": [
+    "He is a handful when he’s shooting the ball like that."
+   ]
+  },
   {
    "source": "MIA 公式（nba.com）",
    "team": "MIA",
@@ -1416,34 +1507,6 @@
     "PODZIEMSKI AN OFFENSIVE FOCAL POINT Brandin Podziemski was the focal point of the Warriors’ offense in Curry’s absence, scoring a game-high-tying 14 points and recording a game-best eight assists in the first half.",
     "Then, he drained a step-back 3-pointer from the left wing, and he capped the sequence by finding Charles Bassey on a drive-and-kick for a floater.",
     "Podziemski hit another fly-by 3-pointer in the first quarter and drew a foul on a jump shot for two free throws."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/rick-carlisle-nominated-for-naismith-basketball-hall-of-fame",
-   "url": "https://www.nba.com/pacers/news/rick-carlisle-nominated-for-naismith-basketball-hall-of-fame",
-   "canonical_url": "https://pacers.com/news/rick-carlisle-nominated-for-naismith-basketball-hall-of-fame",
-   "title": "Rick Carlisle Nominated for Naismith Basketball Hall of Fame",
-   "author": "Wheat Hotchkiss",
-   "published_utc": "2026-12-23T03:06:07Z",
-   "tags": [
-    "Naismith Basketball Hall of Fame"
-   ],
-   "summary": "Pacers head coach Rick Carlisle was among the nominees announced for the Naismith Basketball Hall of Fame Class of 2027 on Tuesday. It is Carlisle's first time appearing on the ballot for the Hall of Fame.",
-   "facts": [
-    "Pacers head coach Rick Carlisle was among the nominees announced for the Naismith Basketball Hall of Fame Class of 2027 on Tuesday.",
-    "Carlisle surpassed 1,000 career wins last season and currently ranks 11th all-time with 1,024 victories.",
-    "He has the most wins of any active NBA coach and has been to the NBA Finals twice, winning an NBA championship in 2011 with Dallas and guiding the Pacers to an Eastern Conference title in 2025.",
-    "Carlisle was the NBA's Coach of the Year in 2002 with Detroit and has been named Coach of the Month a total of five times with three different franchises.",
-    "He is on track to become just the eighth coach in NBA history to coach 2,000 career games later this season.",
-    "Three former Pacers are also nominated for the Hall of Fame as players — Metta Sandiford-Artest (2002-06), Detlef Schrempf (1989-93), and Scott Skiles (1987-89).",
-    "Sandiford-Artest and Schrempf both made the All-Star team during their time in Indiana, with Sandiford-Artest winning Defensive Player of the Year in 2004 and Schrempf winning Sixth Man of the Year in 2001 and 2002, stil…",
-    "She is a women's basketball legend who won multiple Olympic medals, including a gold medal at the 1988 Olympic games, and played and coached in the WNBA."
    ],
    "quotes": []
   }
