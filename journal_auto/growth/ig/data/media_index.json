@@ -641,6 +641,19 @@
   "template": "news",
   "timestamp": "2026-10-07T01:23:47+0000"
  },
+ "17887947561529795": {
+  "auto": false,
+  "caption_len": 83,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子準決勝 佐藤久遠 vs 太田善 前半",
+  "permalink": "https://www.instagram.com/reel/DhXaAuxhmGu/",
+  "product": "REELS",
+  "timestamp": "2026-12-25T09:00:07+0000"
+ },
  "17888297748689513": {
   "auto": false,
   "caption_len": 103,
@@ -5964,6 +5977,32 @@
   "template": "score",
   "timestamp": "2026-11-10T02:36:40+0000"
  },
+ "17986353471150199": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1673",
+  "auto": true,
+  "caption_len": 248,
+  "caption_lines": 14,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "トレントJr.がバックス退団、ブレイザーズと契約へ",
+  "n_points": 1,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhY0Ai0pnn2/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Gary Trent Jr."
+  ],
+  "template": "news",
+  "timestamp": "2026-12-25T22:07:17+0000"
+ },
  "17988619491027903": {
   "article": "281",
   "auto": true,
@@ -6473,6 +6512,19 @@
   ],
   "template": "score",
   "timestamp": "2026-10-22T05:17:35+0000"
+ },
+ "18001136259116417": {
+  "auto": false,
+  "caption_len": 90,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子準決勝 吉田凜花(明星学園) vs 速水純里 前半",
+  "permalink": "https://www.instagram.com/reel/DhX1dtIBRjn/",
+  "product": "REELS",
+  "timestamp": "2026-12-25T13:00:06+0000"
  },
  "18001285127809028": {
   "article": "359",
@@ -12522,6 +12574,32 @@
   "template": "news",
   "timestamp": "2026-10-21T22:36:54+0000"
  },
+ "18112394609576148": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1671",
+  "auto": true,
+  "caption_len": 360,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "デマー・デローザン、ナゲッツと別離へ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhX1yLEPUQe/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role」",
+  "subject": [
+   "DeMar DeRozan"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-25T13:03:42+0000"
+ },
  "18112608908228107": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -15273,6 +15351,32 @@
   "product": "REELS",
   "timestamp": "2026-11-20T11:05:03+0000"
  },
+ "18124297504975370": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1676",
+  "auto": true,
+  "caption_len": 375,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "タウンズ「延長のタイミングに驚いた」—— ブランソンと「長くともに」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhZJDaeBcf5/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN「Knicks' Towns 'surprised' by timing of contract extension」",
+  "subject": [
+   "Karl-Anthony Towns"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-26T01:11:29+0000"
+ },
  "18124689802844332": {
   "article": "302",
   "auto": true,
@@ -17405,6 +17509,19 @@
   "template": "news",
   "timestamp": "2026-10-01T15:02:11+0000"
  },
+ "18139271851738431": {
+  "auto": false,
+  "caption_len": 83,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "男子準決勝 佐藤久遠 vs 太田善 後半",
+  "permalink": "https://www.instagram.com/reel/DhXnuy9BgBI/",
+  "product": "REELS",
+  "timestamp": "2026-12-25T11:00:07+0000"
+ },
  "18139344553806639": {
   "auto": false,
   "caption_len": 440,
@@ -19206,6 +19323,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-20T03:46:48+0000"
+ },
+ "18172903198488425": {
+  "auto": false,
+  "caption_len": 334,
+  "caption_lines": 14,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "【ダブルダブル回数ランキング推移】12/23時点の1位はカール＝アンソニー・タウンズ（28回）",
+  "permalink": "https://www.instagram.com/reel/DhZTG9SOBCA/",
+  "product": "REELS",
+  "timestamp": "2026-12-26T02:39:17+0000"
  },
  "18174307156504025": {
   "article": "1239",
