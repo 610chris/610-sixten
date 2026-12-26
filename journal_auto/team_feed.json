@@ -1,8 +1,36 @@
 {
- "updated_utc": "2026-12-26 20:25 UTC",
+ "updated_utc": "2026-12-26 23:58 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/halftime-rewind-pacers-61-jazz-49",
+   "url": "https://www.nba.com/pacers/news/halftime-rewind-pacers-61-jazz-49",
+   "canonical_url": "https://pacers.com/news/halftime-rewind-pacers-61-jazz-49",
+   "title": "Halftime Rewind: Pacers 61, Jazz 49",
+   "author": "Madie Chandler-Donahue",
+   "published_utc": "2026-12-26T22:30:00Z",
+   "tags": [
+    "2026-27 Game Rewind"
+   ],
+   "summary": "Saturday, Dec. 26 at 5:00 PM ET at Delta Center",
+   "facts": [
+    "Saturday, Dec. 26 at 5:00 PM ET at Delta Center Halftime Rewind The Indiana Pacers made a stop in Utah on Saturday as they continued with game four of a five-game road trip.",
+    "Indiana had a strong first half and led heading into the break, 61-49.",
+    "The Pacers opened the game with 10 unanswered points as Kelly Oubre Jr. slotted into the starting lineup and went straight to work.",
+    "Oubre scored a putback dunk on the first possession of the game, then later converted a layup through a foul to score five of Indiana’s first 10 points.",
+    "Indiana led by 13, 24-11, heading into the final two minutes of the first quarter.",
+    "Indiana closed the first quarter leading by 10 points, 27-17.",
+    "Utah shot just 6-of-23 from the field en route to a season-low 17-point first quarter for a Pacers opponent.",
+    "The Jazz responded with a 9-0 run that cut Indiana’s lead down to six, 27-21, early in the second quarter."
+   ],
+   "quotes": []
+  },
   {
    "source": "LAC 公式（nba.com）",
    "team": "LAC",
@@ -1312,32 +1340,6 @@
     "I was completely shocked,",
     "It was just one thing after another, after another. I was just completely overwhelmed in the best way."
    ]
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261225",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261225",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261225",
-   "title": "Game Preview: Warriors vs. Denver Nuggets - 12/25/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-23T22:52:36Z",
-   "tags": [],
-   "summary": "WARRIORS HOST NUGGETS ON CHRISTMAS DAY The Warriors will play their 14th consecutive Christmas Day game when they host three-time MVP Nikola Jokic and the Denver Nuggets at Chase Center on Friday. Golden State has the second-longest active streak of Christmas Day games, only trailing the Los Angeles Lakers. They will play the final game of the slate, tipping off at 7 p.m. All fans in attendance wi…",
-   "facts": [
-    "WARRIORS HOST NUGGETS ON CHRISTMAS DAY The Warriors will play their 14th consecutive Christmas Day game when they host three-time MVP Nikola Jokic and the Denver Nuggets at Chase Center on Friday.",
-    "They will play the final game of the slate, tipping off at 7 p.m.",
-    "The Warriors are 2-0 against the Nuggets this season and can clinch the season series with a win.",
-    "WATCH OUT FOR: Nuggets' newly acquired contributors Rui Hachimura, Kris Dunn and Derrick Jones Jr. via ClippersStephen Curry (15th) and DeMar DeRozan's (16th) continued battle climbing up NBA's all-time scoring listElite…",
-    "Jamal Murray and Nikola Jokic GET TICKETS INJURY & ROSTER NOTES GSW: TBD.",
-    "Team Notes COMPELLING NOTE: Warriors: Stephen Curry is closing in on the top-10 in career Christmas Day points, needing 21 points to pass Walt Bellamy for 10th and 23 points to overtake Dolph Schayes for ninth.",
-    "Curry is tied with Klay Thompson for fourth in Christmas Day 3-pointers (28) but is only four behind LeBron James for the top spot.",
-    "Nuggets: Nikola Jokic became the first player in NBA history to lead the league in both rebounds per game (12.9 RPG) and assists per game (10.7 APG) in the same season."
-   ],
-   "quotes": []
   }
  ]
 }
