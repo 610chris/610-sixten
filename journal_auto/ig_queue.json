@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:29:51+09:00",
+  "updated": "2026-12-26T15:53:54+09:00",
   "items": [
     {
       "id": "134",
@@ -58485,6 +58485,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ブランソン、Kobe 6 Protro「SpongeBob」PEを初披露\n\n・黄色基調でビキニボトムをモチーフに\n・12月23日のロケッツ戦で着用\n・2019年の本人ツイートが由来\n\n💬 このPE、履いてるの見たい？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: Sneaker Bar Detroit\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #バッシュ #スニーカー"
+    },
+    {
+      "id": "1685",
+      "slug": "1685-murray-27points-warriors-christmas",
+      "category": "NBA",
+      "date": "2026-12-26",
+      "headline": "ジャマール・マレー、クリスマスのウォリアーズ戦で27得点",
+      "excerpt": "デンバー・ナゲッツのジャマール・マレーは現地時間12月25日、クリスマス・デーの敵地チェイスセンターでのゴールデンステート・ウォリアーズ戦に37分出場し、フィールドゴール24本中9本・3ポイント14本中5本・フリースロー5本中4本を沈めてアシスト7・スティール2・ブロック1を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ナゲッツは116-108でウォリアーズを下した。",
+      "points": [
+        "37分出場でフィールドゴール9/24・27得点",
+        "アシスト7・スティール2も記録",
+        "ナゲッツが116-108でウォリアーズに勝利"
+      ],
+      "source": "ESPN ボックススコア(Nuggets vs. Warriors・2026年12月25日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1685-murray-27points-warriors-christmas.html",
+      "hero_path": "",
+      "subject": [
+        "Jamal Murray"
+      ],
+      "question": "クリスマス・デーのナゲッツ、今季も優勝候補？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAMAL MURRAY",
+        "opponent": "vs. WARRIORS",
+        "points": 27,
+        "stats": [
+          "7 AST",
+          "3 REB",
+          "2 STL",
+          "9/24 FG",
+          "5/14 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1685-1.jpg",
+        "https://sixten.jp/assets/ig/1685-2.jpg",
+        "https://sixten.jp/assets/ig/1685-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-26T15:53:50+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジャマール・マレー、クリスマスのウォリアーズ戦で27得点\n\n・37分出場でフィールドゴール9/24・27得点\n・アシスト7・スティール2も記録\n・ナゲッツが116-108でウォリアーズに勝利\n\n💬 クリスマス・デーのナゲッツ、今季も優勝候補？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Nuggets vs. Warriors・2026年12月25日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1685-murray-27points-warriors-christmas.html",
+    cat: "NBA",
+    title: "ジャマール・マレー、クリスマスのウォリアーズ戦で27得点 —— ナゲッツが116-108で勝利",
+    excerpt: "デンバー・ナゲッツのジャマール・マレーは現地時間12月25日、クリスマス・デーの敵地チェイスセンターでのゴールデンステート・ウォリアーズ戦に37分出場し、フィールドゴール24本中9本・3ポイント14本中5本・フリースロー5本中4本を沈めてアシスト7・スティール2・ブロック1を記録し、27得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ナゲッツは116-108でウォリアーズを下した。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1684-brunson-kobe-6-protro-spongebob-pe.html",
     cat: "KICKS",
     title: "ジェイレン・ブランソン、Nike Kobe 6 Protro「SpongeBob」PEを初披露 —— ロケッツ戦で着用",
