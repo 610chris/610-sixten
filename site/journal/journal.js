@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1677-maxey-29points-lakers-christmas.html",
+    cat: "NBA",
+    title: "タイリース・マクシー、クリスマスのレイカーズ戦で29得点 —— レブロン“L.A.凱旋”の一戦、76ersが126-104で快勝",
+    excerpt: "フィラデルフィア・76ersのタイリース・マクシーは現地時間12月25日、敵地ロサンゼルスでのクリスマス・デーのレイカーズ戦に37分出場し、フィールドゴール23本中11本・3ポイント7本中2本を沈めてアシスト4・ブロック2を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となり、76ersは126-104でレイカーズを下した。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1676-towns-surprised-extension-timing-brunson.html",
+    cat: "NBA",
+    title: "タウンズ「契約延長のタイミングに驚いた」—— スパーズに逆転負けも“兄弟”ブランソンと「長くともに」",
+    excerpt: "ニューヨーク・ニックスのカール＝アンソニー・タウンズは現地時間12月25日、クリスマス・デーのサンアントニオ・スパーズ戦後、4年2億2000万ドルの契約延長が決まったタイミングについて「驚いた」と語った。チームは91-93でスパーズに敗れたが、タウンズはジェイレン・ブランソンと「長く一緒にいられてうれしい」と残留の思いを明かした。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1675-air-jordan-1-low-og-chinese-new-year.html",
     cat: "KICKS",
     title: "Air Jordan 1 Low OG「Chinese New Year」が2027年2月発売 —— 干支「山羊年」、吉祥文様の祥雲柄で仕上げ",
