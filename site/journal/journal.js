@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1680-nike-wemby-1-totality.html",
+    cat: "KICKS",
+    title: "Nike、ウェンバンヤマ初のシグネチャーシューズ「Wemby 1 Totality」を2027年秋発売へ —— 価格180ドル、2色展開",
+    excerpt: "ナイキは、サンアントニオ・スパーズのビクター・ウェンバンヤマにとって初めてのシグネチャーシューズとなる「Nike Wemby 1 Totality」を2027年秋に発売すると報じられている。価格180ドルで「Black/Light Curry」「Black/Metallic Silver」の2色を展開する。米Hypebeastが伝えた。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1679-gilgeous-alexander-38points-timberwolves-christmas.html",
     cat: "NBA",
     title: "シェイ・ギルジャス＝アレクサンダー、クリスマスのウルブズ戦で38得点 —— サンダーが114-107で勝利",
