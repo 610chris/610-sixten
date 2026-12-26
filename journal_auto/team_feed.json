@@ -1,8 +1,100 @@
 {
- "updated_utc": "2026-12-26 10:33 UTC",
+ "updated_utc": "2026-12-26 16:37 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "CHI 公式（nba.com）",
+   "team": "CHI",
+   "team_ja": "ブルズ",
+   "team_id": 1610612741,
+   "kind": "quotes",
+   "key": "https://www.nba.com/bulls/news/ask-sam-mailbag-holiday-edition",
+   "url": "https://www.nba.com/bulls/news/ask-sam-mailbag-holiday-edition",
+   "canonical_url": "https://bulls.com/news/ask-sam-mailbag-holiday-edition",
+   "title": "Ask Sam Mailbag: Holiday Edition",
+   "author": "Sam Smith",
+   "published_utc": "2026-12-26T16:06:43Z",
+   "tags": [
+    "Game Recap",
+    "Sam Smith"
+   ],
+   "summary": "Mike Sutera: Are the Bulls with these wins, Spurs, Rockets, Knicks, Wolves, Heat, throwing a wrench in Bryson Graham's plans?",
+   "facts": [
+    "While there was a lot to do with hiring a coach, the draft — at least after the No. 1 pick — and figuring out if they should stay at the Ritz or Four Seasons, there never was much pressure even with the 1-9 start.",
+    "But you can see them getting seduced by the success; assuming we can call it that currently still below .500 close to mid season.",
+    "Teams often overvalue their players, and especially when they have some satisfying wins, which often occurred the last few seasons and thus led to virtually no trades until last February’s everything-gotta-go week.",
+    "Of course, the other end of that equation for the Bulls is they have so many effective role players (143 in Miami without Williams, Smith and Essengue) that they certainly can afford to offload a few for future assets.",
+    "Though on the other hand there’s also no trade urgency because teams rarely have summer cap room and post season sign and trades can deal with expiring contracts.",
+    "The 90s Bulls didn’t go undefeated.",
+    "But his greatest coaching feat rarely matched anywhere has been the way he virtually created two of the game’s greatest superstars, one just reaching for that now turning 20 this week in Cooper Flagg.",
+    "As one of the elite point guards in NBA history, he understood that’s where the game has impact, especially in this era where teams don’t go inside to centers like pre-2000."
+   ],
+   "quotes": [
+    "You’re the point guard, you score and make decisions."
+   ]
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/gameday-update-pelicans-at-nets-12-26-2026",
+   "url": "https://www.nba.com/pelicans/news/gameday-update-pelicans-at-nets-12-26-2026",
+   "canonical_url": "https://pelicans.com/news/gameday-update-pelicans-at-nets-12-26-2026",
+   "title": "Gameday update: Pelicans at Nets (12/26/2026)",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2026-12-26T15:54:39Z",
+   "tags": [],
+   "summary": "NEW ORLEANS PELICANS (8-24) AT BROOKLYN NETS (11-19)",
+   "facts": [
+    "NEW ORLEANS PELICANS (8-24) AT BROOKLYN NETS (11-19) Overview The last time New Orleans visited Barclays Center on Dec. 10, the Pelicans left the Big Apple with a heartbreaking defeat – as well as two new players.",
+    "Shortly after Brooklyn posted a 121-116 overtime triumph over New Orleans, ESPN’s Shams Charania reported that the teams had swapped four players, with Michael Porter Jr. and Terance Mann headed to the Crescent City, whi…",
+    "New Orleans will try to break through for its first victory over Brooklyn in three tries this season; the Nets dominated during their lone visit to the Blender on Nov. 11, rolling to 83 first-half points and prevailing 1…",
+    "The Pelicans then had a chance to beat the Nets on the latter’s home floor almost exactly a month later, but Julius Randle sent the game to OT in the final seconds of regulation with a putback hoop, before Brooklyn won t…",
+    "In what would be their final appearances for the Pelicans and Nets, respectively, Murphy (22 points) and Porter (21 points) were among the night’s leading scorers.",
+    "New Orleans’ third-leading scorer (16.3 ppg) since the trade with Brooklyn was made official on Dec. 11, he’d been instrumental in the Nets winning both head-to-head matchups vs. the Pelicans, averaging 21.5 points on 53…",
+    "Through his seven New Orleans games, the elite jump-shooter is trying to find his offensive rhythm (shooting splits of 39/29/86).",
+    "Jalen Green The guard scored 12 points in 31 minutes off the bench at Brooklyn on Dec. 10, in what was just Green’s second game in a New Orleans uniform, following a trade with Phoenix."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "feature",
+   "key": "https://www.nba.com/sixers/news/lebron-james-and-tyrese-maxey-steal-christmas-day-win-in-los-angeles",
+   "url": "https://www.nba.com/sixers/news/lebron-james-and-tyrese-maxey-steal-christmas-day-win-in-los-angeles",
+   "canonical_url": "https://sixers.com/news/lebron-james-and-tyrese-maxey-steal-christmas-day-win-in-los-angeles",
+   "title": "LeBron James and Tyrese Maxey Steal Christmas Day Win in Los Angeles",
+   "author": "Owen Boyle",
+   "published_utc": "2026-12-26T12:32:09Z",
+   "tags": [
+    "LeBron James",
+    "NBA Christmas Day",
+    "Tyrese Maxey"
+   ],
+   "summary": "The Philadelphia 76ers (20-11) improved to 21-15 all-time on Christmas Day after a 126-104 comeback win Friday against the Lakers (23-8). Tyrese Maxey (29 points) and LeBron James (24 points) turned an early deficit into a 22-point rout, handing the Lakers consecutive losses for the first time this season.",
+   "facts": [
+    "The Philadelphia 76ers (20-11) improved to 21-15 all-time on Christmas Day after a 126-104 comeback win Friday against the Lakers (23-8).",
+    "Tyrese Maxey (29 points) and LeBron James (24 points) turned an early deficit into a 22-point rout, handing the Lakers consecutive losses for the first time this season.",
+    "On his first Christmas as a dad, Maxey led all scorers with 29 points, adding four assists, four rebounds and two blocks.",
+    "The two-time All-Star guard's plus-19 rating was the best among Sixers starters.",
+    "Trailing 49-45 with four and a half minutes left in the second quarter, Maxey drove to the basket, finishing an acrobatic layup while drawing a foul as he hit the deck.",
+    "Fifteen seconds later, he hit a step-back 3-pointer in transition to give his team the lead, which it carried into halftime.",
+    "Maxey scored 19 of his 29 points in the first half, including 11 in the second quarter.",
+    "Maxey combined with James for 33 of the team's 37 second-quarter points."
+   ],
+   "quotes": [
+    "I came on the bus today [and the] first thing I said was, ‘Santa told me that we got our swag back, so let’s go out here and hoop,’",
+    "I think his scoring burst certainly ignited everybody, and it got him back into floor general mode too,",
+    "He was really starting to direct traffic, and we were finding what we wanted to find. I think that scoring just kind of freed everybody up a little bit to play a little bit more like we want to play.",
+    "I said postgame with Malika (Andrews), to have the moment with us on the floor, with his mom, his grandmother, his sister and his brother in the stands, and us celebrating Christmas together. Obviousl…"
+   ]
+  },
   {
    "source": "DAL 公式（nba.com）",
    "team": "DAL",
@@ -90,7 +182,12 @@
     "Santos and Curry combined for 12 of the team's 30 points as the Dubs took a six-point lead into the second quarter.",
     "DUBS ON CHRISTMAS Friday marked Golden State's 14th consecutive appearance on Christmas (second-longest active streak) and 16th in the last 17 years."
    ],
-   "quotes": []
+   "quotes": [
+    "I think the spacing was good with that group,",
+    "That made (Nikola) Jokic have to guard on the perimeter a little bit more. Al (Horford) made a lot of good reads out of the with the close out with him. Then punishing the switches with Yaxel (Lendebo…",
+    "Tonight it was turnovers and offensive rebounds,",
+    "But I don't think we’re far away from where we were, where we need to be. It’s just the little things that can control momentum, especially against better teams."
+   ]
   },
   {
    "source": "PHX 公式（nba.com）",
@@ -1325,152 +1422,6 @@
    ],
    "summary": "UtahJazz.com’s JP Chunga and Eric Spyropoulos discussed lessons from the Eastern Conference, Jazz in clutch games, and NBA Christmas.",
    "facts": [],
-   "quotes": []
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "feature",
-   "key": "https://www.nba.com/sixers/news/the-best-christmas-day-performances-in-76ers-history",
-   "url": "https://www.nba.com/sixers/news/the-best-christmas-day-performances-in-76ers-history",
-   "canonical_url": "https://sixers.com/news/the-best-christmas-day-performances-in-76ers-history",
-   "title": "The Best Christmas Day Performances in 76ers History",
-   "author": "Owen Boyle",
-   "published_utc": "2026-12-23T15:22:02Z",
-   "tags": [
-    "NBA Christmas Day"
-   ],
-   "summary": "Friday will mark the 36th time the Philadelphia 76ers have played on Christmas Day and the eighth time they have played on the holiday this century. The Sixers are 20-15 all time when playing on Dec. 25 and have the highest winning percentage (.571) among the six teams that have played 30 or more times on Christmas.",
-   "facts": [
-    "Friday will mark the 36th time the Philadelphia 76ers have played on Christmas Day and the eighth time they have played on the holiday this century.",
-    "The Sixers are 20-15 all time when playing on Dec. 25 and have the highest winning percentage (.571) among the six teams that have played 30 or more times on Christmas.",
-    "This will mark the second Christmas Day meeting between the historic franchises, who last played on the holiday in 2001 in a rematch of the previous season's NBA Finals.",
-    "LeBron James, who is playing on the holiday for a record 21st time in his career and his first as a Sixer, will face his former team for the first time.",
-    "James and the Sixers will look to improve to 5-2 on Christmas Day since 2017 when they tip off Friday at 5 p.m.",
-    "ET on ABC and ESPN, with 97.5 the Fanatic providing the lone local broadcast.",
-    "Greer made his holiday debut for the Nationals in 1959 when they played the Philadelphia Warriors.",
-    "After being selected in the second round by the Nationals in 1958, Greer played on Christmas three more times before the team moved to Philadelphia in 1963."
-   ],
-   "quotes": [
-    " The classic holiday tune "
-   ]
-  },
-  {
-   "source": "DET 公式（nba.com）",
-   "team": "DET",
-   "team_ja": "ピストンズ",
-   "team_id": 1610612765,
-   "kind": "feature",
-   "key": "https://www.nba.com/pistons/news/ausar-thompson-sets-up-shooters-as-pistons-beat-thunder-in-okc",
-   "url": "https://www.nba.com/pistons/news/ausar-thompson-sets-up-shooters-as-pistons-beat-thunder-in-okc",
-   "canonical_url": "https://pistons.com/news/ausar-thompson-sets-up-shooters-as-pistons-beat-thunder-in-okc",
-   "title": "Ausar Thompson sets up shooters as Pistons beat Thunder in OKC",
-   "author": "Pistons.com",
-   "published_utc": "2026-12-23T14:45:48Z",
-   "tags": [
-    "ausar thompson",
-    "game recap",
-    "recap"
-   ],
-   "summary": "OKLAHOMA CITY – Ausar Thompson didn't need to score much Tuesday night. He spent the night finding shooters.",
-   "facts": [
-    "Thompson dished out a career-high 13 assists, and the Pistons beat the Oklahoma City Thunder 127-117 on the road at Paycom Center.",
-    "Detroit made 20 3-pointers and shot 54.1% from the field.",
-    "Five Pistons scored in double figures, and Detroit had 36 assists on 46 field goals.",
-    "Detroit improved to 17-12.",
-    "Oklahoma City fell to 15-14.",
-    "Detroit led 69-60 at halftime and shot 13-of-18 in the period.",
-    "Collins scored 11 points in the quarter.",
-    "He hit three straight 3-pointers, all off Thompson passes, and the lead grew to 96-82."
-   ],
-   "quotes": [
-    "It just makes us that much more difficult to guard,",
-    "Especially tonight, when they went to two bigs and JC having the ability to space, bigs natural instinct is to go and protect the paint.",
-    "We want to get as many open (3s) as we can, as many catch-and-shoots as we can,",
-    "We don't want to be a dribble-dribble iso stepback 3-point team ... I think through our motion and our movement and our selflessness, we're generating a lot of catch-and-shoot threes for one another."
-   ]
-  },
-  {
-   "source": "DET 公式（nba.com）",
-   "team": "DET",
-   "team_ja": "ピストンズ",
-   "team_id": 1610612765,
-   "kind": "feature",
-   "key": "https://www.nba.com/pistons/news/pistons-kroger-and-feed-the-children-serve-families-at-annual-holiday-giveback-event",
-   "url": "https://www.nba.com/pistons/news/pistons-kroger-and-feed-the-children-serve-families-at-annual-holiday-giveback-event",
-   "canonical_url": "https://pistons.com/news/pistons-kroger-and-feed-the-children-serve-families-at-annual-holiday-giveback-event",
-   "title": "Pistons, Kroger and Feed the Children serve families at annual holiday giveback event",
-   "author": "Grace Reyes",
-   "published_utc": "2026-12-23T13:58:59Z",
-   "tags": [
-    "Cade Cunningham",
-    "community",
-    "community relations"
-   ],
-   "summary": "The Detroit Pistons took time out from basketball this last week to spread holiday cheer during the organization’s annual giveback event.",
-   "facts": [],
-   "quotes": [
-    "It’s amazing that we get to do things like this every year as a franchise and as a team,",
-    "We get to come here and bless kids, make them feel good about themselves.",
-    "I really hope the families take away from today that the Pistons care,",
-    "We want them to know that we’re here for them and that we’re going to show up in the community for them."
-   ]
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "injury",
-   "key": "https://www.nba.com/sixers/news/sixers-vs-rockets-holiday-game-preview-injury-report-and-how-to-watch-12-23-2026",
-   "url": "https://www.nba.com/sixers/news/sixers-vs-rockets-holiday-game-preview-injury-report-and-how-to-watch-12-23-2026",
-   "canonical_url": "https://sixers.com/news/sixers-vs-rockets-holiday-game-preview-injury-report-and-how-to-watch-12-23-2026",
-   "title": "Sixers vs. Rockets: Holiday Game Preview, Injury Report and How to Watch 12/23/2026",
-   "author": "Matt Murphy",
-   "published_utc": "2026-12-23T13:55:06Z",
-   "tags": [],
-   "summary": "In Wednesday’s Holiday Game powered by Bloom Energy, the 76ers (19-10) will host the Houston Rockets (21-8) in a matchup between third-place teams. Tipoff is set for 7:30 p.m. ET at Xfinity Mobile Arena.",
-   "facts": [
-    "In Wednesday’s Holiday Game powered by Bloom Energy, the 76ers (19-10) will host the Houston Rockets (21-8) in a matchup between third-place teams.",
-    "Tipoff is set for 7:30 p.m.",
-    "In the first of the two meetings between the teams this season, the Sixers fell to the Rockets, 131-93, on Nov. 28 in Houston.",
-    "The Rockets shot 59.3% from the field and 48.6% from 3-point range against a Sixers team playing without LeBron James, Joel Embiid and Jaylen Brown, among others.",
-    "The Sixers most recently fell to the Hornets in Charlotte, 107-96, on Monday night.",
-    "James shot 5-for-10 from beyond the arc in the loss, including making his first four attempts.",
-    "He will miss Wednesday’s game but is shooting 57.1% from deep over his last 10 games.",
-    "The Rockets have been off since Sunday, when they suffered a 108-106 road loss to Toronto."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NYK 公式（nba.com）",
-   "team": "NYK",
-   "team_ja": "ニックス",
-   "team_id": 1610612752,
-   "kind": "feature",
-   "key": "https://www.nba.com/knicks/news/knicks-vs-jazz-game-notes-december-23-2026",
-   "url": "https://www.nba.com/knicks/news/knicks-vs-jazz-game-notes-december-23-2026",
-   "canonical_url": "https://knicks.com/news/knicks-vs-jazz-game-notes-december-23-2026",
-   "title": "Knicks vs Jazz Game Notes | December 23, 2026",
-   "author": "nykcmulqueen",
-   "published_utc": "2026-12-23T13:48:00Z",
-   "tags": [
-    "Charlotte Hornets",
-    "Game Notes"
-   ],
-   "summary": "December 23, 2026 7:30 PM ET | Madison Square Garden (New York, NY) | Game 30; Home Game 14",
-   "facts": [
-    "December 23, 2026 7:30 PM ET | Madison Square Garden (New York, NY) | Game 30; Home Game 14 TV: MSG Networks/NBC/Peacock | Radio: SiriusXM This Day in Knicks History December 23, 2005: A seven-game losing streak is halte…",
-    "Jamal Crawford comes off the bench for 28 points as the Knicks sweep the season series against the Jazz for the second straight year.",
-    "UTA: Utah (3/11/26) - The New York Knicks defeated the Utah Jazz, 134-117.",
-    "Jalen Brunson led New York with 28 points, eight assists, four rebounds and three steals.",
-    "Jordan Clarkson poured in a season-high 27 points on 66.7-percent shooting, five rebounds and three assists off the bench.",
-    "Karl-Anthony Towns recorded 21 points on 61.5-percent shooting, seven rebounds and seven assists.",
-    "Brice Sensabaugh led Utah with 29 points, five rebounds, five assists and one steal.",
-    "Ace Bailey scored 21 points on 50.0-percent shooting, four rebounds, two assists and one steal."
-   ],
    "quotes": []
   }
  ]
