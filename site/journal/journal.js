@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1687-nike-air-foamposite-one-realtree-camo.html",
+    cat: "KICKS",
+    title: "Nike Air Foamposite One「Realtree Camo」が2027年3月12日発売 —— 品番JF4136-600、モデル初のピンクカモ柄",
+    excerpt: "ナイキは、一体成型アッパーで知られるバスケットボールシューズ「Nike Air Foamposite One」の新色「Realtree Camo」を2027年3月12日に発売する。品番はJF4136-600、価格は250ドル(米国価格)。カラーは「Pink Grapefruit/Black」で、同モデルとして初めてピンクを基調にしたカモフラージュ柄になるという。Hypebeastが伝えた。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1686-sga-nike-shai-002-debut.html",
+    cat: "KICKS",
+    title: "シェイ・ギルジャス＝アレクサンダー、「Nike SHAI 002」の初カラーを実戦投入 —— クリスマス・デーのティンバーウルブズ戦で",
+    excerpt: "オクラホマシティ・サンダーのシェイ・ギルジャス＝アレクサンダーは、現地時間12月25日のクリスマス・デー、ミネソタ・ティンバーウルブズ戦で自身2作目のシグネチャーシューズ「Nike SHAI 002」の初カラーを実戦投入した。コンバース在籍時の初代「SHAI 001」に続く一足で、ナイキ・バスケットボールの看板として発売される初のシグネチャーモデルとなる。発売日・価格は本稿執筆時点で非公表。Sneaker Bar Detroitが伝えた。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1685-murray-27points-warriors-christmas.html",
     cat: "NBA",
     title: "ジャマール・マレー、クリスマスのウォリアーズ戦で27得点 —— ナゲッツが116-108で勝利",
