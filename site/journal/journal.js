@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1684-brunson-kobe-6-protro-spongebob-pe.html",
+    cat: "KICKS",
+    title: "ジェイレン・ブランソン、Nike Kobe 6 Protro「SpongeBob」PEを初披露 —— ロケッツ戦で着用",
+    excerpt: "ニューヨーク・ニックスのジェイレン・ブランソンは、現地時間12月23日のヒューストン・ロケッツ戦で、Nike Kobe 6 Protroの新たなプレイヤーエクスクルーシブ(PE)「SpongeBob」を初めて着用した。黄色を基調にビキニボトムをモチーフにしたディテールを散りばめた一足で、2019年にブランソン自身が投稿したツイートに由来する。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1683-psg-nike-air-force-1-midnight-navy.html",
+    cat: "KICKS",
+    title: "PSG×Nike Air Force 1 Low「Midnight Navy」が浮上 —— タンのロゴにエッフェル塔、1月27日発売と報道",
+    excerpt: "パリ・サンジェルマン(PSG)とNikeのコラボ最新作「Air Force 1 Low \"Midnight Navy\"」(品番JA7533-400)が浮上した。タンのAir Force 1ロゴの\"A\"を小さなエッフェル塔のグラフィックに置き換え、シューレースの金具やインソールにも同じモチーフを繰り返し配置。価格は125ドル(米国価格、報道ベース)、発売は2027年1月27日と報じられている。",
+    date: "2026.12.26",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1682-lebron-mixed-reception-lakers-return.html",
     cat: "NBA",
     title: "レブロン、L.A.凱旋でブーイングから一転歓声 —— 24得点12リバウンド6アシスト、76ersがレイカーズに126-104で快勝",
