@@ -1722,3 +1722,7 @@ https://www.nba.com/cavaliers/news/preview-wascle-261227	skip(kind=feature だ�
 https://www.nba.com/magic/news/orlando-magic-milwaukee-bucks-game-preview-injury-report-20261227	skip(次戦のゲームプレビュー。対戦成績・負傷者リストの定型紹介のみで§0の新規事実なし)
 https://www.nba.com/pistons/news/pistons-lose-another-big-man-then-find-a-way-to-finish-in-chicago	skip(試合リキャップ。J.コリンズ左足首負傷は記事1696で既報・新しい節目なし。得点面はscore_scan.py(§1h)の判定に従う)
 https://www.nba.com/sixers/news/sixers-at-clippers-game-preview-injury-report-and-how-to-watch-12-27-2026	skip(kind=injuryだが中身は次戦プレビュー内の負傷者リスト(エンビード questionable 等)。§0の部位・経緯・見込み・影響が本文にまとまっておらず新規ニュースでもない)
+https://www.nba.com/mavs/news/rick-welts-who-everyone-feels-lucky-to-be-around-set-to-retire-as-mavericks-ceo	skip(ウェルツCEO退任は記事693で既報・今回はfeatureの回顧記事で新事実なし)
+https://www.nba.com/knicks/news/knicks-vs-nets-game-notes-december-27-2026	skip(定型ゲームノート。§0の新規事実なし)
+https://www.nba.com/clippers/news/clippers-vs-sixers-preview-2026-12-27	skip(次戦のゲームプレビュー。§0の新規事実なし)
+https://www.nba.com/pelicans/news/pelicans-vs-raptors-injury-report-game-preview-12-28-2026	skip(次戦プレビュー内の負傷者リスト。個別の怪我記事化基準に満たず新規ニュースでもない)
