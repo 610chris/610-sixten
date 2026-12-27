@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:01:21+00:00",
+ "updated": "2026-12-27T01:02:59+00:00",
  "source": "https://www.nba2kapi.com/teams (data from 2kratings.com)",
  "players": [
   {
@@ -2614,9 +2614,9 @@
    "name": "Gary Trent Jr.",
    "pos": "SG/SF",
    "ovr": 74,
-   "img": "https://www.2kratings.com/wp-content/uploads/Gary-Trent-Jr-2K-Photo-1280x720.jpg",
-   "team": "Milwaukee Bucks",
-   "team_abbr": "MIL"
+   "img": "https://www.2kratings.com/wp-content/uploads/Gary-Trent-Jr-2K-Rating.png",
+   "team": "Portland Trail Blazers",
+   "team_abbr": "POR"
   },
   {
    "name": "James Wiseman",
@@ -3395,6 +3395,14 @@
    "team_abbr": "DEN"
   },
   {
+   "name": "Blake Wesley",
+   "pos": "PG/SG",
+   "ovr": 71,
+   "img": "https://www.2kratings.com/wp-content/uploads/Blake-Wesley-2K-Rating.png",
+   "team": "Indiana Pacers",
+   "team_abbr": "IND"
+  },
+  {
    "name": "Chris Cenac Jr.",
    "pos": "PF/C",
    "ovr": 71,
@@ -3795,14 +3803,6 @@
    "team_abbr": "MIA"
   },
   {
-   "name": "Kevin McCullar Jr.",
-   "pos": "SF/SG",
-   "ovr": 70,
-   "img": "https://www.2kratings.com/wp-content/uploads/Kevin-McCullar-Jr.-2K-Photo-1280x720.jpg",
-   "team": "Toronto Raptors",
-   "team_abbr": "TOR"
-  },
-  {
    "name": "Kobe Bufkin",
    "pos": "PG/SG",
    "ovr": 70,
@@ -3881,14 +3881,6 @@
    "img": "https://www.2kratings.com/wp-content/uploads/Brooks-Barnhizer-2K-Photo-1280x720.jpg",
    "team": "Oklahoma City Thunder",
    "team_abbr": "OKC"
-  },
-  {
-   "name": "Drew Peterson",
-   "pos": "PF/SF",
-   "ovr": 69,
-   "img": "https://www.2kratings.com/wp-content/uploads/Drew-Peterson-2K-Photo-1280x720.jpg",
-   "team": "Chicago Bulls",
-   "team_abbr": "CHI"
   },
   {
    "name": "Felix Okpara",
@@ -4201,6 +4193,14 @@
    "img": "https://www.2kratings.com/wp-content/uploads/Tyler-Nickel-2K-Photo-1280x720.jpg",
    "team": "New York Knicks",
    "team_abbr": "NYK"
+  },
+  {
+   "name": "Tyreke Key",
+   "pos": "PG/SG",
+   "ovr": 68,
+   "img": "https://www.2kratings.com/wp-content/uploads/Tyreke-Key-2K-Rating.png",
+   "team": "Toronto Raptors",
+   "team_abbr": "TOR"
   },
   {
    "name": "Vladislav Goldin",
