@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1700-wembanyama-ankle-sprain-hawks.html",
+    cat: "NBA",
+    title: "ウェンバンヤマ、クリスマスのニックス戦で左右足首負傷 —— ホークス戦は欠場、離脱期間は未発表",
+    excerpt: "サンアントニオ・スパーズは現地時間12月27日、ヴィクター・ウェンバンヤマがクリスマス当日のニックス戦で痛めた左足首の影響で、ホークス戦を欠場すると発表した。第3クォーターの4分21秒の間にカール＝アンソニー・タウンズとのクローズアウトの接触で左右両方の足首を痛め、タウンズには守備側にフレグラントファウル1が科された。離脱期間は本稿時点で未発表。スパーズはリーグ最高の27勝6敗で首位を走っている。",
+    date: "2026.12.28",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1699-nike-dunk-low-deep-royal-blue-ceramic.html",
     cat: "KICKS",
     title: "Nike Dunk Low「Deep Royal Blue/Ceramic」が登場 —— スエード×レザーの2トーン、品番IR3564-400・価格130ドル",
