@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:00:04+09:00",
+  "updated": "2026-12-27T11:48:57+09:00",
   "items": [
     {
       "id": "134",
@@ -58822,6 +58822,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ジュリアス・ランドル、ペリカンズ戦で33得点\n\n・33得点9リバウンド3アシスト\n・FG12/24・3PT3/8・FT6/7\n・ネッツが113-110で勝利\n\n💬 ランドル今季このまま好調続く？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Nets vs. Pelicans)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1693",
+      "slug": "1693-desmond-bane-29points-raptors",
+      "category": "NBA",
+      "date": "2026-12-27",
+      "headline": "デズモンド・ベイン、ラプターズ戦で29得点",
+      "excerpt": "オーランド・マジックのデズモンド・ベインは現地時間12月26日、本拠地でのトロント・ラプターズ戦に38分出場し、フィールドゴール16本中9本・3ポイント9本中3本・フリースロー8本中8本を沈めてアシスト6・リバウンド2を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となり、マジックは94-84でラプターズを下した。",
+      "points": [
+        "マジックが本拠地でラプターズに94-84で勝利",
+        "ベインはFG16本中9本・8/8FTで29得点6アシスト",
+        "ラプターズはバレットが28得点9リバウンドで応戦も及ばず"
+      ],
+      "source": "ESPN ボックススコア(Magic vs. Raptors・2026年12月26日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1693-desmond-bane-29points-raptors.html",
+      "hero_path": "",
+      "subject": [
+        "Desmond Bane"
+      ],
+      "question": "マジックのベイン、今季ここからさらに伸びる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DESMOND BANE",
+        "opponent": "vs. RAPTORS",
+        "points": 29,
+        "stats": [
+          "6 AST",
+          "2 REB",
+          "9/16 FG",
+          "3/9 3PT",
+          "8/8 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1693-1.jpg",
+        "https://sixten.jp/assets/ig/1693-2.jpg",
+        "https://sixten.jp/assets/ig/1693-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-27T11:48:53+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デズモンド・ベイン、ラプターズ戦で29得点\n\n・マジックが本拠地でラプターズに94-84で勝利\n・ベインはFG16本中9本・8/8FTで29得点6アシスト\n・ラプターズはバレットが28得点9リバウンドで応戦も及ばず\n\n💬 マジックのベイン、今季ここからさらに伸びる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Magic vs. Raptors・2026年12月26日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
