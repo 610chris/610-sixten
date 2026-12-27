@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:48:57+09:00",
+  "updated": "2026-12-27T12:58:07+09:00",
   "items": [
     {
       "id": "134",
@@ -58869,6 +58869,97 @@
       "ig_media_id": null,
       "error": null,
       "caption": "デズモンド・ベイン、ラプターズ戦で29得点\n\n・マジックが本拠地でラプターズに94-84で勝利\n・ベインはFG16本中9本・8/8FTで29得点6アシスト\n・ラプターズはバレットが28得点9リバウンドで応戦も及ばず\n\n💬 マジックのベイン、今季ここからさらに伸びる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Magic vs. Raptors・2026年12月26日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1694",
+      "slug": "1694-cooper-flagg-41points-suns",
+      "category": "NBA",
+      "date": "2026-12-27",
+      "headline": "クーパー・フラッグ、サンズ戦で41得点15アシスト",
+      "excerpt": "ダラス・マーベリックスのクーパー・フラッグは現地時間12月26日、本拠地でのフェニックス・サンズ戦に40分出場し、フィールドゴール23本中13本・3ポイント4本中0本・フリースロー16本中15本を沈めてリバウンド7・アシスト15を記録し、41得点を挙げた。両チーム通じてこの日の試合最多得点者となり、マーベリックスは117-109でサンズを下した。",
+      "points": [
+        "41得点7リバウンド15アシスト",
+        "フリースロー16本中15本成功の高確率",
+        "マーベリックスが117-109でサンズを撃破"
+      ],
+      "source": "ESPN ボックススコア(Mavericks vs. Suns・2026年12月26日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1694-cooper-flagg-41points-suns.html",
+      "hero_path": "",
+      "subject": [
+        "Cooper Flagg"
+      ],
+      "question": "フラッグ、今季MVP争いに入ってくる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "COOPER FLAGG",
+        "opponent": "vs. SUNS",
+        "points": 41,
+        "stats": [
+          "15 AST",
+          "7 REB",
+          "13/23 FG",
+          "15/16 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1694-1.jpg",
+        "https://sixten.jp/assets/ig/1694-2.jpg",
+        "https://sixten.jp/assets/ig/1694-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-27T12:57:59+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "クーパー・フラッグ、サンズ戦で41得点15アシスト\n\n・41得点7リバウンド15アシスト\n・フリースロー16本中15本成功の高確率\n・マーベリックスが117-109でサンズを撃破\n\n💬 フラッグ、今季MVP争いに入ってくる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Mavericks vs. Suns・2026年12月26日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1695",
+      "slug": "1695-isaiah-joe-28points-bulls",
+      "category": "NBA",
+      "date": "2026-12-27",
+      "headline": "アイザイア・ジョー、ブルズ戦で28得点",
+      "excerpt": "デトロイト・ピストンズのアイザイア・ジョーは現地時間12月26日、敵地シカゴでのシカゴ・ブルズ戦に32分出場し、フィールドゴール17本中10本・3ポイント13本中7本・フリースロー1本中1本を沈めてアシスト3を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ピストンズは115-106でブルズを下した。",
+      "points": [
+        "28得点アシスト3",
+        "3ポイント13本中7本の高確率",
+        "ピストンズが115-106でブルズを撃破"
+      ],
+      "source": "ESPN ボックススコア(Pistons vs. Bulls・2026年12月26日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1695-isaiah-joe-28points-bulls.html",
+      "hero_path": "",
+      "subject": [
+        "Isaiah Joe"
+      ],
+      "question": "ジョーのこの3Pショット、今季ベスト級？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "ISAIAH JOE",
+        "opponent": "vs. BULLS",
+        "points": 28,
+        "stats": [
+          "3 AST",
+          "10/17 FG",
+          "7/13 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1695-1.jpg",
+        "https://sixten.jp/assets/ig/1695-2.jpg",
+        "https://sixten.jp/assets/ig/1695-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-27T12:58:04+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "アイザイア・ジョー、ブルズ戦で28得点\n\n・28得点アシスト3\n・3ポイント13本中7本の高確率\n・ピストンズが115-106でブルズを撃破\n\n💬 ジョーのこの3Pショット、今季ベスト級？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Pistons vs. Bulls・2026年12月26日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
