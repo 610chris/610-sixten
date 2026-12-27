@@ -1719,3 +1719,6 @@ https://www.nba.com/jazz/news/utah-jazz-comeback-falls-short-against-pacers-key-
 https://www.nba.com/hornets/news/hornets-top-hawks-in-the-clutch-following-back-and-forth-matinee-battle
 https://www.nba.com/bulls/news/poor-shooting-plagues-bulls-against-pistons-in-caleb-wilsons-return-from-injury	skip(既報。ケイレブ・ウィルソン復帰戦はESPN経由で記事1697として公開済み。試合リキャップ自体も§0の具体ニュースなし)
 https://www.nba.com/cavaliers/news/preview-wascle-261227	skip(kind=feature だが中身は次戦の定型プレビュー(対戦相手・前回対戦結果・負傷者リスト)。§0の「何が起きたか/なぜ大事か」に答える新規事実がない)
+https://www.nba.com/magic/news/orlando-magic-milwaukee-bucks-game-preview-injury-report-20261227	skip(次戦のゲームプレビュー。対戦成績・負傷者リストの定型紹介のみで§0の新規事実なし)
+https://www.nba.com/pistons/news/pistons-lose-another-big-man-then-find-a-way-to-finish-in-chicago	skip(試合リキャップ。J.コリンズ左足首負傷は記事1696で既報・新しい節目なし。得点面はscore_scan.py(§1h)の判定に従う)
+https://www.nba.com/sixers/news/sixers-at-clippers-game-preview-injury-report-and-how-to-watch-12-27-2026	skip(kind=injuryだが中身は次戦プレビュー内の負傷者リスト(エンビード questionable 等)。§0の部位・経緯・見込み・影響が本文にまとまっておらず新規ニュースでもない)
