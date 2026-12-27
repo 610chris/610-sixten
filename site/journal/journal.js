@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1699-nike-dunk-low-deep-royal-blue-ceramic.html",
+    cat: "KICKS",
+    title: "Nike Dunk Low「Deep Royal Blue/Ceramic」が登場 —— スエード×レザーの2トーン、品番IR3564-400・価格130ドル",
+    excerpt: "ナイキは、定番モデル「Dunk Low」の新色「Deep Royal Blue/Ceramic」を発表した。アッパーにスエードとレザーの異素材を組み合わせ、ディープロイヤルブルーをセラミックとオフホワイトのセイルで切り分けた配色。品番はIR3564-400、価格は130ドル(米国価格)。発売日は本稿時点で未定。Hypebeastが伝えた。",
+    date: "2026.12.27",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1698-taylor-hendricks-23points-clippers.html",
     cat: "NBA",
     title: "テイラー・ヘンドリックス、クリッパーズ戦で23得点 —— グリズリーズが122-100で快勝",
