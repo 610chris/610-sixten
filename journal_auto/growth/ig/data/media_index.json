@@ -568,6 +568,19 @@
   "product": "REELS",
   "timestamp": "2021-12-23T07:22:10+0000"
  },
+ "17885927943631450": {
+  "auto": false,
+  "caption_len": 84,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子準決勝 吉田凜花 vs 速水純里 後半",
+  "permalink": "https://www.instagram.com/reel/DhZ-yt0h80C/",
+  "product": "REELS",
+  "timestamp": "2026-12-26T09:00:06+0000"
+ },
  "17886549783626919": {
   "article": "1099",
   "auto": true,
@@ -5901,6 +5914,19 @@
   "product": "REELS",
   "timestamp": "2022-10-27T02:36:32+0000"
  },
+ "17982725745148719": {
+  "auto": false,
+  "caption_len": 81,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "女子準決勝 太田莉央 vs 田中鈴音",
+  "permalink": "https://www.instagram.com/reel/DhaMi26hjeC/",
+  "product": "REELS",
+  "timestamp": "2026-12-26T11:00:06+0000"
+ },
  "17983349699918077": {
   "arms": {
    "ig-2026-12-t1-post-time": "B",
@@ -10419,6 +10445,19 @@
   "template": "score",
   "timestamp": "2026-10-29T04:23:33+0000"
  },
+ "18098083625279042": {
+  "auto": false,
+  "caption_len": 87,
+  "caption_lines": 3,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "「俺が一番見たかった組み合わせ」久遠 vs 凰臥",
+  "permalink": "https://www.instagram.com/reel/DhaaSjyB6Gx/",
+  "product": "REELS",
+  "timestamp": "2026-12-26T13:00:06+0000"
+ },
  "18098228732455484": {
   "article": "321",
   "auto": true,
@@ -11180,6 +11219,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-11T05:57:56+0000"
+ },
+ "18104042432695212": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1689",
+  "auto": true,
+  "caption_len": 329,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "カニングハム、膝の腱症がさらに延長で個人賞資格を喪失",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/Dhbe8k0ngR0/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Pistons star Cade Cunningham to miss at least two more weeks」",
+  "subject": [
+   "Cade Cunningham"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-26T23:01:16+0000"
  },
  "18104149136274611": {
   "article": "335",
@@ -13937,6 +14002,32 @@
   "product": "REELS",
   "timestamp": "2026-12-22T13:00:06+0000"
  },
+ "18118143566155938": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1678",
+  "auto": true,
+  "caption_len": 344,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ブロニー、父レブロンを封じNBA史上初の父子対決",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhZaJSsPb_8/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN「Bronny defends LeBron, bests dad in NBA's first father-son duel」",
+  "subject": [
+   "Bronny James|LeBron James"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-26T03:40:30+0000"
+ },
  "18118364101999607": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -16092,6 +16183,32 @@
   ],
   "template": "news",
   "timestamp": "2026-09-30T20:59:31+0000"
+ },
+ "18129663382897381": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1681",
+  "auto": true,
+  "caption_len": 385,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウェンバンヤマのPER36.1、歴代記録を更新ペース",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhZdQOKh7CY/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「NBA Christmas games: Reasons for hope, concern for 10 contenders」",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-26T04:08:08+0000"
  },
  "18129730042836617": {
   "arms": {
@@ -18398,6 +18515,32 @@
   ],
   "template": "news",
   "timestamp": "2026-10-15T01:05:59+0000"
+ },
+ "18146204863549132": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1677",
+  "auto": true,
+  "caption_len": 342,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "マクシー、レブロン“L.A.凱旋”の一戦で29得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhbcKJpFpcx/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN ボックススコア(76ers vs. Lakers・2026年12月25日)",
+  "subject": [
+   "Tyrese Maxey"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-26T22:36:45+0000"
  },
  "18147181066738811": {
   "arms": {
