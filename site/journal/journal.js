@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1697-caleb-wilson-return-bulls-pistons.html",
+    cat: "NBA",
+    title: "ケイレブ・ウィルソン、ピストンズ戦で復帰 —— ベンチから8得点4リバウンド2ブロック、「中学以来」のリザーブ出場",
+    excerpt: "シカゴ・ブルズのルーキー、ケイレブ・ウィルソンが11月11日の右手骨折手術から復帰し、ピストンズ戦でベンチから22分出場、8得点4リバウンド2ブロックを記録した。スプリッターHCはいずれ先発に戻すとしたが時期は明言せず。ブルズは115-106で敗れた。",
+    date: "2026.12.27",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1696-john-collins-ankle-injury-pistons.html",
     cat: "NBA",
     title: "ジョン・コリンズ、左足首負傷でブルズ戦開始1分に途中退場 —— ピストンズは主力3人が同時離脱",
