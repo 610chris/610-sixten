@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:06:22+09:00",
+  "updated": "2026-12-28T13:59:40+09:00",
   "items": [
     {
       "id": "134",
@@ -59755,6 +59755,96 @@
       "ig_media_id": null,
       "error": null,
       "caption": "レンデボーグ、ティンバーウルブズ戦で28得点11リバウンド\n\n・28得点11リバウンド4アシスト、フィールドゴール16本中9本の高確率\n・残り34.4秒にラメロ・ボールのレイアップをブロック\n・ウォリアーズが105-104の1点差で逃げ切り\n\n💬 ウォリアーズ、このまま西地区上位に食い込める？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Warriors vs. Timberwolves・2026年12月27日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1715",
+      "slug": "1715-austin-reaves-40points-grizzlies",
+      "category": "NBA",
+      "date": "2026-12-28",
+      "headline": "リーブス、グリズリーズ戦で40得点9アシスト",
+      "excerpt": "ロサンゼルス・レイカーズのオースティン・リーブスは現地時間12月27日、本拠地でのメンフィス・グリズリーズ戦に36分出場し、フィールドゴール22本中14本・3ポイント8本中4本・フリースロー9本中8本を沈めて40得点・アシスト9を記録した。両チーム通じてこの日の試合最多得点者となり、レイカーズは110-98でグリズリーズを下した。",
+      "points": [
+        "レイカーズが本拠地で110-98の勝利"
+      ],
+      "source": "ESPN ボックススコア(Lakers vs. Grizzlies・2026年12月27日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1715-austin-reaves-40points-grizzlies.html",
+      "hero_path": "",
+      "subject": [
+        "Austin Reaves"
+      ],
+      "question": "ドンチッチ不在でもレイカーズ、このまま勝ち続けられる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "AUSTIN REAVES",
+        "opponent": "vs. GRIZZLIES",
+        "points": 40,
+        "stats": [
+          "9 AST",
+          "3 REB",
+          "14/22 FG",
+          "4/8 3PT",
+          "8/9 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1715-1.jpg",
+        "https://sixten.jp/assets/ig/1715-2.jpg",
+        "https://sixten.jp/assets/ig/1715-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-28T13:59:30+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "リーブス、グリズリーズ戦で40得点9アシスト\n\n・レイカーズが本拠地で110-98の勝利\n\n💬 ドンチッチ不在でもレイカーズ、このまま勝ち続けられる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Lakers vs. Grizzlies・2026年12月27日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1716",
+      "slug": "1716-tyrese-maxey-39points-clippers",
+      "category": "NBA",
+      "date": "2026-12-28",
+      "headline": "マクシー、クリッパーズ戦で39得点8アシスト",
+      "excerpt": "フィラデルフィア76ersのタイリース・マクシーは現地時間12月27日、敵地でのLAクリッパーズ戦に39分出場し、フィールドゴール24本中15本・3ポイント14本中7本(今季自己ベスト)・フリースロー2本中2本を沈めて今季最多の39得点・アシスト8・スティール3を記録した。腰の管理でレブロン・ジェームズが欠場した76ersは119-117でクリッパーズを振り切った。",
+      "points": [
+        "76ersが敵地で119-117の接戦制す"
+      ],
+      "source": "ESPN ボックススコア(Clippers vs. 76ers・2026年12月27日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1716-tyrese-maxey-39points-clippers.html",
+      "hero_path": "",
+      "subject": [
+        "Tyrese Maxey"
+      ],
+      "question": "レブロン復帰後の得点配分、マクシーとどう両立する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "TYRESE MAXEY",
+        "opponent": "vs. CLIPPERS",
+        "points": 39,
+        "stats": [
+          "8 AST",
+          "3 STL",
+          "15/24 FG",
+          "7/14 3PT",
+          "2/2 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1716-1.jpg",
+        "https://sixten.jp/assets/ig/1716-2.jpg",
+        "https://sixten.jp/assets/ig/1716-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-28T13:59:37+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "マクシー、クリッパーズ戦で39得点8アシスト\n\n・76ersが敵地で119-117の接戦制す\n\n💬 レブロン復帰後の得点配分、マクシーとどう両立する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Clippers vs. 76ers・2026年12月27日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
