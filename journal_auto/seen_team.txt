@@ -1735,3 +1735,8 @@ https://www.nba.com/pistons/news/pistons-lose-another-big-man-then-find-a-way-to
 https://www.nba.com/sixers/news/sixers-at-clippers-game-preview-injury-report-and-how-to-watch-12-27-2026
 https://www.nba.com/bulls/news/poor-shooting-plagues-bulls-against-pistons-in-caleb-wilsons-return-from-injury
 https://www.nba.com/cavaliers/news/preview-wascle-261227
+https://www.nba.com/hornets/news/hornets-sweep-road-trip-with-22-point-comeback-victory-in-miami	skip(featureの試合レビュー記事。得点スタッツはscore_scanルートで対応すべき内容でありteam_feedでは記事化しない)
+https://www.nba.com/heat/news/coups-takeaways-hornets-flip-game-hot-shooting-adebayo-antetokounmpo-miller	skip(quotes分類だが実体はチーム公式サイト記者による試合レビュー。発言・ロスター・ケガの一次発表ではないため§1g対象外)
+https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227	skip(featureの試合経過レビュー記事。ロスター/ケガ/発言の一次発表に該当せず見送り)
+https://www.nba.com/magic/news/orlando-magic-wrap-up-homestand-with-dominant-win-over-milwaukee-bucks-20261227	skip(featureの試合レビュー記事。§0基準に沿う具体はあるがteam_feedルートの対象であるロスター/ケガ/発言の一次発表ではない)
+https://www.nba.com/jazz/news/utah-jazz-122-sacramento-kings-117-key-takeaways	skip(quotes分類だが実体は試合のKey Takeaways記事。選手発言の実質なしで§1f/§1gいずれの基準も満たさず見送り)
