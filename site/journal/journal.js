@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1721-kuminga-shoulder-ac-joint-sprain.html",
+    cat: "NBA",
+    title: "ジョナサン・クミンガ、右肩は肩鎖関節の捻挫と判明 —— 唇関節損傷なし、3〜4週間の離脱へ",
+    excerpt: "ミネソタ・ティンバーウルブズのジョナサン・クミンガは28日のMRI検査で、右肩の負傷が肩鎖関節(AC関節)の捻挫で唇関節の損傷はないと判明した。27日の古巣ゴールデンステート・ウォリアーズ戦でガイ・サントスと衝突した際の負傷で、ティンバーウルブズは3〜4週間の離脱を見込む。ESPNのシャムズ・チャラニア記者が伝えた。",
+    date: "2026.12.29",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1720-derozan-nuggets-release.html",
     cat: "NBA",
     title: "デマー・デローザン、ナゲッツから正式に解放 —— 出場6分で自ら退団した18年目ベテラン、FA市場へ",
