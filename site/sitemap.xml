@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sixten.jp/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://sixten.jp/journal/</loc><lastmod>2026-12-28</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sixten.jp/</loc><lastmod>2026-12-29</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sixten.jp/journal/</loc><lastmod>2026-12-29</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://sixten.jp/journal/japan/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://sixten.jp/journal/kicks/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://sixten.jp/journal/projects/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sixten.jp/journal/1720-derozan-nuggets-release.html</loc><lastmod>2026-12-29T05:10:00+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1719-jonathan-kuminga-shoulder-injury-warriors.html</loc><lastmod>2026-12-28T17:00:00+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1718-draymond-green-starting-role.html</loc><lastmod>2026-12-28T15:57:38+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1717-stephen-curry-hyperextended-knee.html</loc><lastmod>2026-12-28T15:01:49+09:00</lastmod><priority>0.8</priority></url>
