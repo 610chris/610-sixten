@@ -1,8 +1,173 @@
 {
- "updated_utc": "2026-12-27 23:12 UTC",
+ "updated_utc": "2026-12-28 03:14 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "CHA 公式（nba.com）",
+   "team": "CHA",
+   "team_ja": "ホーネッツ",
+   "team_id": 1610612766,
+   "kind": "feature",
+   "key": "https://www.nba.com/hornets/news/hornets-sweep-road-trip-with-22-point-comeback-victory-in-miami",
+   "url": "https://www.nba.com/hornets/news/hornets-sweep-road-trip-with-22-point-comeback-victory-in-miami",
+   "canonical_url": "https://hornets.com/news/hornets-sweep-road-trip-with-22-point-comeback-victory-in-miami",
+   "title": "Hornets Sweep Road Trip With 22-Point Comeback Victory In Miami",
+   "author": "Sam Perley",
+   "published_utc": "2026-12-28T02:40:41Z",
+   "tags": [
+    "Featured",
+    "Press Release"
+   ],
+   "summary": "Down four starters on the second night of an all-road back-to-back and facing a rested Miami Heat team, the Charlotte Hornets flipped the script late in the first half and stormed back for an impressive 129-123 win on Sunday evening in South Beach.",
+   "facts": [
+    "Down four starters on the second night of an all-road back-to-back and facing a rested Miami Heat team, the Charlotte Hornets flipped the script late in the first half and stormed back for an impressive 129-123 win on Su…",
+    "Top Performers: Brandon Miller led the charge with a game-high 33 points on 10-of-20- shooting, four 3-pointers, five rebounds and four assists, tying him with Kelly Tripucka for ninth place on the team’s all-time 30-poi…",
+    "Grayson Allen went for 24 points – 11 in the third quarter – on 7-of-14 shooting and four 3-pointers, while Grant Williams added 19 points on 7-of-12 shooting, a season-high four 3-pointers and six rebounds starting in p…",
+    "Dennis Schröder had 17 points on 6-of-10 shooting and a game-high seven assists, as well (Hornets now 11-9 this season when he plays).",
+    "Two-time NBA MVP Giannis Antetokounmpo recorded a team-high 27 points on 10-of-17 shooting, a season-high three 3-pointers, 10 rebounds (five offensive) and five assists, as Miami dropped its third straight game followin…",
+    "Bam Adebayo was right behind him with 26 points on 9-of-14 shooting, 10 rebounds and six assists.",
+    "Turning Point: After closing the first half on a 24-6 surge to cut a 22-point deficit down to just four, Charlotte doubled up Miami in the third quarter, 38-19 (closed frame on a 13-0 run) to set a new season high for qu…",
+    "The purple and teal’s advantage hovered in double figures deep into the fourth, but Miami made a late push to pull within five multiple times in the final 40 seconds."
+   ],
+   "quotes": [
+    "Credit to the guys. I thought they responded really well out of that timeout [down 22 in the second quarter]. We talked about obviously some of the adjustments that we needed to make. Defensive intens…"
+   ]
+  },
+  {
+   "source": "MIA 公式（nba.com）",
+   "team": "MIA",
+   "team_ja": "ヒート",
+   "team_id": 1610612748,
+   "kind": "quotes",
+   "key": "https://www.nba.com/heat/news/coups-takeaways-hornets-flip-game-hot-shooting-adebayo-antetokounmpo-miller",
+   "url": "https://www.nba.com/heat/news/coups-takeaways-hornets-flip-game-hot-shooting-adebayo-antetokounmpo-miller",
+   "canonical_url": "https://heat.com/news/coups-takeaways-hornets-flip-game-hot-shooting-adebayo-antetokounmpo-miller",
+   "title": "Coup’s Takeaways: Hornets Get Hot, Flip Game On Its Head As HEAT Drop Third Straight",
+   "author": "Couper Moorhead",
+   "published_utc": "2026-12-28T02:25:24Z",
+   "tags": [
+    "Coups Takeaways",
+    "News",
+    "Trending"
+   ],
+   "summary": "1. For a long stretch, this looked like it would be a professional win over a shorthanded Charlotte group. Then it became something very different, and all too familiar with how the HEAT have now dropped three straight.",
+   "facts": [
+    "For most of the first quarter, it looked exactly like you thought a matchup between a good, healthy group and a very injured one would – Klay Thompson back to hitting his usual early jumpers, Boston’s specialized approac…",
+    "As Adebayo’s bench group put a run a Hornets side looking pretty scoring deficient, Adebayo enjoying his matchup with Ryan Kalkbrenner, the lead eventually stretched out past 20 points.",
+    "Instead, an immediate 10-0 run from Charlotte followed, Dennis Schroder hitting contested jumpers and Miller making some incredibly athletic plays.",
+    "As Miller worked his way to the line, the lead shrunk all the way down to four by the half, Miami 8-of-19 from deep and the Hornets even better at 11-of-20.",
+    "And yet, even with Charlotte generally denting Miami’s defensive shape – running an Offensive Rating just north of 140 – it still took some tough hits, like a leaning Grayson Allen three against the shot clock, to extend…",
+    "Two more open threes later, Miami now in zone, the gap was 13 – 15 by the end of the period with Charlotte also enjoying some bonus free throws.",
+    "Soon it was 19, Miami now in a full-court press to try and change the rhythm, but even good defensive possessions ended in Miller (33 points on 20 shots) drawing a foul or Tidjane Salaun hitting an off-balance three, all…",
+    "An Adebayo three before a press steal that led to an Adebayo dunk, the lead down to 11 – but a Williams corner three the other way ended that burst."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227",
+   "url": "https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227",
+   "canonical_url": "https://pacers.com/news/rewind-pacers-nuggets-261227",
+   "title": "Halftime Rewind: Pacers 42, Nuggets 58",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2026-12-28T02:10:00Z",
+   "tags": [
+    "2026-27 Game Rewind"
+   ],
+   "summary": "Sunday, Dec. 27 at 8:00 PM ET at Ball Arena",
+   "facts": [
+    "Sunday, Dec. 27 at 8:00 PM ET at Ball Arena Halftime Rewind Closing out a five-game West Coast road trip on the second night of a back-to-back in Denver, the shorthanded Pacers headed to halftime trailing the Nuggets, 58…",
+    "Jokic had five points and four assists in the first 3:15 as Denver jumped out to an early 14-4 lead.",
+    "The Nuggets shot 62.5 percent from the field in the first quarter, with Jokic tallying 13 points and seven assists and Jamal Murray adding nine points.",
+    "The hosts led 38-23 after the opening frame.",
+    "Kelly Oubre Jr. made a pair of threes and Jalen Slawson knocked down another as Indiana cut Denver's advantage to 44-39.",
+    "That was the start of what was ultimately a 14-3 Denver run to close out the first half.",
+    "Oubre led Indiana with 13 points in the first half, going 5-for-8 from the field and 3-for-6 from 3-point range.",
+    "Pascal Siakam (personal reasons), Aaron Nesmith (sore right ankle), and Johnny Furphy (right knee injury management) were all inactive in Denver."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-wrap-up-homestand-with-dominant-win-over-milwaukee-bucks-20261227",
+   "url": "https://www.nba.com/magic/news/orlando-magic-wrap-up-homestand-with-dominant-win-over-milwaukee-bucks-20261227",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-wrap-up-homestand-with-dominant-win-over-milwaukee-bucks-20261227",
+   "title": "Orlando Magic Wrap Up Homestand With Dominant Win Over Milwaukee Bucks",
+   "author": "Josh Cohen",
+   "published_utc": "2026-12-28T02:04:35Z",
+   "tags": [
+    "Game Recap",
+    "Josh Cohen",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "ORLANDO - Putting the ball in the basket is, obviously, the most glaring part of basketball. It’s not always the most important, however.",
+   "facts": [
+    "When a team limits their live-ball turnovers, rebounds at a high rate, doesn’t foul much, runs the opponent off the 3-point line and forces the opponent into a lot of contested shots, often times that’s plenty to win – a…",
+    "The Orlando Magic hit on all those markers to cruise to a 113-92 victory over the Milwaukee Bucks.",
+    "They only had three turnovers before halftime (15 in the game), accumulated 13 second chance points off 12 offensive rebounds, only committed 17 fouls, and limited the Bucks, one of the higher volume 3-point shooting tea…",
+    "Although he was listed as questionable ahead of the game because of right hip soreness, the 6-foot-5 combo guard racked up a season-best 27 points off the bench in his first game against the team that waived him back in …",
+    "Black totaled 20 points, while Bane scored 19 and Tristan da Silva finished with 16.",
+    "Kel’el Ware and Kasparas Jakucionis, both acquired by Milwaukee from Miami in the Giannis Antetokounmpo trade over the summer, each scored 16 points, Brayden Burries, the 10th overall pick in the 2026 NBA Draft out of Ar…",
+    "It was the seventh time this season the Magic held their opponent to under 100 points.",
+    "They are 6-1 in those games."
+   ],
+   "quotes": [
+    "Our effort, playing on the second night of a back-to-back,",
+    "We knew we had to have good energy, starting with guarding the ball. I think Jalen (Suggs) and Des (Desmond Bane) did a good job setting the tone and then all game it was a lot of energy on the defens…",
+    "Probably going into it, of course, but as the game (went on), I really was just focused on the win,",
+    "Doesn’t matter who is over there. Every game is about us. The first two minutes, of course, but after that I just wanted to flow and be impactful out there to win the game."
+   ]
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "quotes",
+   "key": "https://www.nba.com/jazz/news/utah-jazz-122-sacramento-kings-117-key-takeaways",
+   "url": "https://www.nba.com/jazz/news/utah-jazz-122-sacramento-kings-117-key-takeaways",
+   "canonical_url": "https://utahjazz.com/news/utah-jazz-122-sacramento-kings-117-key-takeaways",
+   "title": "Utah Jazz 122, Sacramento Kings 117: Key Takeaways",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-12-28T01:57:09Z",
+   "tags": [
+    "Ace Bailey",
+    "Cam Thomas",
+    "Isaiah Collier",
+    "Jaxson Hayes",
+    "Keyonte George",
+    "Lauri Markkanen",
+    "Utah Jazz",
+    "Will Hardy"
+   ],
+   "summary": "As they continue to search for 48 minutes of consistent basketball, the Utah Jazz found themselves in a game that was the tale of two halves. On the road on the second night of a back-to-back, Utah jumped out to a 19-point lead against the Sacramento Kings but saw the offense struggle throughout the second half. In the end, timely stops helped the visitors carve out a 122-117 win. With six players…",
+   "facts": [
+    "As they continue to search for 48 minutes of consistent basketball, the Utah Jazz found themselves in a game that was the tale of two halves.",
+    "On the road on the second night of a back-to-back, Utah jumped out to a 19-point lead against the Sacramento Kings but saw the offense struggle throughout the second half.",
+    "In the end, timely stops helped the visitors carve out a 122-117 win.",
+    "With six players in double-figures and 34 assists, it was very much a balanced attack for Utah.",
+    "Lauri Markkanen (14 points, three 3-pointers) led a barrage from deep for the visitors, who poured in 39 points over the first 12 minutes of action.",
+    "In the first frame, Utah knocked down six threes and also added 16 points in the paint.",
+    "The Jazz ball movement was certainly effective in the first frame, with 11 assists to just one turnover.",
+    "Although Sacramento was efficient on the offensive end (48 percent from the field), Utah held a 39-26 advantage after one."
+   ],
+   "quotes": [
+    "Games like that, it feels like three different games in one, but that’s how life in the NBA is sometimes,",
+    "Sacramento upped their physicality in the second half and they made their run, and the best part for me is that the team stayed connected and focused.",
+    "Proud of the guys for how they executed and stayed composed,",
+    "It’s not easy to win any game in the NBA, especially on the road. We’re happy to win this one."
+   ]
+  },
   {
    "source": "NYK 公式（nba.com）",
    "team": "NYK",
