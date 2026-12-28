@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1713-jamal-murray-38points-pacers.html",
+    cat: "NBA",
+    title: "ジャマール・マレー、ペイサーズ戦で38得点 —— ナゲッツが125-102で快勝",
+    excerpt: "デンバー・ナゲッツのジャマール・マレーは現地時間12月27日、本拠地でのインディアナ・ペイサーズ戦に37分出場し、フィールドゴール25本中14本・3ポイント9本中4本・フリースロー7本中6本を沈めて38得点・リバウンド4・アシスト3・スティール2を記録した。両チーム通じてこの日の試合最多得点者となり、ナゲッツは125-102でペイサーズを下した。",
+    date: "2026.12.28",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1712-nike-air-flightposite-3-black-royal.html",
     cat: "KICKS",
     title: "Nike Air Flightposite 3「Black/Royal」が2027年3月に復刻 —— 2001年「Alpha Project」オリジナルカラー、品番IO9202-001",
