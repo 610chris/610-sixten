@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1718-draymond-green-starting-role.html",
+    cat: "NBA",
+    title: "ドレイモンド・グリーン「いつだって自分のせいにする」—— 今季平均4.1得点は新人年以来最低、カーHCは先発継続を明言",
+    excerpt: "ゴールデンステート・ウォリアーズのドレイモンド・グリーンは今季、平均4.1得点・FG成功率36.8%と新人年以来最低の数字にとどまっている。ファンから先発降格論が強まる中、スティーブ・カーHCは「先発から外すつもりはない」と明言。グリーン自身も「自分のせいにする」と認めた。ESPNが伝えた。",
+    date: "2026.12.28",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1717-stephen-curry-hyperextended-knee.html",
     cat: "NBA",
     title: "ステフィン・カリー、右膝を過伸展 —— 守備リバウンドの着地で負傷、サンズ戦欠場は今季14試合目",
