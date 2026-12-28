@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1719-jonathan-kuminga-shoulder-injury-warriors.html",
+    cat: "NBA",
+    title: "ジョナサン・クミンガ、古巣ウォリアーズ戦で右肩負傷し途中退場 —— スリングで帰路、MRI検査待ち",
+    excerpt: "ミネソタ・ティンバーウルブズのジョナサン・クミンガは現地時間12月27日、トレードで出た古巣ゴールデンステート・ウォリアーズとの復帰戦で、第3クォーター開始直後にガイ・サントスと衝突して右肩を負傷し途中退場した。腕をスリングで固定して会場を後にし、28日にMRI検査で損傷の程度を調べる予定。離脱期間は検査待ちで未発表。ESPNが伝えた。",
+    date: "2026.12.28",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1718-draymond-green-starting-role.html",
     cat: "NBA",
     title: "ドレイモンド・グリーン「いつだって自分のせいにする」—— 今季平均4.1得点は新人年以来最低、カーHCは先発継続を明言",
