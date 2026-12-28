@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1712-nike-air-flightposite-3-black-royal.html",
+    cat: "KICKS",
+    title: "Nike Air Flightposite 3「Black/Royal」が2027年3月に復刻 —— 2001年「Alpha Project」オリジナルカラー、品番IO9202-001",
+    excerpt: "ナイキは、2001年にバスケットボール用シューズとして登場した「エア・フライトポサイト3」のオリジナルカラー「ブラック/ロイヤル」を2027年3月に復刻すると明らかにした。品番はIO9202-001。Sneaker Newsが公式画像を公開し、Sneaker Bar Detroitが3月発売の情報を伝えた。",
+    date: "2026.12.28",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1711-toumani-camara-24points-pistons.html",
     cat: "NBA",
     title: "トゥマニ・カマラ、ピストンズ戦で24得点 —— トレイルブレイザーズは97-104で敗戦",
