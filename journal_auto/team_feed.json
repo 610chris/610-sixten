@@ -1,8 +1,70 @@
 {
- "updated_utc": "2026-12-28 03:14 UTC",
+ "updated_utc": "2026-12-28 12:20 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "GSW 公式（nba.com）",
+   "team": "GSW",
+   "team_ja": "ウォリアーズ",
+   "team_id": 1610612744,
+   "kind": "feature",
+   "key": "https://www.nba.com/warriors/news/gameday-recap-20261227",
+   "url": "https://www.nba.com/warriors/news/gameday-recap-20261227",
+   "canonical_url": "https://warriors.com/news/gameday-recap-20261227",
+   "title": "Yaxel Lendeborg Scores 28 Points, Hits Game-Winning Free Throw in Victory Over Timberwolves",
+   "author": "Tyler Savitsky",
+   "published_utc": "2026-12-28T03:59:00Z",
+   "tags": [],
+   "summary": "Yaxel Lendeborg scored 16 of his game-high 28 points in the fourth quarter as the Warriors defeated the Minnesota Timberwolves 105-104 at Chase Center on Sunday night.",
+   "facts": [
+    "Yaxel Lendeborg scored 16 of his game-high 28 points in the fourth quarter as the Warriors defeated the Minnesota Timberwolves 105-104 at Chase Center on Sunday night.",
+    "The Warriors, who led by as many as 20 in the first half, trailed by six points with under four minutes to go in regulation.",
+    "Stephen Curry recorded a defensive rebound with 2:29 left in the game, but landed awkwardly and immediately went to to the locker room.",
+    "Curry quickly emerged back from the tunnel and retuned with 2:25 remaining in the contest with a loud ovation from the Chase Center crowd.",
+    "A Gui Santos 3-pointer and a pair of Lendeborg free throws cut the lead to one-point.",
+    "Timberwolves guard Ayo Dosunmu hit a long three to extend the Wolves lead back up to four points with 56.7 seconds remaining before Lendeborg took over in the final minute of the contest.",
+    "Lendeborg hit a corner 3-pointer with 47.6 seconds left in the game to again cut the deficit to one.",
+    "He sunk both shots at the line to give the Dubs a one-point lead with 25.5 seconds."
+   ],
+   "quotes": [
+    "Would've been ideal to try to get a 20-point win with a 20-point lead, but that's just not how it works,",
+    "Yax made every play down the stretch,",
+    "He made every play offensively. He made the plays defensively."
+   ]
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227",
+   "url": "https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227",
+   "canonical_url": "https://pacers.com/news/rewind-pacers-nuggets-261227",
+   "title": "Game Rewind: Pacers 102, Nuggets 125",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2026-12-28T03:24:00Z",
+   "tags": [
+    "2026-27 Game Rewind"
+   ],
+   "summary": "Sunday, Dec. 27 at 8:00 PM ET at Ball Arena",
+   "facts": [
+    "Sunday, Dec. 27 at 8:00 PM ET at Ball Arena Game Recap It was a successful five-game West Coast road trip for the Pacers, even if it didn't end on a winning note.",
+    "The shorthanded Pacers (14-18) fell to the Nuggets (18-12) 125-102 on Sunday in Denver on the second night of a back-to-back.",
+    "Despite the loss, it was still a winning road trip for Indiana, which went 3-2 in a weeklong trip that stretched over Christmas and included a pair of games in Los Angeles and stops in Phoenix and Utah.",
+    "Pascal Siakam (personal reasons), Aaron Nesmith (sore right ankle), and Johnny Furphy (right knee injury management) were all inactive in Denver, joining Tyrese Haliburton, Quenton Jackson, and Ben Sheppard on the injury…",
+    "Jamal Murray scored 38 points for Denver, while three-time MVP Nikola Jokic tallied 24 points, seven rebounds, and 12 assists with no turnovers to help lead the Nuggets to the win.",
+    "Jay Huff had a team-high 21 points off the bench, going 9-for-13 from the field and 3-for-7 from 3-point range.",
+    "Kelly Oubre Jr. tallied 14 points, while Ivica Zubac recorded a double-double with 13 points and 11 rebounds.",
+    "Jokic had five points and four assists in the first 3:15 as Denver jumped out to an early 14-4 lead."
+   ],
+   "quotes": [
+    "It was a tough game, tough situation. The first quarter hurt us. Turnovers were a big problem in the game and rebounding was the other thing. Have to do better in those two areas.",
+    "Some guys that hadn't been playing much had the opportunity to play and did some very good things. Those guys are showing that they're ready.",
+    "I thought Oubre played well. Zu had another big night on the boards and he battled Jokic well. There were some good things."
+   ]
+  },
   {
    "source": "CHA 公式（nba.com）",
    "team": "CHA",
@@ -61,34 +123,6 @@
     "Two more open threes later, Miami now in zone, the gap was 13 – 15 by the end of the period with Charlotte also enjoying some bonus free throws.",
     "Soon it was 19, Miami now in a full-court press to try and change the rhythm, but even good defensive possessions ended in Miller (33 points on 20 shots) drawing a foul or Tidjane Salaun hitting an off-balance three, all…",
     "An Adebayo three before a press steal that led to an Adebayo dunk, the lead down to 11 – but a Williams corner three the other way ended that burst."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227",
-   "url": "https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227",
-   "canonical_url": "https://pacers.com/news/rewind-pacers-nuggets-261227",
-   "title": "Halftime Rewind: Pacers 42, Nuggets 58",
-   "author": "Wheat Hotchkiss",
-   "published_utc": "2026-12-28T02:10:00Z",
-   "tags": [
-    "2026-27 Game Rewind"
-   ],
-   "summary": "Sunday, Dec. 27 at 8:00 PM ET at Ball Arena",
-   "facts": [
-    "Sunday, Dec. 27 at 8:00 PM ET at Ball Arena Halftime Rewind Closing out a five-game West Coast road trip on the second night of a back-to-back in Denver, the shorthanded Pacers headed to halftime trailing the Nuggets, 58…",
-    "Jokic had five points and four assists in the first 3:15 as Denver jumped out to an early 14-4 lead.",
-    "The Nuggets shot 62.5 percent from the field in the first quarter, with Jokic tallying 13 points and seven assists and Jamal Murray adding nine points.",
-    "The hosts led 38-23 after the opening frame.",
-    "Kelly Oubre Jr. made a pair of threes and Jalen Slawson knocked down another as Indiana cut Denver's advantage to 44-39.",
-    "That was the start of what was ultimately a 14-3 Denver run to close out the first half.",
-    "Oubre led Indiana with 13 points in the first half, going 5-for-8 from the field and 3-for-6 from 3-point range.",
-    "Pascal Siakam (personal reasons), Aaron Nesmith (sore right ankle), and Johnny Furphy (right knee injury management) were all inactive in Denver."
    ],
    "quotes": []
   },
@@ -1289,34 +1323,6 @@
     "Josh Hart registered 10 points, 10 rebounds, seven assists and one steal.",
     "Victor Wembanyama led San Antonio with 25 points, 13 rebounds, four blocks and two assists.",
     "Devin Vassell recorded 18 points on 50.0-percent shooting, seven rebounds, three assists and one steal."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "injury",
-   "key": "https://www.nba.com/sixers/news/sixers-at-lakers-christmas-game-preview-injury-report-and-how-to-watch-12-25-2026",
-   "url": "https://www.nba.com/sixers/news/sixers-at-lakers-christmas-game-preview-injury-report-and-how-to-watch-12-25-2026",
-   "canonical_url": "https://sixers.com/news/sixers-at-lakers-christmas-game-preview-injury-report-and-how-to-watch-12-25-2026",
-   "title": "Sixers at Lakers: Christmas Game Preview, Injury Report and How to Watch 12/25/2026",
-   "author": "Matt Murphy",
-   "published_utc": "2026-12-25T07:55:41Z",
-   "tags": [
-    "NBA Christmas Day"
-   ],
-   "summary": "The Philadelphia 76ers (19-11) will look to improve to 5-2 on Christmas Day since 2017 when they visit the Los Angeles Lakers (23-7) on Friday. Tipoff is set for 5 p.m. ET on ABC, ESPN and 97.5 The Fanatic.",
-   "facts": [
-    "The Philadelphia 76ers (19-11) will look to improve to 5-2 on Christmas Day since 2017 when they visit the Los Angeles Lakers (23-7) on Friday.",
-    "Tipoff is set for 5 p.m.",
-    "ET on ABC, ESPN and 97.5 The Fanatic.",
-    "LeBron James signed with the Sixers in July after appearing in 479 regular-season games and 63 playoff games for the Lakers over eight seasons, earning NBA Finals MVP honors in 2020.",
-    "The Sixers’ most recent Christmas Day game was a 118-114 road win over the Boston Celtics in 2024.",
-    "Tyrese Maxey recorded a game-high 33 points, 12 assists, four rebounds and three steals, bouncing back from an inefficient 12-point performance against Miami the previous year.",
-    "Houston defeated Philadelphia 124-97 with James and Joel Embiid sidelined, while Denver beat Los Angeles 132-110.",
-    "Jamal Murray led the Nuggets with a game-high 39 points, including eight 3-pointers."
    ],
    "quotes": []
   }
