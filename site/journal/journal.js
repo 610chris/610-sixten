@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1730-nba-mvp-race-tiers-doncic-wembanyama.html",
+    cat: "NBA",
+    title: "MVPレースは「2強」に収束 —— ドンチッチとウェンバンヤマが独走、GM・コーチが語る8人の序列",
+    excerpt: "ESPNのヴィンセント・グッドウィル記者は現地時間12月29日、複数のGM・コーチへの取材をもとに今季のNBA MVPレースを3段階のティアに分けた特集を公開。最上位に並んだのはルカ・ドンチッチ(レイカーズ)とビクター・ウェンバンヤマ(スパーズ)の2人で、2年連続MVPのシェイ・ギルジャス=アレクサンダー(サンダー)は3番目のティアに後退した。",
+    date: "2026.12.29",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1729-nikola-jokic-32-points-timberwolves.html",
     cat: "NBA",
     title: "ニコラ・ヨキッチ、ティンバーウルブズ戦で32得点 —— 36分出場も及ばず、ナゲッツは101-113で敗れる",
