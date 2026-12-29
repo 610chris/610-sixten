@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1725-air-jordan-72-sp-three-colorways.html",
+    cat: "KICKS",
+    title: "Air Jordan '72 SP「Legion Green」など3色、2027年1月15日発売か —— トゥ中央の継ぎ目で左右の表情が変わる新作",
+    excerpt: "ジョーダンブランドの新作「エア・ジョーダン '72 SP」の公式画像が公開された。「Legion Green」「Gum Yellow」「Black」の3色展開で、米Hypebeastの報道によれば2027年1月15日に各145ドル(米国)で発売される。品番はIX1587-300/900/001。",
+    date: "2026.12.29",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1724-air-jordan-12-heritage-reimagined.html",
     cat: "KICKS",
     title: "Air Jordan 12「Heritage Reimagined」が2027年2月発売 —— プラチナスウェードに型押しと蛇革、伝統のステッチ意匠を一新",
