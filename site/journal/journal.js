@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1732-air-jordan-og-valentines-day-university-red.html",
+    cat: "KICKS",
+    title: "Air Jordan OG「Valentine's Day」が2027年発売 —— 165ドル、女子向け歴史的モデルにバラ柄のユニバーシティレッド",
+    excerpt: "ジョーダン ブランドは、女子向けの歴史的モデル「Air Jordan OG」のバレンタインデー2027仕様を発表した。カラーは「University Red/Black」、品番JA6745-600で、2027年中にナイキから165ドルで発売される。Hypebeastが伝えた。",
+    date: "2026.12.30",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1731-jah-jah-adidas-harden-vol-11.html",
+    cat: "KICKS",
+    title: "JAH JAH x adidas Harden Vol. 11「Core Black」が2027年1月1日発売 —— 160ドル、ハーデン11代目シグネチャー初のコラボでパン・アフリカン柄に",
+    excerpt: "adidasは、ジェームズ・ハーデンの11代目シグネチャーシューズ「adidas Harden Vol. 11」初のコラボレーションとして「JAH JAH x adidas Harden Vol. 11」を発表した。カラーは「Core Black/Team Collegiate Red-Yellow」、品番LB9018、2027年1月1日に160ドルで発売される。Hypebeastが伝えた。",
+    date: "2026.12.30",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1730-nba-mvp-race-tiers-doncic-wembanyama.html",
     cat: "NBA",
     title: "MVPレースは「2強」に収束 —— ドンチッチとウェンバンヤマが独走、GM・コーチが語る8人の序列",
