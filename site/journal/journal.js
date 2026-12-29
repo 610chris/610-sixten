@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1724-air-jordan-12-heritage-reimagined.html",
+    cat: "KICKS",
+    title: "Air Jordan 12「Heritage Reimagined」が2027年2月発売 —— プラチナスウェードに型押しと蛇革、伝統のステッチ意匠を一新",
+    excerpt: "ジョーダンブランドは、「エア・ジョーダン12」の新色「ヘリテージ・リイマジンド」(品番JA7878-001)を2027年2月に発売する。プラチナカラーのスウェードアッパーに型押し加工と蛇革パネルをあしらった「ウェスタン」テーマで、AJ12の代名詞だったステッチ装飾に代わる新たな意匠を採用した。",
+    date: "2026.12.29",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
+    href: "1723-nike-kd19-texas-durant-nike-split.html",
+    cat: "KICKS",
+    title: "デュラント、契約解除のナイキ「KD19」新色「テキサス」をサンダー戦で着用 —— カウボーイブーツ風ステッチ、発売日は未定",
+    excerpt: "ロケッツのケビン・デュラントは現地時間12月27日、本拠地でのサンダー戦でナイキ「KD19」の新色「テキサス」を着用した。黒とオレンジを基調に、かかとと爪先にカウボーイブーツを思わせる刺繍ステッチを施したデザインで、発売日は未発表。ナイキが契約を即時打ち切った後も、デュラントは新色を履き続けている。",
+    date: "2026.12.29",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1722-stephen-curry-knee-bone-bruise-day-to-day.html",
     cat: "NBA",
     title: "ステフィン・カリー、右膝は骨挫傷と判明 —— 構造損傷なし「デイ・トゥ・デイ」、水曜のロケッツ戦が目安に",
