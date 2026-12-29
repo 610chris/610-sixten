@@ -1,8 +1,34 @@
 {
- "updated_utc": "2026-12-29 04:54 UTC",
+ "updated_utc": "2026-12-29 13:54 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "injury",
+   "key": "https://www.nba.com/sixers/news/sixers-at-kings-game-preview-injury-report-and-how-to-watch-12-29-2026",
+   "url": "https://www.nba.com/sixers/news/sixers-at-kings-game-preview-injury-report-and-how-to-watch-12-29-2026",
+   "canonical_url": "https://sixers.com/news/sixers-at-kings-game-preview-injury-report-and-how-to-watch-12-29-2026",
+   "title": "Sixers at Kings: Game Preview, Injury Report and How to Watch 12/29/2026",
+   "author": "Matt Murphy",
+   "published_utc": "2026-12-29T13:33:57Z",
+   "tags": [],
+   "summary": "The Philadelphia 76ers (21-11) continue their season-long five-game road trip Tuesday against the Sacramento Kings (4-26). Tipoff is scheduled for 10 p.m. ET.",
+   "facts": [
+    "The Philadelphia 76ers (21-11) continue their season-long five-game road trip Tuesday against the Sacramento Kings (4-26).",
+    "Tipoff is scheduled for 10 p.m.",
+    "The Sixers shot a season-best 46.3% from 3-point range (19-for-41) in their most recent outing, a 119-117 road win over the LA Clippers.",
+    "Tyrese Maxey recorded season highs of 39 points and seven 3-pointers (7-for-14).",
+    "Philadelphia trailed by 11 points late in the first quarter before closing the period on a 15-0 run fueled by five 3-pointers, including three from Maxey.",
+    "The run featured the team’s 15th buzzer-beater of the season.",
+    "The Sixers’ 19 3-pointers tied a season high, despite playing without LeBron James, who is shooting 55.6% from beyond the arc over his last 10 games.",
+    "Sacramento fell to 4-26 following Sunday’s 122-117 loss to the Utah Jazz, despite a game-high 37 points from rookie Darius Acuff Jr. and 25 points, 12 rebounds and seven assists from Domantas Sabonis."
+   ],
+   "quotes": []
+  },
   {
    "source": "BOS 公式（nba.com）",
    "team": "BOS",
@@ -23,7 +49,7 @@
    "summary": "Boston’s 11-game winning streak appeared to be in jeopardy Monday night after the Cleveland Cavaliers went on a 20-9 run late in the third quarter to take an 89-82 lead at TD Garden.",
    "facts": [
     "Key Moment Boston’s 11-game winning streak appeared to be in jeopardy Monday night after the Cleveland Cavaliers went on a 20-9 run late in the third quarter to take an 89-82 lead at TD Garden.",
-    "In a span of seven and a half minutes, Boston went from trailing by seven to leading by 18, turning the game around with a 36-11 run.",
+    "In a span of seven minutes, Boston went from trailing by seven to leading by 18, turning the game around with a 36-11 run.",
     "Boston scored 13 points over the final two minutes of the third quarter, eight of which came from Payton Pritchard, who capped off the frame with a floater just ahead of the buzzer to give the Celtics a 95-93 lead.",
     "The Celtics poured in another 23 points over the first five minutes of the fourth quarter, ignited by seven more points from Pritchard and six from Jordan Walsh.",
     "By the seven-minute mark, Boston held a commanding 118-100 lead, and it was smooth sailing from there to a 134-120 victory, marking its 12th consecutive regular-season win (13th including the NBA Cup Final).",
@@ -48,12 +74,12 @@
    "author": "Kalyb Champion",
    "published_utc": "2026-12-29T04:37:45Z",
    "tags": [],
-   "summary": "The short-handed Warriors battled until the very end in a 110-107 loss to the Phoenix Suns at Mortgage Matchup Center on Monday. Without Stephen Curry and Draymond Green, the Warriors leaned on their second unit, which tied a season high with 61 bench points. Brandon Williams led the way with a career-high 34 points on 9-for-15 shooting and shot 13-for-15 from the foul line. Georges Niang added 17…",
+   "summary": "The short-handed Warriors battled until the very end in a 110-107 loss to the Phoenix Suns at Mortgage Matchup Center on Monday. Without Stephen Curry and Draymond Green, the Warriors leaned on their second unit, which tied a season high with 61 bench points. Brandon Williams led the way with a career-high 34 points on 9-for-15 shooting and shot 13-for-15 from the foul line. Georges Niang added a …",
    "facts": [
     "The short-handed Warriors battled until the very end in a 110-107 loss to the Phoenix Suns at Mortgage Matchup Center on Monday.",
     "Without Stephen Curry and Draymond Green, the Warriors leaned on their second unit, which tied a season high with 61 bench points.",
     "Brandon Williams led the way with a career-high 34 points on 9-for-15 shooting and shot 13-for-15 from the foul line.",
-    "Georges Niang added 17 points on 7-for-9 shooting with three 3-pointers.",
+    "Georges Niang added a season-high 17 points on 7-for-9 shooting with three 3-pointers.",
     "The Warriors trailed by as many as 23 points but had a chance to steal the game down the stretch.",
     "They pulled to within one as Williams sank a pair of free throws with 18 seconds left.",
     "After two free throws from Devin Booker, the Dubs had a chance to tie the game with a 3-pointer but couldn't convert.",
@@ -1559,136 +1585,6 @@
     "HOW THE TEAMS STACK UP PLAYERS TO WATCH INJURY REPORT Cavs: -Jaylon Tyson - Ankle - OUT -Nae'Qwan Tomlin - Back - OUT -Ernest Udeh Jr. - G-League (two-way) - OUT -Zack Austin - G-League (two-way) - OUT -Norchad Omier - G…"
    ],
    "quotes": []
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "feature",
-   "key": "https://www.nba.com/sixers/news/lebron-james-and-tyrese-maxey-steal-christmas-day-win-in-los-angeles",
-   "url": "https://www.nba.com/sixers/news/lebron-james-and-tyrese-maxey-steal-christmas-day-win-in-los-angeles",
-   "canonical_url": "https://sixers.com/news/lebron-james-and-tyrese-maxey-steal-christmas-day-win-in-los-angeles",
-   "title": "LeBron James and Tyrese Maxey Steal Christmas Day Win in Los Angeles",
-   "author": "Owen Boyle",
-   "published_utc": "2026-12-26T12:32:09Z",
-   "tags": [
-    "LeBron James",
-    "NBA Christmas Day",
-    "Tyrese Maxey"
-   ],
-   "summary": "The Philadelphia 76ers (20-11) improved to 21-15 all-time on Christmas Day after a 126-104 comeback win Friday against the Lakers (23-8). Tyrese Maxey (29 points) and LeBron James (24 points) turned an early deficit into a 22-point rout, handing the Lakers consecutive losses for the first time this season.",
-   "facts": [
-    "The Philadelphia 76ers (20-11) improved to 21-15 all-time on Christmas Day after a 126-104 comeback win Friday against the Lakers (23-8).",
-    "Tyrese Maxey (29 points) and LeBron James (24 points) turned an early deficit into a 22-point rout, handing the Lakers consecutive losses for the first time this season.",
-    "On his first Christmas as a dad, Maxey led all scorers with 29 points, adding four assists, four rebounds and two blocks.",
-    "The two-time All-Star guard's plus-19 rating was the best among Sixers starters.",
-    "Trailing 49-45 with four and a half minutes left in the second quarter, Maxey drove to the basket, finishing an acrobatic layup while drawing a foul as he hit the deck.",
-    "Fifteen seconds later, he hit a step-back 3-pointer in transition to give his team the lead, which it carried into halftime.",
-    "Maxey scored 19 of his 29 points in the first half, including 11 in the second quarter.",
-    "Maxey combined with James for 33 of the team's 37 second-quarter points."
-   ],
-   "quotes": [
-    "I came on the bus today [and the] first thing I said was, ‘Santa told me that we got our swag back, so let’s go out here and hoop,’",
-    "I think his scoring burst certainly ignited everybody, and it got him back into floor general mode too,",
-    "He was really starting to direct traffic, and we were finding what we wanted to find. I think that scoring just kind of freed everybody up a little bit to play a little bit more like we want to play.",
-    "I said postgame with Malika (Andrews), to have the moment with us on the floor, with his mom, his grandmother, his sister and his brother in the stands, and us celebrating Christmas together. Obviousl…"
-   ]
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/mavericks-suns-preview-caleb-martin-settling-into-a-nice-little-groove-this-season",
-   "url": "https://www.nba.com/mavs/news/mavericks-suns-preview-caleb-martin-settling-into-a-nice-little-groove-this-season",
-   "canonical_url": "https://mavs.com/mavs/news/mavericks-suns-preview-caleb-martin-settling-into-a-nice-little-groove-this-season",
-   "title": "Mavericks-Suns preview: Caleb Martin settling into a nice little groove this season",
-   "author": "Dwain Price",
-   "published_utc": "2026-12-26T08:34:16Z",
-   "tags": [
-    "Caleb Martin",
-    "dallas mavericks",
-    "nba"
-   ],
-   "summary": "Caleb Martin has been settling into a nice little groove this season.",
-   "facts": [
-    "When the Dallas Mavericks acquired Martin from the Philadelphia 76ers on Feb. 4, 2025 for Quentin Grimes and a second-round draft pick, they were expecting to see a player who could knock down three-pointers plus defend …",
-    "That didn’t materialize right away, primarily because of the nagging injuries Martin experienced.",
-    "But with Martin now healthy, the Mavs are now seeing the player who came just one vote shy of teammate Jimmy Butler from collecting the Most Valuable Player of the Eastern Conference Finals in 2023 when he helped the Mia…",
-    "In Tuesday’s 128-118 win over the Golden State Warriors he was 4-of-8 from three-point range and finished with a season-high 16 points.",
-    "The very next night during a 117-111 victory over the Sacramento Kings, Martin was 4-of-6 from downtown and also poured in a season-high 26 points.",
-    "In addition, he scored the Mavs’ final nine points, including a clutch three-point field goal that padded the team’s lead to 115-109 with 56 seconds remaining in the game off a feed from Cooper Flagg.",
-    "That’s a far cry better than last season when he averaged just 3.9 points in only 14.8 minutes and converted 45 percent of his field goals and 35.1 percent of his three-pointers.",
-    "Washington (left fourth finger sprain), Dereck Lively II (right foot surgery) and Jett Howard (right knee sprain) will not play Saturday."
-   ],
-   "quotes": [
-    "I’m just playing with confidence and just getting into a rhythm,",
-    "I’m just kind of feeling it out and just getting more comfortable with the guys.",
-    "Obviously the late one, it was just in rhythm,",
-    "The opportunity came, it was a good pass -- I think Coop had the double-team – and I knew that I was going to have an opportunity to get it up."
-   ]
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-defeat-warriors-on-christmas-day",
-   "url": "https://www.nba.com/nuggets/news/nuggets-defeat-warriors-on-christmas-day",
-   "canonical_url": "https://nuggets.com/news/nuggets-defeat-warriors-on-christmas-day",
-   "title": "Nuggets defeat Warriors on Christmas Day",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-26T06:37:25Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets got a Christmas Day win over the Golden State Warriors, 116-108. It wasn't the prettiest game, but Denver used its revamped defense to grind out the victory in hostile territory. They're now 4-3 on Christmas Day in the Nikola Jokić era.",
-   "facts": [
-    "The Denver Nuggets got a Christmas Day win over the Golden State Warriors, 116-108.",
-    "They're now 4-3 on Christmas Day in the Nikola Jokić era.",
-    "Overall, Denver is 17-12 this season, good for seventh place in the Western Conference.",
-    "The Nuggets ripped away a season-high 16 steals, and they scored 26 points on Golden State's 20 turnovers.",
-    "He's swiped an impressive 15 total steals in his last three games, tied for the second-most steals by any Nugget in history over a three-game span.",
-    "Dunn is a big reason Denver is holding its opponents to 100.7 points per 100 possessions over its last three games, the fourth-best defensive rating in the league during that span.",
-    "Nikola Jokić recorded the third Christmas Day triple-double of his career, totalling 22 points on 8-of-13 shooting, 14 rebounds, and 14 assists.",
-    "This was the 205th triple-double of Nikola's career."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-recap-20261225",
-   "url": "https://www.nba.com/warriors/news/gameday-recap-20261225",
-   "canonical_url": "https://warriors.com/news/gameday-recap-20261225",
-   "title": "Warriors Fall to Nuggets on Christmas Day",
-   "author": "Tyler Savitsky",
-   "published_utc": "2026-12-26T06:24:39Z",
-   "tags": [],
-   "summary": "The Golden State Warriors fell 116-108 against the Denver Nuggets on Christmas Day at Chase Center on Friday night. Nine straight Warriors points in the final minutes of the fourth quarter cut a 15 point deficit to six points, but a Jamal Murray jumper for the Nuggets put the game back out of reach for the Dubs.",
-   "facts": [
-    "The Golden State Warriors fell 116-108 against the Denver Nuggets on Christmas Day at Chase Center on Friday night.",
-    "Nine straight Warriors points in the final minutes of the fourth quarter cut a 15 point deficit to six points, but a Jamal Murray jumper for the Nuggets put the game back out of reach for the Dubs.",
-    "Five Golden State players scored in double figures in the contest, led by Stephen Curry's 23-point night.",
-    "Yaxel Lendeborg filled up the stat sheet, recording 15 points, eight assists and seven rebounds, to go along with a team-best plus-18 differential.",
-    "QUICK START The Dubs opened up the contest taking a 9-1 lead in the game's first four minutes.",
-    "Gui Santos scored six of the team's first nine points, hitting a corner 3-pointer and finishing an And-1 after beating Nuggets forward Cam Johnson to the basket.",
-    "Santos and Curry combined for 12 of the team's 30 points as the Dubs took a six-point lead into the second quarter.",
-    "DUBS ON CHRISTMAS Friday marked Golden State's 14th consecutive appearance on Christmas (second-longest active streak) and 16th in the last 17 years."
-   ],
-   "quotes": [
-    "I think the spacing was good with that group,",
-    "That made (Nikola) Jokic have to guard on the perimeter a little bit more. Al (Horford) made a lot of good reads out of the with the close out with him. Then punishing the switches with Yaxel (Lendebo…",
-    "Tonight it was turnovers and offensive rebounds,",
-    "But I don't think we’re far away from where we were, where we need to be. It’s just the little things that can control momentum, especially against better teams."
-   ]
   }
  ]
 }
