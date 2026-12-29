@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1734-anthony-davis-warriors-draymond-wizards-trade.html",
+    cat: "NBA",
+    title: "ウォリアーズがアンソニー・デイビスを獲得 —— ウィザーズにグリーン・ポルジンギス・ムーディーと2032年1巡目指名権、カリーと新二枚看板に",
+    excerpt: "ゴールデンステート・ウォリアーズはウィザーズからアンソニー・デイビスを獲得するトレードに合意。見返りにウィザーズへドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーの3選手と保護なしの2032年ドラフト1巡目指名権が渡る。ESPNのシャムズ・チャラニア記者が伝えた。",
+    date: "2026.12.30",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1733-damian-lillard-return-blazers.html",
     cat: "NBA",
     title: "リラード、14試合ぶりに実戦復帰へ —— 血栓再発懸念の審査クリア、ネッツ戦に出場",
