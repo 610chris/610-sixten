@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:22:46+09:00",
+  "updated": "2026-12-29T12:59:08+09:00",
   "items": [
     {
       "id": "134",
@@ -60156,6 +60156,98 @@
       "ig_media_id": null,
       "error": null,
       "caption": "Air Jordan '72 SP 3色、2027年1月15日発売か\n\n・トゥ中央の継ぎ目で左右の素材・配色が変わるデザイン\n・Legion Green/Gum Yellow/Blackの3色、各145ドル(報道)\n・品番IX1587-300/900/001\n\n💬 この左右非対称デザイン、アリ？ナシ？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: Hypebeast「The Air Jordan '72 SP Looks Like Two Different Sneakers From Each Side」\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #バッシュ #スニーカー"
+    },
+    {
+      "id": "1726",
+      "slug": "1726-pritchard-28-points-cavaliers",
+      "category": "NBA",
+      "date": "2026-12-29",
+      "headline": "プリチャード、今季最多28得点でキャバリアーズ撃破",
+      "excerpt": "ボストン・セルティックスのペイトン・プリチャードは現地時間12月28日、本拠地でのクリーブランド・キャバリアーズ戦に34分出場し、フィールドゴール16本中10本・3ポイント12本中7本を沈めて今季最多の28得点を記録した。両チーム通じてこの日の最多得点者となり、セルティックスは134-120でキャバリアーズを下して24勝8敗とした。",
+      "points": [
+        "28得点、3P12本中7本成功",
+        "セルティックスが134-120で勝利、24勝8敗に",
+        "テイタム7アシスト、ジョージ8リバウンドで援護"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1726-pritchard-28-points-cavaliers.html",
+      "hero_path": "",
+      "subject": [
+        "Payton Pritchard"
+      ],
+      "question": "セルティックス、このまま東地区首位独走する？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "PAYTON PRITCHARD",
+        "opponent": "vs. CAVALIERS",
+        "points": 28,
+        "stats": [
+          "5 AST",
+          "3 REB",
+          "10/16 FG",
+          "7/12 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1726-1.jpg",
+        "https://sixten.jp/assets/ig/1726-2.jpg",
+        "https://sixten.jp/assets/ig/1726-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-29T12:58:59+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "プリチャード、今季最多28得点でキャバリアーズ撃破\n\n・28得点、3P12本中7本成功\n・セルティックスが134-120で勝利、24勝8敗に\n・テイタム7アシスト、ジョージ8リバウンドで援護\n\n💬 セルティックス、このまま東地区首位独走する？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1727",
+      "slug": "1727-rj-barrett-27-points-pelicans",
+      "category": "NBA",
+      "date": "2026-12-29",
+      "headline": "RJ・バレット、ペリカンズ戦で27得点",
+      "excerpt": "トロント・ラプターズのRJ・バレットは現地時間12月28日、本拠地でのニューオーリンズ・ペリカンズ戦に36分出場し、フィールドゴール20本中10本・フリースロー11本中6本を沈めて27得点を記録した。両チーム通じてこの日の最多得点者となり、ラプターズは108-95でペリカンズを下して13勝19敗とした。",
+      "points": [
+        "27得点、FG20本中10本成功",
+        "ラプターズが108-95で勝利、13勝19敗に",
+        "クイックリー10アシスト、マレー＝ボイルズ13リバウンド"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1727-rj-barrett-27-points-pelicans.html",
+      "hero_path": "",
+      "subject": [
+        "RJ Barrett"
+      ],
+      "question": "ラプターズ、このまま上位争いに食い込める？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RJ BARRETT",
+        "opponent": "vs. PELICANS",
+        "points": 27,
+        "stats": [
+          "5 AST",
+          "4 REB",
+          "10/20 FG",
+          "6/11 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1727-1.jpg",
+        "https://sixten.jp/assets/ig/1727-2.jpg",
+        "https://sixten.jp/assets/ig/1727-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-29T12:59:04+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "RJ・バレット、ペリカンズ戦で27得点\n\n・27得点、FG20本中10本成功\n・ラプターズが108-95で勝利、13勝19敗に\n・クイックリー10アシスト、マレー＝ボイルズ13リバウンド\n\n💬 ラプターズ、このまま上位争いに食い込める？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
