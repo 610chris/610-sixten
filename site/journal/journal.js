@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1733-damian-lillard-return-blazers.html",
+    cat: "NBA",
+    title: "リラード、14試合ぶりに実戦復帰へ —— 血栓再発懸念の審査クリア、ネッツ戦に出場",
+    excerpt: "ポートランド・トレイルブレイザーズのデイミアン・リラードが、現地時間12月29日のブルックリン・ネッツ戦で14試合ぶりに実戦復帰する。右ふくらはぎの血栓再発懸念でNBAの審査を受けていたが、プレーを承認された。ESPNが伝えた。",
+    date: "2026.12.30",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1732-air-jordan-og-valentines-day-university-red.html",
     cat: "KICKS",
     title: "Air Jordan OG「Valentine's Day」が2027年発売 —— 165ドル、女子向け歴史的モデルにバラ柄のユニバーシティレッド",
