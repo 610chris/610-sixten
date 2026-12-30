@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>母音抜きNBAクイズ | STARTING 5IVE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="母音(A/E/I/O/U)を抜いた現役NBA選手の名前を当てるクイズ。STARTING 5IVE。">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#0d1117;color:#fff;
+ font-family:"Arial Black","Helvetica Neue","Hiragino Sans",Arial,sans-serif;}
+body{background:radial-gradient(ellipse at 50% 30%,#1e2a44 0%,#0d1117 70%) fixed;height:100vh;height:100dvh;overflow:hidden;}
+#app{height:100%;display:flex;flex-direction:column;align-items:center;gap:1.6vh;padding:max(5vh,40px) 3vw max(4vh,28px);overflow-y:auto;}
+#sel,#quiz,#err{margin:auto}
+.jp{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;}
+#top{position:fixed;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:1.2vh 2.5vw;font-size:max(1.9vh,12px);color:#8b97ad;font-weight:700;gap:2vw;z-index:2}
+#top a{color:#9fb0cf;text-decoration:none;white-space:nowrap}
+#top a:hover{color:#ffb347}
+#score{color:#ffd24a;white-space:nowrap}
+#icon{width:min(26vh,44vw);height:min(26vh,44vw);flex:none;filter:drop-shadow(0 0 2.5vh rgba(255,140,40,.45));}
+#photo{display:none;width:min(26vh,44vw);height:min(26vh,44vw);flex:none;border-radius:50%;object-fit:cover;object-position:center top;
+ background:#26324f;border:.6vh solid #ff8c28;box-shadow:0 0 3vh rgba(255,140,40,.45);}
+#stars{font-weight:900;font-size:min(5.5vh,11vw);color:#ffd24a;letter-spacing:.15em;line-height:1;text-shadow:0 .4vh 0 #000;}
+#stars .off{color:#3a4560}
+#name{font-weight:900;font-size:min(9vh,7.4vw);letter-spacing:.04em;text-align:center;line-height:1.1;max-width:96vw;overflow-wrap:anywhere;text-shadow:0 .5vh 0 #000;}
+#who{font-weight:900;font-size:min(5vh,9vw);color:#ffb347;letter-spacing:.2em}
+#ans{display:none;text-align:center;line-height:1.25;max-width:96vw}
+#ans .en{font-weight:900;font-size:min(5.6vh,6.4vw);letter-spacing:.03em;overflow-wrap:anywhere;text-shadow:0 .4vh 0 #000}
+#ans .ka{font-weight:900;font-size:min(3.8vh,5.2vw);color:#ffb347;margin-top:.6vh}
+#msg{min-height:min(4vh,28px);font-weight:900;font-size:min(3.4vh,5.2vw);text-align:center}
+#msg.ok{color:#5fe08a}#msg.ng{color:#ff6b6b}#msg.gv{color:#cfd8ea}
+#hints{min-height:min(3.4vh,24px);font-size:min(2.8vh,3.8vw);color:#cfd8ea;text-align:center;line-height:1.5}
+#hints div{font-weight:700}
+#row{display:none;gap:1.2vw;align-items:stretch;width:min(92vw,720px);justify-content:center}
+#guess{flex:1;min-width:0;font-size:max(2.8vh,16px);padding:1vh 1.4vw;border-radius:1vh;border:2px solid #3a4560;background:#111a2e;color:#fff;font-family:inherit;font-weight:700}
+#guess:focus{outline:none;border-color:#ff8c28}
+#btns{display:flex;flex-wrap:wrap;gap:1.2vh 1.2vw;justify-content:center;max-width:96vw}
+button{font-size:max(2.4vh,14px);padding:1vh 2vw;border-radius:1vh;border:1px solid #3a4560;background:#1a2338;color:#cfd8ea;cursor:pointer;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;font-weight:700}
+button:hover:not(:disabled){border-color:#ff8c28}
+button:disabled{opacity:.4;cursor:default}
+button.pri{border-color:#ff8c28;background:#3a2a14;color:#ffd9a8}
+#credit{position:fixed;left:2.5vw;bottom:1vh;font-size:max(1.5vh,10px);color:#6b7790;display:none}
+#sel{display:none;flex-direction:column;align-items:center;gap:3vh;text-align:center}
+#sel h1{margin:0;font-size:min(7vh,9vw);letter-spacing:.04em}
+#sel p{margin:0;color:#9fb0cf;font-size:min(2.6vh,4vw)}
+#sel .cards{display:flex;gap:2.5vw;flex-wrap:wrap;justify-content:center}
+#sel a.card{display:block;width:min(40vw,420px);min-width:250px;padding:3vh 2vw;border:2px solid #ff8c28;border-radius:2vh;background:#1a2338;color:#fff;text-decoration:none}
+#sel a.card b{display:block;font-size:min(3.6vh,6vw);margin-bottom:1vh;color:#ffd9a8}
+#sel a.card span{font-size:min(2.3vh,3.8vw);color:#9fb0cf}
+#err{display:none;color:#ff6b6b;font-size:2.4vh}
+</style>
+</head>
+<body>
+<div id="top"><a class="jp" id="back" href="starting5ive.html">← STARTING 5IVE</a><span id="score" class="jp"></span><span id="mlinks" class="jp"></span></div>
+<div id="app">
+ <div id="sel" class="jp">
+  <h1>母音抜きNBAクイズ</h1>
+  <p>A・E・I・O・Uを抜いた現役NBA選手の名前を当てよう</p>
+  <div class="cards">
+   <a class="card" href="?mode=play"><b>普通に遊ぶ</b><span>回答を入力して判定。ヒントもあるよ</span></a>
+   <a class="card" href="?mode=stream"><b>配信用</b><span>回答入力なし。「答え」ボタンで答え合わせ</span></a>
+  </div>
+ </div>
+ <div id="quiz" style="display:none;flex-direction:column;align-items:center;gap:1.2vh;width:100%">
+  <svg id="icon" viewBox="0 0 200 200" aria-hidden="true">
+   <circle cx="100" cy="100" r="96" fill="#26324f" stroke="#ff8c28" stroke-width="6"/>
+   <circle cx="100" cy="68" r="30" fill="#3a4a73"/>
+   <path d="M40 168c0-34 26-56 60-56s60 22 60 56a96 96 0 0 1-120 0z" fill="#3a4a73"/>
+   <text x="100" y="128" text-anchor="middle" font-family="Arial Black,Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="120" fill="#ffb347" stroke="#0d1117" stroke-width="5" paint-order="stroke">?</text>
+  </svg>
+  <img id="photo" alt="">
+  <div id="stars" class="jp"></div>
+  <div id="name">...</div>
+  <div id="who" class="jp">誰だ？</div>
+  <div id="ans" class="jp"><div class="en" id="aen"></div><div class="ka" id="aka"></div></div>
+  <div id="msg" class="jp"></div>
+  <div id="hints" class="jp"></div>
+  <div id="row"><input id="guess" class="jp" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="名前を英語で入力"><button id="gbtn" class="pri" type="button">回答する</button></div>
+  <div id="btns">
+   <button id="hbtn" type="button" style="display:none">ヒント1</button>
+   <button id="abtn" type="button" class="pri">答え</button>
+   <button id="nbtn" type="button">次の問題 →</button>
+  </div>
+ </div>
+ <div id="err" class="jp">データを読み込めませんでした。ページを開き直してください。</div>
+</div>
+<div id="credit">Photo: NBA.com</div>
+<script>
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var MODE=new URLSearchParams(location.search).get("mode");
+var DATA=[],order=[],oi=-1,cur=null,done=false,hintN=0,asked=0,correct=0;
+
+/* ---- 判定（名字だけ・英語フルネーム・カナ。大小文字/アクセント/ピリオド/ハイフン/空白/Jr.等は無視） ---- */
+var SUFFIX={jr:1,sr:1,ii:1,iii:1,iv:1};
+var EXTRA={"ł":"l","Ł":"l","đ":"d","Đ":"d","ø":"o","Ø":"o","ß":"ss","æ":"ae","Æ":"ae","ı":"i"};
+function fold(s){
+  s=String(s||"").normalize("NFKC").replace(/[łŁđĐøØßæÆı]/g,function(c){return EXTRA[c]});
+  s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  s=s.replace(/[\u30a1-\u30f6]/g,function(c){return c}).replace(/[\u3041-\u3096]/g,function(c){return String.fromCharCode(c.charCodeAt(0)+96)});
+  return s;
+}
+function words(s){ // 単語に分割（ハイフンは単語内に残す→後で除去）。接尾辞は落とす
+  var w=fold(s).split(/[\s\u3000]+/).map(function(x){return x.replace(/[.,'’`´"]/g,"")}).filter(Boolean);
+  while(w.length>1&&SUFFIX[w[w.length-1]])w.pop();
+  return w;
+}
+function squash(w){return w.join("").replace(/[-‐‑–・･·_]/g,"")}
+function answers(p){
+  var w=words(p.n),set={},full=squash(w);
+  set[full]=1;
+  var last=w[w.length-1]||"";
+  set[squash([last])]=1;
+  var parts=last.split("-");if(parts.length>1)set[squash([parts[parts.length-1]])]=1;
+  if(p.k){
+    var kw=fold(p.k).replace(/[\s\u3000]+/g,"");
+    set[kw.replace(/[・･·]/g,"")]=1;
+    var seg=fold(p.k).split(/[・･·]/);
+    if(seg.length>1)set[squash([seg[seg.length-1].replace(/[\s\u3000]+/g,"")])]=1;
+  }
+  delete set[""];
+  return set;
+}
+function judge(p,input){
+  var w=words(input),g=squash(w);
+  if(!g)return false;
+  return !!answers(p)[g];
+}
+/* ---- ヒント ---- */
+function hintFor(p,k){ // k=1 or 2 -> {text}
+  var t=p.t,n=t.length;
+  if(n<=1){
+    if(k===1)return n?"今のチーム："+t[0]:"所属チームの情報なし";
+    return "ほかの所属チームなし";
+  }
+  var i=k-1;
+  return (i===n-1?"今のチーム：":"所属したチーム：")+t[i];
+}
+/* ---- 母音抜き ---- */
+function maskName(name){
+  return name.replace(/[ł]/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[AEIOUaeiou]/g,"").toUpperCase();
+}
+/* ---- 画面 ---- */
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function setStars(n){n=Math.max(1,Math.min(5,n));$("stars").innerHTML="★".repeat(n)+'<span class="off">'+"☆".repeat(5-n)+"</span>"}
+function resetAns(){
+  $("photo").style.display="none";$("photo").removeAttribute("src");$("credit").style.display="none";
+  $("aen").textContent="";$("aka").textContent="";$("ans").style.display="none";
+  $("icon").style.display="";$("who").style.display="";
+  $("msg").textContent="";$("msg").className="jp";
+  $("hints").innerHTML="";hintN=0;
+}
+function updScore(){
+  if(MODE==="play")$("score").textContent="正解 "+correct+" / 出題 "+asked;
+}
+function updHintBtn(){
+  var b=$("hbtn");
+  if(MODE!=="play")return;
+  if(done||hintN>=2){b.disabled=true;b.textContent=hintN>=2?"ヒント2（表示済み）":"ヒント1";}
+  else{b.disabled=false;b.textContent="ヒント"+(hintN+1);}
+}
+function nextQ(){
+  oi++;if(oi>=order.length){order=shuffle(order);oi=0}
+  cur=DATA[order[oi]];done=false;
+  resetAns();asked++;
+  $("name").textContent=maskName(cur.n);setStars(cur.s);
+  $("abtn").disabled=false;$("guess").value="";$("guess").disabled=false;$("gbtn").disabled=false;
+  updScore();updHintBtn();
+  if(MODE==="play")$("guess").focus({preventScroll:true});
+}
+function reveal(){
+  if(!cur||$("ans").style.display==="block")return;
+  done=true;
+  $("aen").textContent=cur.n;$("aka").textContent=cur.k||"";
+  $("ans").style.display="block";$("who").style.display="none";
+  var im=$("photo");
+  im.onerror=function(){im.style.display="none";$("icon").style.display="";$("credit").style.display="none"};
+  im.onload=function(){$("icon").style.display="none";im.style.display="block";$("credit").style.display="block"};
+  im.src="https://cdn.nba.com/headshots/nba/latest/1040x760/"+cur.p+".png";
+  $("abtn").disabled=true;$("guess").disabled=true;$("gbtn").disabled=true;
+  updHintBtn();
+}
+function guess(){
+  if(!cur||done)return;
+  var v=$("guess").value;
+  if(!v.trim()){$("msg").textContent="名前を入力してね";$("msg").className="jp gv";return}
+  if(judge(cur,v)){
+    correct++;updScore();
+    $("msg").textContent="正解！";$("msg").className="jp ok";
+    reveal();
+  }else{
+    $("msg").textContent="不正解… もう一度！";$("msg").className="jp ng";
+    $("guess").select();
+  }
+}
+function giveup(){
+  if(!cur||done)return;
+  $("msg").textContent="答えはこちら";$("msg").className="jp gv";
+  reveal();
+}
+function hint(){
+  if(!cur||done||hintN>=2)return;
+  hintN++;
+  var d=document.createElement("div");d.textContent="ヒント"+hintN+"："+hintFor(cur,hintN);
+  $("hints").appendChild(d);updHintBtn();
+}
+function start(){
+  $("sel").style.display="none";$("quiz").style.display="flex";
+  var play=MODE==="play";
+  $("row").style.display=play?"flex":"none";
+  $("hbtn").style.display=play?"":"none";
+  $("abtn").textContent=play?"答えを見る（ギブアップ）":"答え";
+  $("abtn").className=play?"":"pri";
+  $("mlinks").innerHTML=play?'<a href="?mode=stream">配信用へ</a>':'<a href="?mode=play">普通に遊ぶへ</a>';
+  order=shuffle(DATA.map(function(_,i){return i}));oi=-1;
+  $("nbtn").onclick=nextQ;
+  $("abtn").onclick=play?giveup:reveal;
+  $("gbtn").onclick=guess;$("hbtn").onclick=hint;
+  $("guess").addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.isComposing){e.preventDefault();guess()}});
+  document.addEventListener("keydown",function(e){
+    if(e.target&&e.target.tagName==="INPUT")return;
+    if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();nextQ()}
+    else if(!play&&(e.key==="Enter"||e.key==="a"||e.key==="A")){e.preventDefault();reveal()}
+  });
+  nextQ();
+}
+if(MODE!=="play"&&MODE!=="stream"){
+  $("sel").style.display="flex";$("top").style.display="flex";
+}
+fetch("starting5ive-quiz-data.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
+  DATA=d;
+  if(MODE==="play"||MODE==="stream")start();
+}).catch(function(){$("sel").style.display="none";$("err").style.display="block"});
+</script>
+</body>
+</html>
