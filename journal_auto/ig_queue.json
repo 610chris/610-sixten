@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:05:11+09:00",
+  "updated": "2026-12-30T14:58:15+09:00",
   "items": [
     {
       "id": "134",
@@ -60860,6 +60860,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "オールスター投票、西ウェンバンヤマ・東アデトクンボが首位\n\n・西はウェンバンヤマ125.7万票が全体最多\n・東はアデトクンボ123.2万票で首位\n・レブロンは移籍先76ersでも東5位\n\n💬 オールスター先発、西はウェンバンヤマで決まり？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「World leaders: Wembanyama, Antetokounmpo top early vote for NBA All-Star Game」\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1743",
+      "slug": "1743-deni-avdija-34-points-nets",
+      "category": "NBA",
+      "date": "2026-12-30",
+      "headline": "デニ・アヴディア、ネッツ戦で34得点",
+      "excerpt": "ポートランド・トレイル・ブレイザーズ(Portland Trail Blazers)のデニ・アヴディア(Deni Avdija)は現地時間12月29日、本拠地でのブルックリン・ネッツ(Brooklyn Nets)戦に36分出場し、フィールドゴール18本中13本・3ポイント7本中3本・フリースロー6本中5本を沈めて34得点を記録した。リバウンド9・アシスト7も記録し、両チーム通じてこの日の最多得点者となった。トレイル・ブレイザーズは132-118でネッツに勝利した。",
+      "points": [
+        "FG13/18・3P3/7で自己最多級34得点",
+        "リバウンド9・アシスト7も記録",
+        "ブレイザーズが132-118で勝利、18勝15敗に"
+      ],
+      "source": "ESPN ボックススコア・リキャップ",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1743-deni-avdija-34-points-nets.html",
+      "hero_path": "",
+      "subject": [
+        "Deni Avdija"
+      ],
+      "question": "アヴディアのこの活躍、今季ブレイザーズは何勝いける？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DENI AVDIJA",
+        "opponent": "vs. NETS",
+        "points": 34,
+        "stats": [
+          "9 REB",
+          "7 AST",
+          "13/18 FG",
+          "3/7 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1743-1.jpg",
+        "https://sixten.jp/assets/ig/1743-2.jpg",
+        "https://sixten.jp/assets/ig/1743-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-30T14:56:21+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デニ・アヴディア、ネッツ戦で34得点\n\n・FG13/18・3P3/7で自己最多級34得点\n・リバウンド9・アシスト7も記録\n・ブレイザーズが132-118で勝利、18勝15敗に\n\n💬 アヴディアのこの活躍、今季ブレイザーズは何勝いける？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1744",
+      "slug": "1744-dominick-barlow-22-points-kings",
+      "category": "NBA",
+      "date": "2026-12-30",
+      "headline": "ドミニック・バーロー、キングス戦で22得点",
+      "excerpt": "フィラデルフィア・76ers(Philadelphia 76ers)のドミニック・バーロー(Dominick Barlow)は現地時間12月29日、敵地でのサクラメント・キングス(Sacramento Kings)戦に29分出場し、フィールドゴール15本中10本・3ポイント4本中2本を沈めて22得点を記録した。スティール2・ブロック2も記録し、両チーム通じてこの日の最多得点者となった。76ersは128-85でキングスに勝利した。",
+      "points": [
+        "FG10/15で自己最多級22得点",
+        "スティール2・ブロック2も記録",
+        "76ersが128-85で快勝、22勝11敗に"
+      ],
+      "source": "ESPN ボックススコア・リキャップ",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1744-dominick-barlow-22-points-kings.html",
+      "hero_path": "",
+      "subject": [
+        "Dominick Barlow"
+      ],
+      "question": "この試合のバーロー、MVP級だと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DOMINICK BARLOW",
+        "opponent": "vs. KINGS",
+        "points": 22,
+        "stats": [
+          "3 REB",
+          "2 AST",
+          "2 STL",
+          "2 BLK",
+          "10/15 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1744-1.jpg",
+        "https://sixten.jp/assets/ig/1744-2.jpg",
+        "https://sixten.jp/assets/ig/1744-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-30T14:56:22+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ドミニック・バーロー、キングス戦で22得点\n\n・FG10/15で自己最多級22得点\n・スティール2・ブロック2も記録\n・76ersが128-85で快勝、22勝11敗に\n\n💬 この試合のバーロー、MVP級だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
