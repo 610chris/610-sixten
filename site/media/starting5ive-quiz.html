@@ -186,8 +186,16 @@ function ncorrect(){var n=0;if(ST&&ST.res)for(var i=0;i<ST.res.length;i++)if(ST.
 function updScore(){
   if(MODE==="play"&&ST)$("score").textContent=(ST.pos+1)+"問目 / 20　正解 "+ncorrect();
 }
+function teamList(p){var r=[];(p.t||[]).forEach(function(x){if(r.indexOf(x)<0)r.push(x)});return r}
 function updHintBtn(){
   var b=$("hbtn");
+  if(MODE==="stream"){
+    var n=teamList(cur).length,k=(curItem&&curItem.hn)||0;
+    if(!n){b.disabled=true;b.textContent="ヒント（情報なし）";return}
+    if(done||k>=n){b.disabled=true;b.textContent=k>=n?"ヒント（全部表示済み）":"ヒント";}
+    else{b.disabled=false;b.textContent="ヒント "+k+"/"+n;}
+    return;
+  }
   if(MODE!=="play")return;
   if(done||hintN>=2){b.disabled=true;b.textContent=hintN>=2?"ヒント2（表示済み）":"ヒント1";}
   else{b.disabled=false;b.textContent="ヒント"+(hintN+1);}
@@ -196,7 +204,7 @@ function updHintBtn(){
 /* 【差し込み口】項目10: ★5の1問目になる「母音抜き完全一致ペア」。名前は data.json の n と同じ綴り。
    PAIRS_MAIN=Williams（80%・普通に遊ぶは100%）。PAIRS_OTHER=ほかの完全一致ペア（配信用20%・out/11_pairs.json から）。 */
 var PAIRS_MAIN=[["Jalen Williams","Jaylin Williams"]];
-var PAIRS_OTHER=[];
+var PAIRS_OTHER=[["AJ Johnson","Joe Johnson"],["Jalen Rose","Julian Reese"],["Isaiah Thomas","Isiah Thomas"],["Trey Murphy III","Troy Murphy"]];
 /* 【差し込み口】項目6: 非現役(レジェンド)は data.json に {"L":1,"s":4か5,...} で足す。配信用だけ出題・普通に遊ぶでは出さない */
 var LV_MS=7*60*1000,T0KEY="s5quiz_stream_t0",P5=0.7,LEBRON_PID=2544;
 function t0(){var v=0;try{v=parseInt(localStorage.getItem(T0KEY),10)}catch(e){}
@@ -264,6 +272,7 @@ function show(){
   $("abtn").disabled=false;$("guess").disabled=false;$("gbtn").disabled=false;
   $("pbtn").disabled=ST.pos<=0;
   $("nbtn").textContent=(MODE==="play"&&ST.pos>=19)?"結果を見る →":"次の問題 →";
+  if(MODE==="stream")showHints();
   updScore();updHintBtn();
   if(MODE==="play")$("guess").focus({preventScroll:true});
 }
@@ -329,7 +338,20 @@ function giveup(){
   $("msg").textContent="答えはこちら";$("msg").className="jp gv";
   reveal();
 }
+function hintStream(){
+  if(!cur||done||!curItem)return;
+  var tl=teamList(cur);if(!tl.length)return;
+  if(!curItem.ho||curItem.ho.length!==tl.length)curItem.ho=shuffle(tl.slice());
+  var k=curItem.hn||0;if(k>=tl.length)return;
+  curItem.hn=k+1;save();showHints();updHintBtn();
+}
+function showHints(){
+  $("hints").innerHTML="";
+  var k=(curItem&&curItem.hn)||0;
+  for(var i=0;i<k;i++){var d=document.createElement("div");d.textContent="プレイしたチーム："+curItem.ho[i];$("hints").appendChild(d)}
+}
 function hint(){
+  if(MODE==="stream"){hintStream();return}
   if(!cur||done||hintN>=2)return;
   hintN++;
   var d=document.createElement("div");d.textContent="ヒント"+hintN+"："+hintFor(cur,hintN);
@@ -344,7 +366,7 @@ function start(){
   ST=s;
   if(!okState()){if(play)initPlay();else initStream();save()}
   $("row").style.display=play?"flex":"none";
-  $("hbtn").style.display=play?"":"none";
+  $("hbtn").style.display="";
   $("abtn").textContent=play?"答えを見る（ギブアップ）":"答え";
   $("abtn").className=play?"":"pri";
   $("mlinks").innerHTML=play?'<a href="?mode=stream">配信用へ</a>':'<a href="?mode=play">普通に遊ぶへ</a>';
