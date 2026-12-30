@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1749-nba-power-rankings-spurs-top-nuggets-hachimura.html",
+    cat: "NBA",
+    title: "NBAパワーランキング、スパーズが29勝6敗で首位守る —— 八村塁のナゲッツが13位から8位に急浮上、ヒートは10位に後退",
+    excerpt: "ESPNが12月29日に更新した週間パワーランキングで、ビクター・ウェンバンヤマのサンアントニオ・スパーズが29勝6敗で首位を守った。八村塁の所属するデンバー・ナゲッツは前回13位から8位へ急浮上し、クリス・ダンの加入効果などが挙げられた一方、マイアミ・ヒートは5位から10位に後退した。",
+    date: "2026.12.30",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1748-lebron-draymond-sixers-comment.html",
     cat: "NBA",
     title: "レブロン「それはフロントの仕事」—— ドレイモンド・グリーンの76ers合流説に一線、「優勝目指すチームの資産」と評価",
