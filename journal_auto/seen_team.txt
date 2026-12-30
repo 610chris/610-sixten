@@ -1818,3 +1818,10 @@ https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-inju
 https://www.nba.com/sixers/news/sixers-at-kings-game-preview-injury-report-and-how-to-watch-12-29-2026
 https://www.nba.com/pacers/news/rewind-pacers-clippers-261229
 https://www.nba.com/pelicans/news/pelicans-vs-pistons-injury-report-game-preview-12-30-2026
+https://www.nba.com/bulls/news/bulls-struggle-with-turnovers-vs-hawks-norman-powells-improbable-late-surge-not-enough	skip(feature枠の試合レポート。ロスター/人事/怪我の公式発表なし。§1gの採用基準①②③に該当せず)
+https://www.nba.com/pacers/news/kelly-oubre-jr-seals-23-point-comeback-win-over-clippers	skip(feature枠の試合レポート。逆転勝利の経過のみでロスター/怪我の公式発表なし。得点リール候補はscore_scan.pyで別途判定済み=該当なし)
+https://www.nba.com/heat/news/coups-takeaways-miami-near-comeback-dallas-gardner-flagg	skip(quotes枠だが内容は通常の試合後コメント(ディフェンスの出来・采配言及のみ)で§1fの採用基準(事実を含む発言/シーズンの見出しになる発言)を満たさない)
+https://www.nba.com/suns/news/12-30-2026-suns-vs-76ers-game-preview	skip(feature枠の対戦カード・日程案内のみ。ロスター/怪我の新規公式発表なし)
+https://www.nba.com/mavs/news/mavericks-hold-on-for-dear-life-to-defeat-heat	skip(feature枠の試合レポート。Flaggの腕の負傷は本文でX線陰性=大事無しと確認されており、部位診断/離脱期間が無いため§0の4点を満たす負傷記事にできない)
+https://www.nba.com/hornets/news/hornets-defense-clamps-down-on-magic-for-9th-win-in-10-games	skip(feature枠の試合レポート。ロスター/怪我の公式発表なし)
+https://www.nba.com/magic/news/orlando-magic-go-cold-from-3-in-loss-to-charlotte-hornets-20261229	skip(feature枠の試合レポート。ロスター/怪我の公式発表なし)
