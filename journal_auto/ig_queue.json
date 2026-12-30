@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:38:44+09:00",
+  "updated": "2026-12-30T15:47:47+09:00",
   "items": [
     {
       "id": "134",
@@ -61000,6 +61000,51 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ドンチッチ、ロケッツ戦で40得点\n\n・40得点10アシスト、FG26本中13本\n・3Pは16本中6本、グライムスは7本全中\n・レイカーズが131-113で勝利、25勝8敗に\n\n💬 ドンチッチ、今季MVP争いに絡める？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1746",
+      "slug": "1746-lillard-return-24-points-nets",
+      "category": "NBA",
+      "date": "2026-12-30",
+      "headline": "リラード、ネッツ戦で24得点 —— 14試合ぶりの復帰戦",
+      "excerpt": "ポートランド・トレイルブレイザーズのデイミアン・リラードは現地時間12月29日、本拠地でのブルックリン・ネッツ戦に26分出場し、フィールドゴール16本中8本・3ポイント11本中3本・フリースロー5本中5本を沈めて24得点を記録した。右ふくらはぎの血栓再発懸念による14試合の欠場を経ての復帰戦で、ブレイザーズは132-118でネッツに勝利した。",
+      "points": [
+        "26分出場でFG16本中8本・24得点",
+        "3ポイント11本中3本・FT5本中5本",
+        "血栓再発懸念による14試合欠場からの復帰戦"
+      ],
+      "source": "ESPN「Lillard returns with 24 points in 26 minutes as Blazers beat Nets」",
+      "photo_credit": "イメージ(本文とは直接関係ありません)。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1746-lillard-return-24-points-nets.html",
+      "hero_path": "",
+      "subject": [
+        "Damian Lillard"
+      ],
+      "question": "リラードの出場時間、年明けには戻ると思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DAMIAN LILLARD",
+        "opponent": "vs. NETS",
+        "points": 24,
+        "stats": [
+          "26 MIN",
+          "8/16 FG",
+          "3/11 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1746-1.jpg",
+        "https://sixten.jp/assets/ig/1746-2.jpg",
+        "https://sixten.jp/assets/ig/1746-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-30T15:47:45+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "リラード、ネッツ戦で24得点 —— 14試合ぶりの復帰戦\n\n・26分出場でFG16本中8本・24得点\n・3ポイント11本中3本・FT5本中5本\n・血栓再発懸念による14試合欠場からの復帰戦\n\n💬 リラードの出場時間、年明けには戻ると思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「Lillard returns with 24 points in 26 minutes as Blazers beat Nets」\n写真: イメージ(本文とは直接関係ありません)。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
