@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1750-nike-air-force-1-squair-toe.html",
+    cat: "KICKS",
+    title: "Nike Air Force 1 Low「Squair Toe」が登場 —— つま先を角張らせたフォーマル仕立て、ブラック/ホワイトの2色",
+    excerpt: "ナイキの「Air Force 1 Low」に、つま先をフォーマルな革靴のように角張らせた新型「Squair Toe」が登場した。ブラック(品番JF7766-001)とホワイト(品番JF7766-100)の2色展開で、今年のパリ・ファッションウィークの場で一足が先に目撃されていたという。発売日・価格は本稿執筆時点で明らかになっていない。Sneaker NewsとSneaker Bar Detroitが伝えた。",
+    date: "2026.12.30",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1749-nba-power-rankings-spurs-top-nuggets-hachimura.html",
     cat: "NBA",
     title: "NBAパワーランキング、スパーズが29勝6敗で首位守る —— 八村塁のナゲッツが13位から8位に急浮上、ヒートは10位に後退",
