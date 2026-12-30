@@ -47,6 +47,11 @@ button.pri{border-color:#ff8c28;background:#3a2a14;color:#ffd9a8}
 #sel a.card{display:block;width:min(40vw,420px);min-width:250px;padding:3vh 2vw;border:2px solid #ff8c28;border-radius:2vh;background:#1a2338;color:#fff;text-decoration:none}
 #sel a.card b{display:block;font-size:min(3.6vh,6vw);margin-bottom:1vh;color:#ffd9a8}
 #sel a.card span{font-size:min(2.3vh,3.8vw);color:#9fb0cf}
+#pw{display:none;flex-direction:column;align-items:center;gap:1.6vh;text-align:center}
+#pw input{font-size:2.6vh;padding:1vh 1.4vh;border-radius:8px;border:2px solid #3a4a73;background:#0d1117;color:#fff;text-align:center}
+#pw button{font-size:2.4vh;padding:1vh 2.4vh;border-radius:8px;border:0;background:#ff8c28;color:#0d1117;font-weight:700;cursor:pointer}
+#pwerr{display:none;color:#ff6b6b;font-size:2.2vh}
+#rbtn{display:none}
 #err{display:none;color:#ff6b6b;font-size:2.4vh}
 </style>
 </head>
@@ -80,7 +85,16 @@ button.pri{border-color:#ff8c28;background:#3a2a14;color:#ffd9a8}
    <button id="hbtn" type="button" style="display:none">ヒント1</button>
    <button id="abtn" type="button" class="pri">答え</button>
    <button id="nbtn" type="button">次の問題 →</button>
+   <button id="rbtn" type="button">レベルをリセット</button>
   </div>
+ </div>
+ <div id="pw" class="jp">
+  <h1>配信用</h1>
+  <p>パスワードを入力してください</p>
+  <input id="pwin" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <button id="pwbtn" type="button">入る</button>
+  <div id="pwerr">パスワードが違います</div>
+  <a href="starting5ive-quiz.html" style="color:#ffb347">← 戻る</a>
  </div>
  <div id="err" class="jp">データを読み込めませんでした。ページを開き直してください。</div>
 </div>
@@ -159,9 +173,38 @@ function updHintBtn(){
   if(done||hintN>=2){b.disabled=true;b.textContent=hintN>=2?"ヒント2（表示済み）":"ヒント1";}
   else{b.disabled=false;b.textContent="ヒント"+(hintN+1);}
 }
+var LV_MS=7*60*1000,T0KEY="s5quiz_stream_t0",usedS={};
+function t0(){var v=0;try{v=parseInt(localStorage.getItem(T0KEY),10)}catch(e){}
+  if(!v||v>Date.now()||Date.now()-v>6*3600*1000){v=Date.now();try{localStorage.setItem(T0KEY,String(v))}catch(e){}}
+  return v}
+function level(){return Math.min(5,Math.floor((Date.now()-t0())/LV_MS)+1)}
+var P5=0.7;
+function pickAt(L){
+  var A=[],B=[],i;
+  for(i=0;i<DATA.length;i++)if(DATA[i].s===L&&!usedS[i])(DATA[i].c?A:B).push(i);
+  if(!A.length&&!B.length)return -1;
+  var g=Math.random()<P5?A:B;
+  if(!g.length)g=A.length?A:B;
+  return g[Math.floor(Math.random()*g.length)];
+}
+function pickStream(){
+  var lv=level(),k,c;
+  for(var pass=0;pass<2;pass++){
+    for(k=0;k<=4;k++){
+      if(lv+k<=5){c=pickAt(lv+k);if(c>=0){usedS[c]=1;return c}}
+    }
+    for(k=1;k<=4;k++){
+      if(lv-k>=1){c=pickAt(lv-k);if(c>=0){usedS[c]=1;return c}}
+    }
+    usedS={};
+  }
+  return 0;
+}
 function nextQ(){
-  oi++;if(oi>=order.length){order=shuffle(order);oi=0}
-  cur=DATA[order[oi]];done=false;
+  if(MODE==="stream"){cur=DATA[pickStream()];}
+  else{oi++;if(oi>=order.length){order=shuffle(order);oi=0}
+  cur=DATA[order[oi]];}
+  done=false;
   resetAns();asked++;
   $("name").textContent=maskName(cur.n);setStars(cur.s);
   $("abtn").disabled=false;$("guess").value="";$("guess").disabled=false;$("gbtn").disabled=false;
@@ -222,14 +265,35 @@ function start(){
     if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();nextQ()}
     else if(!play&&(e.key==="Enter"||e.key==="a"||e.key==="A")){e.preventDefault();reveal()}
   });
+  if(MODE==="stream"){
+    t0();$("rbtn").style.display="";
+    $("rbtn").onclick=function(){try{localStorage.setItem(T0KEY,String(Date.now()))}catch(e){}usedS={};nextQ()};
+  }
   nextQ();
 }
+var PWH="f15259bcc1047714276a9fa07941c0462107716ded1eff1dc3df932cf1cb6b72";
+function sha256hex(t){return crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return("0"+x.toString(16)).slice(-2)}).join("")})}
+function streamOK(){try{return sessionStorage.getItem("s5quiz_stream")===PWH}catch(e){return false}}
+function askPw(){
+  $("sel").style.display="none";$("top").style.display="flex";$("pw").style.display="flex";
+  function go(){
+    $("pwerr").style.display="none";
+    sha256hex($("pwin").value).then(function(h){
+      if(h===PWH){try{sessionStorage.setItem("s5quiz_stream",PWH)}catch(e){}$("pw").style.display="none";begin()}
+      else{$("pwerr").style.display="block";$("pwin").value="";$("pwin").focus()}
+    });
+  }
+  $("pwbtn").onclick=go;
+  $("pwin").addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.isComposing){e.preventDefault();go()}});
+  $("pwin").focus();
+}
+function begin(){if(MODE==="play"||MODE==="stream")start()}
 if(MODE!=="play"&&MODE!=="stream"){
   $("sel").style.display="flex";$("top").style.display="flex";
 }
 fetch("starting5ive-quiz-data.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
   DATA=d;
-  if(MODE==="play"||MODE==="stream")start();
+  if(MODE==="stream"&&!streamOK())askPw();else begin();
 }).catch(function(){$("sel").style.display="none";$("err").style.display="block"});
 </script>
 </body>
