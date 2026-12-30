@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:58:28+09:00",
+  "updated": "2026-12-30T12:45:01+09:00",
   "items": [
     {
       "id": "134",
@@ -60685,6 +60685,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ナズ・リードがダブルダブル、ホーネッツ大勝\n\n・20得点10リバウンドのダブルダブル(FG8/14)\n・ブロック3も記録、守備でも貢献\n・102-79でマジックに大勝\n\n💬 この23点差、ホーネッツの今季一番の内容だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ(Charlotte Hornets vs. Orlando Magic・2026年12月29日)\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1739",
+      "slug": "1739-shai-gilgeous-alexander-40-points-bucks",
+      "category": "NBA",
+      "date": "2026-12-30",
+      "headline": "ギルジャス＝アレクサンダー、バックス戦で40得点",
+      "excerpt": "オクラホマシティ・サンダーのシェイ・ギルジャス＝アレクサンダー(Shai Gilgeous-Alexander)は現地時間12月29日、本拠地でのミルウォーキー・バックス(Milwaukee Bucks)戦に35分出場し、フィールドゴール25本中17本・3ポイント3本中3本・フリースロー4本中3本を沈めて40得点を記録した。アシスト9・スティール3も記録し、両チーム通じてこの日の最多得点者となった。サンダーは116-104でバックスに勝利した。",
+      "points": [
+        "FG17/25・3PT3/3で40得点",
+        "アシスト9・スティール3も記録",
+        "サンダーが116-104で勝利"
+      ],
+      "source": "ESPN ボックススコア・リキャップ",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1739-shai-gilgeous-alexander-40-points-bucks.html",
+      "hero_path": "",
+      "subject": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "question": "サンダー対バックス、今季ここまでの力の差は妥当？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "SHAI GILGEOUS-ALEXANDER",
+        "opponent": "vs. BUCKS",
+        "points": 40,
+        "stats": [
+          "9 AST",
+          "3 STL",
+          "17/25 FG",
+          "3/3 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1739-1.jpg",
+        "https://sixten.jp/assets/ig/1739-2.jpg",
+        "https://sixten.jp/assets/ig/1739-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-30T12:44:53+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ギルジャス＝アレクサンダー、バックス戦で40得点\n\n・FG17/25・3PT3/3で40得点\n・アシスト9・スティール3も記録\n・サンダーが116-104で勝利\n\n💬 サンダー対バックス、今季ここまでの力の差は妥当？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1740",
+      "slug": "1740-victor-wembanyama-25-points-grizzlies",
+      "category": "NBA",
+      "date": "2026-12-30",
+      "headline": "ウェンバンヤマ、グリズリーズ戦で25得点9リバウンド7ブロック",
+      "excerpt": "サンアントニオ・スパーズのビクター・ウェンバンヤマ(Victor Wembanyama)は現地時間12月29日、敵地でのメンフィス・グリズリーズ(Memphis Grizzlies)戦に28分出場し、フィールドゴール16本中8本・3ポイント8本中3本・フリースロー8本中6本を沈めて25得点を記録した。リバウンド9・ブロック7も記録し、両チーム通じてこの日の最多得点者となった。スパーズは123-104でグリズリーズに勝利し、29勝6敗とした。",
+      "points": [
+        "FG8/16・3PT3/8で25得点",
+        "リバウンド9・ブロック7",
+        "スパーズが123-104で勝利、29勝6敗に"
+      ],
+      "source": "ESPN ボックススコア・リキャップ",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1740-victor-wembanyama-25-points-grizzlies.html",
+      "hero_path": "",
+      "subject": [
+        "Victor Wembanyama"
+      ],
+      "question": "ウェンバンヤマのディフェンス力、リーグ最高だと思う？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "VICTOR WEMBANYAMA",
+        "opponent": "vs. GRIZZLIES",
+        "points": 25,
+        "stats": [
+          "9 REB",
+          "7 BLK",
+          "4 AST",
+          "8/16 FG",
+          "3/8 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1740-1.jpg",
+        "https://sixten.jp/assets/ig/1740-2.jpg",
+        "https://sixten.jp/assets/ig/1740-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-30T12:45:00+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ウェンバンヤマ、グリズリーズ戦で25得点9リバウンド7ブロック\n\n・FG8/16・3PT3/8で25得点\n・リバウンド9・ブロック7\n・スパーズが123-104で勝利、29勝6敗に\n\n💬 ウェンバンヤマのディフェンス力、リーグ最高だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
