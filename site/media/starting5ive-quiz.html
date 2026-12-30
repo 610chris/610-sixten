@@ -52,6 +52,13 @@ button.pri{border-color:#ff8c28;background:#3a2a14;color:#ffd9a8}
 #pw button{font-size:2.4vh;padding:1vh 2.4vh;border-radius:8px;border:0;background:#ff8c28;color:#0d1117;font-weight:700;cursor:pointer}
 #pwerr{display:none;color:#ff6b6b;font-size:2.2vh}
 #rbtn{display:none}
+#msg.ok{animation:pop .5s ease-out;font-size:min(6vh,9vw)}
+@keyframes pop{0%{transform:scale(.3);opacity:0}60%{transform:scale(1.25);opacity:1}100%{transform:scale(1)}}
+.cf{position:fixed;top:-3vh;width:1.2vh;height:2vh;z-index:9;pointer-events:none;animation:cfall 1s ease-in forwards}
+@keyframes cfall{to{transform:translateY(108vh) rotate(540deg);opacity:.9}}
+#res{display:none;flex-direction:column;align-items:center;gap:2.4vh;text-align:center;margin:auto}
+#res .big{font-weight:900;font-size:min(9vh,11vw);color:#ffd24a}
+#res button{font-size:2.6vh;padding:1.2vh 3vh}
 #err{display:none;color:#ff6b6b;font-size:2.4vh}
 </style>
 </head>
@@ -84,10 +91,12 @@ button.pri{border-color:#ff8c28;background:#3a2a14;color:#ffd9a8}
   <div id="btns">
    <button id="hbtn" type="button" style="display:none">ヒント1</button>
    <button id="abtn" type="button" class="pri">答え</button>
+   <button id="pbtn" type="button">← 前の問題</button>
    <button id="nbtn" type="button">次の問題 →</button>
    <button id="rbtn" type="button">レベルをリセット</button>
   </div>
  </div>
+ <div id="res" class="jp"><div class="big" id="resbig"></div><div id="resmsg"></div><button id="again" type="button" class="pri">もう一回</button></div>
  <div id="pw" class="jp">
   <h1>配信用</h1>
   <p>パスワードを入力してください</p>
@@ -103,7 +112,7 @@ button.pri{border-color:#ff8c28;background:#3a2a14;color:#ffd9a8}
 "use strict";
 var $=function(id){return document.getElementById(id)};
 var MODE=new URLSearchParams(location.search).get("mode");
-var DATA=[],order=[],oi=-1,cur=null,done=false,hintN=0,asked=0,correct=0;
+var DATA=[],BYPID={},BYNAME={},cur=null,curItem=null,done=false,hintN=0,ST=null,KEY=null;
 
 /* ---- 判定（名字だけ・英語フルネーム・カナ。大小文字/アクセント/ピリオド/ハイフン/空白/Jr.等は無視） ---- */
 var SUFFIX={jr:1,sr:1,ii:1,iii:1,iv:1};
@@ -120,25 +129,25 @@ function words(s){ // 単語に分割（ハイフンは単語内に残す→後�
   return w;
 }
 function squash(w){return w.join("").replace(/[-‐‑–・･·_]/g,"")}
-function answers(p){
+function answers(p,strict){
   var w=words(p.n),set={},full=squash(w);
   set[full]=1;
   var last=w[w.length-1]||"";
-  set[squash([last])]=1;
-  var parts=last.split("-");if(parts.length>1)set[squash([parts[parts.length-1]])]=1;
+  if(!strict){set[squash([last])]=1;
+  var parts=last.split("-");if(parts.length>1)set[squash([parts[parts.length-1]])]=1;}
   if(p.k){
     var kw=fold(p.k).replace(/[\s\u3000]+/g,"");
     set[kw.replace(/[・･·]/g,"")]=1;
     var seg=fold(p.k).split(/[・･·]/);
-    if(seg.length>1)set[squash([seg[seg.length-1].replace(/[\s\u3000]+/g,"")])]=1;
+    if(!strict&&seg.length>1)set[squash([seg[seg.length-1].replace(/[\s\u3000]+/g,"")])]=1;
   }
   delete set[""];
   return set;
 }
-function judge(p,input){
+function judge(p,input,strict){
   var w=words(input),g=squash(w);
   if(!g)return false;
-  return !!answers(p)[g];
+  return !!answers(p,strict)[g];
 }
 /* ---- ヒント ---- */
 function hintFor(p,k){ // k=1 or 2 -> {text}
@@ -162,10 +171,11 @@ function resetAns(){
   $("aen").textContent="";$("aka").textContent="";$("ans").style.display="none";
   $("icon").style.display="";$("who").style.display="";
   $("msg").textContent="";$("msg").className="jp";
-  $("hints").innerHTML="";hintN=0;
+  $("hints").innerHTML="";hintN=0;$("guess").value="";
 }
+function ncorrect(){var n=0;if(ST&&ST.res)for(var i=0;i<ST.res.length;i++)if(ST.res[i]===1)n++;return n}
 function updScore(){
-  if(MODE==="play")$("score").textContent="正解 "+correct+" / 出題 "+asked;
+  if(MODE==="play"&&ST)$("score").textContent=(ST.pos+1)+"問目 / 20　正解 "+ncorrect();
 }
 function updHintBtn(){
   var b=$("hbtn");
@@ -173,43 +183,111 @@ function updHintBtn(){
   if(done||hintN>=2){b.disabled=true;b.textContent=hintN>=2?"ヒント2（表示済み）":"ヒント1";}
   else{b.disabled=false;b.textContent="ヒント"+(hintN+1);}
 }
-var LV_MS=7*60*1000,T0KEY="s5quiz_stream_t0",usedS={};
+/* ---- 出題順（配信用・普通に遊ぶ共通）: 項目8 ---- */
+/* 【差し込み口】項目10: ★5の1問目になる「母音抜き完全一致ペア」。名前は data.json の n と同じ綴り。
+   PAIRS_MAIN=Williams（80%・普通に遊ぶは100%）。PAIRS_OTHER=ほかの完全一致ペア（配信用20%・out/11_pairs.json から）。 */
+var PAIRS_MAIN=[["Jalen Williams","Jaylin Williams"]];
+var PAIRS_OTHER=[];
+/* 【差し込み口】項目6: 非現役(レジェンド)は data.json に {"L":1,"s":4か5,...} で足す。配信用だけ出題・普通に遊ぶでは出さない */
+var LV_MS=7*60*1000,T0KEY="s5quiz_stream_t0",P5=0.7,LEBRON_PID=2544;
 function t0(){var v=0;try{v=parseInt(localStorage.getItem(T0KEY),10)}catch(e){}
   if(!v||v>Date.now()||Date.now()-v>6*3600*1000){v=Date.now();try{localStorage.setItem(T0KEY,String(v))}catch(e){}}
   return v}
 function level(){return Math.min(5,Math.floor((Date.now()-t0())/LV_MS)+1)}
-var P5=0.7;
-function pickAt(L){
-  var A=[],B=[],i;
-  for(i=0;i<DATA.length;i++)if(DATA[i].s===L&&!usedS[i])(DATA[i].c?A:B).push(i);
-  if(!A.length&&!B.length)return -1;
-  var g=Math.random()<P5?A:B;
-  if(!g.length)g=A.length?A:B;
-  return g[Math.floor(Math.random()*g.length)];
+function pairPool(list){var r=[];list.forEach(function(x){var a=BYNAME[x[0]],b=BYNAME[x[1]];if(a&&b)r.push([a.p,b.p])});return r}
+function pairSet(){var s={},l=PAIRS_MAIN.concat(MODE==="stream"?PAIRS_OTHER:[]);
+  pairPool(l).forEach(function(x){s[x[0]]=1;s[x[1]]=1});return s}
+function pickPair(){
+  var main=pairPool(PAIRS_MAIN),oth=MODE==="stream"?pairPool(PAIRS_OTHER):[];
+  var g=(oth.length&&Math.random()<0.2)?oth:main;if(!g.length)g=oth;
+  if(!g.length)return null;
+  var pr=g[Math.floor(Math.random()*g.length)];
+  return {p:pr[Math.random()<0.5?0:1],x:1};
 }
-function pickStream(){
-  var lv=level(),k,c;
-  for(var pass=0;pass<2;pass++){
-    for(k=0;k<=4;k++){
-      if(lv+k<=5){c=pickAt(lv+k);if(c>=0){usedS[c]=1;return c}}
-    }
-    for(k=1;k<=4;k++){
-      if(lv-k>=1){c=pickAt(lv-k);if(c>=0){usedS[c]=1;return c}}
-    }
-    usedS={};
+function starOf(it){return it.x?5:BYPID[it.p].s}
+function buildOrder(L){
+  var ex=pairSet(),A=[],B=[];
+  DATA.forEach(function(p){
+    if(p.s!==L||ex[p.p])return;
+    if(MODE==="play"&&p.L)return;
+    if(MODE==="stream"&&p.p===LEBRON_PID)return;
+    (p.c?A:B).push(p.p)});
+  shuffle(A);shuffle(B);var out=[];
+  if(MODE==="stream"){while(A.length||B.length){var g=(A.length&&(Math.random()<P5||!B.length))?A:B;out.push(g.shift())}}
+  else out=shuffle(A.concat(B));
+  return out.map(function(pid){return {p:pid}});
+}
+function takeStar(L){
+  var o=ST.ord[L];
+  if(!o||ST.ptr[L]>=o.length){o=ST.ord[L]=buildOrder(L);ST.ptr[L]=0}
+  return o[ST.ptr[L]++];
+}
+function fillQ(){var lv=level();ST.lvq=lv;while(ST.q.length<5)ST.q.push(takeStar(lv))}
+function initStream(){
+  ST={v:1,t0:t0(),ord:{},ptr:{},q:[],hist:[{p:LEBRON_PID}],pos:0};
+  for(var L=1;L<=5;L++){ST.ord[L]=buildOrder(L);ST.ptr[L]=0}
+  var pr=pickPair();if(pr)ST.ord[5].unshift(pr);
+  fillQ();
+}
+function initPlay(){
+  ST={v:1,q:[],pos:0,res:[],fin:false};
+  for(var L=1;L<=5;L++){
+    var o=buildOrder(L),n=4;
+    if(L===5){var pr=pickPair();if(pr){ST.q.push(pr);n=3}}
+    for(var i=0;i<n&&i<o.length;i++)ST.q.push(o[i]);
   }
-  return 0;
+  for(var j=0;j<ST.q.length;j++)ST.res.push(null);
 }
-function nextQ(){
-  if(MODE==="stream"){cur=DATA[pickStream()];}
-  else{oi++;if(oi>=order.length){order=shuffle(order);oi=0}
-  cur=DATA[order[oi]];}
-  done=false;
-  resetAns();asked++;
-  $("name").textContent=maskName(cur.n);setStars(cur.s);
-  $("abtn").disabled=false;$("guess").value="";$("guess").disabled=false;$("gbtn").disabled=false;
+function okState(){
+  if(!ST||ST.v!==1)return false;
+  var arr=MODE==="play"?ST.q:ST.hist;
+  if(!arr||!arr.length||!arr[ST.pos]||!BYPID[arr[ST.pos].p])return false;
+  if(MODE==="play")return arr.length===20&&ST.res&&ST.res.length===20;
+  return ST.t0===t0()&&ST.q&&ST.ord;
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
+function curItemNow(){return MODE==="play"?ST.q[ST.pos]:ST.hist[ST.pos]}
+function show(){
+  var it=curItemNow();curItem=it;cur=BYPID[it.p];
+  done=false;resetAns();
+  $("quiz").style.display="flex";$("res").style.display="none";
+  $("name").textContent=maskName(cur.n);setStars(starOf(it));
+  $("abtn").disabled=false;$("guess").disabled=false;$("gbtn").disabled=false;
+  $("pbtn").disabled=ST.pos<=0;
+  $("nbtn").textContent=(MODE==="play"&&ST.pos>=19)?"結果を見る →":"次の問題 →";
   updScore();updHintBtn();
   if(MODE==="play")$("guess").focus({preventScroll:true});
+}
+function nextQ(){
+  if(MODE==="play"){
+    if(ST.pos>=19){ST.fin=true;save();showResult();return}
+    ST.pos++;
+  }else{
+    if(ST.pos<ST.hist.length-1)ST.pos++;
+    else{
+      if(ST.lvq!==level()){ // レベルが上がった: 先の分を引き直す（順の位置は戻す）
+        ST.q.forEach(function(it){var L=starOf(it);if(ST.ptr[L]>0)ST.ptr[L]--});
+        ST.q=[];
+      }
+      fillQ();
+      ST.hist.push(ST.q.shift());ST.pos=ST.hist.length-1;fillQ();
+    }
+  }
+  save();show();
+}
+function prevQ(){if(!ST||ST.pos<=0)return;ST.pos--;save();show()}
+function showResult(){
+  $("quiz").style.display="none";$("res").style.display="flex";
+  $("resbig").textContent="20問中 "+ncorrect()+" 問正解";
+  $("resmsg").textContent="";$("score").textContent="結果";
+}
+function record(v){if(MODE==="play"&&ST.res[ST.pos]==null){ST.res[ST.pos]=v;save();updScore()}}
+function confetti(){
+  var cols=["#ffd24a","#ff8c28","#5fe08a","#6ab7ff","#ff6b9a"],els=[];
+  for(var i=0;i<36;i++){var d=document.createElement("div");d.className="cf";
+    d.style.left=(Math.random()*100)+"vw";d.style.background=cols[i%cols.length];
+    d.style.animationDelay=(Math.random()*.25)+"s";document.body.appendChild(d);els.push(d)}
+  setTimeout(function(){els.forEach(function(d){d.remove()})},1300);
 }
 function reveal(){
   if(!cur||$("ans").style.display==="block")return;
@@ -227,10 +305,10 @@ function guess(){
   if(!cur||done)return;
   var v=$("guess").value;
   if(!v.trim()){$("msg").textContent="名前を入力してね";$("msg").className="jp gv";return}
-  if(judge(cur,v)){
-    correct++;updScore();
+  if(judge(cur,v,!!(curItem&&curItem.x))){
+    record(1);
     $("msg").textContent="正解！";$("msg").className="jp ok";
-    reveal();
+    confetti();reveal();
   }else{
     $("msg").textContent="不正解… もう一度！";$("msg").className="jp ng";
     $("guess").select();
@@ -238,6 +316,7 @@ function guess(){
 }
 function giveup(){
   if(!cur||done)return;
+  record(0);
   $("msg").textContent="答えはこちら";$("msg").className="jp gv";
   reveal();
 }
@@ -250,26 +329,33 @@ function hint(){
 function start(){
   $("sel").style.display="none";$("quiz").style.display="flex";
   var play=MODE==="play";
+  KEY=play?"s5quiz_play_v1":"s5quiz_stream_v1";
+  DATA.forEach(function(p){BYPID[p.p]=p;BYNAME[p.n]=p});
+  var s=null;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  ST=s;
+  if(!okState()){if(play)initPlay();else initStream();save()}
   $("row").style.display=play?"flex":"none";
   $("hbtn").style.display=play?"":"none";
   $("abtn").textContent=play?"答えを見る（ギブアップ）":"答え";
   $("abtn").className=play?"":"pri";
   $("mlinks").innerHTML=play?'<a href="?mode=stream">配信用へ</a>':'<a href="?mode=play">普通に遊ぶへ</a>';
-  order=shuffle(DATA.map(function(_,i){return i}));oi=-1;
-  $("nbtn").onclick=nextQ;
+  $("nbtn").onclick=nextQ;$("pbtn").onclick=prevQ;
   $("abtn").onclick=play?giveup:reveal;
   $("gbtn").onclick=guess;$("hbtn").onclick=hint;
+  $("again").onclick=function(){initPlay();save();show()};
   $("guess").addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.isComposing){e.preventDefault();guess()}});
   document.addEventListener("keydown",function(e){
     if(e.target&&e.target.tagName==="INPUT")return;
+    if(play&&ST.fin)return;
     if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();nextQ()}
+    else if(e.key==="ArrowLeft"){e.preventDefault();prevQ()}
     else if(!play&&(e.key==="Enter"||e.key==="a"||e.key==="A")){e.preventDefault();reveal()}
   });
-  if(MODE==="stream"){
-    t0();$("rbtn").style.display="";
-    $("rbtn").onclick=function(){try{localStorage.setItem(T0KEY,String(Date.now()))}catch(e){}usedS={};nextQ()};
+  if(!play){
+    $("rbtn").style.display="";
+    $("rbtn").onclick=function(){try{localStorage.setItem(T0KEY,String(Date.now()))}catch(e){}initStream();save();show()};
   }
-  nextQ();
+  if(play&&ST.fin)showResult();else show();
 }
 var PWH="f15259bcc1047714276a9fa07941c0462107716ded1eff1dc3df932cf1cb6b72";
 function sha256hex(t){return crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return("0"+x.toString(16)).slice(-2)}).join("")})}
