@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1770-desmond-bane-22points-pacers.html",
+    cat: "NBA",
+    title: "デズモンド・ベイン、ペイサーズ戦で22得点 —— マジックが135-110で大勝",
+    excerpt: "オーランド・マジック(Orlando Magic)のデズモンド・ベイン(Desmond Bane)は現地時間12月31日、敵地インディアナポリスでのインディアナ・ペイサーズ(Indiana Pacers)戦に25分出場し、フィールドゴール16本中9本・3ポイント9本中3本を沈めて22得点を挙げた。両チーム通じてこの日の試合最多得点者となり、マジックは135-110でペイサーズに大勝した。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1769-donovan-mitchell-42points-clippers.html",
+    cat: "NBA",
+    title: "ドノバン・ミッチェル、クリッパーズ戦で42得点9アシスト —— キャバリアーズが135-123で勝利",
+    excerpt: "クリーブランド・キャバリアーズ(Cleveland Cavaliers)のドノバン・ミッチェル(Donovan Mitchell)は現地時間12月31日、本拠地でのロサンゼルス・クリッパーズ(LA Clippers)戦に35分出場し、フィールドゴール26本中16本・3ポイント9本中3本・フリースロー7本中7本を沈めてアシスト9・スティール2を記録し、42得点を挙げた。両チーム通じてこの日の試合最多得点者となり、キャバリアーズは135-123でクリッパーズを下した。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
+    href: "1768-nickeil-alexander-walker-32points-bucks.html",
+    cat: "NBA",
+    title: "ニキール・アレクサンダー＝ウォーカー、バックス戦で32得点9アシスト —— ホークスが128-111で快勝",
+    excerpt: "アトランタ・ホークス(Atlanta Hawks)のニキール・アレクサンダー＝ウォーカー(Nickeil Alexander-Walker)は現地時間12月31日、本拠地でのミルウォーキー・バックス(Milwaukee Bucks)戦に35分出場し、フィールドゴール18本中10本・3ポイント7本中6本・フリースロー6本中6本を沈めてアシスト9を記録し、32得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ホークスは128-111でバックスを下した。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1767-kings-gabe-vincent-mcl-sprain.html",
     cat: "NBA",
     title: "ゲイブ・ビンセント、右膝MCL2度損傷と診断 —— 76ers戦途中で負傷、2〜4週間で再評価",
