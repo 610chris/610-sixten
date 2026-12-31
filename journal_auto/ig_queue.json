@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:50:11+09:00",
+  "updated": "2026-12-31T13:01:21+09:00",
   "items": [
     {
       "id": "134",
@@ -61275,6 +61275,99 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ジョー、ペリカンズ戦で20得点\n\n・FT9/9完璧、スティール4のオールラウンドな20得点\n・ジェンキンズAST7・デューレンREB11と層の厚さ\n・ピストンズが115-97で快勝、20勝13敗に\n\n💬 この試合のMVPは誰だと思う？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1753",
+      "slug": "1753-rj-barrett-35-points-wizards",
+      "category": "NBA",
+      "date": "2026-12-31",
+      "headline": "RJ・バレット、ウィザーズ戦でシーズン最多35得点",
+      "excerpt": "トロント・ラプターズのRJ・バレットは現地時間12月30日、本拠地でのワシントン・ウィザーズ戦に36分出場し、フィールドゴール20本中12本・3ポイント7本中2本・フリースロー13本中9本を沈めてシーズン最多の35得点を記録した。ラプターズは113-100でウィザーズを下し、ウィザーズは2連敗で12勝22敗となった。",
+      "points": [
+        "35得点(FG12/20・3P2/7・FT9/13)、アシスト6",
+        "ラプターズは113-100で勝利",
+        "主力4人欠場の中での白星"
+      ],
+      "source": "ESPN ボックススコア・リキャップ",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1753-rj-barrett-35-points-wizards.html",
+      "hero_path": "",
+      "subject": [
+        "RJ Barrett"
+      ],
+      "question": "レナード復帰後、バレットの得点力は維持できる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "RJ BARRETT",
+        "opponent": "vs. WIZARDS",
+        "points": 35,
+        "stats": [
+          "6 AST",
+          "5 REB",
+          "12/20 FG",
+          "2/7 3PT",
+          "9/13 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1753-1.jpg",
+        "https://sixten.jp/assets/ig/1753-2.jpg",
+        "https://sixten.jp/assets/ig/1753-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-31T13:01:14+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "RJ・バレット、ウィザーズ戦でシーズン最多35得点\n\n・35得点(FG12/20・3P2/7・FT9/13)、アシスト6\n・ラプターズは113-100で勝利\n・主力4人欠場の中での白星\n\n💬 レナード復帰後、バレットの得点力は維持できる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1754",
+      "slug": "1754-payton-pritchard-27-points-bulls",
+      "category": "NBA",
+      "date": "2026-12-31",
+      "headline": "ペイトン・プリチャード、ブルズ戦でベンチから27得点",
+      "excerpt": "ボストン・セルティックスのペイトン・プリチャードは現地時間12月30日、敵地シカゴでのシカゴ・ブルズ戦にベンチから35分出場し、フィールドゴール19本中10本・3ポイント12本中5本を沈めて27得点を記録した。ポール・ジョージが25得点、ジェイソン・テイタムが24得点・アシスト10を加え、セルティックスは115-100でブルズを下して25勝8敗とした。",
+      "points": [
+        "27得点(FG10/19・3P5/12)",
+        "セルティックスは115-100で快勝、25勝8敗",
+        "ジョージ25得点・テイタム24得点も援護"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1754-payton-pritchard-27-points-bulls.html",
+      "hero_path": "",
+      "subject": [
+        "Payton Pritchard"
+      ],
+      "question": "セルティックス、このまま首位をキープできる？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "PAYTON PRITCHARD",
+        "opponent": "vs. BULLS",
+        "points": 27,
+        "stats": [
+          "5 REB",
+          "3 AST",
+          "10/19 FG",
+          "5/12 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1754-1.jpg",
+        "https://sixten.jp/assets/ig/1754-2.jpg",
+        "https://sixten.jp/assets/ig/1754-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-31T13:01:20+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ペイトン・プリチャード、ブルズ戦でベンチから27得点\n\n・27得点(FG10/19・3P5/12)\n・セルティックスは115-100で快勝、25勝8敗\n・ジョージ25得点・テイタム24得点も援護\n\n💬 セルティックス、このまま首位をキープできる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
