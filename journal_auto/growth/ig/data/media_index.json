@@ -11402,6 +11402,32 @@
   "template": "news",
   "timestamp": "2026-12-26T23:01:16+0000"
  },
+ "18104106800666742": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1739",
+  "auto": true,
+  "caption_len": 333,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ギルジャス＝アレクサンダー、バックス戦で40得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dhl1D0mu8JP/",
+  "product": "REELS",
+  "route": "clip",
+  "source": "ESPN ボックススコア・リキャップ",
+  "subject": [
+   "Shai Gilgeous-Alexander"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-30T23:26:34+0000"
+ },
  "18104149136274611": {
   "article": "335",
   "auto": true,
@@ -11447,6 +11473,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-26T03:29:07+0000"
+ },
+ "18104354999438532": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1745",
+  "auto": true,
+  "caption_len": 341,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ドンチッチ、ロケッツ戦で40得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dhl1azZC4Sp/",
+  "product": "REELS",
+  "route": "clip",
+  "source": "ESPN ボックススコア・リキャップ",
+  "subject": [
+   "Luka Doncic"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-30T23:29:50+0000"
  },
  "18104413922626998": {
   "article": "341",
@@ -15277,6 +15329,32 @@
   "product": "REELS",
   "timestamp": "2026-12-11T11:48:28+0000"
  },
+ "18122036501036978": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1747",
+  "auto": true,
+  "caption_len": 429,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "連覇のニックス、16勝16敗でイースト7位に低迷",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhkL6_oRXtN/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「What's wrong with the Knicks? We answered seven questions on what could be next」",
+  "subject": [
+   "Jalen Brunson|Josh Hart"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-30T08:08:04+0000"
+ },
  "18122254420940299": {
   "arms": {
    "ig-2026-10-follow-cta": "B",
@@ -17687,6 +17765,32 @@
   "template": "news",
   "timestamp": "2026-11-03T03:39:49+0000"
  },
+ "18137388592685738": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1749",
+  "auto": true,
+  "caption_len": 352,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "NBAパワーランキング、スパーズ首位守る",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhktSNmBayn/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「NBA Power Rankings: Where all 30 teams stand entering 2027」",
+  "subject": [
+   "Victor Wembanyama|Rui Hachimura"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-30T12:59:23+0000"
+ },
  "18137440123672277": {
   "article": "1220",
   "auto": true,
@@ -19537,6 +19641,32 @@
   "template": "score",
   "timestamp": "2026-10-29T02:08:25+0000"
  },
+ "18164403577515268": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1742",
+  "auto": true,
+  "caption_len": 381,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "オールスター投票、西ウェンバンヤマ・東アデトクンボが首位",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhjwloVBlwu/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ESPN「World leaders: Wembanyama, Antetokounmpo top early vote for NBA All-Star Game」",
+  "subject": [
+   "Victor Wembanyama|Giannis Antetokounmpo"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-30T04:09:02+0000"
+ },
  "18165101155492888": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -20295,6 +20425,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-17T03:10:36+0000"
+ },
+ "18187104238440955": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1741",
+  "auto": true,
+  "caption_len": 413,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "クーパー・フラッグ、ヒート戦で39得点11リバウンド10アシスト",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dhl1PnLC97O/",
+  "product": "REELS",
+  "route": "clip",
+  "source": "ESPN ボックススコア・リキャップ(Dallas Mavericks vs. Miami Heat・2026年12月29日)",
+  "subject": [
+   "Cooper Flagg"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-30T23:28:08+0000"
  },
  "18189755533421199": {
   "article": "1157",
