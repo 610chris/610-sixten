@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:01:21+09:00",
+  "updated": "2026-12-31T13:55:48+09:00",
   "items": [
     {
       "id": "134",
@@ -61368,6 +61368,100 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ペイトン・プリチャード、ブルズ戦でベンチから27得点\n\n・27得点(FG10/19・3P5/12)\n・セルティックスは115-100で快勝、25勝8敗\n・ジョージ25得点・テイタム24得点も援護\n\n💬 セルティックス、このまま首位をキープできる？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1755",
+      "slug": "1755-jaylen-brown-36-points-suns",
+      "category": "NBA",
+      "date": "2026-12-31",
+      "headline": "ジェイレン・ブラウン、サンズ戦で36得点",
+      "excerpt": "フィラデルフィア・76ers(Philadelphia 76ers)のジェイレン・ブラウン(Jaylen Brown)は現地時間12月30日、敵地フェニックスでのフェニックス・サンズ(Phoenix Suns)戦に37分出場し、フィールドゴール21本中14本・3ポイント7本中3本・フリースロー8本中5本を沈めて36得点を記録した。両チーム通じてこの日の試合最多得点者の一人となったが、76ersは117-123でサンズに敗れた。",
+      "points": [
+        "フィールドゴール21本中14本・3ポイント3本で36得点",
+        "タイリース・マクシーも34得点を加えた",
+        "76ersは117-123でサンズに敗れ22勝12敗"
+      ],
+      "source": "ESPN ボックススコア・リキャップ",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1755-jaylen-brown-36-points-suns.html",
+      "hero_path": "",
+      "subject": [
+        "Jaylen Brown"
+      ],
+      "question": "ブラウンとブッカー、この日の36点対決はどっちが上？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "JAYLEN BROWN",
+        "opponent": "vs. SUNS",
+        "points": 36,
+        "stats": [
+          "6 REB",
+          "3 AST",
+          "3 STL",
+          "14/21 FG",
+          "3/7 3PT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1755-1.jpg",
+        "https://sixten.jp/assets/ig/1755-2.jpg",
+        "https://sixten.jp/assets/ig/1755-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-31T13:55:41+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ジェイレン・ブラウン、サンズ戦で36得点\n\n・フィールドゴール21本中14本・3ポイント3本で36得点\n・タイリース・マクシーも34得点を加えた\n・76ersは117-123でサンズに敗れ22勝12敗\n\n💬 ブラウンとブッカー、この日の36点対決はどっちが上？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1756",
+      "slug": "1756-devin-booker-36-points-76ers",
+      "category": "NBA",
+      "date": "2026-12-31",
+      "headline": "デビン・ブッカー、76ers戦で36得点",
+      "excerpt": "フェニックス・サンズ(Phoenix Suns)のデビン・ブッカー(Devin Booker)は現地時間12月30日、本拠地でのフィラデルフィア・76ers(Philadelphia 76ers)戦に38分出場し、フィールドゴール20本中11本・3ポイント9本中5本・フリースロー11本中9本を沈めて36得点を記録した。両チーム通じてこの日の試合最多得点者の一人となり、サンズは123-117で76ersを下した。",
+      "points": [
+        "フィールドゴール20本中11本・3ポイント5本で36得点",
+        "ベンチのコリン・ギレスピーが19得点で続いた",
+        "サンズが123-117で76ersを下し17勝16敗"
+      ],
+      "source": "ESPN ボックススコア・リキャップ",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1756-devin-booker-36-points-76ers.html",
+      "hero_path": "",
+      "subject": [
+        "Devin Booker"
+      ],
+      "question": "サンズのブッカー36得点、今季ベストの一戦？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DEVIN BOOKER",
+        "opponent": "vs. 76ERS",
+        "points": 36,
+        "stats": [
+          "6 AST",
+          "1 REB",
+          "11/20 FG",
+          "5/9 3PT",
+          "9/11 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1756-1.jpg",
+        "https://sixten.jp/assets/ig/1756-2.jpg",
+        "https://sixten.jp/assets/ig/1756-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2026-12-31T13:55:42+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デビン・ブッカー、76ers戦で36得点\n\n・フィールドゴール20本中11本・3ポイント5本で36得点\n・ベンチのコリン・ギレスピーが19得点で続いた\n・サンズが123-117で76ersを下し17勝16敗\n\n💬 サンズのブッカー36得点、今季ベストの一戦？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア・リキャップ\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
