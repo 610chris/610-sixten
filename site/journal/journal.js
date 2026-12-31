@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1765-victor-wembanyama-31points-hornets.html",
+    cat: "NBA",
+    title: "ヴィクター・ウェンバンヤマ、ホーネッツ戦で31得点 —— スパーズは115-93で快勝",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のヴィクター・ウェンバンヤマ(Victor Wembanyama)は現地時間12月31日、敵地シャーロットでのシャーロット・ホーネッツ(Charlotte Hornets)戦に28分出場し、フィールドゴール22本中12本・3ポイント7本中3本・フリースロー5本中4本を沈めてリバウンド13・ブロック4を記録し、31得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは115-93でホーネッツを下した。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1764-lakers-sale-definitive-agreement.html",
     cat: "NBA",
     title: "カシュナー氏とアイガー氏、レイカーズ買収の確定契約に調印 —— 125億ドルは据え置き、ジーニー・バス氏は出資者として復帰",
