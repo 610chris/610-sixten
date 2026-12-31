@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sixten.jp/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://sixten.jp/journal/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sixten.jp/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sixten.jp/journal/</loc><lastmod>2026-12-31</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://sixten.jp/journal/japan/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://sixten.jp/journal/kicks/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://sixten.jp/journal/projects/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sixten.jp/journal/1752-isaiah-joe-20points-pelicans.html</loc><lastmod>2026-12-31T11:50:00+09:00</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sixten.jp/journal/1751-bennedict-mathurin-20points-pistons.html</loc><lastmod>2026-12-31T11:45:00+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1750-nike-air-force-1-squair-toe.html</loc><lastmod>2026-12-30T21:30:00+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1749-nba-power-rankings-spurs-top-nuggets-hachimura.html</loc><lastmod>2026-12-30T21:55:12+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://sixten.jp/journal/1748-lebron-draymond-sixers-comment.html</loc><lastmod>2026-12-30T17:14:58+09:00</lastmod><priority>0.8</priority></url>
