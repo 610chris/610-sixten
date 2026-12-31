@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1766-warriors-podziemski-oblique-strain.html",
+    cat: "NBA",
+    title: "ブランディン・ポジェムスキー、脇腹の肉離れで最低2週間離脱 —— ロケッツ戦でトンプソンのスクリーンと激突",
+    excerpt: "ゴールデンステート・ウォリアーズ(Golden State Warriors)のブランディン・ポジェムスキー(Brandin Podziemski)は、脇腹の肉離れのため最低2週間の離脱となる。30日のロケッツ戦第4Qでアメン・トンプソン(Amen Thompson)のスクリーンを避けようとして激しく衝突し負傷した。ESPNのアンソニー・スレーター(Anthony Slater)記者が、リーグ関係者の話として伝えた。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1765-victor-wembanyama-31points-hornets.html",
     cat: "NBA",
     title: "ヴィクター・ウェンバンヤマ、ホーネッツ戦で31得点 —— スパーズは115-93で快勝",
