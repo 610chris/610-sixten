@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1767-kings-gabe-vincent-mcl-sprain.html",
+    cat: "NBA",
+    title: "ゲイブ・ビンセント、右膝MCL2度損傷と診断 —— 76ers戦途中で負傷、2〜4週間で再評価",
+    excerpt: "サクラメント・キングス(Sacramento Kings)は現地時間12月31日、ゲイブ・ビンセント(Gabe Vincent)がMRI検査の結果、右膝内側側副靭帯(MCL)の2度損傷と判明したと公式発表した。30日のフィラデルフィア・76ers(Philadelphia 76ers)戦第2Q残り7分14秒の場面で途中交代しており、当面は欠場、2〜4週間後に再評価される見通し。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1766-warriors-podziemski-oblique-strain.html",
     cat: "NBA",
     title: "ブランディン・ポジェムスキー、脇腹の肉離れで最低2週間離脱 —— ロケッツ戦でトンプソンのスクリーンと激突",
