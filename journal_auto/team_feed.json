@@ -1,8 +1,228 @@
 {
- "updated_utc": "2026-12-31 15:41 UTC",
+ "updated_utc": "2026-12-31 22:08 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "CHA 公式（nba.com）",
+   "team": "CHA",
+   "team_ja": "ホーネッツ",
+   "team_id": 1610612766,
+   "kind": "feature",
+   "key": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
+   "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
+   "canonical_url": "https://hornets.com/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
+   "title": "Hornets Drop New Year’s Eve Showdown With Spurs To Close Out 2026",
+   "author": "Sam Perley",
+   "published_utc": "2026-12-31T21:43:26Z",
+   "tags": [
+    "Featured",
+    "Press Release"
+   ],
+   "summary": "Wrapping up the calendar year against an equally hot San Antonio Spurs squad on Thursday afternoon, the Charlotte Hornets hung tough with the NBA’s top team before things got away from them late in the third quarter of a 115-93 home loss.",
+   "facts": [
+    "Wrapping up the calendar year against an equally hot San Antonio Spurs squad on Thursday afternoon, the Charlotte Hornets hung tough with the NBA’s top team before things got away from them late in the third quarter of a…",
+    "Top Performers: Grayson Allen posted a team-high 18 points on 7-of-14 shooting, three 3-pointers and two assists in the loss, which snapped the Hornets’ season-high five-game winning streak.",
+    "Naz Reid had 15 points on 5-of-15 shooting, eight rebounds and four assists, while rookie Christian Anderson Jr. chipped in 14 points on 5-of-10 shooting, two 3-pointers, three rebounds and four assists in 26 minutes off…",
+    "Reigning NBA Defensive Player of the Year and MVP Finalist Victor Wembanyama populated the box score with a game-high 31 points – 11 in the first quarter – on 12-of-22 shooting, three 3-pointers, 13 rebounds and four blo…",
+    "Stephon Castle notched 28 points on 7-of-16 shooting (10-of-12 from the free-throw line), a career-high-tying 14 assists, three steals and only one turnover, as the Spurs snapped a five-game skid at Spectrum Center.",
+    "Turning Point: Holding a two-point lead with just over four minutes to go in the third quarter, Charlotte’s scoring dried up, allowing San Antonio to close the frame on a 14-2 run for an 82-72 advantage.",
+    "The Hornets, who managed just 14 third-quarter points – their third fewest in any quarter this season – gave up another 7-1 burst to open the fourth, sealing their fate and the Spurs’ seventh straight victory and ninth s…",
+    "Buzzworthy Takeaways Charlotte’s offense was humming along to the tune of 58 points on 51% shooting in the first half but soon hit a wall against the Spurs’ No. 1 defense."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-host-boston-celtics-to-begin-2027",
+   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-host-boston-celtics-to-begin-2027",
+   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-host-boston-celtics-to-begin-2027",
+   "title": "Preview: Utah Jazz Host Boston Celtics to Begin 2027",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-12-31T21:21:31Z",
+   "tags": [
+    "Lauri Markkanen",
+    "Svi Mykhailiuk",
+    "Utah Jazz",
+    "Will Hardy"
+   ],
+   "summary": "The calendar is shifting for the 2026-27 NBA season.",
+   "facts": [
+    "The calendar is shifting for the 2026-27 NBA season.",
+    "The Utah Jazz will be hoping that more nights of consistent, 48 minutes of basketball will be in store in 2027.",
+    "Utah closed out 2026 with a 115-111 loss to the New York Knicks, a game in which the Jazz came back from a 20-point deficit only to struggle with their execution down the stretch.",
+    "Utah knocked down 17 3-pointers and had five players in double-figures (led by the duo of Lauri Markkanen and Svi Mykhailiuk), yet seven turnovers in the fourth quarter sunk the home team’s offense and New York capitaliz…",
+    "The Boston Celtics (25-8) have won 13 games in a row (14 if you include the NBA Cup Championship) and have cemented themselves as the team to beat in the Eastern Conference.",
+    "Boston is one of two teams to rank in the top 5 in both offensive and defensive rating, with a unique style of play that emphasizes the 3-point line and the possession battle.",
+    "In the first meeting between the two teams back in Boston on Dec. 18, the Celtics bombed away from three (28-of-57) and dominated the possession game.",
+    "Better showing in the possession battle In that first meeting two weeks ago, Boston ended the night with 104 shot attempts to just 75 for the Jazz."
+   ],
+   "quotes": [
+    "I thought there were some possessions early in the game where we were off the body at the point-of-attack and they were able to make off-the-dribble threes,",
+    "Of their 28, I want to say that 20 of them were above-the-break, and that’s high-level shooting. When you get in rotation in this league, it’s about making choices. You have to make the best choice po…"
+   ]
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/rewind-pacers-magic-261231",
+   "url": "https://www.nba.com/pacers/news/rewind-pacers-magic-261231",
+   "canonical_url": "https://pacers.com/news/rewind-pacers-magic-261231",
+   "title": "Halftime Rewind: Pacers 46, Magic 61",
+   "author": "Madie Chandler-Donahue",
+   "published_utc": "2026-12-31T21:08:28Z",
+   "tags": [
+    "2026-27 Game Rewind"
+   ],
+   "summary": "Thursday, Dec. 31 at 3:00 PM ET at Gainbridge Fieldhouse",
+   "facts": [
+    "Thursday, Dec. 31 at 3:00 PM ET at Gainbridge Fieldhouse Halftime Rewind Indiana wrapped up its 2026 calendar year on Thursday as it hosted the shorthanded Orlando Magic.",
+    "Bane notched 11 first half points as the Magic took a 15-point lead into halftime, 61-46.",
+    "The Magic opened the afternoon with a 7-0 run to force a Pacers timeout less than two minutes into play.",
+    "Orlando started the game 3-for-5 while Indiana missed all of its first four shots.",
+    "Aaron Nesmith scored on three drives to bring Indiana back within six, 12-6.",
+    "Orlando’s offense made a push again, however, and finished the first quarter with a 13-point advantage, 32-19.",
+    "The Magic shot well in the first quarter – they made 59 percent of their looks, and nearly 46 percent of their 3-point attempts.",
+    "The Pacers shot just 33 percent from the field, and made one of their 11 attempts from deep."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "injury",
+   "key": "https://www.nba.com/pelicans/news/pelicans-vs-lakers-injury-report-game-preview-12-31-2026",
+   "url": "https://www.nba.com/pelicans/news/pelicans-vs-lakers-injury-report-game-preview-12-31-2026",
+   "canonical_url": "https://pelicans.com/news/pelicans-vs-lakers-injury-report-game-preview-12-31-2026",
+   "title": "Pelicans vs. Lakers: Injury Report, Game Preview 12/31/2026",
+   "author": "Pelicans.com",
+   "published_utc": "2026-12-31T18:57:47Z",
+   "tags": [],
+   "summary": "The New Orleans Pelicans host the Los Angeles Lakers at Smoothie King Center on Thursday at 7:00 p.m. CT. The game will be broadcast on WVUE-Fox 8 and the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+   "facts": [
+    "The New Orleans Pelicans host the Los Angeles Lakers at Smoothie King Center on Thursday at 7:00 p.m.",
+    "The game will be broadcast on WVUE-Fox 8 and the Gulf Coast Sports and Entertainment Network.",
+    "Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.",
+    "Get the latest Pelicans-Lakers injury report, team news, tune in details, and gameday information: PELICANS VS LAKERS INJURY UPDATE PELICANS INJURY REPORT Saddiq Bey QUESTIONABLE (illness) Herb Jones QUESTIONABLE (right …",
+    "QUESTIONABLE (illness) Zion Williamson OUT (lower back pain) Malik Dia OUT (G League two-way) AJ Johnson OUT (G League on assignment) Jaron Pierre Jr.",
+    "PROBABLE (G League two-way) Julian Reese OUT (G League two-way) LAKERS INJURY REPORT Cameron Carr AVAILABLE (right hip contusion) Quentin Grimes AVAILABLE (right finger splint) Adou Thiero AVAILABLE (face mask) Walker Ke…",
+    "Lakers | Game Time, TV Channel, Radio & Location 📅 Game Time: Thursday, Dec. 31 at 7:00 pm CT🏟️ Location: Smoothie King Center in New Orleans, LA🖥️ Pelicans Live Streams: Pelicans+, NBA League Pass📺 Pelicans TV: GCSEN / …"
+   ],
+   "quotes": []
+  },
+  {
+   "source": "LAC 公式（nba.com）",
+   "team": "LAC",
+   "team_ja": "クリッパーズ",
+   "team_id": 1610612746,
+   "kind": "feature",
+   "key": "https://www.nba.com/clippers/news/clippers-vs-cavaliers-preview-2026-12-31",
+   "url": "https://www.nba.com/clippers/news/clippers-vs-cavaliers-preview-2026-12-31",
+   "canonical_url": "https://clippers.com/news/clippers-vs-cavaliers-preview-2026-12-31",
+   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Cavaliers",
+   "author": "LAClippers",
+   "published_utc": "2026-12-31T18:30:00Z",
+   "tags": [
+    "2026-27 Season",
+    "Aaron Gordon",
+    "Broadcast Information",
+    "Cleveland Cavaliers",
+    "Clippers Basketball",
+    "Clippers Matchup",
+    "Donovan Mitchell",
+    "Five Things to Know"
+   ],
+   "summary": "The LA Clippers visit the Cleveland Cavaliers on Thursday, December 31, with one of the NBA’s most productive bench units and a top-five 3-point attack. Los Angeles will also look to build on the continued development of Keaton Wagler, Aaron Gordon and Jalen Pickett.",
+   "facts": [
+    "The LA Clippers visit the Cleveland Cavaliers on Thursday, December 31, with one of the NBA’s most productive bench units and a top-five 3-point attack.",
+    "FIVE THINGS TO KNOW 1.",
+    "Last Matchup The Cavaliers defeated the Clippers, 124-91, on February 4, 2026.",
+    "Donovan Mitchell led Cleveland with 29 points. 2.",
+    "He is the second teenager in team history to have consecutive games with four or more made threes, joining Eric Gordon (Nov. 24-26, 2008). 3.",
+    "Gordon Has Been Efficient at the Free-Throw Line Aaron Gordon is shooting 90.9 percent (20/22) from the free-throw line as a Clipper.",
+    "He is the sixth player in Braves/Clippers history to have a FT% of at least 90.0% through five games with the team (min. 20 FTA) and the first since Paul George (92.1%) in 2019. 4.",
+    "Pickett is Making an Impact as a Facilitator Jalen Pickett has 26 assists in his last five games after having eight in his seven career games with the Clippers prior to that."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "UTA 公式（nba.com）",
+   "team": "UTA",
+   "team_ja": "ジャズ",
+   "team_id": 1610612762,
+   "kind": "feature",
+   "key": "https://www.nba.com/jazz/news/hes-connective-tissue-svi-mykhailiuks-winding-nba-journey-led-him-to-the-utah-jazz",
+   "url": "https://www.nba.com/jazz/news/hes-connective-tissue-svi-mykhailiuks-winding-nba-journey-led-him-to-the-utah-jazz",
+   "canonical_url": "https://utahjazz.com/news/hes-connective-tissue-svi-mykhailiuks-winding-nba-journey-led-him-to-the-utah-jazz",
+   "title": "“He’s Connective Tissue” | Svi Mykhailiuk’s Winding NBA Journey Led him to the Utah Jazz",
+   "author": "Eric Spyropoulos",
+   "published_utc": "2026-12-31T17:38:38Z",
+   "tags": [
+    "Svi Mykhailiuk",
+    "Utah Jazz",
+    "Will Hardy"
+   ],
+   "summary": "Svi Mykhailiuk is what many would describe as an NBA journeyman.",
+   "facts": [
+    "Since being drafted with the 47th pick in the 2018 NBA Draft, Mykhailiuk has played for eight teams in the association.",
+    "Prior to signing with the Utah Jazz in the 2024 offseason, the Ukrainian wing hadn’t played for the same team for more than two consecutive full seasons.",
+    "Mykhailiuk was traded during his rookie season, then again during his third year in the league, and finally a third time back in 2023.",
+    "In between those trades, Mykhailiuk signed with several squads in hopes of sticking in the league.",
+    "From rebuilding squads to eventually landing on the Boston Celtics 2023-24 NBA Championship team, Mykhailiuk has seen it all in the league.",
+    "Mykhailiuk signed a four-year contract with the Jazz following that 2024 championship with the Celtics and has been a consistent presence in the team’s rotation.",
+    "While 3-point shooting is the hallmark of Mykhailiuk’s game (he’s a career 36.9 percent shooter from beyond the arc), at 6-foot-7 with ball-handling chops and enough length and lateral quickness to defend, the Jazz know …",
+    "In a dramatic game against the Dallas Mavericks in November that saw Utah nearly pull off an 18-point fourth quarter comeback, Mykhailiuk lit up the scoreboard with a career-high 39 points."
+   ],
+   "quotes": [
+    "I’ve bounced around a lot from team to team,",
+    "That gave me a lot of knowledge and I learned a lot from different coaches, players, and systems. On the other hand it gave me the urgency that you’ve got to be desperate to stick around somewhere.",
+    "You get to know everybody,",
+    "It’s the same system so you know what coaches want from you and you know how to impact the game. When you’re in the same organization for multiple years, it gets easier and you know what to expect."
+   ]
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-indiana-pacers-game-preview-injury-report-20261231",
+   "url": "https://www.nba.com/magic/news/orlando-magic-indiana-pacers-game-preview-injury-report-20261231",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-indiana-pacers-game-preview-injury-report-20261231",
+   "title": "Orlando Magic at Indiana Pacers: Game Preview",
+   "author": "Dan Savage",
+   "published_utc": "2026-12-31T16:18:20Z",
+   "tags": [
+    "Game Day",
+    "Game Preview",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "ORLANDO – The Orlando Magic are hoping to close out 2026 the same way they’re aiming to open 2027: with a win on the road.",
+   "facts": [
+    "ORLANDO – The Orlando Magic are hoping to close out 2026 the same way they’re aiming to open 2027: with a win on the road.",
+    "The Magic (17-15) will attempt to ring in the new year with a victory over the Indiana Pacers (15-18) on Thursday at 3 p.m.",
+    "While the Magic would love to celebrate the start of 2027 in the City Beautiful, they’ve proven that they’re more than capable road warriors.",
+    "Orlando currently leads the Eastern Conference with 12 victories away from home.",
+    "Indiana does its share of damage on the interior, posting 50.8 points in the paint per game, the fifth-highest average in the NBA.",
+    "Orlando, meanwhile, has excelled at protecting the paint, allowing just 41.9 points in that area per tilt, the fourth-best mark in the league.",
+    "Since joining Indiana, he’s put up 26.4 points per game against the Magic.",
+    "On the season, the four-time All-Star is averaging a team-high 22.0 points per contest to go along with 5.3 rebounds and 3.5 assists."
+   ],
+   "quotes": [
+    "There are certainly things that we can clean up,",
+    "But overall, I think the effort and the physicality (has been) good there."
+   ]
+  },
   {
    "source": "DET 公式（nba.com）",
    "team": "DET",
@@ -275,6 +495,28 @@
    "quotes": []
   },
   {
+   "source": "SAC 公式（nba.com）",
+   "team": "SAC",
+   "team_ja": "キングス",
+   "team_id": 1610612758,
+   "kind": "injury",
+   "key": "https://www.nba.com/kings/news/gabe-vincent-medical-update",
+   "url": "https://www.nba.com/kings/news/gabe-vincent-medical-update",
+   "canonical_url": "https://kings.com/news/gabe-vincent-medical-update",
+   "title": "Gabe Vincent Medical Update",
+   "author": "Official Release",
+   "published_utc": "2026-12-31T00:40:00Z",
+   "tags": [
+    "Medical Update"
+   ],
+   "summary": "Sacramento Kings guard Gabe Vincent left the game against the Philadelphia 76ers with 7:14 remaining in the second quarter. An MRI revealed a grade 2 sprain of the medial collateral ligament (MCL) in his right knee. Vincent will be listed as out and will be reevaluated in two to four weeks.",
+   "facts": [
+    "Sacramento Kings guard Gabe Vincent left the game against the Philadelphia 76ers with 7:14 remaining in the second quarter.",
+    "An MRI revealed a grade 2 sprain of the medial collateral ligament (MCL) in his right knee."
+   ],
+   "quotes": []
+  },
+  {
    "source": "DAL 公式（nba.com）",
    "team": "DAL",
    "team_ja": "マーベリックス",
@@ -364,7 +606,7 @@
    "facts": [
     "Trailing Chicago by a 46-33 margin with a few minutes left in the second quarter, the Hawks eventually pulled even by the middle of the third quarter and eventually hung on for a 112-111 victory.",
     "With yesterday's win, the Hawks moved to 19-13 on the season, good enough for 4th place in the Eastern Conference.",
-    "Over half of those wins, 10 to be exact, have been comebacks from deficits of 13 or more points.",
+    "More than half of those wins, 10 to be exact, have been comebacks from deficits of 13 or more points.",
     "If your next question is, 'Well is that remarkable or not?', the answer is, 'Yes, very much so.' The NBA has play-by-play data going back to the 1997-98 season.",
     "In the over 800 seasons by teams since then, the most comeback wins in a single season from deficits in the teens or more is 13, a feat achieved by three teams, most recently the 2022-23 LA Clippers.",
     "Most Comeback Wins by 13 or More Points 13: 2023 Clippers 13: 2017 Pelicans 13: 2022 Sixers 12: 2021 Clippers To repeat: the Hawks have come back from deficits in the teens ten times.",
@@ -494,25 +736,30 @@
    "key": "https://www.nba.com/hawks/news/blazesports-america-to-welcome-more-than-500-athletes-to-the-11th-annual-big-peach-slam-jam-tournament-this-weekend",
    "url": "https://www.nba.com/hawks/news/blazesports-america-to-welcome-more-than-500-athletes-to-the-11th-annual-big-peach-slam-jam-tournament-this-weekend",
    "canonical_url": "https://hawks.com/news/blazesports-america-to-welcome-more-than-500-athletes-to-the-11th-annual-big-peach-slam-jam-tournament-this-weekend",
-   "title": "BlazeSports America to Welcome More Than 500 Athletes to the 11th Annual Big Peach Slam Jam Tournament This Weekend",
+   "title": "BlazeSports America to Welcome More Than 500 Athletes to the 11th-Annual Big Peach Slam Jam Tournament This Weekend",
    "author": "Atlanta Hawks",
    "published_utc": "2026-12-30T15:28:08Z",
-   "tags": [],
+   "tags": [
+    "Atlanta Hawks",
+    "BlazeSports",
+    "community",
+    "community-primary"
+   ],
    "summary": "Hawks Partner with Nonprofit for One of the Nation’s Largest Wheelchair Basketball Tournaments at LakePoint Sports",
    "facts": [
     "Hawks Partner with Nonprofit for One of the Nation’s Largest Wheelchair Basketball Tournaments at LakePoint Sports BlazeSports America, the nonprofit legacy organization of the 1996 Paralympic Games and a national leader…",
     "Sponsored by the Atlanta Hawks, the tournament will bring 38 teams from across the country to LakePoint Sports (Emerson, Ga.) for the largest wheelchair basketball tournament of its kind, outside of nationals.",
-    "The competitive field features five BlazeSports teams contending across the prep, varsity and women’s divisions, alongside the 33 visiting programs representing organizations nationwide.",
-    "Hawks Wheelchair Basketball Program provides athletes, ages six to 18, with structured training, skill development and competitive opportunities, helping reduce financial barriers to participation.",
+    "The competitive field features five BlazeSports teams contending across the prep, varsity, and women’s divisions, alongside the 33 visiting programs representing organizations nationwide.",
+    "Hawks Wheelchair Basketball Program provides athletes, ages six to 18, with structured training, skill development, and competitive opportunities, helping reduce financial barriers to participation.",
     "The partnership also supports greater inclusion in the sport, with the organizations establishing the BlazeSports Lady Ballers in 2022 as Georgia’s only women’s wheelchair basketball team, creating more opportunities for…",
     "Individuals with disabilities who participate in sports are more than twice as likely to be employed as the general population, with each additional year of participation associated with a 4% increase in the likelihood o…",
     "Through its adaptive sports and recreation programs, BlazeSports America serves more than 1,500 athletes annually, helping individuals build confidence and gain greater independence.",
-    "The three-day tournament will tip off on Friday, Jan. 1 at 4:30 p.m. and will conclude on Sunday, Jan. 3 with championship games for the varsity, women’s and prep divisions at 12:30 p.m."
+    "The three-day tournament will tip off on Friday, Jan. 1 at 4:30 p.m. and will conclude on Sunday, Jan. 3 with championship games for the varsity, women’s, and prep divisions at 12:30 p.m."
    ],
    "quotes": [
     "As we enter the second decade of the Big Peach Slam Jam, we are incredibly proud of how this tournament has grown and the opportunities it continues to create for athletes with physical disabilities,",
-    "This weekend is about so much more than basketball. It is about showcasing the incredible talent of our athletes, building community and demonstrating the transformative power of adaptive sports. Thro…",
-    "The long-term growth of wheelchair basketball relies on providing athletes with consistent access to elite competition, quality coaching and tangible pathways to compete at the highest level,",
+    "This weekend is about so much more than basketball. It is about showcasing the incredible talent of our athletes, building community, and demonstrating the transformative power of adaptive sports. Thr…",
+    "The long-term growth of wheelchair basketball relies on providing athletes with consistent access to elite competition, quality coaching, and tangible pathways to compete at the highest level,",
     "Year after year, the Big Peach Slam Jam brings those elements together on a national stage. Our support for BlazeSports America is an investment in the athletes and the broader wheelchair basketball c…"
    ]
   },
@@ -1279,6 +1526,35 @@
    "quotes": []
   },
   {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "feature",
+   "key": "https://www.nba.com/nuggets/news/nuggets-lose-to-timberwolves-on-monday",
+   "url": "https://www.nba.com/nuggets/news/nuggets-lose-to-timberwolves-on-monday",
+   "canonical_url": "https://nuggets.com/news/nuggets-lose-to-timberwolves-on-monday",
+   "title": "Nuggets lose to Timberwolves on Monday",
+   "author": "Matt Brooks",
+   "published_utc": "2026-12-29T05:21:00Z",
+   "tags": [
+    "2026-27 Denver Nuggets",
+    "Denver Nuggets"
+   ],
+   "summary": "The Denver Nuggets lost to the Minnesota Timberwolves, 113-101. Denver had won its four previous games heading into Monday and is now 18-13 this season. They're 6-7 at home.",
+   "facts": [
+    "The Denver Nuggets lost to the Minnesota Timberwolves, 113-101.",
+    "Denver had won its four previous games heading into Monday and is now 18-13 this season.",
+    "They're 6-7 at home.",
+    "Rebounding played a big role, as the Nuggets lost, 56-37, in this category.",
+    "Rudy Gobert fueled Minnesota's impressive night on the glass with 20 rebounds to go with his 17 points.",
+    "Gobert and the Timberwolves also played strong defense against the Nuggets, limiting them to just 38.9 percent shooting from the field.",
+    "Nikola Jokić paced Denver with 32 points on 4-of-8 shooting from the three-point line.",
+    "This was his sixth 30-point game of the year."
+   ],
+   "quotes": []
+  },
+  {
    "source": "BOS 公式（nba.com）",
    "team": "BOS",
    "team_ja": "セルティックス",
@@ -1497,233 +1773,6 @@
    "summary": "UtahJazz.com’s JP Chunga and Eric Spyropoulos discussed the Jazz’s win against the Knicks, Ace Bailey’s performance at Madison Square Garden, loss against Indiana, Cam Thomas’s role, and takeaways from the Christmas Day games.",
    "facts": [],
    "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "roster",
-   "key": "https://www.nba.com/nuggets/news/nuggets-waive-demar-derozan",
-   "url": "https://www.nba.com/nuggets/news/nuggets-waive-demar-derozan",
-   "canonical_url": "https://nuggets.com/news/nuggets-waive-demar-derozan",
-   "title": "NUGGETS WAIVE DEMAR DEROZAN",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-28T21:55:07Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "Denver, December 28, 2026 – The Denver Nuggets have waived guard DeMar DeRozan, Executive Vice President of Basketball Operations Ben Tenzer and Executive Vice President of Player Personnel Jonathan Wallace announced today.",
-   "facts": [
-    "Denver, December 28, 2026 – The Denver Nuggets have waived guard DeMar DeRozan, Executive Vice President of Basketball Operations Ben Tenzer and Executive Vice President of Player Personnel Jonathan Wallace announced tod…",
-    "DeRozan, 6-6, 220, appeared in 26 games for the Nuggets this season, averaging 9.8 points, 2.3 rebounds and 2.2 assists in 20.7 minutes per game.",
-    "The 18-year NBA veteran and six-time NBA All-Star has appeared in 1,290 career games (1,252 starts) with Toronto, San Antonio, Chicago, Sacramento and Denver, averaging 20.9 points, 4.3 rebounds, 4.1 assists and 1.0 stea…",
-    "He played in 77 games (all starts) for Sacramento last season, averaging 18.4 points, 2.9 rebounds and 4.1 assists in 31.2 minutes.",
-    "The 37-year-old has also appeared in 63 career playoff games (all starts), averaging 21.8 points, 4.7 rebounds, 3.7 assists and 1.1 steals in 37.6 minutes per game."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHA 公式（nba.com）",
-   "team": "CHA",
-   "team_ja": "ホーネッツ",
-   "team_id": 1610612766,
-   "kind": "feature",
-   "key": "https://www.nba.com/hornets/news/brandon-miller-named-eastern-conference-player-of-the-week-2",
-   "url": "https://www.nba.com/hornets/news/brandon-miller-named-eastern-conference-player-of-the-week-2",
-   "canonical_url": "https://hornets.com/news/brandon-miller-named-eastern-conference-player-of-the-week-2",
-   "title": "Brandon Miller Named Eastern Conference Player Of The Week",
-   "author": "Hornets PR",
-   "published_utc": "2026-12-28T20:45:36Z",
-   "tags": [
-    "Featured",
-    "Press Release"
-   ],
-   "summary": "December 28, 2026 – The NBA today announced that Charlotte Hornets guard Brandon Miller has been named Eastern Conference Player of the Week for games played from Dec. 21-27.",
-   "facts": [
-    "December 28, 2026 – The NBA today announced that Charlotte Hornets guard Brandon Miller has been named Eastern Conference Player of the Week for games played from Dec. 21-27.",
-    "Miller earns the second Eastern Conference Player of the Week award of his career after first claiming it last season on Feb. 1, 2026.",
-    "The fourth-year guard averaged 25.3 points, 4.5 rebounds, and 4.3 assists per game while shooting 52.9% from the field, 42.9% from 3-point range, and 94.4% from the free throw line as Charlotte compiled a 4-0 record last…",
-    "The Alabama product ranked second in the East in field goals made (36), third in points (101), and fourth in 3-pointers made (12) in this four-game span.",
-    "He tied his second-highest scoring effort of the season with 35 points at Orlando on Dec. 23, dished a season-high seven assists at Atlanta on Dec. 26, and posted his second 30-point outing in as many matchups against Mi…",
-    "Now with three 30-point games on 50/40/90 shooting splits this season, Miller is tied for the third-most such performances in the NBA this season.",
-    "Two of his six 30-point games this season came last week, and the Hornets ranked #1 in offense (129.0 ORTG) and #7 in net rating (+9.1) in that span with Miller leading the team in scoring."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/cooper-flagg-named-player-of-the-week",
-   "url": "https://www.nba.com/mavs/news/cooper-flagg-named-player-of-the-week",
-   "canonical_url": "https://mavs.com/mavs/news/cooper-flagg-named-player-of-the-week",
-   "title": "Cooper Flagg Named Player of the Week",
-   "author": "Dallas Mavericks",
-   "published_utc": "2026-12-28T20:30:13Z",
-   "tags": [
-    "Cooper Flagg",
-    "dallas mavericks",
-    "Player of the Week"
-   ],
-   "summary": "DALLAS (Dec. 28, 2026) – The NBA announced today that Mavericks guard/forward Cooper Flagg has been named the Western Conference Player of the Week for games played from Monday, Dec. 21 through Sunday, Dec. 27. It marks the first time in his career that Flagg has garnered the award, and he becomes the 16th different Maverick to receive the honor.",
-   "facts": [
-    "DALLAS (Dec. 28, 2026) – The NBA announced today that Mavericks guard/forward Cooper Flagg has been named the Western Conference Player of the Week for games played from Monday, Dec. 21 through Sunday, Dec. 27.",
-    "It marks the first time in his career that Flagg has garnered the award, and he becomes the 16th different Maverick to receive the honor.",
-    "Flagg (6-9, 228) led Dallas to a 3-0 week while averaging 36.3 points (.534 FG%, .875 FT%), 7.3 rebounds, 12.3 assists, 1.0 steal and 1.3 blocks in 38.3 minutes per game.",
-    "He recorded at least 29 points, seven rebounds, seven assists, one steal and one block in all three games during the week, extending his NBA-record streak to seven straight games with at least 15 points, seven boards, se…",
-    "The reigning Kia NBA Rookie of the Year opened the week by registering a game-high-tying 29 points (9-17 FG, 3-7 3FG, 8-9 FT) to go along with eight rebounds, seven assists, one steal and two blocks in the Mavericks’ 128…",
-    "It was Flagg’s fifth game with at least 25 points, five rebounds, five assists and two blocks in 2026-27, the most such games by any player in the league this season.",
-    "The following night, Flagg tallied a game-high 39 points (9-18 FG, 2-6 3FG, 19-23 FT) to go along with a game-high-tying seven rebounds, a career-high (game-high) 15 assists, one steal and one block in the team’s 117-111…",
-    "Flagg (20 years, 2 days) became the youngest player in NBA history to record a 35-point, 15-assist game, surpassing Trae Young (20 years, 163 days)."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/preview-pacers-clippers-261229",
-   "url": "https://www.nba.com/pacers/news/preview-pacers-clippers-261229",
-   "canonical_url": "https://pacers.com/news/preview-pacers-clippers-261229",
-   "title": "Game Preview: Pacers vs Clippers",
-   "author": "Wheat Hotchkiss",
-   "published_utc": "2026-12-28T18:28:00Z",
-   "tags": [
-    "2026-27 Game Preview"
-   ],
-   "summary": "Tuesday, Dec. 29 at 7:00 PM ET at Gainbridge Fieldhouse",
-   "facts": [
-    "Tuesday, Dec. 29 at 7:00 PM ET at Gainbridge Fieldhouse Game Preview After a five-game West Coast road trip, the Pacers (14-18) return to Gainbridge Fieldhouse to face the Los Angeles Clippers (6-25).",
-    "The Pacers will be at home for eight of their next 10 contests and 16 of 23 games through Feb. 13.",
-    "Indiana started its road trip with a 132-124 win over the Clippers on Dec. 20.",
-    "The Pacers closed out the trip with a 125-102 loss to the Nuggets on Denver on Sunday, but were without six players on the second night of a back-to-back.",
-    "Starting wing Aaron Nesmith (sore ankle) and Johnny Furphy (injury management) are expected back in the lineup on Tuesday, while All-Star forward Pascal Siakam (personal reasons) also could return.",
-    "They have gone 8-4 in December and have had one of the league's top offenses over that span, leading the NBA in 3-point percentage (.420), ranking second in field-goal percentage (.500), fourth in assists (29.4 assists p…",
-    "They are third in offensive rating (120.1 points per 100 possessions) and also eighth in defensive rating (112.0) in December.",
-    "Not only are the majority of their games at home for the next month and a half, but seven of their next 11 contests are against teams that are currently under .500."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261228",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261228",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261228",
-   "title": "Game Preview: Warriors at Phoenix Suns - 12/28/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-28T18:14:32Z",
-   "tags": [],
-   "summary": "WARRIORS VISIT SUNS ON MONDAY The Warriors head to Phoenix to face the Suns on Monday night, the second night of a back-to-back at Mortgage Matchup Center. The Dubs will be without Stephen Curry, who hyperextended his right knee in Sunday’s win over the Minnesota Timberwolves and didn’t travel with the team as he awaits an MRI. Monday’s game is very important for the standings, as the Warriors are…",
-   "facts": [
-    "Monday’s game is very important for the standings, as the Warriors are currently 0.5 games ahead of the Suns.",
-    "LAST TIME OUT Yaxel Lendeborg scored 16 of his game-high 28 points in the fourth quarter as the Warriors defeated the Minnesota Timberwolves 105-104 at Chase Center on Sunday night.",
-    "The Warriors, who led by as many as 20 in the first half, trailed by six points with under four minutes to go in regulation.",
-    "A Gui Santos 3-pointer and a pair of Lendeborg free throws cut the lead to one-point.",
-    "Timberwolves guard Ayo Dosunmu hit a long three to extend the Wolves' lead back up to four points with 56.7 seconds remaining before Lendeborg took over in the final minute of the contest.",
-    "Lendeborg hit a corner 3-pointer with 47.6 seconds left to cut the deficit to one.",
-    "He sunk both shots at the line to give the Dubs a one-point lead with 25.5 seconds.",
-    "Lendeborg finished the contest with a double-double, recording 28 points and 11 rebounds."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "PHX 公式（nba.com）",
-   "team": "PHX",
-   "team_ja": "サンズ",
-   "team_id": 1610612756,
-   "kind": "feature",
-   "key": "https://www.nba.com/suns/news/12-28-2026-suns-vs-warriors-game-preview",
-   "url": "https://www.nba.com/suns/news/12-28-2026-suns-vs-warriors-game-preview",
-   "canonical_url": "https://suns.com/news/12-28-2026-suns-vs-warriors-game-preview",
-   "title": "12/28/2026 Suns vs Warriors Game Preview",
-   "author": "Phoenix Suns",
-   "published_utc": "2026-12-28T17:11:44Z",
-   "tags": [
-    "2026-27"
-   ],
-   "summary": "Date: Monday, December 28, 2026Time: 7:00 p.m. MSTLocation: Mortgage Matchup CenterTV: CBS 5, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Statement Edition (Black) | Warriors: Association Edition (White)",
-   "facts": [
-    "Game Info Date: Monday, December 28, 2026Time: 7:00 p.m.",
-    "MSTLocation: Mortgage Matchup CenterTV: CBS 5, AZFS, Suns+ in AZFS AppRadio: Arizona Sports 98.7 & KSUN La Mejor 1400 AM/106.5 FMJersey: Suns: Statement Edition (Black) | Warriors: Association Edition (White) Series Note…",
-    "The Suns won their first matchup against Golden State 125-114 in Phoenix's home opener on Oct. 24.",
-    "Golden State won at home on Nov. 2 116-113.In the Suns' win, Devin Booker broke the franchise record for most points and field goals in a Suns' home opener, tallying 43 points on 17-of-25 shooting.",
-    "Key Connections Suns guard Pat Spencer spent his first three NBA seasons with the Warriors before heading to Phoenix, averaging 5.2 points and 2.6 assists across 111 games.Warriors guard De'Anthony Melton played his firs…",
-    "Last Game's Starters #0 – Ryan DunnLAST GAME: Made his fourth straight start, his first four of the season, notching 7 points (3-5 FG), 5 rebounds, 2 assists, a steal and a blockHas played in all 31 games this season, on…",
-    "SAC, his third 10+ point game of the season and first since Nov. 10Is posting his best FG% (.495) and 3P% (.413) in a season in his career#22 – Miles BridgesLAST GAME: Totaled 16 points (7-13 FG, 2-4 3P), 5 rebounds, 4 a…",
-    "OKC Suns Injury Report Dillon Brooks – OUT (Left Knee Tendon Strain)Koa Peat – OUT (Left Ankle Boney Edema)Mark Williams – OUT (Left Shoulder Surgery) Notes The Suns have dropped consecutive games after a season-long fiv…"
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "feature",
-   "key": "https://www.nba.com/pelicans/news/gameday-update-pelicans-at-raptors-12-28-2026",
-   "url": "https://www.nba.com/pelicans/news/gameday-update-pelicans-at-raptors-12-28-2026",
-   "canonical_url": "https://pelicans.com/news/gameday-update-pelicans-at-raptors-12-28-2026",
-   "title": "Gameday update: Pelicans at Raptors (12/28/2026)",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-12-28T16:04:25Z",
-   "tags": [],
-   "summary": "NEW ORLEANS PELICANS (8-25) AT TORONTO RAPTORS (12-19)",
-   "facts": [
-    "NEW ORLEANS PELICANS (8-25) AT TORONTO RAPTORS (12-19) Overview Victories have been difficult to come by lately for New Orleans and Toronto, interconference foes who'll meet Monday in Canada, attempting to bring an end t…",
-    "The good news for the Pelicans is that they’re fully healthy, listing no players on their injury report with an ailment.",
-    "New Orleans will try to get back in the win column for the first time since Dec. 13 at Sacramento, facing the only Pelicans opponent over the next few weeks that currently has a losing record.",
-    "Based on the NBA standings entering Monday’s action, the next 11 games will be against squads that are over .500, a stretch that spans through Jan. 22 vs.",
-    "Players to Watch PELICANS Zion Williamson The two-time All-Star power forward finished with 29 points and three steals Saturday at Brooklyn, after he was sidelined Wednesday vs.",
-    "Williamson has played in 29 of his club’s 33 contests this season, registering 20-plus points in 22 games.",
-    "He and Terance Mann are the only Pelicans players who’ve faced Toronto this season, with Porter scoring 17 points on 6/10 shooting from the field in Brooklyn’s Nov. 27 loss to the Raptors (Mann logged seven minutes of pl…",
-    "In 13 career matchups vs."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/cam-thomas-has-provided-the-spark-the-utah-jazz-need",
-   "url": "https://www.nba.com/jazz/news/cam-thomas-has-provided-the-spark-the-utah-jazz-need",
-   "canonical_url": "https://utahjazz.com/news/cam-thomas-has-provided-the-spark-the-utah-jazz-need",
-   "title": "Cam Thomas Has Provided the Spark the Utah Jazz Need",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-28T16:00:48Z",
-   "tags": [
-    "Cam Thomas",
-    "Utah Jazz",
-    "Will Hardy"
-   ],
-   "summary": "When the 2026-27 NBA season began back in October, Cam Thomas wasn’t suiting up to take the floor.",
-   "facts": [
-    "When the 2026-27 NBA season began back in October, Cam Thomas wasn’t suiting up to take the floor.",
-    "Throughout the first month of the season, the 25-year-old spent time in New York City, working out and waiting for an opportunity to impact a team.",
-    "On Nov. 30, Thomas officially joined the Jazz and hasn’t looked back since.",
-    "In 12 games, Thomas has provided Utah with a steady blend of scoring and playmaking, averaging 11.2 points and 2.9 assists per game.",
-    "Those numbers have come on impressive efficiency (45.9 percent from the field) and with limited turnovers (just 10 in total).",
-    "In a loss against the Indiana Pacers on Saturday, Thomas had one of his best outings of the season so far, scoring 18 points and dishing out five assists as he earned minutes in the closing lineup.",
-    "The 25-year-old hit four clutch free throws in the final moments to help seal the road win, but it was a big effort throughout the night, adding 18 points and four assists off the bench.",
-    "The 25-year-old can get downhill to finish at the rim (69 percent), get to his spots in the mid-range (45 percent), or bomb away from three (38.5 percent, a career-high)."
-   ],
-   "quotes": [
-    "It just happens when you get more games under your belt,",
-    "I’m just getting more comfortable, obviously that comes with more time on the court. When I’m out there, I’m understanding what he (Will Hardy) wants and the terminology. Once you understand what the …",
-    "The output of points in limited minutes is impressive,",
-    "I also like that Cam is making a lot of good decisions… He’s strong with the ball and does a great job with physicality."
-   ]
   }
  ]
 }
