@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1775-cooper-flagg-biceps-contusion.html",
+    cat: "NBA",
+    title: "クーパー・フラッグ、右上腕二頭筋の打撲と判明 —— ヒート戦で激しい接触、ヒューストン遠征初戦の出場は未定",
+    excerpt: "ダラス・マーベリックスは現地時間12月31日、クーパー・フラッグ(Cooper Flagg)が29日のマイアミ・ヒート(Miami Heat)戦で負った右上腕二頭筋の打撲について状況を明らかにした。デイビオン・ミッチェル(Davion Mitchell)の脚に腕から強く衝突する場面があり、ダスティ・メイ(Dusty May)ヘッドコーチは「調子はいい」と説明。マーベリックスが1日にヒューストンで始める3連戦の初戦に出場できるかは未定という。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1774-zach-lavine-29points-nets.html",
     cat: "NBA",
     title: "ザック・ラビーン、ネッツ戦で29得点 —— キングスは105-129で黒星",
