@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:00:06+09:00",
+  "updated": "2027-01-01T13:56:55+09:00",
   "items": [
     {
       "id": "134",
@@ -62323,6 +62323,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ルカ・ドンチッチ、ペリカンズ戦で36得点11アシスト\n\n・36得点11アシストを記録、両チーム通じてこの試合の最多得点者に\n・FG27本中13本・3P13本中5本\n・レイカーズが116-111でペリカンズに勝利\n\n💬 ドンチッチとリーブスの最強コンビ、今季どこまで突き進む？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Lakers vs. Pelicans・2026年12月31日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1778",
+      "slug": "1778-devin-booker-37points-knicks",
+      "category": "NBA",
+      "date": "2027-01-01",
+      "headline": "デビン・ブッカー、ニックス戦で37得点",
+      "excerpt": "フェニックス・サンズ(Phoenix Suns)のデビン・ブッカー(Devin Booker)は現地時間12月31日、本拠地でのニューヨーク・ニックス(New York Knicks)戦に37分出場し、フィールドゴール24本中12本・3ポイント7本中2本・フリースロー12本中11本を沈めてリバウンド6・アシスト9を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンズは121-102でニックスを下した。",
+      "points": [
+        "37得点9アシスト、FG12/24・FT11/12",
+        "サンズが121-102でニックスを下す",
+        "タウンズは24得点20リバウンド"
+      ],
+      "source": "ESPN ボックススコア(Suns vs. Knicks・2026年12月31日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1778-devin-booker-37points-knicks.html",
+      "hero_path": "",
+      "subject": [
+        "Devin Booker"
+      ],
+      "question": "ブッカーとタウンズ、この試合どっちがMVP級？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "DEVIN BOOKER",
+        "opponent": "vs. KNICKS",
+        "points": 37,
+        "stats": [
+          "9 AST",
+          "6 REB",
+          "12/24 FG",
+          "2/7 3PT",
+          "11/12 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1778-1.jpg",
+        "https://sixten.jp/assets/ig/1778-2.jpg",
+        "https://sixten.jp/assets/ig/1778-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2027-01-01T13:56:51+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "デビン・ブッカー、ニックス戦で37得点\n\n・37得点9アシスト、FG12/24・FT11/12\n・サンズが121-102でニックスを下す\n・タウンズは24得点20リバウンド\n\n💬 ブッカーとタウンズ、この試合どっちがMVP級？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Suns vs. Knicks・2026年12月31日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Shixart1985 / CC BY 2.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1778-devin-booker-37points-knicks.html",
+    cat: "NBA",
+    title: "デビン・ブッカー、ニックス戦で37得点 —— サンズが121-102で勝利",
+    excerpt: "フェニックス・サンズ(Phoenix Suns)のデビン・ブッカー(Devin Booker)は現地時間12月31日、本拠地でのニューヨーク・ニックス(New York Knicks)戦に37分出場し、フィールドゴール24本中12本・3ポイント7本中2本・フリースロー12本中11本を沈めてリバウンド6・アシスト9を記録し、37得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンズは121-102でニックスを下した。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1777-luka-doncic-36points-pelicans.html",
     cat: "NBA",
     title: "ルカ・ドンチッチ、ペリカンズ戦で36得点11アシスト —— レイカーズが116-111で勝利",
