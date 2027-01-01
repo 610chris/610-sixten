@@ -3147,3 +3147,4 @@ https://prtimes.jp/main/html/rd/p/000000174.000080785.html	skip(正規表現3x3�
 https://prtimes.jp/main/html/rd/p/000000022.000173160.html	skip(2027/1/17多古町3x3公開トライアウト。日付・場所・参加4クラブは分かるが、全文がprtimes.com(403でこの環境からアクセス不可)でRSS抜粋のみでは応募方法等の具体が不足。安全側で見送り)
 https://prtimes.jp/main/html/rd/p/000000132.000082117.html	skip(島根スサノオマジック ジョーダン・ヒース選手の退団(契約解除)発表。全文がprtimes.com(このクラウド環境のネットワーク許可外・403/未解決)にリダイレクトされ本文が読めず、退団理由・今後の影響など§0の具体を検証不能。安全側で見送り)
 https://prtimes.jp/main/html/rd/p/000000213.000068357.html	skip(『黒子のバスケ Street Rivals』はスマホゲームのイベント告知でバスケットボール競技が主題ではないため見送り)
+https://prtimes.jp/main/html/rd/p/000000132.000082117.html	skip(ドメイン移行によりprtimes.comへリダイレクト。prtimes.comはこの実行環境のネットワーク許可リスト外で本文確認不可のため§0基準の検証ができず見送り。島根スサノオマジック ジョーダン・ヒース選手の退団告知)
