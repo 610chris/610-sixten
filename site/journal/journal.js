@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1774-zach-lavine-29points-nets.html",
+    cat: "NBA",
+    title: "ザック・ラビーン、ネッツ戦で29得点 —— キングスは105-129で黒星",
+    excerpt: "サクラメント・キングス(Sacramento Kings)のザック・ラビーン(Zach LaVine)は現地時間12月31日、本拠地でのブルックリン・ネッツ(Brooklyn Nets)戦に36分出場し、フィールドゴール16本中11本・3ポイント7本中3本・フリースロー4本中4本を沈めてリバウンド6を記録し、29得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、キングスは105-129でネッツに敗れた。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1773-jamal-murray-32points-timberwolves.html",
     cat: "NBA",
     title: "ジャマール・マレー、ティンバーウルブズ戦で32得点8アシスト —— ナゲッツが123-114で勝利",
