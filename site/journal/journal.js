@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1780-nike-ja-4-triple-white.html",
+    cat: "KICKS",
+    title: "Nike Ja 4「Triple White」が1月1日発売 —— ジャ・モラント4代目シグネチャー、品番IM4135-101",
+    excerpt: "ナイキは、ジャ・モラント(メンフィス・グリズリーズ)の4代目シグネチャーモデル「Nike Ja 4」の新色「Triple White」を1月1日に発売した。カラーはホワイト/コバルト ブリス、品番IM4135-101、価格130ドル(米国)。米Hypebeastが伝えた。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1779-air-jordan-6-year-of-the-goat.html",
+    cat: "KICKS",
+    title: "Air Jordan 6「Year of the Goat」が2027年春発売 —— 品番JF1952-060、2006年由来の黒金配色を踏襲",
+    excerpt: "米Hypebeastは、Jordan BrandがAir Jordan 6の新色「Year of the Goat」を2027年春に発売すると伝えた。品番JF1952-060、価格235ドル。2006年「ディファイニング・モーメンツ・パック」由来の黒金配色を踏襲する。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1778-devin-booker-37points-knicks.html",
     cat: "NBA",
     title: "デビン・ブッカー、ニックス戦で37得点 —— サンズが121-102で勝利",
