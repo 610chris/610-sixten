@@ -1,20 +1,20 @@
 {
-  "month": "2026-11",
-  "clicks": 1111,
-  "impressions": 106014,
-  "ctr": 0.0105,
-  "position": 10.1,
+  "month": "2026-12",
+  "clicks": 839,
+  "impressions": 74345,
+  "ctr": 0.0113,
+  "position": 9.3,
   "top_queries": [
     "nike アベンジャーズ",
     "ナイキ アベンジャーズ",
+    "luka6",
+    "nba トレードマシン 日本語",
+    "nbaカップ 賞金",
     "チャールズ・バッシー",
-    "nike ドゥームズデイ",
-    "アベンジャーズ nike",
-    "nike shai 002",
-    "チャールズバッシー",
-    "ニッククリフォード",
-    "bashhhketball pro",
-    "shai002"
+    "shai2",
+    "starting 5ive",
+    "キャメロン ブーザー 怪我",
+    "クリスのバスケ日記"
   ],
   "source": "Google Search Console",
   "note": "検索結果での表示回数とクリック数。GA4のPVとは別物"

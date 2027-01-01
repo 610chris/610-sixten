@@ -1,87 +1,91 @@
 {
-  "month": "2026-11",
-  "pageviews": 3396,
-  "users": 2182,
-  "sessions": 2322,
-  "avg_engagement_sec": 22.9,
-  "engagement_rate": 40.8,
+  "month": "2026-12",
+  "pageviews": 2467,
+  "users": 1957,
+  "sessions": 2101,
+  "avg_engagement_sec": 23.1,
+  "engagement_rate": 40.5,
   "top_articles": [
     {
       "path": "/journal/",
       "title": "610バスケットボールジャーナル（610 JOURNAL）｜NBA・Bリーグ・バスケのニュースと読みもの",
-      "pageviews": 466
+      "pageviews": 231
     },
     {
       "path": "/journal/909-foamposite-pro-dr-doom-avengers-doomsday.html",
       "title": "Nike Air Foamposite Pro「Dr. Doom」が12月18日に3度目の発売 —— 『アベンジャーズ: ダムズデイ』公開日に合わせ、初登場から20年 | 610バスケットボールジャーナル",
-      "pageviews": 262
+      "pageviews": 146
     },
     {
-      "path": "/media/starting5ive/rikuto.html",
-      "title": "リクト（Rikuto AF）｜STARTING 5IVE メンバー | 610 — sixten",
-      "pageviews": 187
-    },
-    {
-      "path": "/media/starting5ive/hallelujah.html",
-      "title": "ハレルヤ（ハレルヤ【Be a baller】）｜STARTING 5IVE メンバー | 610 — sixten",
-      "pageviews": 155
-    },
-    {
-      "path": "/media/starting5ive/bamba.html",
-      "title": "バンバ（Ballin' with Bamba）｜STARTING 5IVE メンバー | 610 — sixten",
-      "pageviews": 142
+      "path": "/journal/1318-wembanyama-best-lineup-spurs.html",
+      "title": "ウェンバンヤマ「うちが一番いいラインアップだと思う」—— スパーズ新先発5人、19勝5敗でリーグ最高の滑り出し | 610バスケットボールジャーナル",
+      "pageviews": 126
     },
     {
       "path": "/media/starting5ive.html",
       "title": "STARTING 5IVE（スターティングファイブ）｜5人のNBAクリエイターのバスケ雑談チャンネル | 610 — sixten",
-      "pageviews": 122
+      "pageviews": 65
+    },
+    {
+      "path": "/journal/152-nba-cup-guide.html",
+      "title": "NBAカップとは？ —— 仕組み・賞金・歴代優勝・2026年大会の日程まとめ | 610バスケットボールジャーナル",
+      "pageviews": 42
     },
     {
       "path": "/journal/index.html",
       "title": "610バスケットボールジャーナル（610 JOURNAL）｜NBA・Bリーグ・バスケのニュースと読みもの",
-      "pageviews": 98
+      "pageviews": 40
     },
     {
-      "path": "/media/starting5ive/nicholas.html",
-      "title": "ニコラス武｜STARTING 5IVE メンバー | 610 — sixten",
-      "pageviews": 82
+      "path": "/media/starting5ive-quiz.html",
+      "title": "母音抜きNBAクイズ | STARTING 5IVE",
+      "pageviews": 36
     },
     {
-      "path": "/journal/815-torsten-loibl-online-clinic.html",
-      "title": "シュート練習を「試合で生み出す力」へ —— トーステン・ロイブル氏のオンライン講習を11月25日に開催 | 610バスケットボールジャーナル",
-      "pageviews": 58
+      "path": "/",
+      "title": "610 — sixten（シックステン）｜バスケットボール × カルチャーのメディアエージェンシー",
+      "pageviews": 32
     },
     {
-      "path": "/journal/409-sga-nike-shai-002-hand-drawn.html",
-      "title": "ギルジャス＝アレクサンダー、「Nike SHAI 002」は自分でデザインを描いた —— 2作目のシグネチャー、発売は2027年序盤予定 | 610バスケットボールジャーナル",
-      "pageviews": 51
+      "path": "/journal/1662-jordan-luka-6.html",
+      "title": "Jordan Brand「ルカ 6」登場 —— ドンチッチ6代目シグネチャー、素材を削ぎ落とした新デザイン | 610バスケットボールジャーナル",
+      "pageviews": 30
+    },
+    {
+      "path": "/index.html",
+      "title": "610 — sixten（シックステン）｜バスケットボール × カルチャーのメディアエージェンシー",
+      "pageviews": 29
     }
   ],
   "channels": [
     {
       "channel": "Organic Search",
-      "sessions": 1465
-    },
-    {
-      "channel": "Organic Social",
-      "sessions": 400
+      "sessions": 1320
     },
     {
       "channel": "Direct",
-      "sessions": 304
+      "sessions": 445
     },
     {
       "channel": "Referral",
-      "sessions": 136
+      "sessions": 177
+    },
+    {
+      "channel": "Organic Social",
+      "sessions": 137
+    },
+    {
+      "channel": "Organic Video",
+      "sessions": 12
     },
     {
       "channel": "AI Assistant",
-      "sessions": 15
+      "sessions": 9
     },
     {
       "channel": "Unassigned",
       "sessions": 3
     }
   ],
-  "updated_at": "2026-12-01 15:24"
+  "updated_at": "2027-01-01 06:10"
 }
