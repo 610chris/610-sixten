@@ -3,6 +3,22 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1777-luka-doncic-36points-pelicans.html",
+    cat: "NBA",
+    title: "ルカ・ドンチッチ、ペリカンズ戦で36得点11アシスト —— レイカーズが116-111で勝利",
+    excerpt: "ロサンゼルス・レイカーズ(Los Angeles Lakers)のルカ・ドンチッチ(Luka Doncic)は現地時間12月31日、敵地ニューオーリンズでのニューオーリンズ・ペリカンズ(New Orleans Pelicans)戦に37分出場し、フィールドゴール27本中13本・3ポイント13本中5本・フリースロー9本中5本を沈めてリバウンド8・アシスト11を記録し、36得点を挙げた。両チーム通じてこの日の試合最多得点者となり、レイカーズは116-111でペリカンズを下した。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1776-shai-gilgeous-alexander-40points-heat.html",
+    cat: "NBA",
+    title: "シェイ・ギルジャス＝アレクサンダー、ヒート戦で40得点 —— サンダーが114-109で勝利",
+    excerpt: "オクラホマシティ・サンダー(Oklahoma City Thunder)のシェイ・ギルジャス＝アレクサンダー(Shai Gilgeous-Alexander)は現地時間12月31日、本拠地でのマイアミ・ヒート(Miami Heat)戦に37分出場し、フィールドゴール30本中12本・3ポイント7本中2本・フリースロー16本中14本を沈めてアシスト7を記録し、40得点を挙げた。両チーム通じてこの日の試合最多得点者となり、サンダーは114-109でヒートを下した。",
+    date: "2027.01.01",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1775-cooper-flagg-biceps-contusion.html",
     cat: "NBA",
     title: "クーパー・フラッグ、右上腕二頭筋の打撲と判明 —— ヒート戦で激しい接触、ヒューストン遠征初戦の出場は未定",
