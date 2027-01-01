@@ -1,8 +1,132 @@
 {
- "updated_utc": "2027-01-01 11:46 UTC",
+ "updated_utc": "2027-01-01 20:25 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "DEN 公式（nba.com）",
+   "team": "DEN",
+   "team_ja": "ナゲッツ",
+   "team_id": 1610612743,
+   "kind": "roster",
+   "key": "https://www.nba.com/nuggets/news/head-coach-david-adelman-is-carrying-on-a-legacy-while-creating-his-own",
+   "url": "https://www.nba.com/nuggets/news/head-coach-david-adelman-is-carrying-on-a-legacy-while-creating-his-own",
+   "canonical_url": "https://nuggets.com/news/head-coach-david-adelman-is-carrying-on-a-legacy-while-creating-his-own",
+   "title": "Head Coach David Adelman is carrying on a legacy... while creating his own",
+   "author": "Matt Brooks",
+   "published_utc": "2027-01-01T17:55:32Z",
+   "tags": [
+    "David Adelman",
+    "Denver Nuggets"
+   ],
+   "summary": "David Adelman stared upward, his eyes glued to the Moda Center jumbotron. Arms crossed. Taking in the moment.",
+   "facts": [
+    "Back in August, the Trail Blazers and Sacramento Kings announced they would wear an \"ADELMAN\" band on their jerseys for the entirety of the 2026-27 season.",
+    "He got his first shot at head coach in the 1988-89 season when the Trail Blazers named him their interim head coach.",
+    "Rick earned the full-time head coaching position that offseason and quickly made his mark, leading the Trail Blazers to the NBA Finals in 1990 and 1992.",
+    "The only other time the Trail Blazers reached the NBA Finals was in 1977.",
+    "Sacramento advanced to the playoffs every season that Adelman was head coach, an impressive eight consecutive appearances, reaching the Western Conference Finals in 2002.",
+    "Rick Adelman was named to the Hall of Fame as a member of the 2021 class.",
+    "His coaching career began in 2002, when he volunteered as an assistant coach at his alma mater, Jesuit High School.",
+    "David got his first head coaching job at Lincoln High School in 2006, a position he held until 2011."
+   ],
+   "quotes": [
+    "a man with incredible integrity... a player's coach.",
+    " That wonderful tribute video wasn't the only way the Trail Blazers honored the Hall of Fame coach. Back in August, the Trail Blazers and Sacramento Kings announced they would wear an ",
+    " band on their jerseys for the entirety of the 2026-27 season. All of this meant the world to his son, David, who was deeply touched by the Trail Blazers' efforts. ",
+    " said a choked-up David Adelman. "
+   ]
+  },
+  {
+   "source": "IND 公式（nba.com）",
+   "team": "IND",
+   "team_ja": "ペイサーズ",
+   "team_id": 1610612754,
+   "kind": "feature",
+   "key": "https://www.nba.com/pacers/news/preview-pacers-timberwolves-270102",
+   "url": "https://www.nba.com/pacers/news/preview-pacers-timberwolves-270102",
+   "canonical_url": "https://pacers.com/news/preview-pacers-timberwolves-270102",
+   "title": "Game Preview: Pacers vs Timberwolves",
+   "author": "Wheat Hotchkiss",
+   "published_utc": "2027-01-01T16:57:00Z",
+   "tags": [
+    "2026-27 Game Preview"
+   ],
+   "summary": "Saturday, Jan. 2 at 7:00 PM ET at Gainbridge Fieldhouse",
+   "facts": [
+    "Saturday, Jan. 2 at 7:00 PM ET at Gainbridge Fieldhouse Game Preview The Pacers (15-19) will try to start the new year on a winning note when they host the Minnesota Timberwolves (22-13) on Saturday night at Gainbridge F…",
+    "Indiana fell to 1-1 on its four-game homestand with a 135-110 loss to Orlando on New Year's Eve.",
+    "Orlando led by as many as 35 points and owned a significant advantage from 3-point range.",
+    "The Magic went 20-for-42 (47.6 percent) from beyond the arc, while the Pacers were 7-for-25 (28 percent).",
+    "The disparity was even greater than the final box score, as the Pacers' reserves went 4-for-5 from long distance over the final 2:30 after the game was already decided.",
+    "Minnesota is having a successful season despite the absence of All-NBA guard Anthony Edwards, who has been sidelined since Oct. 26 with a right knee injury.",
+    "The Timberwolves made a significant move this offseason, acquiring former All-Star point guard LaMelo Ball from Charlotte in a four-team trade.",
+    "Ball has kept Minnesota's offense going in Edwards' absence, averaging 19 points and 6.3 assists per game."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "ORL 公式（nba.com）",
+   "team": "ORL",
+   "team_ja": "マジック",
+   "team_id": 1610612753,
+   "kind": "feature",
+   "key": "https://www.nba.com/magic/news/orlando-magic-detroit-pistons-game-preview-injury-report-20270101",
+   "url": "https://www.nba.com/magic/news/orlando-magic-detroit-pistons-game-preview-injury-report-20270101",
+   "canonical_url": "https://orlandomagic.com/news/orlando-magic-detroit-pistons-game-preview-injury-report-20270101",
+   "title": "Orlando Magic at Detroit Pistons: Game Preview",
+   "author": "Dan Savage",
+   "published_utc": "2027-01-01T16:37:19Z",
+   "tags": [
+    "Game Day",
+    "Game Preview",
+    "Latest News",
+    "Team News"
+   ],
+   "summary": "Less than 24 hours ago, the Orlando Magic closed out 2026 in dominant fashion.",
+   "facts": [
+    "Less than 24 hours ago, the Orlando Magic closed out 2026 in dominant fashion.",
+    "Now, Orlando is looking to open 2027 in similar form.",
+    "The Magic (18-15) will attempt to tip off the new year with a road win over the Detroit Pistons (20-13) when the two teams go head-to-head on Friday at 7:30 p.m.",
+    "It was good to finish off 2026 this way.",
+    "The Magic dished out a season-high 40 assists, shot 56.8 percent from the floor, knocked down 47.6 percent of their 3-point attempts and never trailed in a 135-110 road victory over the Indiana Pacers.",
+    "They rank first in the league in deflections (22.6), sixth in steals (9.5) and fifth in blocks (5.5) per outing.",
+    "They’re able to turn that defense into offense, scoring 19.2 points off turnovers per tilt, the seventh-best mark in the league.",
+    "Jenkins averaged 17.4 points and 5.4 assists per game last month, and Joe poured in 14.9 points per contest."
+   ],
+   "quotes": [
+    "We’ve built an identity as a team,",
+    "(On Thursday), we did what we do. It was good to get a win. It was good to finish off 2026 this way. Let’s start off 2027 the right way (tonight).",
+    "When the ball moves like that and guys are willing passers … it really helps us,",
+    "I thought on the defensive end, our intent and our willingness to compete there helped us get into our offense. So, a complementary game and a complementary style of play from all the players."
+   ]
+  },
+  {
+   "source": "PHI 公式（nba.com）",
+   "team": "PHI",
+   "team_ja": "76ers",
+   "team_id": 1610612755,
+   "kind": "injury",
+   "key": "https://www.nba.com/sixers/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
+   "url": "https://www.nba.com/sixers/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
+   "canonical_url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
+   "title": "Sixers at Bucks: Game Preview, Injury Report and How to Watch 01/01/27",
+   "author": "Matt Murphy",
+   "published_utc": "2027-01-01T13:18:06Z",
+   "tags": [],
+   "summary": "The 76ers (22-12) conclude their season-long five-game road trip Friday in Milwaukee with an 8 p.m. ET New Year’s Day tipoff against the Bucks (5-30). Philadelphia is 3-1 on the trip.",
+   "facts": [
+    "The 76ers (22-12) conclude their season-long five-game road trip Friday in Milwaukee with an 8 p.m.",
+    "ET New Year’s Day tipoff against the Bucks (5-30).",
+    "Philadelphia is 3-1 on the trip.",
+    "Milwaukee is playing the second half of a back-to-back after falling 128-111 Thursday afternoon in Atlanta despite scoring the game’s first 10 points.",
+    "Center Kel’el Ware recorded 29 points and 13 rebounds in the loss, while rookie guard Brayden Burries tied his season high with 26 points.",
+    "Philadelphia leads the three-game season series, 2-0, with both wins coming at home.",
+    "Most recently, on Nov. 21, the Sixers held on for a 132-129 victory despite a career-high 50 points from Milwaukee’s Tyler Herro.",
+    "The first meeting, on Oct. 24, was a 127-116 Sixers win behind a triple-double from Joel Embiid, who is averaging 27.0 points, 14.0 rebounds and 9.5 assists against the Bucks this season."
+   ],
+   "quotes": []
+  },
   {
    "source": "MIA 公式（nba.com）",
    "team": "MIA",
@@ -375,7 +499,11 @@
    "title": "Mavericks-Rockets preview: Flagg avoided major injury in scary collision",
    "author": "Eddie Sefko",
    "published_utc": "2026-12-31T22:27:32Z",
-   "tags": [],
+   "tags": [
+    "Cooper Flagg",
+    "dallas mavericks",
+    "nba"
+   ],
    "summary": "Cooper Flagg went through a limited practice on Thursday after suffering a contusion to his right biceps muscle on Tuesday against Miami.",
    "facts": [
     "That’s the best news the Mavericks could hope for because when the injury happened and Flagg went arm-first into the leg of Miami’s Davion Mitchell, it looked like it could have been a lot worse.",
@@ -391,7 +519,7 @@
     "Especially when you factor that his instincts just kick in and he doesn’t have an on/off switch when it comes to competition,",
     "Those are the plays I don’t think instinctively he can turn down. He just has that nose for the ball. Very, very scary moment.",
     "Coop’s doing well. Limited practice today. It’s more just seeing how he feels tomorrow and how he feels each day.",
-    "They both ramped up their work. Neither one will play against Houston and we’ haven’t talked any further than that."
+    "They both ramped up their work. Neither one will play against Houston and we haven’t talked any further than that."
    ]
   },
   {
@@ -1593,300 +1721,6 @@
     "So going into that event, I wanted to give back in a way that was special. And for me, I love cookies, and kids love cookies, so why not have a cookie bake-off with some legitimate bakers there instru…",
     "It’s good to take a step outside the every other day arena basketball thing and just realize that there’s a lot of people who are going through things, who need things,"
    ]
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-preview-20261230",
-   "url": "https://www.nba.com/warriors/news/gameday-preview-20261230",
-   "canonical_url": "https://warriors.com/news/gameday-preview-20261230",
-   "title": "Game Preview: Warriors vs. Houston Rockets - 12/30/26",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-29T20:00:36Z",
-   "tags": [],
-   "summary": "WARRIORS HOST ROCKETS ON WEDNESDAY The Warriors begin a seven-game home stand when they host the Houston Rockets for their final game of 2026 at Chase Center on Wednesday. Golden State has been significantly better at home this season, with an 11-3 home record compared to just 5-13 on the road. The Rockets are in third place in the Western Conference, led by versatile center Alperen Sengun and two…",
-   "facts": [
-    "WARRIORS HOST ROCKETS ON WEDNESDAY The Warriors begin a seven-game home stand when they host the Houston Rockets for their final game of 2026 at Chase Center on Wednesday.",
-    "Golden State has been significantly better at home this season, with an 11-3 home record compared to just 5-13 on the road.",
-    "WATCH OUT FOR: 2x Champion with Warriors Kevin Durant faces former team GET TICKETS LAST TIME OUT The short-handed Warriors battled until the very end in a 110-107 loss to the Phoenix Suns at Mortgage Matchup Center on M…",
-    "Without Stephen Curry and Draymond Green, the Warriors leaned on their second unit, which tied a season high with 61 bench points.",
-    "Brandon Williams led the way with a career-high 34 points on 9-for-15 shooting and shot 13-for-15 from the foul line.",
-    "Georges Niang added a season-high 17 points on 7-for-9 shooting with three 3-pointers. »Full Story INJURY & ROSTER NOTES GSW: TBD.",
-    "Team Notes COMPELLING NOTE: Warriors: Brandon Williams became the first player in franchise history to score 34 points in 22 or fewer minutes—only seven players in league history have done so.",
-    "Williams has the most points by a Warrior with 15 or fewer shot attempts since Kevin Durant on Dec. 17, 2016."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "OKC 公式（nba.com）",
-   "team": "OKC",
-   "team_ja": "サンダー",
-   "team_id": 1610612760,
-   "kind": "feature",
-   "key": "https://www.nba.com/thunder/news/oge-safety-partner-261229",
-   "url": "https://www.nba.com/thunder/news/oge-safety-partner-261229",
-   "canonical_url": "https://okcthunder.com/news/oge-safety-partner-261229",
-   "title": "Thunder and OG&E Honor Mounds Fire Chief",
-   "author": "okcdfakeye",
-   "published_utc": "2026-12-29T20:00:00Z",
-   "tags": [],
-   "summary": "OKLAHOMA CITY, Tuesday, Dec. 29, 2026 – The Oklahoma City Thunder and OG&E will honor Fire Chief Kirk Sohl of the Mounds Fire Department as the December OG&E Safety Partner Award recipient on Tuesday, Jan. 5, at 12 p.m., at the Mounds Fire Department, 918 Commercial Ave., Mounds. During the celebration, the Thunder and OG&E will present Sohl with a donation to the Mounds Fire Department. This even…",
-   "facts": [
-    "OKLAHOMA CITY, Tuesday, Dec. 29, 2026 – The Oklahoma City Thunder and OG&E will honor Fire Chief Kirk Sohl of the Mounds Fire Department as the December OG&E Safety Partner Award recipient on Tuesday, Jan. 5, at 12 p.m.,…",
-    "Trail Blazers game, Sunday, Jan. 17."
-   ],
-   "quotes": [
-    "Congratulations to Chief Kirk Sohl on being recognized as our Safety Partner,",
-    "For more than 15 years, he has helped the Mounds Volunteer Fire Department grow, and he has made training and the safety of his community a top priority. We appreciate his dedication and commitment to…"
-   ]
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/utah-jazz-film-study-keyonte-georges-playmaking-evolution",
-   "url": "https://www.nba.com/jazz/news/utah-jazz-film-study-keyonte-georges-playmaking-evolution",
-   "canonical_url": "https://utahjazz.com/news/utah-jazz-film-study-keyonte-georges-playmaking-evolution",
-   "title": "Utah Jazz Film Study: Keyonte George’s Playmaking Evolution",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-29T19:57:54Z",
-   "tags": [
-    "Keyonte George",
-    "Utah Jazz",
-    "Will Hardy"
-   ],
-   "summary": "In year four, Keyonte George has leveled up his playmaking.",
-   "facts": [
-    "As the main orchestrator of the Utah Jazz offense, the 23-year-old guard has had to face adversity in many forms early in the 2026-27 season.",
-    "As a result of early injuries to Lauri Markkanen, Jaren Jackson Jr., and Jusuf Nurkić, the Jazz had to adjust their style of play offensively.",
-    "In the 2025-26 campaign, the Jazz ranked near the bottom in their frequency of pick-and-roll ball-handler possessions (12.5 percent).",
-    "Through the first 33 games of this season, that frequency has ticked up to 16.9 percent, slightly above the league average.",
-    "George’s individual frequency of such possessions has jumped up from 28.8 percent last season to 38.6 percent this year, a sign of the significant shift for both the individual and team.",
-    "After dishing out 14 assists against the Sacramento Kings, George is up to 7.3 assists per game and a 33.9 assist percentage, both of which would represent new career highs for the blossoming lead guard.",
-    "A season ago, George had four such outings across 54 games.",
-    "The combination of George and Hayes has actually been one of the highest-volume pick-and-roll partnerships in the entire league this season (244 possessions)."
-   ],
-   "quotes": [
-    "He had never really played point guard before getting to the NBA,",
-    "He’s continuing to make good choices as the game goes on… It shows an evolution in his approach and mindset.",
-    "I'm taking what the game gives me,",
-    "Will has taught me basically every read that I should know… When I get these guys the ball in space, they're playmakers."
-   ]
-  },
-  {
-   "source": "LAC 公式（nba.com）",
-   "team": "LAC",
-   "team_ja": "クリッパーズ",
-   "team_id": 1610612746,
-   "kind": "feature",
-   "key": "https://www.nba.com/clippers/news/clippers-vs-pacers-preview-2026-12-29",
-   "url": "https://www.nba.com/clippers/news/clippers-vs-pacers-preview-2026-12-29",
-   "canonical_url": "https://clippers.com/news/clippers-vs-pacers-preview-2026-12-29",
-   "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Pacers",
-   "author": "LAClippers",
-   "published_utc": "2026-12-29T19:45:00Z",
-   "tags": [
-    "2026-27 Season",
-    "Broadcast Information",
-    "Brook Lopez",
-    "Clippers Basketball",
-    "Clippers Matchup",
-    "Five Things to Know",
-    "Game Preview",
-    "Indiana Pacers"
-   ],
-   "summary": "The LA Clippers visit the Indiana Pacers on Tuesday, December 29, looking to extend their 15-game streak of scoring at least 110 points against Indiana. The LA Clippers also enters the matchup as the NBA’s top first-quarter 3-point shooting team.",
-   "facts": [
-    "The LA Clippers visit the Indiana Pacers on Tuesday, December 29, looking to extend their 15-game streak of scoring at least 110 points against Indiana.",
-    "The LA Clippers also enters the matchup as the NBA’s top first-quarter 3-point shooting team.",
-    "FIVE THINGS TO KNOW 1.",
-    "Last Matchup The Pacers defeated the Clippers, 132-124, on December 20, 2026.",
-    "Max Strus led the Clippers with 25 points, while Pascal Siakam scored 24 points for Indiana. 2.",
-    "Clippers Continue to Score at a High Level Against Indiana The Clippers have scored 110 or more points in 15 straight games against the Pacers.",
-    "That is one game shy of the longest such streak against an opponent in Clippers history (16 straight against the Hornets). 3.",
-    "Clippers Create Takeaways on the Road The Clippers have nine road games this season with 10 or more steals."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "CHA 公式（nba.com）",
-   "team": "CHA",
-   "team_ja": "ホーネッツ",
-   "team_id": 1610612766,
-   "kind": "feature",
-   "key": "https://www.nba.com/hornets/news/brandon-millers-recent-run-rewarded-with-player-of-the-week-honors",
-   "url": "https://www.nba.com/hornets/news/brandon-millers-recent-run-rewarded-with-player-of-the-week-honors",
-   "canonical_url": "https://hornets.com/news/brandon-millers-recent-run-rewarded-with-player-of-the-week-honors",
-   "title": "Brandon Miller’s Recent Run Rewarded With Player Of The Week Honors",
-   "author": "Sam Perley",
-   "published_utc": "2026-12-29T19:21:17Z",
-   "tags": [
-    "Featured",
-    "Press Release"
-   ],
-   "summary": "Fresh off leading the Charlotte Hornets to their second four-game winning streak this month, forward Brandon Miller has officially been dubbed the Eastern Conference’s Player of the Week.",
-   "facts": [
-    "Across the Hornets’ most recent 4-0 stretch, Miller averaged 25.3 points on 53% shooting, 3.0 3-pointers on 43% shooting, 4.5 rebounds and 4.3 assists, while also going a near perfect 17-of-18 from the free-throw line (9…",
-    "His 33-point performance in Sunday night’s huge comeback road victory over Miami tied him with Kelly Tripucka for ninth place on the franchise’s all-time leaderboard for 30-point games (19), with six of Miller’s having a…",
-    "He’s the elite two-way player we need… He’s seeing the game better.",
-    "Not only has Miller led the team in scoring dating back to Dec. 12 (21.9 points on 46% shooting), but he’s also fourth in rebounding (5.7), third in assists (4.0) and second in free-throw attempts (4.1)."
-   ],
-   "quotes": [
-    "[There’s] just a trust, a trust around the organization,",
-    "Obviously, the guys trust me on and off the court. I think just having their backs while we go through these times and away games is all I can do and I think that showed tonight.",
-    "[This Orlando game] was really big for [Brandon],",
-    "Brandon just keeps finding ways to impact the game,"
-   ]
-  },
-  {
-   "source": "IND 公式（nba.com）",
-   "team": "IND",
-   "team_ja": "ペイサーズ",
-   "team_id": 1610612754,
-   "kind": "feature",
-   "key": "https://www.nba.com/pacers/news/haliburton-siakam-both-top-20-in-east-in-first-fan-returns-for-2027-all-star-voting",
-   "url": "https://www.nba.com/pacers/news/haliburton-siakam-both-top-20-in-east-in-first-fan-returns-for-2027-all-star-voting",
-   "canonical_url": "https://pacers.com/news/haliburton-siakam-both-top-20-in-east-in-first-fan-returns-for-2027-all-star-voting",
-   "title": "Haliburton, Siakam Both Top 20 in East in First Fan Returns for 2027 All-Star Voting",
-   "author": "Wheat Hotchkiss",
-   "published_utc": "2026-12-29T18:26:23Z",
-   "tags": [
-    "2027 NBA All-Star"
-   ],
-   "summary": "Pacers guard Tyrese Haliburton and forward Pascal Siakam are both in the top 20 among all Eastern Conference players in the first returns from fan voting for the 2027 All-Star Game, which the NBA released Tuesday. Haliburton is 12th, while Siakam is 20th.",
-   "facts": [
-    "Pacers guard Tyrese Haliburton and forward Pascal Siakam are both in the top 20 among all Eastern Conference players in the first returns from fan voting for the 2027 All-Star Game, which the NBA released Tuesday.",
-    "Haliburton is 12th, while Siakam is 20th.",
-    "Fans are clearly excited to see Haliburton back in action after he sat out the entire 2025-26 season due to a torn Achilles.",
-    "Though hamstring injuries have limited Haliburton to just eight games so far this season, the two-time All-Star has looked good in limited action on the court, averaging 19.9 points and 7.9 assists per game while shootin…",
-    "Siakam leads the Pacers and ranks ninth in the East and 21st in the NBA in scoring at 21.9 points per game while also averaging 5.4 rebounds and 3.5 assists per contest.",
-    "The four-time All-Star has scored in double figures in all 30 of his games this season and has 22 games with 20 or more points and two double-doubles.",
-    "Siakam is shooting 49.7 percent from the field and 36.2 percent from 3-point range.",
-    "The 2027 NBA All-Star Game will take place in Phoenix at the Mortgage Matchup Center on Sunday, Feb. 21."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "UTA 公式（nba.com）",
-   "team": "UTA",
-   "team_ja": "ジャズ",
-   "team_id": 1610612762,
-   "kind": "feature",
-   "key": "https://www.nba.com/jazz/news/preview-utah-jazz-host-new-york-knicks-2",
-   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-host-new-york-knicks-2",
-   "canonical_url": "https://utahjazz.com/news/preview-utah-jazz-host-new-york-knicks-2",
-   "title": "Preview: Utah Jazz Host New York Knicks",
-   "author": "Eric Spyropoulos",
-   "published_utc": "2026-12-29T18:09:30Z",
-   "tags": [
-    "Utah Jazz"
-   ],
-   "summary": "One week removed from one of their most impressive wins of the season, the Utah Jazz will face a familiar opponent.",
-   "facts": [
-    "Utah returned home after a brief stop in Sacramento on Sunday, where the Jazz dug out a 122-117 road win to regain some momentum.",
-    "With six players in double-figures and 34 assists on the night, it was a balanced attack for Will Hardy’s squad.",
-    "After two nights off, the Jazz close out 2026 with a home game against the New York Knicks.",
-    "New York (16-16) snapped its losing skid with a win over the Brooklyn Nets on Sunday and will be looking for revenge after Utah’s 127-114 road win at Madison Square Garden last week.",
-    "The Knicks continue to search for a flow offensively, as Mike Brown’s squad entered the week ranked 14th in offensive rating.",
-    "Jazz injury report: OUT - Jonas Aidoo (G League - Two-Way), Josh Green (Right Ankle Sprain), Chucky Hepburn (G League - Two Way) Harrison Ingram (G League - Two-Way), Jusuf Nurkić (Right Foot Injury Management), Darryn P…",
-    "Over the last two weeks, Utah ranks ninth in offensive rating (117.8 points per 100 possessions), which has helped overcome some struggles on the defensive end.",
-    "Much of that success has been fueled by hot 3-point shooting (44.5 percent), while effective ball movement has helped everyone get involved."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DAL 公式（nba.com）",
-   "team": "DAL",
-   "team_ja": "マーベリックス",
-   "team_id": 1610612742,
-   "kind": "feature",
-   "key": "https://www.nba.com/mavs/news/from-anime-to-football-to-basketball-to-music-life-has-served-daniel-gafford-very-well",
-   "url": "https://www.nba.com/mavs/news/from-anime-to-football-to-basketball-to-music-life-has-served-daniel-gafford-very-well",
-   "canonical_url": "https://mavs.com/mavs/news/from-anime-to-football-to-basketball-to-music-life-has-served-daniel-gafford-very-well",
-   "title": "From anime to football to basketball to music, it's a wonderful life for Daniel Gafford",
-   "author": "Dwain Price",
-   "published_utc": "2026-12-29T17:26:44Z",
-   "tags": [
-    "dallas mavericks",
-    "Daniel Gafford",
-    "nba"
-   ],
-   "summary": "Playing in the NBA may be Daniel Gafford’s first love. But for the Dallas Mavericks’ center, being an avid watcher of anime is running a close second.",
-   "facts": [
-    "Basketball in Arkansas in 2017, chosen first-team All-Southeastern Conference in 2019, and then became a second-round draft pick of the Chicago Bulls in 2019 before eventually landing with the Mavs via trade in 2024.",
-    "So far, he’s 10-of-14 from beyond the three-point stripe this season for a gaudy 71.4 percent."
-   ],
-   "quotes": [
-    " fan as a kid to now having a close relationship with ",
-    " the world of anime has always had a place in Gafford’s life. So much so that he has a ",
-    " tattoo on his left leg. In his description of ",
-    "I would say if anybody is really starting anime, it’s one of the longer ones, but it’s definitely a good start to anime. It’s energetic, with good fight scenes and a decent storyline. I love it throug…"
-   ]
-  },
-  {
-   "source": "ORL 公式（nba.com）",
-   "team": "ORL",
-   "team_ja": "マジック",
-   "team_id": 1610612753,
-   "kind": "feature",
-   "key": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
-   "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
-   "canonical_url": "https://orlandomagic.com/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
-   "title": "Orlando Magic at Charlotte Hornets: Game Preview",
-   "author": "Dan Savage",
-   "published_utc": "2026-12-29T17:03:56Z",
-   "tags": [
-    "Game Day",
-    "Game Preview",
-    "Latest News",
-    "Team News"
-   ],
-   "summary": "ORLANDO – The Orlando Magic nearly swept their four-game homestand, closing out their stint at the Kia Center with a 3-1 record.",
-   "facts": [
-    "ORLANDO – The Orlando Magic nearly swept their four-game homestand, closing out their stint at the Kia Center with a 3-1 record.",
-    "The Magic (17-14) are hoping to exact revenge against the red-hot Charlotte Hornets (13-18) when the two teams go head-to-head in Buzz City on Tuesday at 7 p.m.",
-    "After giving up 129 points to the Hornets and allowing them to shoot 53.7 percent from the floor and 50 percent from deep, the Magic held their next two opponents to an average of 88 points on combined shooting percentag…",
-    "The Hornets are shooting a scorching 41.0 percent beyond the arc in their wins this season, compared to just 30.9 percent in their defeats.",
-    "Brandon Miller has led the Hornets in scoring over that stretch, pouring in 21.9 points per outing.",
-    "The Hornets have five players averaging at least one offensive rebound per game, led by Moussa Diabate, who pulls down a whopping 5.3 of them per outing.",
-    "IN AND OUT: Jase Richardson (concussion protocol) is questionable, while Paolo Banchero (right high ankle sprain), Goga Bitadze (left ruptured pectoral tendon), Jonathan Isaac (left knee injury management), Izaiyah Nelso…",
-    "For Charlotte, Diabate (concussion-like symptoms) and Naz Reid (right patellar tendinopathy) are probable, while Kon Knueppel (left hamstring strain) and Coby White (left groin strain) are out."
-   ],
-   "quotes": [
-    "It just shows us that we're capable of doing it on back-to-back nights,",
-    "And yeah, we just did a good job following the game plan. We played with really high effort, we did a good job on their best players, and from there we guarded the 3-point line well."
-   ]
-  },
-  {
-   "source": "PHI 公式（nba.com）",
-   "team": "PHI",
-   "team_ja": "76ers",
-   "team_id": 1610612755,
-   "kind": "injury",
-   "key": "https://www.nba.com/sixers/news/sixers-at-kings-game-preview-injury-report-and-how-to-watch-12-29-2026",
-   "url": "https://www.nba.com/sixers/news/sixers-at-kings-game-preview-injury-report-and-how-to-watch-12-29-2026",
-   "canonical_url": "https://sixers.com/news/sixers-at-kings-game-preview-injury-report-and-how-to-watch-12-29-2026",
-   "title": "Sixers at Kings: Game Preview, Injury Report and How to Watch 12/29/2026",
-   "author": "Matt Murphy",
-   "published_utc": "2026-12-29T13:33:57Z",
-   "tags": [],
-   "summary": "The Philadelphia 76ers (21-11) continue their season-long five-game road trip Tuesday against the Sacramento Kings (4-26). Tipoff is scheduled for 10 p.m. ET.",
-   "facts": [
-    "The Philadelphia 76ers (21-11) continue their season-long five-game road trip Tuesday against the Sacramento Kings (4-26).",
-    "Tipoff is scheduled for 10 p.m.",
-    "The Sixers shot a season-best 46.3% from 3-point range (19-for-41) in their most recent outing, a 119-117 road win over the LA Clippers.",
-    "Tyrese Maxey recorded season highs of 39 points and seven 3-pointers (7-for-14).",
-    "Philadelphia trailed by 11 points late in the first quarter before closing the period on a 15-0 run fueled by five 3-pointers, including three from Maxey.",
-    "The run featured the team’s 15th buzzer-beater of the season.",
-    "The Sixers’ 19 3-pointers tied a season high, despite playing without LeBron James, who is shooting 55.6% from beyond the arc over his last 10 games.",
-    "Sacramento fell to 4-26 following Sunday’s 122-117 loss to the Utah Jazz, despite a game-high 37 points from rookie Darius Acuff Jr. and 25 points, 12 rebounds and seven assists from Domantas Sabonis."
-   ],
-   "quotes": []
   }
  ]
 }
