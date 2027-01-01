@@ -1,8 +1,64 @@
 {
- "updated_utc": "2027-01-01 03:10 UTC",
+ "updated_utc": "2027-01-01 11:46 UTC",
  "teams_ok": 30,
  "teams_failed": [],
  "posts": [
+  {
+   "source": "MIA 公式（nba.com）",
+   "team": "MIA",
+   "team_ja": "ヒート",
+   "team_id": 1610612748,
+   "kind": "quotes",
+   "key": "https://www.nba.com/heat/news/coups-takeaways-heat-drop-fifth-straight-clutch-thunder-gilgeous-alexander-antetokounmpo",
+   "url": "https://www.nba.com/heat/news/coups-takeaways-heat-drop-fifth-straight-clutch-thunder-gilgeous-alexander-antetokounmpo",
+   "canonical_url": "https://heat.com/news/coups-takeaways-heat-drop-fifth-straight-clutch-thunder-gilgeous-alexander-antetokounmpo",
+   "title": "Coup’s Takeaways: HEAT Drop Fifth Straight As Gilgeous-Alexander Closes In Oklahoma City",
+   "author": "Couper Moorhead",
+   "published_utc": "2027-01-01T04:15:50Z",
+   "tags": [
+    "Coups Takeaways",
+    "News",
+    "Trending"
+   ],
+   "summary": "1. The HEAT put forth what the game required in this one, but as their offense jammed up late they were unable to stop neither the star nor the threes in Oklahoma City.",
+   "facts": [
+    "Oklahoma City is well documented to be one of the most injured teams in the league, down four of their best players, but this is a more complete unit than the one that visited Miami last month.",
+    "But a few missed rotations against threes helped the Thunder into a 10-0 run – Gilgeous-Alexander was missing a bunch of mid-range looks, but Miami was sending so many bodies at him it created open looks at the arc – tha…",
+    "Adebayo and Antetokounmpo combined for 26 while the Thunder sat at 11-of-21 from three.",
+    "They didn’t take immediate advantage, the offense coming up empty despite getting plenty of stops, the Thunder inching ahead as Nikola Topic banked in a wild, off-balance shot, but eventually a stop turned into a Conwell…",
+    "Now a three-point game, 26.1 left on the clock.",
+    "Turnover on the next inbound, and that was that, the Thunder take it, 114-109. 2.",
+    "Just a 113.5 Offensive Rating for Miami, and that was with the team shooting 15-of-33 from deep as Conwell hit four and Gardner and Thompson each added three from outside, plus three combined from Antetokounmpo and Adeba…",
+    "The result was just 28 points in the paint, after just 28 last game against Dallas and 20 against Boston – a season low – on Christmas Day."
+   ],
+   "quotes": []
+  },
+  {
+   "source": "NOP 公式（nba.com）",
+   "team": "NOP",
+   "team_ja": "ペリカンズ",
+   "team_id": 1610612740,
+   "kind": "feature",
+   "key": "https://www.nba.com/pelicans/news/lakers-116-pelicans-111-jeremiah-fears-27-points-postgame-wrap",
+   "url": "https://www.nba.com/pelicans/news/lakers-116-pelicans-111-jeremiah-fears-27-points-postgame-wrap",
+   "canonical_url": "https://pelicans.com/news/lakers-116-pelicans-111-jeremiah-fears-27-points-postgame-wrap",
+   "title": "Lakers 116, Pelicans 111: Jeremiah Fears 27 points | Postgame wrap",
+   "author": "Jim Eichenhofer",
+   "published_utc": "2027-01-01T03:39:01Z",
+   "tags": [],
+   "summary": "Jalen Green played one of his best games Thursday since coming to New Orleans in a December trade. Fellow starting guard Jeremiah Fears racked up 27 points, constantly attacking the Lakers on drives. Derik Queen excelled for a second straight night, in his second start of 2026-27. It wasn’t enough to keep up with high-powered Los Angeles and its star guard duo.",
+   "facts": [
+    "Jalen Green played one of his best games Thursday since coming to New Orleans in a December trade.",
+    "Fellow starting guard Jeremiah Fears racked up 27 points, constantly attacking the Lakers on drives.",
+    "Derik Queen excelled for a second straight night, in his second start of 2026-27.",
+    "The Los Angeles backcourt of Luka Doncic and Austin Reaves took over by scoring 36 and 33 points, respectively, with Reaves sinking a back-breaking trey for an eight-point lead in the final 30 seconds of regulation.",
+    "Queen notched a 20-point, 10-rebound performance (he also had a double-double Wednesday at Detroit), while Green’s 24 points came on efficient 8/12 shooting (3/6 on threes).",
+    "Bennedict Mathurin made it four Pelicans players with 20-plus points, adding 20 on 6/13 shooting.",
+    "Mathurin also had 20 points at Detroit on Wednesday, meaning his top two scoring games with New Orleans occurred in consecutive nights.",
+    "BY THE NUMBERS 44-35: Pelicans rebounding advantage, capitalizing on an illness DNP by Lakers starting center Walker Kessler. 13: New Orleans steals, paced by Fears with five thefts. 3: Second-half New Orleans assists."
+   ],
+   "quotes": []
+  },
   {
    "source": "NYK 公式（nba.com）",
    "team": "NYK",
@@ -1829,119 +1885,6 @@
     "The run featured the team’s 15th buzzer-beater of the season.",
     "The Sixers’ 19 3-pointers tied a season high, despite playing without LeBron James, who is shooting 55.6% from beyond the arc over his last 10 games.",
     "Sacramento fell to 4-26 following Sunday’s 122-117 loss to the Utah Jazz, despite a game-high 37 points from rookie Darius Acuff Jr. and 25 points, 12 rebounds and seven assists from Domantas Sabonis."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "DEN 公式（nba.com）",
-   "team": "DEN",
-   "team_ja": "ナゲッツ",
-   "team_id": 1610612743,
-   "kind": "feature",
-   "key": "https://www.nba.com/nuggets/news/nuggets-lose-to-timberwolves-on-monday",
-   "url": "https://www.nba.com/nuggets/news/nuggets-lose-to-timberwolves-on-monday",
-   "canonical_url": "https://nuggets.com/news/nuggets-lose-to-timberwolves-on-monday",
-   "title": "Nuggets lose to Timberwolves on Monday",
-   "author": "Matt Brooks",
-   "published_utc": "2026-12-29T05:21:00Z",
-   "tags": [
-    "2026-27 Denver Nuggets",
-    "Denver Nuggets"
-   ],
-   "summary": "The Denver Nuggets lost to the Minnesota Timberwolves, 113-101. Denver had won its four previous games heading into Monday and is now 18-13 this season. They're 6-7 at home.",
-   "facts": [
-    "The Denver Nuggets lost to the Minnesota Timberwolves, 113-101.",
-    "Denver had won its four previous games heading into Monday and is now 18-13 this season.",
-    "They're 6-7 at home.",
-    "Rebounding played a big role, as the Nuggets lost, 56-37, in this category.",
-    "Rudy Gobert fueled Minnesota's impressive night on the glass with 20 rebounds to go with his 17 points.",
-    "Gobert and the Timberwolves also played strong defense against the Nuggets, limiting them to just 38.9 percent shooting from the field.",
-    "Nikola Jokić paced Denver with 32 points on 4-of-8 shooting from the three-point line.",
-    "This was his sixth 30-point game of the year."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "BOS 公式（nba.com）",
-   "team": "BOS",
-   "team_ja": "セルティックス",
-   "team_id": 1610612738,
-   "kind": "feature",
-   "key": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-   "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-   "canonical_url": "https://celtics.com/news/game-recap-keys-20261228-clebos",
-   "title": "Keys to the Game: Celtics 134, Cavaliers 120",
-   "author": "Taylor Snow",
-   "published_utc": "2026-12-29T04:38:58Z",
-   "tags": [
-    "Keys to the Game",
-    "Postgame",
-    "Regular Season"
-   ],
-   "summary": "Boston’s 11-game winning streak appeared to be in jeopardy Monday night after the Cleveland Cavaliers went on a 20-9 run late in the third quarter to take an 89-82 lead at TD Garden.",
-   "facts": [
-    "Key Moment Boston’s 11-game winning streak appeared to be in jeopardy Monday night after the Cleveland Cavaliers went on a 20-9 run late in the third quarter to take an 89-82 lead at TD Garden.",
-    "In a span of seven minutes, Boston went from trailing by seven to leading by 18, turning the game around with a 36-11 run.",
-    "Boston scored 13 points over the final two minutes of the third quarter, eight of which came from Payton Pritchard, who capped off the frame with a floater just ahead of the buzzer to give the Celtics a 95-93 lead.",
-    "The Celtics poured in another 23 points over the first five minutes of the fourth quarter, ignited by seven more points from Pritchard and six from Jordan Walsh.",
-    "By the seven-minute mark, Boston held a commanding 118-100 lead, and it was smooth sailing from there to a 134-120 victory, marking its 12th consecutive regular-season win (13th including the NBA Cup Final).",
-    "Pritchard poured in a game-high 28 points off the bench, while tying his season high in 3-point makes with a 7-of-12 effort from beyond the arc.",
-    "He was just as efficient inside the arc, where he shot 3-of-4, and also knocked down his lone free-throw attempt of the night.",
-    "Pritchard rounded out his performance with three rebounds, five assists and a steal in 34 minutes of action."
-   ],
-   "quotes": [
-    "You’re Paul George, go do your thing."
-   ]
-  },
-  {
-   "source": "GSW 公式（nba.com）",
-   "team": "GSW",
-   "team_ja": "ウォリアーズ",
-   "team_id": 1610612744,
-   "kind": "feature",
-   "key": "https://www.nba.com/warriors/news/gameday-recap-20261228",
-   "url": "https://www.nba.com/warriors/news/gameday-recap-20261228",
-   "canonical_url": "https://warriors.com/news/gameday-recap-20261228",
-   "title": "Brandon Williams Scores Career-High 34 Points in Warriors' Loss to Suns",
-   "author": "Kalyb Champion",
-   "published_utc": "2026-12-29T04:37:45Z",
-   "tags": [],
-   "summary": "The short-handed Warriors battled until the very end in a 110-107 loss to the Phoenix Suns at Mortgage Matchup Center on Monday. Without Stephen Curry and Draymond Green, the Warriors leaned on their second unit, which tied a season high with 61 bench points. Brandon Williams led the way with a career-high 34 points on 9-for-15 shooting and shot 13-for-15 from the foul line. Georges Niang added a …",
-   "facts": [
-    "The short-handed Warriors battled until the very end in a 110-107 loss to the Phoenix Suns at Mortgage Matchup Center on Monday.",
-    "Without Stephen Curry and Draymond Green, the Warriors leaned on their second unit, which tied a season high with 61 bench points.",
-    "Brandon Williams led the way with a career-high 34 points on 9-for-15 shooting and shot 13-for-15 from the foul line.",
-    "Georges Niang added a season-high 17 points on 7-for-9 shooting with three 3-pointers.",
-    "The Warriors trailed by as many as 23 points but had a chance to steal the game down the stretch.",
-    "They pulled to within one as Williams sank a pair of free throws with 18 seconds left.",
-    "After two free throws from Devin Booker, the Dubs had a chance to tie the game with a 3-pointer but couldn't convert.",
-    "WARRIORS END FIRST QUARTER ON 16-0 RUN The Warriors quickly found themselves at an 8-0 deficit, starting 0-for-3 from the field and committing three early turnovers."
-   ],
-   "quotes": []
-  },
-  {
-   "source": "NOP 公式（nba.com）",
-   "team": "NOP",
-   "team_ja": "ペリカンズ",
-   "team_id": 1610612740,
-   "kind": "feature",
-   "key": "https://www.nba.com/pelicans/news/raptors-108-pelicans-95-saddiq-bey-16-points-postgame-wrap",
-   "url": "https://www.nba.com/pelicans/news/raptors-108-pelicans-95-saddiq-bey-16-points-postgame-wrap",
-   "canonical_url": "https://pelicans.com/news/raptors-108-pelicans-95-saddiq-bey-16-points-postgame-wrap",
-   "title": "Raptors 108, Pelicans 95: Saddiq Bey 16 points | Postgame wrap",
-   "author": "Jim Eichenhofer",
-   "published_utc": "2026-12-29T03:13:39Z",
-   "tags": [],
-   "summary": "For one half of basketball Monday, New Orleans played competitively against Toronto, seemingly in position to potentially crack the win column for the first time in over two weeks. Then the third quarter happened. The Raptors dominated those 12 minutes by a 31-17 tally, pressuring the Pelicans into turnovers and missed shots that were converted to hoops at the other end of the floor.",
-   "facts": [
-    "The Raptors dominated those 12 minutes by a 31-17 tally, pressuring the Pelicans into turnovers and missed shots that were converted to hoops at the other end of the floor.",
-    "The hosts eventually built a lead of as many as 23 points, pulling away for a comfortable victory.",
-    "Saddiq Bey provided a much-needed dose of offense for New Orleans with 16 points, scoring nine in the first half, as the Pelicans only trailed 55-52 at intermission.",
-    "However, New Orleans was held under 100 points overall for the fourth time in its last five games.",
-    "BY THE NUMBERS 8: Minutes it took Herb Jones to register four blocks and two steals during Monday’s first half, initially becoming the fastest player in franchise history to do so in a game, via @TalentStats.",
-    "However, after the NBA apparently changed some of the Jones individual stat rulings on defensive plays, Jones officially finished with five steals and three blocks in his 21 minutes. 21: New Orleans turnovers.",
-    "Combined with Toronto's 15-9 advantage in offensive rebounds, the Raptors dominated the possession game, something that's been a staple of their success over the past two seasons.",
-    "NEXT FOR NEW ORLEANS The final night of a three-game Eastern Conference road trip is slated for Wednesday at Detroit (6 p.m.)."
    ],
    "quotes": []
   }
