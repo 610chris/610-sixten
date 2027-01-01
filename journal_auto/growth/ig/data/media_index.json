@@ -3410,6 +3410,32 @@
   "template": "score",
   "timestamp": "2026-10-14T02:03:49+0000"
  },
+ "17936936724165670": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1772",
+  "auto": true,
+  "caption_len": 299,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウォリアーズ、グリーンの背番号23を永久欠番へ",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dhoesayokkl/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Draymond Green"
+  ],
+  "template": "news",
+  "timestamp": "2027-01-01T00:08:49+0000"
+ },
  "17937714774399823": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -6676,6 +6702,33 @@
   "permalink": "https://www.instagram.com/reel/Dg8h6CuxK9b/",
   "product": "REELS",
   "timestamp": "2026-12-14T22:30:28+0000"
+ },
+ "18001289777843819": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1771",
+  "auto": true,
+  "caption_len": 354,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ポルジンギスがバイアウトへ、グリーンは出場せず放出先探り",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dhoegn6xpW6/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Anthony Slater記者）",
+  "subject": [
+   "Kristaps Porzingis",
+   "Draymond Green"
+  ],
+  "template": "news",
+  "timestamp": "2027-01-01T00:07:16+0000"
  },
  "18001465446109754": {
   "auto": false,
@@ -15409,6 +15462,32 @@
   "template": "score",
   "timestamp": "2026-12-07T00:51:20+0000"
  },
+ "18122404526323523": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1765",
+  "auto": true,
+  "caption_len": 354,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウェンバンヤマ、ホーネッツ戦で31得点",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhoUMDhvZco/",
+  "product": "REELS",
+  "route": "clip",
+  "source": "ESPN ボックススコア(Spurs vs. Hornets・2026年12月31日)",
+  "subject": [
+   "Victor Wembanyama"
+  ],
+  "template": "score2",
+  "timestamp": "2026-12-31T22:37:04+0000"
+ },
  "18122413489937447": {
   "arms": {
    "ig-2026-10-follow-cta": "A",
@@ -15631,6 +15710,32 @@
   ],
   "template": "news",
   "timestamp": "2026-11-19T06:29:10+0000"
+ },
+ "18122918798159292": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1766",
+  "auto": true,
+  "caption_len": 256,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ポジェムスキー、脇腹の肉離れで最低2週間離脱",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhoSaj7H_rJ/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Brandin Podziemski"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-31T22:21:43+0000"
  },
  "18123342536303659": {
   "article": "986",
@@ -17076,6 +17181,32 @@
   "template": "score",
   "timestamp": "2026-10-24T02:15:59+0000"
  },
+ "18132621166895867": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1767",
+  "auto": true,
+  "caption_len": 232,
+  "caption_lines": 13,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": false,
+  "hashtags": 5,
+  "headline": "ビンセント、右膝MCL2度損傷と診断",
+  "n_points": 3,
+  "no_question": true,
+  "permalink": "https://www.instagram.com/reel/DhoSnVNhVRh/",
+  "product": "REELS",
+  "route": "source",
+  "source": "サクラメント・キングス公式サイト",
+  "subject": [
+   "Gabe Vincent"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-31T22:23:38+0000"
+ },
  "18132730498674339": {
   "article": "282",
   "auto": true,
@@ -18187,6 +18318,34 @@
   ],
   "template": "score",
   "timestamp": "2026-12-04T04:01:55+0000"
+ },
+ "18139790185736929": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1761",
+  "auto": true,
+  "caption_len": 321,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ブラウン「もっと味方を守るべきだった」反省の弁",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dhmv2EYN82o/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN(Kris Rhim記者)",
+  "subject": [
+   "Jaylen Brown",
+   "VJ Edgecombe",
+   "Devin Booker"
+  ],
+  "template": "quote",
+  "timestamp": "2026-12-31T08:00:15+0000"
  },
  "18140019217662057": {
   "auto": false,
@@ -19640,6 +19799,32 @@
   ],
   "template": "score",
   "timestamp": "2026-10-29T02:08:25+0000"
+ },
+ "18162560362552329": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1775",
+  "auto": true,
+  "caption_len": 300,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "クーパー・フラッグ、右上腕二頭筋の打撲 —— 出場は未定",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dho0sU4l6fG/",
+  "product": "REELS",
+  "route": "espn_athlete",
+  "source": "ダラス・マーベリックス公式サイト",
+  "subject": [
+   "Cooper Flagg"
+  ],
+  "template": "news",
+  "timestamp": "2027-01-01T03:21:25+0000"
  },
  "18164403577515268": {
   "arms": {
@@ -21330,6 +21515,19 @@
   ],
   "template": "score",
   "timestamp": "2026-11-09T03:02:32+0000"
+ },
+ "18235116097333165": {
+  "auto": false,
+  "caption_len": 282,
+  "caption_lines": 14,
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "【得点ランキング推移】12/30時点の1位はルカ・ドンチッチ（36.1点）",
+  "permalink": "https://www.instagram.com/reel/Dhoz3emSzNn/",
+  "product": "REELS",
+  "timestamp": "2027-01-01T03:14:33+0000"
  },
  "18235490149098791": {
   "auto": false,
@@ -24097,5 +24295,33 @@
   ],
   "template": "score",
   "timestamp": "2026-11-22T03:48:48+0000"
+ },
+ "18667821370035081": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1762",
+  "auto": true,
+  "caption_len": 333,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "セルティックス12月12勝0敗、13連勝で今季最長",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhmwBTlhu5i/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN(Jamal Collier記者)",
+  "subject": [
+   "Jayson Tatum",
+   "Paul George",
+   "Payton Pritchard"
+  ],
+  "template": "news",
+  "timestamp": "2026-12-31T08:02:07+0000"
  }
 }
