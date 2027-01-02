@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:59:05+09:00",
+  "updated": "2027-01-02T14:05:58+09:00",
   "items": [
     {
       "id": "134",
@@ -62880,6 +62880,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "レブロン、42歳での初戦でトリプルダブル —— 自己記録の最年長更新\n\n・17得点11アシスト11リバウンド、76ersがバックスに113-101で勝利\n・40歳以降のトリプルダブルは通算8度目、チームは8戦全勝\n・40歳以上での記録は史上カール・マローンに次いで2人目\n\n💬 レブロンの全盛期、今季はどこまで続く？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN「76ers' LeBron James, two days after turning 42, bags second triple-double in row」\n写真: イメージ（本文とは直接関係ありません）。撮影: Nick Jio / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1792",
+      "slug": "1792-paul-george-33points-jazz",
+      "category": "NBA",
+      "date": "2027-01-02",
+      "headline": "ポール・ジョージ、ジャズ戦で33得点",
+      "excerpt": "ボストン・セルティックス(Boston Celtics)のポール・ジョージ(Paul George)は現地時間1月1日、敵地ソルトレイクシティでのユタ・ジャズ(Utah Jazz)戦に35分出場し、フィールドゴール16本中10本・3ポイント9本中4本・フリースロー10本中9本を沈めてリバウンド8・アシスト4を記録しながら33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは121-107でジャズを下した。",
+      "points": [
+        "33得点8リバウンド4アシスト",
+        "FG 10/16・3P 4/9・FT 9/10",
+        "セルティックスが121-107で勝利"
+      ],
+      "source": "ESPN ボックススコア(Celtics vs. Jazz・2027年1月1日)",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1792-paul-george-33points-jazz.html",
+      "hero_path": "",
+      "subject": [
+        "Paul George"
+      ],
+      "question": "ジョージの33得点、今季のセルティックスはどこまで行ける？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "PAUL GEORGE",
+        "opponent": "vs. JAZZ",
+        "points": 33,
+        "stats": [
+          "8 REB",
+          "4 AST",
+          "10/16 FG",
+          "4/9 3PT",
+          "9/10 FT"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1792-1.jpg",
+        "https://sixten.jp/assets/ig/1792-2.jpg",
+        "https://sixten.jp/assets/ig/1792-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2027-01-02T14:05:21+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ポール・ジョージ、ジャズ戦で33得点\n\n・33得点8リバウンド4アシスト\n・FG 10/16・3P 4/9・FT 9/10\n・セルティックスが121-107で勝利\n\n💬 ジョージの33得点、今季のセルティックスはどこまで行ける？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア(Celtics vs. Jazz・2027年1月1日)\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }

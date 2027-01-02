@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1792-paul-george-33points-jazz.html",
+    cat: "NBA",
+    title: "ポール・ジョージ、ジャズ戦で33得点 —— セルティックスが121-107で勝利",
+    excerpt: "ボストン・セルティックス(Boston Celtics)のポール・ジョージ(Paul George)は現地時間1月1日、敵地ソルトレイクシティでのユタ・ジャズ(Utah Jazz)戦に35分出場し、フィールドゴール16本中10本・3ポイント9本中4本・フリースロー10本中9本を沈めてリバウンド8・アシスト4を記録しながら33得点を挙げた。両チーム通じてこの日の試合最多得点者となり、セルティックスは121-107でジャズを下した。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1791-lebron-james-oldest-triple-double.html",
     cat: "NBA",
     title: "レブロン、42歳での初戦でトリプルダブル —— 自己記録の「最年長」更新、76ersはバックスに113-101で勝利",
