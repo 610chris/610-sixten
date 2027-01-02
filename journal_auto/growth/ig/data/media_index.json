@@ -11735,6 +11735,32 @@
   "product": "REELS",
   "timestamp": "2026-12-28T13:00:10+0000"
  },
+ "18105514754680028": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1783",
+  "auto": true,
+  "caption_len": 284,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ウィザーズ「グリーンとはまだ話していない」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhrDCD9xHJw/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Draymond Green"
+  ],
+  "template": "news",
+  "timestamp": "2027-01-02T00:05:44+0000"
+ },
  "18105609788022655": {
   "article": "853",
   "auto": true,
@@ -13577,6 +13603,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-25T05:46:26+0000"
+ },
+ "18115085815906744": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1781",
+  "auto": true,
+  "caption_len": 329,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ダンリービーGM「ポルジンギスの合流拒否は低俗な行為」",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/Dhq1W4RR-sC/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN（Anthony Slater記者）",
+  "subject": [
+   "Kristaps Porzingis|Mike Dunleavy"
+  ],
+  "template": "news",
+  "timestamp": "2027-01-01T22:05:43+0000"
  },
  "18115330627923744": {
   "arms": {
@@ -19378,6 +19430,32 @@
   "product": "REELS",
   "timestamp": "2022-10-25T18:35:39+0000"
  },
+ "18150858079607483": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1782",
+  "auto": true,
+  "caption_len": 346,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "デイビス「何か特別なことをしたい」—— ウォリアーズ公式初日",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhrBtWZP9aK/",
+  "product": "REELS",
+  "route": "source",
+  "source": "ESPN（Anthony Slater記者）",
+  "subject": [
+   "Anthony Davis"
+  ],
+  "template": "news",
+  "timestamp": "2027-01-01T23:53:49+0000"
+ },
  "18151065127574242": {
   "arms": {
    "ig-2026-12-t1-post-time": "na",
@@ -19533,6 +19611,32 @@
   ],
   "template": "score",
   "timestamp": "2026-11-09T04:06:15+0000"
+ },
+ "18154547311568627": {
+  "arms": {
+   "ig-2026-12-t3-score-weekly": "na"
+  },
+  "article": "1785",
+  "auto": true,
+  "caption_len": 265,
+  "caption_lines": 16,
+  "category": "NBA",
+  "cta_follow_b": false,
+  "cta_share": false,
+  "has_question": true,
+  "hashtags": 5,
+  "headline": "ナゲッツのダン、1試合出場停止",
+  "n_points": 3,
+  "no_question": false,
+  "permalink": "https://www.instagram.com/reel/DhrXYqPTPI9/",
+  "product": "REELS",
+  "route": "library",
+  "source": "ESPN",
+  "subject": [
+   "Kris Dunn"
+  ],
+  "template": "news",
+  "timestamp": "2027-01-02T03:03:00+0000"
  },
  "18155361274557370": {
   "auto": false,
