@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1784-victor-wembanyama-24points-wizards.html",
+    cat: "NBA",
+    title: "ヴィクター・ウェンバンヤマ、ウィザーズ戦で24得点 —— スパーズが120-101で快勝",
+    excerpt: "サンアントニオ・スパーズ(San Antonio Spurs)のヴィクター・ウェンバンヤマ(Victor Wembanyama)は現地時間1月1日、敵地ワシントンでのワシントン・ウィザーズ(Washington Wizards)戦に28分出場し、フィールドゴール19本中9本・3ポイント6本中1本・フリースロー5本中5本を沈めてリバウンド10・ブロック2を記録し、24得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは120-101でウィザーズを下した。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
     href: "1783-wizards-caporn-draymond-green-limbo.html",
     cat: "NBA",
     title: "ウィザーズ暫定HC「グリーンとはまだ話していない」—— トレード後も去就不透明、背番号さえ未定",

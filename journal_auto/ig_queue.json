@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:00:15+09:00",
+  "updated": "2027-01-02T09:56:32+09:00",
   "items": [
     {
       "id": "134",
@@ -62545,6 +62545,53 @@
       "ig_media_id": null,
       "error": null,
       "caption": "ウィザーズ「グリーンとはまだ話していない」\n\n・暫定HCカポーン氏「許可を得てチームを離れているだけ」\n・公式発表の見出しにグリーンの名前なし\n・1日のスパーズ戦、背番号もまだ未定\n\n💬 グリーン、ウィザーズで本当にプレーする？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN\n写真: イメージ（本文とは直接関係ありません）。撮影: J.smith / CC BY-SA 4.0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
+    },
+    {
+      "id": "1784",
+      "slug": "1784-victor-wembanyama-24points-wizards",
+      "category": "NBA",
+      "date": "2027-01-02",
+      "headline": "ウェンバンヤマ、ウィザーズ戦で24得点",
+      "excerpt": "サンアントニオ・スパーズ(San Antonio Spurs)のヴィクター・ウェンバンヤマ(Victor Wembanyama)は現地時間1月1日、敵地ワシントンでのワシントン・ウィザーズ(Washington Wizards)戦に28分出場し、フィールドゴール19本中9本・3ポイント6本中1本・フリースロー5本中5本を沈めてリバウンド10・ブロック2を記録し、24得点を挙げた。両チーム通じてこの日の試合最多得点者となり、スパーズは120-101でウィザーズを下した。",
+      "points": [
+        "ウィザーズ戦28分出場でFG9/19・3P1/6・FT5/5",
+        "リバウンド10、ブロック2を記録",
+        "スパーズは120-101で快勝"
+      ],
+      "source": "ESPN ボックススコア",
+      "photo_credit": "イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons",
+      "url": "https://sixten.jp/journal/1784-victor-wembanyama-24points-wizards.html",
+      "hero_path": "",
+      "subject": [
+        "Victor Wembanyama"
+      ],
+      "question": "スパーズ、このままプレーオフ争いで上位に来る？",
+      "no_question": false,
+      "caption_manual": false,
+      "video": {
+        "template": "score",
+        "player": "VICTOR WEMBANYAMA",
+        "opponent": "vs. WIZARDS",
+        "points": 24,
+        "stats": [
+          "10 REB",
+          "2 BLK",
+          "2 STL",
+          "1 AST",
+          "9/19 FG"
+        ]
+      },
+      "images": [
+        "https://sixten.jp/assets/ig/1784-1.jpg",
+        "https://sixten.jp/assets/ig/1784-2.jpg",
+        "https://sixten.jp/assets/ig/1784-3.jpg"
+      ],
+      "state": "pending",
+      "created": "2027-01-02T09:56:24+09:00",
+      "posted_at": null,
+      "ig_media_id": null,
+      "error": null,
+      "caption": "ウェンバンヤマ、ウィザーズ戦で24得点\n\n・ウィザーズ戦28分出場でFG9/19・3P1/6・FT5/5\n・リバウンド10、ブロック2を記録\n・スパーズは120-101で快勝\n\n💬 スパーズ、このままプレーオフ争いで上位に来る？\n👇 コメントで教えて！\n\n👉 最新のバスケニュースは @sixten をフォローしてチェック\n📰 詳しくは記事で → プロフィールのリンクから「610バスケットボールジャーナル」へ\n\n出典: ESPN ボックススコア\n写真: イメージ（本文とは直接関係ありません）。撮影: Matteo Paganelli / CC0, via Wikimedia Commons\n\n#sixten #バスケ #basketball #NBA #バスケ好きと繋がりたい"
     }
   ]
 }
