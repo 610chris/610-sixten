@@ -3,6 +3,30 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1788-daniss-jenkins-25points-magic.html",
+    cat: "NBA",
+    title: "デイニス・ジェンキンズ、マジック戦で25得点 —— ピストンズが119-104で快勝",
+    excerpt: "デトロイト・ピストンズ(Detroit Pistons)のデイニス・ジェンキンズ(Daniss Jenkins)は現地時間1月1日、本拠地デトロイトでのオーランド・マジック(Orlando Magic)戦に34分出場し、フィールドゴール16本中10本・3ポイント9本中5本を沈めて25得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ピストンズは119-104でマジックを下した。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-03.jpg?v=9981f0df79"
+  },
+  {
+    href: "1787-collin-murray-boyles-28points-clippers.html",
+    cat: "NBA",
+    title: "コリン・マレー＝ボイルズ、クリッパーズ戦で28得点スティール9 —— ラプターズが130-95で大勝",
+    excerpt: "トロント・ラプターズ(Toronto Raptors)のコリン・マレー＝ボイルズ(Collin Murray-Boyles)は現地時間1月1日、本拠地トロントでのロサンゼルス・クリッパーズ(LA Clippers)戦に29分出場し、フィールドゴール15本中11本・3ポイント2本中2本・フリースロー4本中4本を沈めてスティール9を記録し、28得点を挙げた。両チーム通じてこの日の試合最多得点者となり、ラプターズは130-95でクリッパーズを下した。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
+    href: "1786-tyler-herro-35points-76ers.html",
+    cat: "NBA",
+    title: "タイラー・ヒーロー、76ers戦で35得点 —— バックスは101-113で敗戦",
+    excerpt: "ミルウォーキー・バックス(Milwaukee Bucks)のタイラー・ヒーロー(Tyler Herro)は現地時間1月1日、本拠地ミルウォーキーでのフィラデルフィア・76ers(Philadelphia 76ers)戦に37分出場し、フィールドゴール19本中13本・3ポイント9本中6本・フリースロー4本中3本を沈めてリバウンド4を記録し、35得点を挙げた。両チーム通じてこの日の試合最多得点者となったが、バックスは101-113で76ersに敗れた。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1785-nuggets-kris-dunn-suspended-gobert.html",
     cat: "NBA",
     title: "ナゲッツのクリス・ダン、1試合出場停止 —— ティンバーウルブズ戦でゴベアの顔を強く押す",
