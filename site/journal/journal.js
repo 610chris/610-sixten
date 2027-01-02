@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1785-nuggets-kris-dunn-suspended-gobert.html",
+    cat: "NBA",
+    title: "ナゲッツのクリス・ダン、1試合出場停止 —— ティンバーウルブズ戦でゴベアの顔を強く押す",
+    excerpt: "NBAは現地時間1月1日、デンバー・ナゲッツ(Denver Nuggets)のクリス・ダン(Kris Dunn)に、ミネソタ・ティンバーウルブズ(Minnesota Timberwolves)のルディ・ゴベア(Rudy Gobert)の顔を強く押したとして、無給1試合の出場停止処分を科した。前日31日(現地時間)、敵地ミネアポリスでの一戦の第2クオーター終盤にこの反則でフレグラントファウル1を取られており、ナゲッツはこの試合を123-114で制していた。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1784-victor-wembanyama-24points-wizards.html",
     cat: "NBA",
     title: "ヴィクター・ウェンバンヤマ、ウィザーズ戦で24得点 —— スパーズが120-101で快勝",
