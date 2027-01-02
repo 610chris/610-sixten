@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1783-wizards-caporn-draymond-green-limbo.html",
+    cat: "NBA",
+    title: "ウィザーズ暫定HC「グリーンとはまだ話していない」—— トレード後も去就不透明、背番号さえ未定",
+    excerpt: "ワシントン・ウィザーズのアダム・カポーン暫定ヘッドコーチは、アンソニー・デイビス・トレードで加入したドレイモンド・グリーンと「まだ話していない」と明らかにした。グリーンはチーム活動を離れる許可を得ており、1日のスパーズ戦のロスターには名前こそあるものの背番号は未定。ESPNが伝えた。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1782-anthony-davis-warriors-rental-quote.html",
     cat: "NBA",
     title: "デイビス「何か特別なことを成し遂げたい」—— ウォリアーズ公式初日、2年1億2120万ドル残り契約の延長交渉はこれから",
