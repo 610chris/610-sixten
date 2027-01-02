@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1791-lebron-james-oldest-triple-double.html",
+    cat: "NBA",
+    title: "レブロン、42歳での初戦でトリプルダブル —— 自己記録の「最年長」更新、76ersはバックスに113-101で勝利",
+    excerpt: "レブロン・ジェームズ(LeBron James)は現地時間1日、42歳になって初めて出場した試合で17得点11アシスト11リバウンドのトリプルダブルを記録し、自身が持つ「トリプルダブルを記録した最年長選手」の記録を更新した。フィラデルフィア76ers(76ers)はミルウォーキー・バックス(Bucks)に113-101で勝利。レブロンの40歳以降のトリプルダブルはこれで8度目で、40歳以上での記録はカール・マローン(Karl Malone)以来史上2人目。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-02.jpg?v=6d15bae6e8"
+  },
+  {
     href: "1790-curry-kerr-not-part-draymond-trade.html",
     cat: "NBA",
     title: "カリー「まだ少し実感が湧かない」—— グリーン放出トレードへの関与を否定、カーHCも意思決定に蚊帳の外",
