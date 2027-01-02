@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1789-santi-aldama-23points-rockets.html",
+    cat: "NBA",
+    title: "サンティ・アルダマ、ロケッツ戦で23得点 —— マーベリックスが114-104で勝利",
+    excerpt: "ダラス・マーベリックス(Dallas Mavericks)のサンティ・アルダマ(Santi Aldama)は現地時間1月1日、敵地ヒューストンでのヒューストン・ロケッツ(Houston Rockets)戦に34分出場し、フィールドゴール13本中9本・3ポイント4本中2本を沈めてリバウンド7・アシスト5を記録しながら23得点を挙げた。両チーム通じてこの日の試合最多得点者となり、マーベリックスは114-104でロケッツを下した。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-01.jpg?v=15c4383426"
+  },
+  {
     href: "1788-daniss-jenkins-25points-magic.html",
     cat: "NBA",
     title: "デイニス・ジェンキンズ、マジック戦で25得点 —— ピストンズが119-104で快勝",
