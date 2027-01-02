@@ -3,6 +3,14 @@
 // thumb: 実写真のパス(あれば必ず優先) / tile: 写真がない記事用のタイポグラフィ表紙
 const ARTICLES = [
   {
+    href: "1793-durant-rockets-four-game-skid.html",
+    cat: "NBA",
+    title: "デュラント「今季最重要の一戦」—— ロケッツが4連敗、マーベリックスに西地区3位を明け渡す",
+    excerpt: "ヒューストン・ロケッツ(Houston Rockets)は現地時間1日、主力8人を欠くダラス・マーベリックス(Dallas Mavericks)に114-104で敗れ、4連敗(直近10試合7敗)を喫した。ケビン・デュラント(Kevin Durant)は次戦のクリーブランド・キャバリアーズ(Cavaliers)戦を「今季最重要の一戦」と位置づけ、マーベリックスはこの勝利で西地区3位に浮上した。",
+    date: "2027.01.02",
+    thumb: "../assets/journal-fallback-04.jpg?v=e3dff30df6"
+  },
+  {
     href: "1792-paul-george-33points-jazz.html",
     cat: "NBA",
     title: "ポール・ジョージ、ジャズ戦で33得点 —— セルティックスが121-107で勝利",
